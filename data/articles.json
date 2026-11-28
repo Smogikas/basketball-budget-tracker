@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-28T19:11+00:00",
+ "updated": "2026-11-28T21:02+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 7,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -22,21 +22,21 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 2,
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-11-28",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Krepsinis.net",
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-28",
    "stop": "no older pages"
-  },
-  {
-   "site": "Krepsinis.net",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-11-27",
-   "stop": "reached articles checked before"
   },
   {
    "site": "15min 24sek",
@@ -49,8 +49,8 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 8,
-   "found": 0,
+   "checked": 5,
+   "found": 2,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-12",
@@ -67,12 +67,12 @@
   },
   {
    "site": "Sport5",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-11-28",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketfaul",
@@ -80,17 +80,17 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-11-26",
+   "oldest": "2026-11-27",
    "stop": "no older pages"
   },
   {
    "site": "Basket Dergisi",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-11-26",
-   "stop": "reached articles checked before"
+   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7e12e060f6e0>, 'C",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
   },
   {
    "site": "TrendBasket",
@@ -103,17 +103,17 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-11-27",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
    "checked": 3,
-   "found": 2,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-11-28",
@@ -130,8 +130,8 @@
   },
   {
    "site": "Athletiko",
-   "checked": 23,
-   "found": 1,
+   "checked": 20,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-11-28",
@@ -141,7 +141,7 @@
   {
    "site": "SDNA",
    "checked": 7,
-   "found": 2,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-11-27",
@@ -149,33 +149,6 @@
   },
   {
    "site": "Sport24",
-   "checked": 4,
-   "found": 2,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-11-28",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Gazzetta.gr",
-   "checked": 5,
-   "found": 2,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-11-27",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Telesport",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
-  },
-  {
-   "site": "Mozzart Sport",
    "checked": 2,
    "found": 0,
    "error": "",
@@ -184,13 +157,40 @@
    "stop": "no older pages"
   },
   {
-   "site": "Meridian Sport",
+   "site": "Gazzetta.gr",
+   "checked": 3,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-11-27",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Telesport",
+   "checked": 8,
+   "found": 3,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-11-28",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Mozzart Sport",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "",
-   "stop": "no more pages"
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Meridian Sport",
+   "checked": 7,
+   "found": 2,
+   "error": "",
+   "pages": 3,
+   "oldest": "2026-11-28",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Encestando",
@@ -203,12 +203,12 @@
   },
   {
    "site": "Marca",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Mundo Deportivo",
@@ -221,16 +221,16 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 1,
+   "checked": 5,
    "found": 1,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-11-22",
-   "stop": "reached start date"
+   "pages": 3,
+   "oldest": "2026-11-21",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Bild Basketball",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -239,12 +239,14 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 0,
-   "found": 0,
+   "checked": 20,
+   "found": 3,
    "error": "",
-   "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "pages": 3,
+   "oldest": "2026-11-28",
+   "stop": "reached articles checked before",
+   "skipped_gambling": 1,
+   "skipped_nba": 1
   },
   {
    "site": "Basket.zoznam.sk",
@@ -275,11 +277,11 @@
   },
   {
    "site": "Basketball.hr",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "",
+   "pages": 2,
+   "oldest": "2026-11-28",
    "stop": "reached articles checked before"
   },
   {
@@ -293,16 +295,16 @@
   },
   {
    "site": "SportoweFakty",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-24",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sporx",
-   "checked": 10,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -311,7 +313,7 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 1,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -383,6 +385,417 @@
   }
  ],
  "items": [
+  {
+   "id": "0b7fcef08a49",
+   "url": "https://www.pianetabasket.com/il-caso/caso-ataman-la-francia-non-ci-sta-dichiarazioni-inaccettabili-la-federazione-scrivera-alla-fiba",
+   "title": "Caso Ataman, la Francia non ci sta: «Dichiarazioni inaccettabili». La Federazione scriverà alla FIBA",
+   "site": "PianetaBasket",
+   "country": "Italy",
+   "published": "2026-11-28",
+   "found": "2026-11-28",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "placa"
+   ],
+   "snippets": [
+    "Non si placa la polemica attorno a Ergin Ataman e alle sue dichiarazioni sui giocatori naturalizzati."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [
+    {
+     "name": "Ergin Ataman",
+     "sheet": [
+      "24/25 Panathinaikos B.C.: 1,300,000 €",
+      "23/24 Panathinaikos B.C.: 1,080,000 €",
+      "20/21 Anadolu Efes S.K.: 1,000,000 €",
+      "16/17 Galatasaray S.K.: 500,000 €"
+     ]
+    }
+   ],
+   "nba": false
+  },
+  {
+   "id": "0aac56e69788",
+   "url": "https://www.pianetabasket.com/le-nazionali/italbasket-pajola-torna-in-azzurro-e-ritrova-belgrado-non-vedevo-lora-di-rientrare-in-azzurro",
+   "title": "Italbasket, Pajola torna in Azzurro e ritrova Belgrado: «Non vedevo l'ora di rientrare in Azzurro»",
+   "site": "PianetaBasket",
+   "country": "Italy",
+   "published": "2026-11-28",
+   "found": "2026-11-28",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "placa"
+   ],
+   "snippets": [
+    "Non si placa la polemica attorno a Ergin Ataman e alle sue dichiarazioni sui giocatori naturalizzati."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [
+    {
+     "name": "Ergin Ataman",
+     "sheet": [
+      "24/25 Panathinaikos B.C.: 1,300,000 €",
+      "23/24 Panathinaikos B.C.: 1,080,000 €",
+      "20/21 Anadolu Efes S.K.: 1,000,000 €",
+      "16/17 Galatasaray S.K.: 500,000 €"
+     ]
+    }
+   ],
+   "nba": false
+  },
+  {
+   "id": "4c529eae9f09",
+   "url": "https://telesport.rs/2026/11/28/panatinaikos-11/",
+   "title": "Panatinaikos mora da ogroman novac za Obradovićevu veliku želju!? - Telesport",
+   "site": "Telesport",
+   "country": "Turkey",
+   "published": "2026-11-28",
+   "found": "2026-11-28",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "evra",
+    "milion"
+   ],
+   "snippets": [
+    "Međutim, Virtus nema nameru da se tako lako odrekne jednog od svojih najvažnijih košarkaša, a prema informacijama grčkog novinara, klub iz Bolonje za njegov odlazak zahteva obeštećenje u iznosu od milion evra ."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Fenerbahce Istanbul",
+     "country": "Turkey",
+     "sheet": [
+      "26/27: budget 47,700,000 €, salary budget 30,000,000 €",
+      "25/26: budget 39,800,000 €, salary budget 27,000,000 €",
+      "24/25: budget 33,500,000 €, salary budget 22,000,000 €",
+      "player rows: 27/28 (1), 26/27 (10), 25/26 (16)"
+     ]
+    },
+    {
+     "name": "Real Madrid Baloncesto",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 67,200,000 €, salary budget 44,400,000 €",
+      "25/26: budget 61,600,000 €, salary budget 40,500,000 €",
+      "24/25: budget 48,424,000 €, salary budget 38,232,000 €",
+      "player rows: 26/27 (4), 25/26 (14), 24/25 (10)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "2533b56d0ae8",
+   "url": "https://telesport.rs/2026/11/28/micic-se-javio-medu-prvima-da-cestita/",
+   "title": ",,Micić se javio među prvima da čestita\" - Telesport",
+   "site": "Telesport",
+   "country": "Montenegro",
+   "published": "2026-11-28",
+   "found": "2026-11-28",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "budzet"
+   ],
+   "snippets": [
+    ",, Kada je reč o ABA ligi, treba objektivno reći da su enormne, enormne razlike u budžetima."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Buducnost",
+     "country": "Montenegro",
+     "sheet": [
+      "26/27: budget 7,000,000 €, salary budget 5,400,000 €",
+      "25/26: budget 5,670,000 €, salary budget 4,200,000 €",
+      "24/25: budget 5,200,000 €, salary budget 3,800,000 €",
+      "player rows: 25/26 (1), 24/25 (1), 18/19 (10)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "222f3260cf91",
+   "url": "https://telesport.rs/2026/11/28/zaneti-ponovo-izvukao-virtus-pred-duel-sa-partizanom/",
+   "title": "Zaneti ponovo izvukao Virtus pred duel sa Partizanom - Telesport",
+   "site": "Telesport",
+   "country": "Serbia",
+   "published": "2026-11-28",
+   "found": "2026-11-28",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "evra",
+    "milion",
+    "sum of money"
+   ],
+   "snippets": [
+    "godinu završiti sa gubitkom većim od 15 miliona evra.",
+    "Uz to, procenjuje se da će mu naredne godine biti potrebno još 22 miliona evra.",
+    "Takođe, tokom prethodnih osam meseci uplatio je 15 miliona evra kako bi rešio deo finansijskih problema."
+   ],
+   "amounts": [
+    "15 miliona",
+    "22 miliona",
+    "17 miliona"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "215c8fe1ce6e",
+   "url": "https://meridiansport.rs/kosarka/alen-omic-treba-da-nas-je-sramota-od-prvog-do-poslednjeg/",
+   "title": "Alen Omić: Treba da nas je sramota, od prvog do poslednjeg...",
+   "site": "Meridian Sport",
+   "country": "Serbia",
+   "published": "2026-11-28",
+   "found": "2026-11-28",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "milion",
+    "sum of money"
+   ],
+   "snippets": [
+    "Slovenija nema 10 miliona stanovnika."
+   ],
+   "amounts": [
+    "10 miliona"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [
+    {
+     "name": "Alen Omič",
+     "sheet": [
+      "23/24 Metropolitans Basketball Club: 195,000 €",
+      "20/21 JL Bourg Basket: 200,000 €"
+     ]
+    }
+   ],
+   "nba": false
+  },
+  {
+   "id": "22b3255dbc0a",
+   "url": "https://meridiansport.rs/kosarka/prica-o-velikoj-finansijskoj-krizi-trese-virtus-pred-partizan/",
+   "title": "Priča o finansijskoj krizi trese Virtus pred Partizan",
+   "site": "Meridian Sport",
+   "country": "Serbia",
+   "published": "2026-11-28",
+   "found": "2026-11-28",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "evra",
+    "milion",
+    "sum of money"
+   ],
+   "snippets": [
+    "godinu završava sa gubitkom od 15,1 milion evra, dok se ni u narednoj godini ne",
+    "godinu završava sa gubitkom od 15,1 milion evra, dok se ni u narednoj godini ne očekuje značajnije poboljšanje situacije.",
+    "Kako prenosi italijanski „Korijere di Bolonja“, vlasnik kluba Masimo Zaneti tokom prethodnih osam meseci uložio je oko 15 miliona evra kako bi stabilizovao finansije i omogućio nesmetano funkcionisanje evroligaša."
+   ],
+   "amounts": [
+    "15,1 milion",
+    "15 miliona",
+    "14,6 miliona",
+    "29,3 miliona",
+    "10 miliona",
+    "22 miliona"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Partizan",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 28,000,000 €, salary budget 18,000,000 €",
+      "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
+      "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
+      "player rows: 27/28 (1), 26/27 (7), 25/26 (14)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "419930a194f4",
+   "url": "https://basketballsphere.com/en/dzanan-musa-cleared-bosnia-lithuania-insurance/",
+   "title": "Džanan Musa cleared for Bosnia vs Lithuania after insurance deal",
+   "site": "Basketball Sphere",
+   "country": "United Arab Emirates",
+   "published": "2026-11-28",
+   "found": "2026-11-28",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Dzanan Musa is set to play against Lithuania after Bosnia's sponsor MaxBet agreed to cover the €18,400 insurance cost required by FIBA.",
+    "The breakthrough came with the help of MaxBet, one of the sponsors of the Basketball Federation of Bosnia and Herzegovina, which agreed to cover the required insurance cost of 36,000 convertible marks, approximately €18,400."
+   ],
+   "amounts": [
+    "€18,400"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Dubai Basketball",
+     "country": "United Arab Emirates",
+     "sheet": [
+      "26/27: budget 32,000,000 €, salary budget 21,000,000 €",
+      "25/26: budget 27,000,000 €, salary budget 18,500,000 €",
+      "24/25: budget 9,000,000 €, salary budget 4,500,000 €",
+      "player rows: 26/27 (7), 25/26 (2), 24/25 (1)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Džanan Musa",
+     "sheet": [
+      "26/27 Dubai Basketball: 2,860,000 €",
+      "25/26 Dubai Basketball: 3,300,000 €",
+      "24/25 Real Madrid Baloncesto: 1,100,000 €",
+      "21/22 Club Baloncesto Breogan: 225,000 €"
+     ]
+    }
+   ],
+   "nba": false
+  },
+  {
+   "id": "b231543a5dce",
+   "url": "https://basketballsphere.com/en/dario-saric-fiba-world-cup-qualifiers-record/",
+   "title": "Dario Saric sets new statistical record in FIBA World Cup Qualifiers",
+   "site": "Basketball Sphere",
+   "country": "",
+   "published": "2026-11-28",
+   "found": "2026-11-28",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Dario Saric continues to demonstrate his all-around value for Croatia, adding another impressive performance to his international career in Friday’s FIBA Basketball World Cup 2027 European Qualifiers clash against Poland."
+   ],
+   "amounts": [
+    "2027 European"
+   ],
+   "seasons": [
+    "11/12"
+   ],
+   "teams": [],
+   "players": [
+    {
+     "name": "Dario Šarič",
+     "sheet": [
+      "26/27 Anadolu Efes S.K.: 2,200,000 €"
+     ]
+    }
+   ],
+   "nba": false
+  },
+  {
+   "id": "8ce73acd6443",
+   "url": "https://basketballsphere.com/en/the-serbian-school-of-point-guards-the-philosophy-behind-the-position/",
+   "title": "The Serbian School of Point Guards: The Philosophy Behind the Position",
+   "site": "Basketball Sphere",
+   "country": "Serbia",
+   "published": "2026-11-28",
+   "found": "2026-11-28",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "million",
+    "sum of money"
+   ],
+   "snippets": [
+    "For Serbian point guards, proactive mastery is second nature, begging the question: how has a country of fewer than 7 million people continued to produce some of the most intelligent point guards in the world?",
+    "For Serbian point guards, proactive mastery is second nature, begging the question: how has a country of fewer than 7 million people continued to produce some of the most intelligent point guards in the world?"
+   ],
+   "amounts": [
+    "7 million"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 26/27 (4), 25/26 (7), 24/25 (15)"
+     ]
+    },
+    {
+     "name": "KK Partizan",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 28,000,000 €, salary budget 18,000,000 €",
+      "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
+      "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
+      "player rows: 27/28 (1), 26/27 (7), 25/26 (14)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Miloš Teodosič",
+     "sheet": [
+      "24/25 KK Crvena zvezda: 1,000,000 €",
+      "22/23 Virtus Bologna: 2,100,000 €",
+      "21/22 Virtus Bologna: 1,700,000 €",
+      "20/21 Virtus Bologna: 1,740,000 €"
+     ]
+    },
+    {
+     "name": "Stefan Jovic",
+     "sheet": [
+      "26/27 Aris B.C.: 500,000 €",
+      "20/21 BC Khimki Moscow: 800,000 €",
+      "19/20 BC Khimki Moscow: 750,000 €"
+     ]
+    },
+    {
+     "name": "Vasilije Micič",
+     "sheet": [
+      "26/27 Hapoel Tel Aviv: 5,104,000 €",
+      "25/26 Hapoel Tel Aviv: 4,930,000 €",
+      "22/23 Anadolu Efes S.K.: 3,300,000 €",
+      "21/22 Anadolu Efes S.K.: 2,550,000 €"
+     ]
+    }
+   ],
+   "nba": false
+  },
   {
    "id": "28d80a731bf1",
    "url": "https://www.eurohoops.net/el/euroleague-el-2/2042358/makkoloum-gia-olimpiako-tavani-o-ouranos-fantasou-na-girisi-o-montero-ke-na-ensomatosoun-ton-ntorsei/",
@@ -2009,6 +2422,82 @@
    ],
    "players": [],
    "nba": true
+  },
+  {
+   "id": "3d7250cf6614",
+   "url": "https://sportacentrs.com/basketbols/izlases/27112026-lomazs_un_strautins_pamodina_komandu_latv",
+   "title": "Lomažs un Strautiņš pamodina komandu, Latvija nenovāc Minhenes snaiperi",
+   "site": "Sportacentrs",
+   "country": "Germany",
+   "published": "2026-11-27",
+   "found": "2026-11-28",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "From the #U16EuroBasket All-Star 5 to his #FIBAWC Qualifiers debut 💎It’s only the beginning for Markuss Jahovics (2010) 🇱🇻 https://t.co/ccjWZCN5iY"
+   ],
+   "amounts": [
+    "16EuroBasket"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "BG Gottingen",
+     "country": "Germany",
+     "sheet": [
+      "24/25: budget 4,516,000 €, salary budget 1,706,000 €",
+      "23/24: budget 4,500,000 €, salary budget 2,000,000 €",
+      "21/22: budget 3,000,000 €",
+      "player rows: 20/21 (1)"
+     ]
+    },
+    {
+     "name": "BK VEF Riga",
+     "country": "Latvia",
+     "sheet": [
+      "26/27: budget 2,300,000 €, salary budget 1,000,000 €",
+      "25/26: budget 1,700,000 €, salary budget 750,000 €",
+      "24/25: budget 1,700,000 €",
+      "player rows: 13/14 (1), 12/13 (2)"
+     ]
+    },
+    {
+     "name": "Bayern Munich",
+     "country": "Germany",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 48,420,000 €, salary budget 18,030,000 €",
+      "24/25: budget 46,266,939 €, salary budget 22,915,705 €",
+      "player rows: 26/27 (1), 25/26 (3), 24/25 (2)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Janis Gailitis",
+     "sheet": [
+      "26/27 SIG Strasbourg: 120,000 €",
+      "25/26 SIG Strasbourg: 100,000 €"
+     ]
+    },
+    {
+     "name": "Karlis Šilinš",
+     "sheet": [
+      "25/26 Neptūnas Klaipėda: 70,000 €"
+     ]
+    },
+    {
+     "name": "Kristers Zoriks",
+     "sheet": [
+      "24/25 ESSM Le Portel: 130,000 €"
+     ]
+    }
+   ],
+   "nba": false
   },
   {
    "id": "ae7df3fd4aec",
