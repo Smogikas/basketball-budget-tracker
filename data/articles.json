@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-28T11:03+00:00",
+ "updated": "2026-11-28T13:18+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 10,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -13,8 +13,8 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 2,
-   "found": 0,
+   "checked": 3,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-27",
@@ -23,16 +23,17 @@
   {
    "site": "BasketNews.com",
    "checked": 2,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-28",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Krepsinis.net",
-   "checked": 2,
-   "found": 0,
+   "checked": 4,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-27",
@@ -40,8 +41,8 @@
   },
   {
    "site": "15min 24sek",
-   "checked": 3,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-27",
@@ -77,7 +78,7 @@
   {
    "site": "Basketfaul",
    "checked": 1,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-26",
@@ -103,7 +104,7 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -112,7 +113,7 @@
   },
   {
    "site": "Eurohoops GR",
-   "checked": 4,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -121,8 +122,8 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 1,
-   "found": 0,
+   "checked": 3,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-11-27",
@@ -134,13 +135,12 @@
    "found": 0,
    "error": "",
    "pages": 2,
-   "oldest": "2026-11-27",
-   "stop": "reached articles checked before",
-   "skipped_gambling": 1
+   "oldest": "2026-11-28",
+   "stop": "reached articles checked before"
   },
   {
    "site": "SDNA",
-   "checked": 4,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -149,7 +149,7 @@
   },
   {
    "site": "Sport24",
-   "checked": 3,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -158,7 +158,7 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 3,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -167,18 +167,17 @@
   },
   {
    "site": "Telesport",
-   "checked": 4,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-11-27",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
+   "pages": 1,
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Mozzart Sport",
-   "checked": 3,
-   "found": 0,
+   "checked": 2,
+   "found": 2,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-28",
@@ -186,17 +185,16 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-11-28",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
+   "pages": 1,
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Encestando",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -214,7 +212,7 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -223,32 +221,30 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 32,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 7,
+   "pages": 1,
    "oldest": "2026-11-21",
-   "stop": "reached start date",
-   "skipped_nba": 2
+   "stop": "reached articles checked before"
   },
   {
    "site": "Bild Basketball",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-26",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball Sphere",
-   "checked": 8,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-11-28",
-   "stop": "reached articles checked before",
-   "skipped_gambling": 2
+   "pages": 1,
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Basket.zoznam.sk",
@@ -271,7 +267,7 @@
   {
    "site": "Ekipa Svet24",
    "checked": 2,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-28",
@@ -288,10 +284,10 @@
   },
   {
    "site": "Z Krainy NBA",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-11-26",
    "stop": "reached articles checked before"
   },
@@ -306,7 +302,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 18,
+   "checked": 16,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -315,7 +311,7 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 4,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -333,11 +329,11 @@
   },
   {
    "site": "Gigantes",
-   "checked": 0,
-   "found": 0,
+   "checked": 4,
+   "found": 1,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-11-26",
+   "pages": 2,
+   "oldest": "2026-11-27",
    "stop": "reached articles checked before"
   },
   {
@@ -387,6 +383,364 @@
   }
  ],
  "items": [
+  {
+   "id": "b9fcf290a8e9",
+   "url": "https://www.basketnews.lt/news-260386-sunkmetis-bolonijoje-virtus-patyre-daugiau-nei-15-mln-nuostoli.html#utm_medium=rss&utm_content=news",
+   "title": "Sunkmetis Bolonijoje: „Virtus“ patyrė daugiau nei 15 mln. nuostolį",
+   "site": "BasketNews.lt",
+   "country": "Lithuania",
+   "published": "2026-11-28",
+   "found": "2026-11-28",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euru",
+    "sum of money"
+   ],
+   "snippets": [
+    "2026-uosius finansinius metus Italijos klubas užbaigė patyręs 15,1 mln.",
+    "2026-uosius finansinius metus Italijos klubas užbaigė patyręs 15,1 mln.",
+    "Per pastaruosius aštuonis mėnesius Zanetti klubui skyrė apie 15 mln."
+   ],
+   "amounts": [
+    "15 mln",
+    "15,1 mln",
+    "14,6 mln",
+    "29,3 mln",
+    "10 mln",
+    "22 mln"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Žalgiris Kaunas",
+     "country": "Lithuania",
+     "sheet": [
+      "98/99: budget 910,747€",
+      "26/27: budget 28,600,000 €, salary budget 19,700,000 €",
+      "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
+      "player rows: 26/27 (5), 25/26 (15), 24/25 (15)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "555ed8da09bd",
+   "url": "https://basketnews.com/news-260383-virtus-bologna-financial-crisis-revealed-15-million-rescue-more-losses-ahead.html#utm_medium=rss&utm_content=news",
+   "title": "Virtus Bologna financial crisis revealed: €15 million rescue, more losses ahead",
+   "site": "BasketNews.com",
+   "country": "Italy",
+   "published": "2026-11-28",
+   "found": "2026-11-28",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "million",
+    "sum of money"
+   ],
+   "snippets": [
+    "Virtus Bologna closed the 2026 financial year with a €15.1 million loss, as club owner Massimo Zanetti provided substantial financial support to keep the EuroLeague team operating.",
+    "Virtus Bologna closed the 2026 financial year with a €15.1 million loss, as club owner Massimo Zanetti provided substantial financial support to keep the EuroLeague team operating.",
+    "According to Corriere di Bologna , Zanetti injected approximately €15 million over the past eight months, helping the club overcome a serious financial crisis."
+   ],
+   "amounts": [
+    "€15 million",
+    "€15.1 million",
+    "€14.6 million",
+    "€29.3 million",
+    "€10 million",
+    "€22 million"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Virtus Bologna",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 25,000,000 €, salary budget 14,000,000 €",
+      "25/26: budget 28,000,000 €, salary budget 15,000,000 €",
+      "24/25: budget 30,200,000 €, salary budget 20,510,000 €",
+      "player rows: 26/27 (3), 25/26 (9), 24/25 (6)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "85b3307c331a",
+   "url": "https://www.krepsinis.net/naujiena/virtus-biudzete-dideles-skyles/354817",
+   "title": "„Virtus“ biudžete – didelės skylės | Krepsinis.net",
+   "site": "Krepsinis.net",
+   "country": "Lithuania",
+   "published": "2026-11-28",
+   "found": "2026-11-28",
+   "type": [
+    "Budget",
+    "Amount"
+   ],
+   "keywords": [
+    "biudzet",
+    "euru",
+    "sum of money"
+   ],
+   "snippets": [
+    "Per pastaruosius 8 mėnesius jis įmokėjo į klubo biudžetą 15 mln.",
+    "Eurolygos klubas užbaigs su 15,1 mln.",
+    "Išlaidos siekia 29,3 mln., o pajamos – 14,6 mln."
+   ],
+   "amounts": [
+    "15,1 mln",
+    "29,3 mln",
+    "14,6 mln",
+    "15 mln"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "cc91ac8c8816",
+   "url": "https://www.15min.lt/24sek/naujiena/lietuva/adomaitis-apie-valanciuna-rinktineje-susikaupimas-yra-noras-yra-875-2816716?utm_source=rssfeed_24sek&utm_medium=rss&utm_campaign=rssfeed",
+   "title": "Adomaitis apie Valančiūną rinktinėje: „Susikaupimas yra, noras yra“",
+   "site": "15min 24sek",
+   "country": "United Arab Emirates",
+   "published": "2026-11-28",
+   "found": "2026-11-28",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euru"
+   ],
+   "snippets": [
+    "eurų žaidėjo draudimui, tačiau situacija šeštadienį buvo išspręsta."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Dubai Basketball",
+     "country": "United Arab Emirates",
+     "sheet": [
+      "26/27: budget 32,000,000 €, salary budget 21,000,000 €",
+      "25/26: budget 27,000,000 €, salary budget 18,500,000 €",
+      "24/25: budget 9,000,000 €, salary budget 4,500,000 €",
+      "player rows: 26/27 (7), 25/26 (2), 24/25 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "9d96abd818d3",
+   "url": "https://www.eurohoops.net/tr/euroleague-tr/2042265/italyan-euroleague-temsilcisinde-dev-mali-kriz-15-milyon-euro-zarari-kulup-sahibi-cebinden-odedi/",
+   "title": "İtalyan EuroLeague Temsilcisinde Dev Mali Kriz: 15 Milyon Euro Zararı Kulüp Sahibi Cebinden Ödedi",
+   "site": "Eurohoops TR",
+   "country": "Israel",
+   "published": "2026-11-28",
+   "found": "2026-11-28",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euro",
+    "milyon",
+    "sum of money"
+   ],
+   "snippets": [
+    "Virtus Bologna’nın 2026 mali yılını 15.1 milyon euro zararla kapattığı, kulüp sahibi Massimo Zanetti’nin ise son sekiz ayda yaklaşık 15 milyon euro kaynak aktararak kulübün mali yapısını ayakta tuttuğu belirtildi.",
+    "Corriere di Bologna’nın haberine göre İtalyan ekibi, 2026 mali yılını 15.1 milyon euro zararla tamamladı.",
+    "Kulübün aynı dönemde 14.6 milyon euro gelir elde ettiği, toplam giderlerinin ise 29.3 milyon euroya ulaştığı belirtildi."
+   ],
+   "amounts": [
+    "15 Milyon",
+    "15.1 milyon",
+    "15 milyon",
+    "14.6 milyon",
+    "29.3 milyon",
+    "10 milyon",
+    "22 milyon",
+    "10 bin"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Maccabi Tel Aviv",
+     "country": "Israel",
+     "sheet": [
+      "26/27: budget 44,602,070 €, salary budget 25,400,000 €",
+      "25/26: budget 26,000,000 €, salary budget 14,600,000 €",
+      "24/25: budget 19,000,000 €, salary budget 11,800,000 €",
+      "player rows: 26/27 (17), 25/26 (16), 24/25 (15)"
+     ]
+    },
+    {
+     "name": "Virtus Bologna",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 25,000,000 €, salary budget 14,000,000 €",
+      "25/26: budget 28,000,000 €, salary budget 15,000,000 €",
+      "24/25: budget 30,200,000 €, salary budget 20,510,000 €",
+      "player rows: 26/27 (3), 25/26 (9), 24/25 (6)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "c1100f669a4a",
+   "url": "https://www.mozzartsport.com/kosarka/vesti/kruno-simon-za-mozzart-sport-posle-uspeha-hrvatske-vasa-meu-prvima-cestitao-nismo-u-rangu-srbije/559920",
+   "title": "Kruno Simon za Mozzart Sport posle uspeha Hrvatske: Vasa među prvima čestitao, nismo u rangu Srbije | Mozzart Sport",
+   "site": "Mozzart Sport",
+   "country": "Montenegro",
+   "published": "2026-11-28",
+   "found": "2026-11-28",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "budzet"
+   ],
+   "snippets": [
+    "\"Kada je reč o ABA ligi, treba objektivno reći da su enormne, enormne razlike u budžetima."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Buducnost",
+     "country": "Montenegro",
+     "sheet": [
+      "26/27: budget 7,000,000 €, salary budget 5,400,000 €",
+      "25/26: budget 5,670,000 €, salary budget 4,200,000 €",
+      "24/25: budget 5,200,000 €, salary budget 3,800,000 €",
+      "player rows: 25/26 (1), 24/25 (1), 18/19 (10)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "424f9613c018",
+   "url": "https://www.mozzartsport.com/kosarka/vesti/virtus-u-minusu-od-15000000-evra-ali-tu-je-jedan-covek/559916",
+   "title": "Virtus u minusu od 15.000.000 evra, ali tu je jedan čovek | Mozzart Sport",
+   "site": "Mozzart Sport",
+   "country": "Italy",
+   "published": "2026-11-28",
+   "found": "2026-11-28",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "evra",
+    "milion",
+    "sum of money"
+   ],
+   "snippets": [
+    "Tokom prethodnih osam meseci Zaneti je u klupsku kasu uplatio 15 miliona evra, što je bilo ključno da se prebrodi kriza iz prošlog januara, kada Virtus nije ispunio dva od tri parametra neophodna za garantovanje učešća u prvenstvu, ali i da se dokapitalizuje osnovni kapital koji je 30.",
+    "juna pao ispod zakonskog minimuma usled ranijih prenetih gubitaka od 18 miliona i minusa nagomilanog tokom 2026.",
+    "Osnovni kapital trenutno iznosi 1,5 miliona evra, u poređenju sa 7,5 miliona godinu dana ranije, dok je pokrenut i proces rešavanja gubitaka zamrznutih tokom kovid perioda — minusi iz 2022."
+   ],
+   "amounts": [
+    "15.000.000 evra",
+    "15 miliona",
+    "18 miliona",
+    "1,5 miliona",
+    "7,5 miliona",
+    "12,7 miliona",
+    "4,4 miliona",
+    "14,6 miliona"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "Andrea Costa Imola",
+     "country": "Italy",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 11/12 (1), 10/11 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "77df5df2143b",
+   "url": "https://ekipa.svet24.si/sport/kosarka/reprezentancna-kosarka/alen-omic-sramota-1943864",
+   "title": "To je sramota za vse nas - Omić udaril v svojem slogu in sporočil ...",
+   "site": "Ekipa Svet24",
+   "country": "Spain",
+   "published": "2026-11-28",
+   "found": "2026-11-28",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "milijon",
+    "sum of money"
+   ],
+   "snippets": [
+    "Slovenija nima 10 milijonov ljudi."
+   ],
+   "amounts": [
+    "10 milijonov"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "FC Barcelona Basquet",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 45,000,000 €, salary budget 36,000,000 €",
+      "25/26: budget 37,787,000 €, salary budget 28,862,000 €",
+      "24/25: budget 41,717,000 €, salary budget 31,602,000 €",
+      "player rows: 26/27 (4), 25/26 (2), 24/25 (14)"
+     ]
+    },
+    {
+     "name": "Real Madrid Baloncesto",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 67,200,000 €, salary budget 44,400,000 €",
+      "25/26: budget 61,600,000 €, salary budget 40,500,000 €",
+      "24/25: budget 48,424,000 €, salary budget 38,232,000 €",
+      "player rows: 26/27 (4), 25/26 (14), 24/25 (10)"
+     ]
+    },
+    {
+     "name": "Saski Baskonia",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 23,000,000 €, salary budget 13,000,000 €",
+      "25/26: budget 17,000,000 €, salary budget 12,000,000 €",
+      "24/25: budget 16,000,000 €, salary budget 11,300,000 €",
+      "player rows: 25/26 (2), 24/25 (2), 23/24 (4)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Alen Omič",
+     "sheet": [
+      "23/24 Metropolitans Basketball Club: 195,000 €",
+      "20/21 JL Bourg Basket: 200,000 €"
+     ]
+    }
+   ],
+   "nba": false
+  },
   {
    "id": "a3fbeace0790",
    "url": "https://basketfaul.com.tr/milli-takimlar/erkek-milli-takimlar/a-milli-erkek-milli-takimlar/nurkic-musanin-sigorta-odemesi-benden/",
@@ -981,6 +1335,58 @@
      "sheet": [
       "26/27: budget 10,000,000 €, salary budget 7,000,000 €",
       "player rows: 26/27 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "ae7df3fd4aec",
+   "url": "https://www.gigantes.com/liga-endesa/joventut-badalona-venta-confluence-valley-ricky-rubio-accionista/",
+   "title": "Ricky Rubio entra en la propiedad del Joventut tras su venta",
+   "site": "Gigantes",
+   "country": "Spain",
+   "published": "2026-11-27",
+   "found": "2026-11-28",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "presupuest"
+   ],
+   "snippets": [
+    "El Grupo Žalgiris gestiona con éxito instalaciones deportivas y de entretenimiento en Lituania, ha triplicado el presupuesto del Žalgiris Kaunas durante la última década y dirige un club de fútbol que compite en la UEFA Conference League."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Club Joventut Badalona",
+     "country": "Spain",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 9,000,000 €, salary budget 6,000,000 €",
+      "24/25: budget 9,150,000 €, salary budget 5,750,000 €",
+      "player rows: 25/26 (1)"
+     ]
+    },
+    {
+     "name": "Coachella Valley Lakers",
+     "country": "USA",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 12/13 (1)"
+     ]
+    },
+    {
+     "name": "Žalgiris Kaunas",
+     "country": "Lithuania",
+     "sheet": [
+      "98/99: budget 910,747€",
+      "26/27: budget 28,600,000 €, salary budget 19,700,000 €",
+      "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
+      "player rows: 26/27 (5), 25/26 (15), 24/25 (15)"
      ]
     }
    ],
