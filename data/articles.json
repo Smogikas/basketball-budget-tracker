@@ -1,15 +1,16 @@
 {
- "updated": "2026-11-28T15:01+00:00",
+ "updated": "2026-11-28T17:04+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 9,
+   "checked": 8,
    "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-11-28",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
    "site": "BasketNews.lt",
@@ -22,8 +23,8 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 1,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-28",
@@ -31,26 +32,26 @@
   },
   {
    "site": "Krepsinis.net",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-27",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "15min 24sek",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-27",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "PianetaBasket",
-   "checked": 7,
-   "found": 0,
+   "checked": 6,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-12",
@@ -67,16 +68,16 @@
   },
   {
    "site": "Sport5",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-11-28",
+   "stop": "no older pages"
   },
   {
    "site": "Basketfaul",
-   "checked": 3,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -87,10 +88,10 @@
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-11-26",
-   "stop": "reached articles checked before"
+   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x79bd0c971f40>, 'C",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
   },
   {
    "site": "TrendBasket",
@@ -103,6 +104,24 @@
   },
   {
    "site": "Eurohoops EN",
+   "checked": 1,
+   "found": 1,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-11-27",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Eurohoops GR",
+   "checked": 4,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-11-27",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Eurohoops TR",
    "checked": 0,
    "found": 0,
    "error": "",
@@ -111,27 +130,9 @@
    "stop": "reached articles checked before"
   },
   {
-   "site": "Eurohoops GR",
-   "checked": 4,
-   "found": 1,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-11-27",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Eurohoops TR",
-   "checked": 2,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-11-27",
-   "stop": "reached articles checked before"
-  },
-  {
    "site": "Athletiko",
-   "checked": 16,
-   "found": 1,
+   "checked": 21,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-11-28",
@@ -139,7 +140,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 5,
+   "checked": 7,
    "found": 1,
    "error": "",
    "pages": 2,
@@ -148,8 +149,8 @@
   },
   {
    "site": "Sport24",
-   "checked": 7,
-   "found": 1,
+   "checked": 5,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-28",
@@ -158,7 +159,7 @@
   {
    "site": "Gazzetta.gr",
    "checked": 5,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-11-27",
@@ -175,8 +176,8 @@
   },
   {
    "site": "Mozzart Sport",
-   "checked": 1,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-28",
@@ -202,7 +203,7 @@
   },
   {
    "site": "Marca",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -211,30 +212,30 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-11-23",
+   "oldest": "2026-11-24",
    "stop": "no older pages"
   },
   {
    "site": "Sportacentrs",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 3,
+   "pages": 1,
    "oldest": "2026-11-22",
    "stop": "reached articles checked before"
   },
   {
    "site": "Bild Basketball",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-26",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball Sphere",
@@ -265,12 +266,13 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-28",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Basketball.hr",
@@ -292,16 +294,16 @@
   },
   {
    "site": "SportoweFakty",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-24",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Sporx",
-   "checked": 22,
+   "checked": 10,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -310,11 +312,11 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 4,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-11-27",
+   "oldest": "2026-11-28",
    "stop": "no older pages"
   },
   {
@@ -382,6 +384,221 @@
   }
  ],
  "items": [
+  {
+   "id": "05bf178c6052",
+   "url": "https://basketnews.com/news-260392-dzanan-musa-update-dubais-star-status-for-lithuania-game-revealed.html#utm_medium=rss&utm_content=news",
+   "title": "Dzanan Musa update: Dubai's star status for Lithuania game revealed",
+   "site": "BasketNews.com",
+   "country": "United Arab Emirates",
+   "published": "2026-11-28",
+   "found": "2026-11-28",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euros",
+    "sum of money"
+   ],
+   "snippets": [
+    "According to reports, FIBA informed the Bosnian Basketball Federation that an insurance payment of €18,400 was required to make Musa eligible to participate.",
+    "The company MaxBet, one of the sponsors of the Bosnian national team, has committed to paying the 18,000 euros required for the insurance of the Dubai Basketball star."
+   ],
+   "amounts": [
+    "€18,400",
+    "18,000 euros"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Dubai Basketball",
+     "country": "United Arab Emirates",
+     "sheet": [
+      "26/27: budget 32,000,000 €, salary budget 21,000,000 €",
+      "25/26: budget 27,000,000 €, salary budget 18,500,000 €",
+      "24/25: budget 9,000,000 €, salary budget 4,500,000 €",
+      "player rows: 26/27 (7), 25/26 (2), 24/25 (1)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Džanan Musa",
+     "sheet": [
+      "26/27 Dubai Basketball: 2,860,000 €",
+      "25/26 Dubai Basketball: 3,300,000 €",
+      "24/25 Real Madrid Baloncesto: 1,100,000 €",
+      "21/22 Club Baloncesto Breogan: 225,000 €"
+     ]
+    }
+   ],
+   "nba": false
+  },
+  {
+   "id": "54a1542a7484",
+   "url": "https://www.pianetabasket.com/le-nazionali/clamoroso-caso-musa-in-bosnia-la-federazione-non-puo-pagare-lassicurazione-da-18400-euro-nurkic-pago-io-fatelo-giocare",
+   "title": "Clamoroso caso Musa in Bosnia, la Federazione non può pagare l'assicurazione da 18.400 euro. Nurkic: «Pago io, fatelo giocare»",
+   "site": "PianetaBasket",
+   "country": "Italy",
+   "published": "2026-11-28",
+   "found": "2026-11-28",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euro",
+    "sum of money"
+   ],
+   "snippets": [],
+   "amounts": [
+    "18.400 euro"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [
+    {
+     "name": "Džanan Musa",
+     "sheet": [
+      "26/27 Dubai Basketball: 2,860,000 €",
+      "25/26 Dubai Basketball: 3,300,000 €",
+      "24/25 Real Madrid Baloncesto: 1,100,000 €",
+      "21/22 Club Baloncesto Breogan: 225,000 €"
+     ]
+    }
+   ],
+   "nba": false
+  },
+  {
+   "id": "26a18a21dbc4",
+   "url": "https://www.eurohoops.net/en/fibawc/2042319/dzanan-musa-cleared-for-bosnias-fiba-window-after-insurance-fix/",
+   "title": "Dzanan Musa cleared for Bosnia’s FIBA window after insurance fix",
+   "site": "Eurohoops EN",
+   "country": "United Arab Emirates",
+   "published": "2026-11-28",
+   "found": "2026-11-28",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euros",
+    "sum of money"
+   ],
+   "snippets": [
+    "The company MaxBet, one of the sponsors of the Bosnian national team, has committed to paying the 18,000 euros required for the insurance of the former Real Madrid player—now a star for Dubai Basketball."
+   ],
+   "amounts": [
+    "18,000 euros"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Dubai Basketball",
+     "country": "United Arab Emirates",
+     "sheet": [
+      "26/27: budget 32,000,000 €, salary budget 21,000,000 €",
+      "25/26: budget 27,000,000 €, salary budget 18,500,000 €",
+      "24/25: budget 9,000,000 €, salary budget 4,500,000 €",
+      "player rows: 26/27 (7), 25/26 (2), 24/25 (1)"
+     ]
+    },
+    {
+     "name": "Real Madrid Baloncesto",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 67,200,000 €, salary budget 44,400,000 €",
+      "25/26: budget 61,600,000 €, salary budget 40,500,000 €",
+      "24/25: budget 48,424,000 €, salary budget 38,232,000 €",
+      "player rows: 26/27 (4), 25/26 (14), 24/25 (10)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Džanan Musa",
+     "sheet": [
+      "26/27 Dubai Basketball: 2,860,000 €",
+      "25/26 Dubai Basketball: 3,300,000 €",
+      "24/25 Real Madrid Baloncesto: 1,100,000 €",
+      "21/22 Club Baloncesto Breogan: 225,000 €"
+     ]
+    }
+   ],
+   "nba": false
+  },
+  {
+   "id": "b0f07cd09b54",
+   "url": "https://www.sdna.gr/mpasket/1491415_paizei-o-ntzanan-moysa-me-tin-bosnia-kalyfthike-i-asfaleia-toy-paikti",
+   "title": "Παίζει ο Ντζάναν Μούσα με την Βοσνία, καλύφθηκε η ασφάλεια του παίκτη",
+   "site": "SDNA",
+   "country": "Greece",
+   "published": "2026-11-28",
+   "found": "2026-11-28",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "ευρω"
+   ],
+   "snippets": [
+    "Συγκεριμένα, η εταιρεία MaxBet, ένας από τους χορηγούς της εθνικής ομάδας της Βοσνίας, έχει δεσμευτεί να καταβάλει τα 18.000 ευρώ που απαιτούνται για την ασφάλιση του Μούσα."
+   ],
+   "amounts": [
+    "18.000 ευρώ"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "25cf034a72b3",
+   "url": "https://www.mozzartsport.com/kosarka/vesti/jusuf-nurkic-platicu-osiguranje-neka-musa-igra-u-zetri/559934",
+   "title": "Jusuf Nurkić: Platiću osiguranje, neka Musa igra u Zetri | Mozzart Sport",
+   "site": "Mozzart Sport",
+   "country": "Serbia",
+   "published": "2026-11-28",
+   "found": "2026-11-28",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "evra",
+    "sum of money"
+   ],
+   "snippets": [
+    "Naime, FIBA je poslala dopis na adresu tamošnjeg košarkaškog saveza sa zahtevom da je potrebno platiti sumu od 18.400 evra na ime osiguranja za Džanana Musu ."
+   ],
+   "amounts": [
+    "18.400 evra"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "14ae8f3ef193",
+   "url": "https://sportowefakty.wp.pl/koszykowka/1286626/awans-juz-mieli-w-kieszeni-ale-walczyli-z-szacunku-dla-tysiecy-na-trybunach",
+   "title": "Awans już mieli w kieszeni, ale walczyli. \"Z szacunku dla tysięcy na trybunach\"",
+   "site": "SportoweFakty",
+   "country": "Poland",
+   "published": "2026-11-28",
+   "found": "2026-11-28",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "tysiec"
+   ],
+   "snippets": [
+    "Natomiast do hali w Gliwicach przyszło 13 tysięcy ludzi i z szacunku dla nich dawaliśmy z siebie wszystko w tym starciu z Chorwacją - podkreślał Pluta."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
   {
    "id": "fe94bd990377",
    "url": "https://www.eurohoops.net/el/fibawc-el/2042276/vosnia-o-nourkits-plironi-tin-asfalisi-tou-mousa-gia-na-pexi-kata-tis-lithouanias/",
