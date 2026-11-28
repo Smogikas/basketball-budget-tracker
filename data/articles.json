@@ -1,16 +1,15 @@
 {
- "updated": "2026-11-28T17:04+00:00",
+ "updated": "2026-11-28T19:11+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 8,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-11-28",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "BasketNews.lt",
@@ -24,7 +23,7 @@
   {
    "site": "BasketNews.com",
    "checked": 2,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-28",
@@ -32,12 +31,12 @@
   },
   {
    "site": "Krepsinis.net",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-27",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "15min 24sek",
@@ -50,8 +49,8 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 6,
-   "found": 1,
+   "checked": 8,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-12",
@@ -68,7 +67,7 @@
   },
   {
    "site": "Sport5",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -77,7 +76,7 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 4,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -86,12 +85,12 @@
   },
   {
    "site": "Basket Dergisi",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x79bd0c971f40>, 'C",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-11-26",
+   "stop": "reached articles checked before"
   },
   {
    "site": "TrendBasket",
@@ -104,20 +103,20 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 1,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-11-27",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
-   "checked": 4,
-   "found": 0,
+   "checked": 3,
+   "found": 2,
    "error": "",
    "pages": 2,
-   "oldest": "2026-11-27",
+   "oldest": "2026-11-28",
    "stop": "reached articles checked before"
   },
   {
@@ -131,17 +130,18 @@
   },
   {
    "site": "Athletiko",
-   "checked": 21,
-   "found": 0,
+   "checked": 23,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-11-28",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_gambling": 1
   },
   {
    "site": "SDNA",
    "checked": 7,
-   "found": 1,
+   "found": 2,
    "error": "",
    "pages": 2,
    "oldest": "2026-11-27",
@@ -149,8 +149,8 @@
   },
   {
    "site": "Sport24",
-   "checked": 5,
-   "found": 0,
+   "checked": 4,
+   "found": 2,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-28",
@@ -159,7 +159,7 @@
   {
    "site": "Gazzetta.gr",
    "checked": 5,
-   "found": 0,
+   "found": 2,
    "error": "",
    "pages": 2,
    "oldest": "2026-11-27",
@@ -177,7 +177,7 @@
   {
    "site": "Mozzart Sport",
    "checked": 2,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-28",
@@ -203,16 +203,16 @@
   },
   {
    "site": "Marca",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -221,21 +221,21 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-22",
-   "stop": "reached articles checked before"
+   "stop": "reached start date"
   },
   {
    "site": "Bild Basketball",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-26",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basketball Sphere",
@@ -266,13 +266,12 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-11-28",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball.hr",
@@ -295,7 +294,7 @@
   {
    "site": "SportoweFakty",
    "checked": 1,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-24",
@@ -312,7 +311,7 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -384,6 +383,323 @@
   }
  ],
  "items": [
+  {
+   "id": "28d80a731bf1",
+   "url": "https://www.eurohoops.net/el/euroleague-el-2/2042358/makkoloum-gia-olimpiako-tavani-o-ouranos-fantasou-na-girisi-o-montero-ke-na-ensomatosoun-ton-ntorsei/",
+   "title": "ΜακΚόλουμ για Ολυμπιακό: “Ταβάνι ο ουρανός, φαντάσου να γυρίσει ο Μοντέρο και να ενσωματώσουν τον Ντόρσεϊ…”",
+   "site": "Eurohoops GR",
+   "country": "Greece",
+   "published": "2026-11-28",
+   "found": "2026-11-28",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euro"
+   ],
+   "snippets": [
+    "Μιλώντας στο podcast « Euro McCollum Show » των « Euro Insiders », ο 38χρονος Αμερικανός πόιντ γκαρντ της Ερόκσπορ , υπογράμμισε: « Βλέπεις ότι πραγματικά γουστάρουν να παίζουν μαζί.",
+    "Watch the full episode on Euro McCollum Show 🎙",
+    "— EURO INSIDERS (@euroinsiders) November 28, 2026"
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [
+    {
+     "name": "Errick McCollum",
+     "sheet": [
+      "25/26 Galatasaray S.K.: 850,000 €",
+      "24/25 Karsiyaka Basket: 644,000 €"
+     ]
+    }
+   ],
+   "nba": false
+  },
+  {
+   "id": "e88a5c188224",
+   "url": "https://www.eurohoops.net/el/fibawc-el/2042334/vosnia-pezi-o-mousa-me-lithouania-chorigos-plirose-tin-asfalisi-tou/",
+   "title": "Βοσνία: Παίζει ο Μούσα με Λιθουανία, χορηγός πλήρωσε την ασφάλισή του",
+   "site": "Eurohoops GR",
+   "country": "Greece",
+   "published": "2026-11-28",
+   "found": "2026-11-28",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "ευρω"
+   ],
+   "snippets": [
+    "Κι αυτό διότι ένας από τους χορηγούς της Βοσνίας/Ερζεγοβίνης πλήρωσε εν τέλει το ποσό των 18.405 ευρώ στη FIBA , που χρειαζόταν για την ασφάλιση του 27χρονου σμολ φόργουορντ της Ντουμπάι ."
+   ],
+   "amounts": [
+    "18.405 ευρώ"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "8c11886426f0",
+   "url": "https://www.athletiko.gr/i-paroysia-ton-ependyton-kai-i-varytita-tis-agoras-pos-to-nba-europe-tha-epireasei-to-eyropaiko-aep-118802",
+   "title": "Η παρουσία των επενδυτών και η βαρύτητα της αγοράς - Πώς το NBA Europe θα επηρεάσει το ευρωπαϊκό ΑΕΠ | Athletiko",
+   "site": "Athletiko",
+   "country": "Greece",
+   "published": "2026-11-28",
+   "found": "2026-11-28",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "εκατομμυρ",
+    "ευρω"
+   ],
+   "snippets": [
+    "«Περισσότερα από 24 δισεκατομμύρια ευρώ σε ακαθάριστη προστιθέμενη αξία στις ευρωπαϊκές οικονομίες μέσα στην πρώτη δεκαετία λειτουργίας του NBA Europe» .",
+    "Αυτή είναι η οικονομική επίδραση που προβλέπει μελέτη της The Sports Consultancy , την οποία επικαλείται το NBA , εκτιμώντας παράλληλα ότι η νέα διοργάνωση θα μπορούσε να υποστηρίξει σχεδόν 15.000 θέσεις εργασίας ισοδύναμες πλήρους απασχόλησης ετησίως και να προσελκύσει περίπου 70 εκατομμύρια θεα…",
+    "Ωστόσο, το ποσό των 24 δισεκατομμυρίων ευρώ δεν πρέπει να συγχέεται με τα τουλάχιστον 10 δισεκατομμύρια ευρώ που το NBA επιδιώκει να κινητοποιήσει από κορυφαίους επενδυτικούς οργανισμούς για την ανάπτυξη και αναβάθμιση αθλητικών εγκαταστάσεων και περιοχών ψυχαγωγίας στην Ευρώπη."
+   ],
+   "amounts": [
+    "70 εκατομμύρια"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "f968e58620d0",
+   "url": "https://www.sdna.gr/mpasket/1491438_makkoloym-gia-olympiako-me-ayti-ti-himeia-ehoyn-tabani-ton-oyrano",
+   "title": "ΜακΚόλουμ για Ολυμπιακό: «Με αυτή τη χημεία, έχουν ταβάνι τον ουρανό»",
+   "site": "SDNA",
+   "country": "Greece",
+   "published": "2026-11-28",
+   "found": "2026-11-28",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euro"
+   ],
+   "snippets": [
+    "👀 Watch the full episode on Euro McCollum Show 🎙️"
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [
+    {
+     "name": "Errick McCollum",
+     "sheet": [
+      "25/26 Galatasaray S.K.: 850,000 €",
+      "24/25 Karsiyaka Basket: 644,000 €"
+     ]
+    }
+   ],
+   "nba": false
+  },
+  {
+   "id": "27c95cfb0680",
+   "url": "https://www.sdna.gr/mpasket/1491313_oikonomika-problimata-sti-birtoys-15-ekat-eyro-i-fetini-zimia-elpida-neo-gipedo",
+   "title": "«Οικονομικά προβλήματα στη Βίρτους: 15 εκατ. ευρώ η φετινή ζημιά, ελπίδα το νέο γήπεδο»",
+   "site": "SDNA",
+   "country": "Greece",
+   "published": "2026-11-28",
+   "found": "2026-11-28",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "ευρω"
+   ],
+   "snippets": [
+    "ευρώ η ζημιά φέτος, στα 10 εκατ.",
+    "Σημαντικά προβλήματα οικονομικής φύσης ταλανίζουν την ιταλική ομάδα, με την «Corriere di Bologna» να αναφέρει πως ο Μάσιμο Ζανέτι, ιδιοκτήτης του συλλόγου, αναγκάστηκε να βάλει από την τσέπη του 15 εκατ.",
+    "ευρώ για να καλύψει την τρύπα της Βίρτους."
+   ],
+   "amounts": [
+    "15 εκατ",
+    "10 εκατ"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "a6557bb763e5",
+   "url": "https://www.sport24.gr/basket/euroleague-basketball/o-makkoloum-apotheose-ton-olimpiako-me-afti-ti-ximeia-tavani-tou-einai-o-ouranos/",
+   "title": "Ο ΜακΚόλουμ αποθέωσε τον Ολυμπιακό: \"Με αυτή τη χημεία ταβάνι του είναι ο ουρανός\"",
+   "site": "Sport24",
+   "country": "Greece",
+   "published": "2026-11-28",
+   "found": "2026-11-28",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euro"
+   ],
+   "snippets": [
+    "👀Watch the full episode on Euro McCollum Show 🎙️— EURO INSIDERS (@euroinsiders) November 28, 2026"
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [
+    {
+     "name": "Errick McCollum",
+     "sheet": [
+      "25/26 Galatasaray S.K.: 850,000 €",
+      "24/25 Karsiyaka Basket: 644,000 €"
+     ]
+    }
+   ],
+   "nba": false
+  },
+  {
+   "id": "d22fdbfb5773",
+   "url": "https://www.sport24.gr/basket/anatropi-stin-ipothesi-tou-mousa-plirothike-i-asfaleia-tou-kai-paizei-kanonika-apenanti-sti-lithouania/",
+   "title": "Ανατροπή στην υπόθεση του Μούσα: Πληρώθηκε η ασφάλειά του και παίζει κανονικά απέναντι στη Λιθουανία",
+   "site": "Sport24",
+   "country": "Greece",
+   "published": "2026-11-28",
+   "found": "2026-11-28",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "ευρω",
+    "χιλιαδ"
+   ],
+   "snippets": [
+    "Υπενθυμίζεται πως το ποσό για το οποίο γινόταν λόγος ήταν της τάξεως των 18.405 χιλιάδων ευρώ και το οποίο είχε προσφερθεί νωρίτερα να καλύψει και ο Γιουσούφ Νούρκιτς."
+   ],
+   "amounts": [
+    "18.405 χιλιάδων"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [
+    {
+     "name": "Džanan Musa",
+     "sheet": [
+      "26/27 Dubai Basketball: 2,860,000 €",
+      "25/26 Dubai Basketball: 3,300,000 €",
+      "24/25 Real Madrid Baloncesto: 1,100,000 €",
+      "21/22 Club Baloncesto Breogan: 225,000 €"
+     ]
+    }
+   ],
+   "nba": false
+  },
+  {
+   "id": "e1741b91218a",
+   "url": "https://www.gazzetta.gr/basketball/euroleague/2590605/makkoloym-treno-poy-den-mporeis-na-stamatiseis-o-panathinaikos-tabani",
+   "title": "ΜακΚόλουμ: «Τρένο που δεν μπορείς να το σταματήσεις ο Παναθηναϊκός, ταβάνι του Ολυμπιακού είναι ο ουρανός»",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-11-28",
+   "found": "2026-11-28",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euro"
+   ],
+   "snippets": [
+    "👀 Watch the full episode on Euro McCollum Show 🎙️"
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [
+    {
+     "name": "Errick McCollum",
+     "sheet": [
+      "25/26 Galatasaray S.K.: 850,000 €",
+      "24/25 Karsiyaka Basket: 644,000 €"
+     ]
+    }
+   ],
+   "nba": false
+  },
+  {
+   "id": "3916aaa7312c",
+   "url": "https://www.gazzetta.gr/basketball/prokrimatika-mundobasket/2590584/moysa-kalyfthike-i-asfaleia-toy-kai-paizei-kontra-sti",
+   "title": "«Λευκός καπνός» στην υπόθεση Μούσα: Καλύφθηκε η ασφάλειά του και παίζει κόντρα στη Λιθουανία",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-11-28",
+   "found": "2026-11-28",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "ευρω"
+   ],
+   "snippets": [
+    "Συγκεκριμένα, μια από τις εταιρείες - χορηγούς της Εθνικής Βοσνίας δεσμεύτηκε να πληρώσει το ποσό των 18.000 ευρώ, που απαιτούνται για την ασφάλιση του Μούσα ."
+   ],
+   "amounts": [
+    "18.000 ευρώ"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [
+    {
+     "name": "Džanan Musa",
+     "sheet": [
+      "26/27 Dubai Basketball: 2,860,000 €",
+      "25/26 Dubai Basketball: 3,300,000 €",
+      "24/25 Real Madrid Baloncesto: 1,100,000 €",
+      "21/22 Club Baloncesto Breogan: 225,000 €"
+     ]
+    }
+   ],
+   "nba": false
+  },
+  {
+   "id": "e72e3748ba4a",
+   "url": "http://sportacentrs.com/basketbols/izlases/28112026-azartspelu_uznemums_glabj_bosnijas_federa",
+   "title": "Azartspēļu uzņēmums glābj Bosnijas federāciju un ļauj izlases līderim Musam spēlēt",
+   "site": "Sportacentrs",
+   "country": "United Arab Emirates",
+   "published": "2026-11-28",
+   "found": "2026-11-28",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "eiro"
+   ],
+   "snippets": [
+    "Apdrošināšana izmaksās aptuveni 18 400 eiro."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Dubai Basketball",
+     "country": "United Arab Emirates",
+     "sheet": [
+      "26/27: budget 32,000,000 €, salary budget 21,000,000 €",
+      "25/26: budget 27,000,000 €, salary budget 18,500,000 €",
+      "24/25: budget 9,000,000 €, salary budget 4,500,000 €",
+      "player rows: 26/27 (7), 25/26 (2), 24/25 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
   {
    "id": "05bf178c6052",
    "url": "https://basketnews.com/news-260392-dzanan-musa-update-dubais-star-status-for-lithuania-game-revealed.html#utm_medium=rss&utm_content=news",
