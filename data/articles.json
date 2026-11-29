@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-29T13:19+00:00",
+ "updated": "2026-11-29T14:59+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 2,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -13,12 +13,12 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 2,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-28",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "BasketNews.com",
@@ -26,9 +26,8 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-11-28",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "oldest": "2026-11-29",
+   "stop": "no older pages"
   },
   {
    "site": "Krepsinis.net",
@@ -41,21 +40,22 @@
   },
   {
    "site": "15min 24sek",
-   "checked": 1,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-27",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "PianetaBasket",
-   "checked": 3,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-13",
-   "stop": "reached start date"
+   "stop": "reached start date",
+   "skipped_nba": 1
   },
   {
    "site": "Israel Hayom",
@@ -68,7 +68,7 @@
   },
   {
    "site": "Sport5",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -86,10 +86,10 @@
   },
   {
    "site": "Basket Dergisi",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-11-26",
    "stop": "reached articles checked before"
   },
@@ -104,16 +104,16 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-11-27",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
-   "checked": 4,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -122,22 +122,22 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 0,
-   "found": 0,
+   "checked": 3,
+   "found": 2,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-11-28",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
    "site": "Athletiko",
-   "checked": 17,
+   "checked": 19,
    "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-11-29",
-   "stop": "reached articles checked before",
-   "skipped_gambling": 2
+   "stop": "reached articles checked before"
   },
   {
    "site": "SDNA",
@@ -150,7 +150,7 @@
   },
   {
    "site": "Sport24",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -159,7 +159,7 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 5,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -168,17 +168,17 @@
   },
   {
    "site": "Telesport",
-   "checked": 0,
+   "checked": 4,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-11-28",
    "stop": "reached articles checked before"
   },
   {
    "site": "Mozzart Sport",
    "checked": 2,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-29",
@@ -186,13 +186,12 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-11-29",
-   "stop": "reached articles checked before",
-   "skipped_gambling": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "Encestando",
@@ -223,7 +222,7 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -232,22 +231,22 @@
   },
   {
    "site": "Bild Basketball",
-   "checked": 2,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-11-26",
+   "oldest": "2026-11-27",
    "stop": "no older pages"
   },
   {
    "site": "Basketball Sphere",
-   "checked": 20,
+   "checked": 6,
    "found": 2,
    "error": "",
-   "pages": 3,
+   "pages": 2,
    "oldest": "2026-11-29",
    "stop": "reached articles checked before",
-   "skipped_gambling": 2
+   "skipped_nba": 1
   },
   {
    "site": "Basket.zoznam.sk",
@@ -260,21 +259,21 @@
   },
   {
    "site": "Dnevnik.si",
-   "checked": 0,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-21",
-   "stop": "reached start date"
+   "stop": "no older pages"
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-11-29",
+   "stop": "no older pages"
   },
   {
    "site": "Basketball.hr",
@@ -305,7 +304,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 17,
+   "checked": 25,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -314,11 +313,11 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 6,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-11-28",
+   "oldest": "2026-11-29",
    "stop": "no older pages"
   },
   {
@@ -386,6 +385,334 @@
   }
  ],
  "items": [
+  {
+   "id": "939255fa8691",
+   "url": "https://basketfaul.com.tr/turkiye/tbl/kipas-tbl-zirvesinde-en-avantajli-konumda/",
+   "title": "Kipaş TBL Zirvesinde En Avantajlı Konumda - Basketfaul",
+   "site": "Basketfaul",
+   "country": "Turkey",
+   "published": "2026-11-29",
+   "found": "2026-11-29",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "butce"
+   ],
+   "snippets": [
+    "Basketfaul’un notu: Eksik maçını saymazsanız Kipaş an itibariyle lider… Oysa averaj bir bütçesi var."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Gaziantep Basketbol",
+     "country": "Turkey",
+     "sheet": [
+      "14/15: budget 2,000,000 €",
+      "12/13: budget 2,500,000 €",
+      "player rows: 14/15 (1)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Brandon Jefferson",
+     "sheet": [
+      "24/25 JL Bourg Basket: 95,000 €",
+      "21/22 Elan Bearnais Pau - Lacq - Orthez: 175,000 €",
+      "20/21 SIG Strasbourg: 100,000 €",
+      "19/20 Orleans Loiret Basket: 90,000 €"
+     ]
+    },
+    {
+     "name": "Ike Nweke",
+     "sheet": [
+      "24/25 Hyeres - Toulon Var Basket HTV: 11,500 €"
+     ]
+    }
+   ],
+   "nba": false
+  },
+  {
+   "id": "fcac20c34eda",
+   "url": "https://www.eurohoops.net/tr/fiba-world-cup-tr/2042538/slovenya-kaptanindan-barcelona-ve-baskoniaya-sitem-o-zaman-neden-mac-yapiyoruz/",
+   "title": "Slovenya Kaptanından Barcelona ve Baskonia’ya Sitem: “O Zaman Neden Maç Yapıyoruz?”",
+   "site": "Eurohoops TR",
+   "country": "Spain",
+   "published": "2026-11-29",
+   "found": "2026-11-29",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "milyon",
+    "sum of money"
+   ],
+   "snippets": [
+    "Slovenya’nın nüfusu 10 milyon bile değil."
+   ],
+   "amounts": [
+    "10 milyon"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "FC Barcelona Basquet",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 45,000,000 €, salary budget 36,000,000 €",
+      "25/26: budget 37,787,000 €, salary budget 28,862,000 €",
+      "24/25: budget 41,717,000 €, salary budget 31,602,000 €",
+      "player rows: 26/27 (4), 25/26 (2), 24/25 (14)"
+     ]
+    },
+    {
+     "name": "Saski Baskonia",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 23,000,000 €, salary budget 13,000,000 €",
+      "25/26: budget 17,000,000 €, salary budget 12,000,000 €",
+      "24/25: budget 16,000,000 €, salary budget 11,300,000 €",
+      "player rows: 25/26 (2), 24/25 (2), 23/24 (4)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "d580274f0ab3",
+   "url": "https://www.eurohoops.net/tr/aba-tr/2042521/rusya-adriyatik-liginden-iki-takimi-koparmaya-calisiyor/",
+   "title": "Rusya, Adriyatik Ligi’nden İki Takımı Koparmaya Çalışıyor!",
+   "site": "Eurohoops TR",
+   "country": "Russia",
+   "published": "2026-11-29",
+   "found": "2026-11-29",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "butce"
+   ],
+   "snippets": [
+    "Ligde yer alan CSKA Moskova, Zenit, UNICS Kazan ve Lokomotiv Kuban gibi yüksek bütçeli takımlar, Avrupa kupalarına katılamadıkları için daha çok yerel rekabete odaklanmış durumdalar."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "BC UNICS Kazan",
+     "country": "Russia",
+     "sheet": [
+      "25/26: budget 12,247,000 €",
+      "24/25: budget 13,647,000 €",
+      "23/24: budget 13,610,000 €",
+      "player rows: 21/22 (3), 20/21 (1), 15/16 (1)"
+     ]
+    },
+    {
+     "name": "BC Zenit Saint Petersburg",
+     "country": "Russia",
+     "sheet": [
+      "25/26: budget 23,559,000 €",
+      "24/25: budget 19,026,000 €",
+      "23/24: budget 22,653,000 €",
+      "player rows: 26/27 (3), 25/26 (1), 23/24 (1)"
+     ]
+    },
+    {
+     "name": "Lokomotiv Kuban",
+     "country": "Russia",
+     "sheet": [
+      "25/26: budget 18,371,000 €",
+      "24/25: budget 18,030,000 €",
+      "23/24: budget 14,784,000 €",
+      "player rows: 21/22 (1), 20/21 (2), 19/20 (2)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "40d96881f6a6",
+   "url": "https://www.mozzartsport.com/kosarka/vesti/iza-zatvorenih-vrata-pregovora-nba-i-evrolige-koliko-kosta-ulazak-koliko-ostanak-i-koji-su-rizici/560027",
+   "title": "Iza zatvorenih vrata pregovora NBA i Evrolige: Koliko košta ulazak, koliko ostanak i koji su rizici | Mozzart Sport",
+   "site": "Mozzart Sport",
+   "country": "Russia",
+   "published": "2026-11-29",
+   "found": "2026-11-29",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "evra",
+    "milion",
+    "sum of money"
+   ],
+   "snippets": [
+    "NBA ponudila 520.000.000 evra za kontrolu nad Evroligom",
+    "Prema dokumentu JB Capitala, NBA je ponudila ukupno 520.000.000 evra za sticanje pune upravljačke kontrole nad kompanijom ECA kroz izdavanje takozvane zlatne akcije ( golden share ), koja bi joj omogućila posebna prava prilikom donošenja ključnih odluka.",
+    "U finansijskom modelu predstavljenom klubovima računalo se sa prosečnim iznosom od 40.000.000 evra po sadašnjem akcionaru Evrolige."
+   ],
+   "amounts": [
+    "520.000.000 evra",
+    "40.000.000 evra",
+    "1.600.000.000 evra",
+    "1.800.000.000 evra",
+    "2.500.000.000 evra",
+    "440.000.000 evra",
+    "548.000.000 evra",
+    "137.000.000 evra"
+   ],
+   "seasons": [
+    "27/28"
+   ],
+   "teams": [
+    {
+     "name": "BC Zenit Saint Petersburg",
+     "country": "Russia",
+     "sheet": [
+      "25/26: budget 23,559,000 €",
+      "24/25: budget 19,026,000 €",
+      "23/24: budget 22,653,000 €",
+      "player rows: 26/27 (3), 25/26 (1), 23/24 (1)"
+     ]
+    },
+    {
+     "name": "KK Partizan",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 28,000,000 €, salary budget 18,000,000 €",
+      "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
+      "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
+      "player rows: 27/28 (1), 26/27 (7), 25/26 (14)"
+     ]
+    },
+    {
+     "name": "KK Plana",
+     "country": "Serbia",
+     "sheet": [
+      "25/26: budget 85,700 €, salary budget 66,846 €",
+      "24/25: budget 54,309 €",
+      "23/24: budget 41,655 €"
+     ]
+    },
+    {
+     "name": "Napoli Basket",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 10,000,000 €, salary budget 5,000,000 €",
+      "25/26: row exists, no amounts",
+      "24/25: budget 9,080,000 €, salary budget 3,420,000 €",
+      "player rows: 24/25 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "eb1aa9fb2203",
+   "url": "https://basketballsphere.com/en/jure-zdovc-cantu-serie-a-registration-rejected/",
+   "title": "Jure Zdovc appointment at Cantu hits unexpected roadblock",
+   "site": "Basketball Sphere",
+   "country": "Italy",
+   "published": "2026-11-29",
+   "found": "2026-11-29",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "The regulations also provide for a technical examination, with a €10,000 fee, for coaches who do not meet those criteria."
+   ],
+   "amounts": [
+    "€10,000"
+   ],
+   "seasons": [
+    "26/27",
+    "21/22",
+    "25/26",
+    "23/24",
+    "22/23"
+   ],
+   "teams": [
+    {
+     "name": "Pallacanestro Cantu",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 7,000,000 €, salary budget 3,500,000 €",
+      "25/26: budget 6,000,000 €, salary budget 3,000,000 €",
+      "24/25: budget 4,681,000 €",
+      "player rows: 16/17 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "e253c4fc5763",
+   "url": "https://basketballsphere.com/en/euroleague-26-27-round-14-winners-losers/",
+   "title": "EuroLeague Winners & Losers: Veteran spark fires up Olympiacos, Dubai melts down",
+   "site": "Basketball Sphere",
+   "country": "United Arab Emirates",
+   "published": "2026-11-29",
+   "found": "2026-11-29",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Just like in Game 2 of the 2025/26 EuroLeague Playoffs, the ball ended up in Hayes-Davis’ hands, and the American forward pulled up without a shred of hesitation to hit the game-winner once again – in the same building and on the same basket where he did it a few months earlier."
+   ],
+   "amounts": [
+    "26 EuroLeague"
+   ],
+   "seasons": [
+    "25/26"
+   ],
+   "teams": [
+    {
+     "name": "Dubai Basketball",
+     "country": "United Arab Emirates",
+     "sheet": [
+      "26/27: budget 32,000,000 €, salary budget 21,000,000 €",
+      "25/26: budget 27,000,000 €, salary budget 18,500,000 €",
+      "24/25: budget 9,000,000 €, salary budget 4,500,000 €",
+      "player rows: 26/27 (7), 25/26 (2), 24/25 (1)"
+     ]
+    },
+    {
+     "name": "Olympiacos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "26/27: budget 48,000,000 €, salary budget 35,060,000 €",
+      "25/26: budget 44,000,000 €, salary budget 32,600,000 €",
+      "24/25: budget 39,480,000 €, salary budget 29,000,000 €",
+      "player rows: 26/27 (17), 25/26 (19), 24/25 (18)"
+     ]
+    },
+    {
+     "name": "Panathinaikos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "26/27: budget 64,000,000 €, salary budget 52,600,000 €",
+      "25/26: budget 50,000,000 €, salary budget 39,420,000 €",
+      "24/25: budget 39,360,000 €, salary budget 29,590,000 €",
+      "player rows: 26/27 (18), 25/26 (18), 24/25 (18)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": true
+  },
   {
    "id": "0b29594e269d",
    "url": "https://www.basketnews.lt/news-260403-hapoel-bosas-ivardijo-butinybe-eurolygoje-ir-finalo-ketverto-pretendentus.html#utm_medium=rss&utm_content=news",
@@ -1085,6 +1412,40 @@
    "seasons": [],
    "teams": [],
    "players": [],
+   "nba": false
+  },
+  {
+   "id": "080506d8cb9e",
+   "url": "https://basketdergisi.com/satranc-ve-basketbol-erman-kunter.html",
+   "title": "Satranç ve Basketbol / Erman Kunter",
+   "site": "Basket Dergisi",
+   "country": "Turkey",
+   "published": "2026-11-28",
+   "found": "2026-11-29",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "milyon",
+    "sum of money"
+   ],
+   "snippets": [
+    "Zamanında Sovyetler Birliği bu sporu domine eden ve yanlış duymadınız, farklı kategorilerde 3.5-4 milyon civarında lisanslı satranççı bulunduran bir devken bu dengeleri bir ABD’li değiştirdi."
+   ],
+   "amounts": [
+    "4 milyon"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [
+    {
+     "name": "Erman Kunter",
+     "sheet": [
+      "20/21 Cholet Basket: 120,000 €",
+      "19/20 Cholet Basket: 120,000 €"
+     ]
+    }
+   ],
    "nba": false
   },
   {
