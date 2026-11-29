@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-29T11:05+00:00",
+ "updated": "2026-11-29T13:19+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 8,
-   "found": 1,
+   "checked": 2,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-11-29",
@@ -13,21 +13,22 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-11-28",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "BasketNews.com",
-   "checked": 1,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-28",
    "stop": "no older pages"
+  },
+  {
+   "site": "BasketNews.com",
+   "checked": 3,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-11-28",
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Krepsinis.net",
@@ -49,8 +50,8 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 7,
-   "found": 1,
+   "checked": 3,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-13",
@@ -76,7 +77,7 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 2,
+   "checked": 1,
    "found": 1,
    "error": "",
    "pages": 1,
@@ -112,33 +113,6 @@
   },
   {
    "site": "Eurohoops GR",
-   "checked": 2,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-11-28",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Eurohoops TR",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-11-28",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Athletiko",
-   "checked": 15,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-11-28",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "SDNA",
    "checked": 4,
    "found": 0,
    "error": "",
@@ -147,8 +121,36 @@
    "stop": "reached articles checked before"
   },
   {
+   "site": "Eurohoops TR",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-11-28",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Athletiko",
+   "checked": 17,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-11-29",
+   "stop": "reached articles checked before",
+   "skipped_gambling": 2
+  },
+  {
+   "site": "SDNA",
+   "checked": 7,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-11-28",
+   "stop": "reached articles checked before"
+  },
+  {
    "site": "Sport24",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -157,8 +159,8 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 6,
-   "found": 1,
+   "checked": 5,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-11-28",
@@ -170,26 +172,27 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
-  },
-  {
-   "site": "Mozzart Sport",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "",
+   "oldest": "2026-11-28",
    "stop": "reached articles checked before"
   },
   {
-   "site": "Meridian Sport",
-   "checked": 0,
+   "site": "Mozzart Sport",
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "oldest": "2026-11-29",
+   "stop": "no older pages"
+  },
+  {
+   "site": "Meridian Sport",
+   "checked": 2,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-11-29",
+   "stop": "reached articles checked before",
+   "skipped_gambling": 1
   },
   {
    "site": "Encestando",
@@ -202,12 +205,12 @@
   },
   {
    "site": "Marca",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "no older pages"
+   "stop": "reached start date"
   },
   {
    "site": "Mundo Deportivo",
@@ -229,7 +232,7 @@
   },
   {
    "site": "Bild Basketball",
-   "checked": 5,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -238,12 +241,13 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 0,
-   "found": 0,
+   "checked": 20,
+   "found": 2,
    "error": "",
-   "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "pages": 3,
+   "oldest": "2026-11-29",
+   "stop": "reached articles checked before",
+   "skipped_gambling": 2
   },
   {
    "site": "Basket.zoznam.sk",
@@ -252,7 +256,7 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-11-23",
-   "stop": "reached articles checked before"
+   "stop": "reached start date"
   },
   {
    "site": "Dnevnik.si",
@@ -265,12 +269,12 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-11-29",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball.hr",
@@ -292,16 +296,16 @@
   },
   {
    "site": "SportoweFakty",
-   "checked": 1,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-25",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sporx",
-   "checked": 35,
+   "checked": 17,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -310,11 +314,11 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 2,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-11-29",
+   "oldest": "2026-11-28",
    "stop": "no older pages"
   },
   {
@@ -328,10 +332,10 @@
   },
   {
    "site": "Gigantes",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-11-27",
    "stop": "reached articles checked before"
   },
@@ -382,6 +386,313 @@
   }
  ],
  "items": [
+  {
+   "id": "0b29594e269d",
+   "url": "https://www.basketnews.lt/news-260403-hapoel-bosas-ivardijo-butinybe-eurolygoje-ir-finalo-ketverto-pretendentus.html#utm_medium=rss&utm_content=news",
+   "title": "„Hapoel“ bosas įvardijo būtinybę Eurolygoje ir finalo ketverto pretendentus",
+   "site": "BasketNews.lt",
+   "country": "Turkey",
+   "published": "2026-11-29",
+   "found": "2026-11-29",
+   "type": [
+    "Budget",
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "atlyginim",
+    "biudzet",
+    "euru",
+    "milijon",
+    "sum of money"
+   ],
+   "snippets": [
+    "Tai galėtų vykti ir įtraukiant pinigus, nes dabar, taikant franšizių modelį, numatomos ir trečiosios šalies galimybės, atlyginimų kepurės bei kiti dalykai.",
+    "eurų biudžetu, o atlyginimams organizacija skiria 29 milijonų sumą.",
+    "Mums reikia, nežinau, milijardo eurų vertės televizijos teisių sutarties."
+   ],
+   "amounts": [
+    "70 mln",
+    "29 milijonų"
+   ],
+   "seasons": [
+    "24/25"
+   ],
+   "teams": [
+    {
+     "name": "Fenerbahce Istanbul",
+     "country": "Turkey",
+     "sheet": [
+      "26/27: budget 47,700,000 €, salary budget 30,000,000 €",
+      "25/26: budget 39,800,000 €, salary budget 27,000,000 €",
+      "24/25: budget 33,500,000 €, salary budget 22,000,000 €",
+      "player rows: 27/28 (1), 26/27 (10), 25/26 (16)"
+     ]
+    },
+    {
+     "name": "Panathinaikos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "26/27: budget 64,000,000 €, salary budget 52,600,000 €",
+      "25/26: budget 50,000,000 €, salary budget 39,420,000 €",
+      "24/25: budget 39,360,000 €, salary budget 29,590,000 €",
+      "player rows: 26/27 (18), 25/26 (18), 24/25 (18)"
+     ]
+    },
+    {
+     "name": "Paris Basketball",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 30,858,000 €, salary budget 8,177,000 €",
+      "25/26: budget 28,883,000 €, salary budget 7,970,000 €",
+      "24/25: budget 18,885,000 €, salary budget 5,625,000 €",
+      "player rows: 26/27 (16), 25/26 (17), 24/25 (15)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "e180a1e4afef",
+   "url": "https://www.15min.lt/24sek/naujiena/europa/morgu-kadaise-virtusioje-arenoje-lietuvos-rinktine-sutiks-sausakimsos-tribunos-874-2817000?utm_source=rssfeed_24sek&utm_medium=rss&utm_campaign=rssfeed",
+   "title": "Morgu kadaise paverstoje arenoje Lietuvos rinktinę sutiks sausakimšos tribūnos",
+   "site": "15min 24sek",
+   "country": "Lithuania",
+   "published": "2026-11-29",
+   "found": "2026-11-29",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Planuojama, kad legendiniame Sarajevo statinyje bus užsėstos visos žiūrovams numatytos 4,5 tūkst."
+   ],
+   "amounts": [
+    "4,5 tūkst"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "c2d4c775466e",
+   "url": "https://basketfaul.com.tr/blog/back-door-murat-ozyer/",
+   "title": "Back Door (Murat Özyer) - Basketfaul",
+   "site": "Basketfaul",
+   "country": "Turkey",
+   "published": "2026-11-29",
+   "found": "2026-11-29",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "İtalyan basını imza öncesindeki idari planlama ve mevzuat detaylarına odaklanırken, Slovenya basını hem oyuncu hem antrenör kimliğiyle elde edilen birikimi —özellikle 2009 EuroBasket dördüncülüğünü ve 2014 FIBA Dünya Kupası yedinciliğini— hatırlatarak kâğıt üzerindeki sürelerin oyunun niteliksel …"
+   ],
+   "amounts": [
+    "2009 EuroBasket"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Bursaspor Basketbol",
+     "country": "Turkey",
+     "sheet": [
+      "26/27: budget 2,940,000 €, salary budget 2,000,000 €",
+      "25/26: budget 2,600,000 €, salary budget 1,850,000 €",
+      "24/25: budget 2,750,000 €, salary budget 1,900,000 €",
+      "player rows: 19/20 (1)"
+     ]
+    },
+    {
+     "name": "KK Sloven Ruma",
+     "country": "Serbia",
+     "sheet": [
+      "25/26: budget 99,659 €, salary budget 77,734 €",
+      "24/25: budget 55,580 €",
+      "23/24: budget 48,268 €"
+     ]
+    },
+    {
+     "name": "Pallacanestro Cantu",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 7,000,000 €, salary budget 3,500,000 €",
+      "25/26: budget 6,000,000 €, salary budget 3,000,000 €",
+      "24/25: budget 4,681,000 €",
+      "player rows: 16/17 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "c323047d7488",
+   "url": "https://basketballsphere.com/en/ofer-yannay-dimitris-itoudis-euroleague-final-four-picks/",
+   "title": "Ofer Yannay opens up on relationship with Dimitris Itoudis and reveals EuroLeague Final Four picks",
+   "site": "Basketball Sphere",
+   "country": "Spain",
+   "published": "2026-11-29",
+   "found": "2026-11-29",
+   "type": [
+    "Budget",
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "deal worth",
+    "euros",
+    "salar",
+    "salary cap"
+   ],
+   "snippets": [
+    "Trades could also involve money because, under the franchise model, there are provisions for draft picks, a salary cap and all the related mechanisms.",
+    "We spend more money than… We need, I don’t know, a television rights deal worth one billion euros."
+   ],
+   "amounts": [],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "FC Barcelona Basquet",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 45,000,000 €, salary budget 36,000,000 €",
+      "25/26: budget 37,787,000 €, salary budget 28,862,000 €",
+      "24/25: budget 41,717,000 €, salary budget 31,602,000 €",
+      "player rows: 26/27 (4), 25/26 (2), 24/25 (14)"
+     ]
+    },
+    {
+     "name": "Fenerbahce Istanbul",
+     "country": "Turkey",
+     "sheet": [
+      "26/27: budget 47,700,000 €, salary budget 30,000,000 €",
+      "25/26: budget 39,800,000 €, salary budget 27,000,000 €",
+      "24/25: budget 33,500,000 €, salary budget 22,000,000 €",
+      "player rows: 27/28 (1), 26/27 (10), 25/26 (16)"
+     ]
+    },
+    {
+     "name": "Hapoel Tel Aviv",
+     "country": "Israel",
+     "sheet": [
+      "26/27: budget 70,000,000 €, salary budget 43,700,000 €",
+      "25/26: budget 49,400,000 €, salary budget 31,400,000 €",
+      "24/25: budget 25,000,000 €, salary budget 15,700,000 €",
+      "player rows: 26/27 (22), 25/26 (22), 24/25 (17)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Johnathan Motley",
+     "sheet": [
+      "26/27 KK Crvena zvezda: 2,024,000 €",
+      "25/26 Hapoel Tel Aviv: 1,275,000 €",
+      "24/25 Hapoel Tel Aviv: 1,380,000 €",
+      "21/22 Lokomotiv Kuban: 400,000 €"
+     ]
+    },
+    {
+     "name": "Sasha Vezenkov",
+     "sheet": [
+      "26/27 Olympiacos B.C.: 3,696,000 €",
+      "25/26 Olympiacos B.C.: 3,700,000 €",
+      "24/25 Olympiacos B.C.: 3,800,000 €",
+      "21/22 Olympiacos B.C.: 900,000 €"
+     ]
+    },
+    {
+     "name": "Tyler Dorsey",
+     "sheet": [
+      "26/27 Olympiacos B.C.: 1,800,000 €",
+      "25/26 Olympiacos B.C.: 1,400,000 €",
+      "24/25 Olympiacos B.C.: 1,450,000 €",
+      "23/24 Fenerbahce Istanbul: 1,485,000 €"
+     ]
+    }
+   ],
+   "nba": false
+  },
+  {
+   "id": "bf35e2b8eea8",
+   "url": "https://basketballsphere.com/en/montepaschi-siena-rise-and-fall-italian-basketball-giant/",
+   "title": "Montepaschi Siena: The Rise and Fall of an Italian Basketball Giant",
+   "site": "Basketball Sphere",
+   "country": "Italy",
+   "published": "2026-11-29",
+   "found": "2026-11-29",
+   "type": [
+    "Budget",
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "budget",
+    "euros",
+    "million",
+    "salar",
+    "thousand"
+   ],
+   "snippets": [
+    "Money has played a significant role in numerous sporting success stories, but there have also been plenty of cases in which a large budget failed to deliver the desired results.",
+    "The club’s budget was cut in half ahead of the 2012–13 season, and the bank announced that it would completely end its sponsorship in June 2014.",
+    "Senior players were not receiving their salaries on time, and the Italian Basketball Federation showed no understanding for Siena’s recurring problems, resulting in this reincarnation of Mens Sana also being expelled from the league."
+   ],
+   "amounts": [],
+   "seasons": [
+    "02/03",
+    "12/13"
+   ],
+   "teams": [
+    {
+     "name": "Benetton Treviso",
+     "country": "Italy",
+     "sheet": [
+      "07/08: budget 7,500,000 €",
+      "player rows: 11/12 (1)"
+     ]
+    },
+    {
+     "name": "FC Barcelona Basquet",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 45,000,000 €, salary budget 36,000,000 €",
+      "25/26: budget 37,787,000 €, salary budget 28,862,000 €",
+      "24/25: budget 41,717,000 €, salary budget 31,602,000 €",
+      "player rows: 26/27 (4), 25/26 (2), 24/25 (14)"
+     ]
+    },
+    {
+     "name": "Mens Sana Basket Siena",
+     "country": "Italy",
+     "sheet": [
+      "12/13: budget 10,000,000 €",
+      "09/10: budget 15,000,000 €",
+      "08/09: budget 13,000,000 €",
+      "player rows: 09/10 (1), 08/09 (2), 07/08 (2)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Luca Banchi",
+     "sheet": [
+      "18/19 AEK B.C.: 175,000 €"
+     ]
+    }
+   ],
+   "nba": true
+  },
   {
    "id": "171cd474a5cd",
    "url": "https://sportando.basketball/lba-il-primo-bilancio-della-stagione-brillano-treviso-verona-e-trieste-roma-e-cantu-deludono/",
