@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-29T21:04+00:00",
+ "updated": "2026-11-29T23:01+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 4,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -13,8 +13,8 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 3,
-   "found": 1,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-29",
@@ -22,25 +22,26 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 0,
+   "checked": 6,
    "found": 0,
-   "error": "HTTP 403 for https://basketnews.com/news/rss",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://basketnews.com/news/rss"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-11-29",
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Krepsinis.net",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-28",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "15min 24sek",
-   "checked": 4,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -49,7 +50,7 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 14,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -67,7 +68,7 @@
   },
   {
    "site": "Sport5",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -76,61 +77,61 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-28",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket Dergisi",
-   "checked": 0,
-   "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7ff17892bf80>, 'C",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
+   "checked": 3,
+   "found": 1,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-11-28",
+   "stop": "reached articles checked before"
   },
   {
    "site": "TrendBasket",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-11-11",
+   "oldest": "2026-11-12",
    "stop": "reached start date"
   },
   {
    "site": "Eurohoops EN",
-   "checked": 3,
-   "found": 2,
+   "checked": 0,
+   "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-11-27",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
-   "checked": 8,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-11-29",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops TR",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-11-29",
    "stop": "reached articles checked before"
   },
   {
    "site": "Athletiko",
-   "checked": 25,
+   "checked": 19,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -139,16 +140,16 @@
   },
   {
    "site": "SDNA",
-   "checked": 10,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 2,
-   "oldest": "2026-11-28",
+   "oldest": "2026-11-29",
    "stop": "reached articles checked before"
   },
   {
    "site": "Sport24",
-   "checked": 6,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -157,11 +158,11 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 19,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 3,
-   "oldest": "2026-11-28",
+   "oldest": "2026-11-29",
    "stop": "reached articles checked before"
   },
   {
@@ -175,16 +176,16 @@
   },
   {
    "site": "Mozzart Sport",
-   "checked": 6,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-11-29",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Meridian Sport",
-   "checked": 4,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -202,7 +203,7 @@
   },
   {
    "site": "Marca",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -211,7 +212,7 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 4,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -229,7 +230,7 @@
   },
   {
    "site": "Bild Basketball",
-   "checked": 4,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -239,7 +240,7 @@
   {
    "site": "Basketball Sphere",
    "checked": 1,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-11-29",
@@ -265,12 +266,12 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-11-29",
+   "stop": "no older pages"
   },
   {
    "site": "Basketball.hr",
@@ -301,16 +302,16 @@
   },
   {
    "site": "Sporx",
-   "checked": 9,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-11-29",
+   "oldest": "2026-11-30",
    "stop": "no older pages"
   },
   {
    "site": "Walla Sport",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -319,7 +320,7 @@
   },
   {
    "site": "El Correo",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -328,10 +329,10 @@
   },
   {
    "site": "Gigantes",
-   "checked": 4,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-11-28",
    "stop": "reached articles checked before"
   },
@@ -382,6 +383,42 @@
   }
  ],
  "items": [
+  {
+   "id": "166fa868404b",
+   "url": "https://basketdergisi.com/yunanistan-25-yil-sonra-dunya-kupasinda-yok.html",
+   "title": "Yunanistan 25 yıl sonra Dünya Kupası'nda yok",
+   "site": "Basket Dergisi",
+   "country": "Turkey",
+   "published": "2026-11-29",
+   "found": "2026-11-29",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "2025 Eurobasket'te bronz madalya kazanan Yunanistan, Dünya Kupası'nda elemeleri geçemeyerek büyük bir şok yaşadı.Vassilis Spanoulis yönetimindeki Yunanistan, 2002'nin ardından 25 yıl sonra bu dev organizasyondan uzak kaldı.Dünya Kupası Elemeleri 2.",
+    "2025 Eurobasket’te bronz madalya kazanan Yunanistan, Dünya Kupası’nda elemeleri geçemeyerek büyük bir şok yaşadı."
+   ],
+   "amounts": [
+    "2025 Eurobasket"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [
+    {
+     "name": "Vassilis Spanoulis",
+     "sheet": [
+      "26/27 Aris B.C.: 1,100,000 €",
+      "25/26 AS Monaco Basket: 1,000,000 €",
+      "24/25 AS Monaco Basket: 500,000 €",
+      "23/24 Peristeri B.C.: 250,000 €"
+     ]
+    }
+   ],
+   "nba": false
+  },
   {
    "id": "f62c89e88832",
    "url": "https://www.basketnews.lt/news-260426-lietuvos-konkurentu-akistatoje-triuskinantis-rezultatas.html#utm_medium=rss&utm_content=news",
