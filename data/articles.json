@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:13+00:00",
+ "updated": "2026-11-29T21:04+00:00",
  "warnings": [],
  "run": [
   {
@@ -13,7 +13,7 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 5,
+   "checked": 3,
    "found": 1,
    "error": "",
    "pages": 1,
@@ -22,16 +22,16 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 4,
+   "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-11-29",
-   "stop": "no older pages"
+   "error": "HTTP 403 for https://basketnews.com/news/rss",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTP 403 for https://basketnews.com/news/rss"
   },
   {
    "site": "Krepsinis.net",
-   "checked": 4,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -40,16 +40,16 @@
   },
   {
    "site": "15min 24sek",
-   "checked": 2,
-   "found": 1,
+   "checked": 4,
+   "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-11-27",
+   "oldest": "2026-11-28",
    "stop": "no older pages"
   },
   {
    "site": "PianetaBasket",
-   "checked": 9,
+   "checked": 14,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -67,7 +67,7 @@
   },
   {
    "site": "Sport5",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -76,21 +76,21 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 5,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-11-27",
+   "oldest": "2026-11-28",
    "stop": "no older pages"
   },
   {
    "site": "Basket Dergisi",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-11-28",
-   "stop": "reached articles checked before"
+   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7ff17892bf80>, 'C",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
   },
   {
    "site": "TrendBasket",
@@ -103,8 +103,8 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 2,
-   "found": 1,
+   "checked": 3,
+   "found": 2,
    "error": "",
    "pages": 2,
    "oldest": "2026-11-27",
@@ -112,16 +112,16 @@
   },
   {
    "site": "Eurohoops GR",
-   "checked": 4,
+   "checked": 8,
    "found": 0,
    "error": "",
    "pages": 2,
-   "oldest": "2026-11-28",
+   "oldest": "2026-11-29",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops TR",
-   "checked": 5,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -130,7 +130,7 @@
   },
   {
    "site": "Athletiko",
-   "checked": 36,
+   "checked": 25,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -139,7 +139,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 6,
+   "checked": 10,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -157,7 +157,7 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 10,
+   "checked": 19,
    "found": 0,
    "error": "",
    "pages": 3,
@@ -166,7 +166,7 @@
   },
   {
    "site": "Telesport",
-   "checked": 7,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -175,7 +175,7 @@
   },
   {
    "site": "Mozzart Sport",
-   "checked": 5,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -184,17 +184,16 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 8,
+   "checked": 4,
    "found": 0,
    "error": "",
-   "pages": 3,
+   "pages": 2,
    "oldest": "2026-11-29",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "Encestando",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -203,7 +202,7 @@
   },
   {
    "site": "Marca",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -212,7 +211,7 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 2,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -221,7 +220,7 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -239,7 +238,7 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 6,
+   "checked": 1,
    "found": 1,
    "error": "",
    "pages": 2,
@@ -257,12 +256,12 @@
   },
   {
    "site": "Dnevnik.si",
-   "checked": 4,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-21",
-   "stop": "no older pages"
+   "stop": "reached start date"
   },
   {
    "site": "Ekipa Svet24",
@@ -275,11 +274,11 @@
   },
   {
    "site": "Basketball.hr",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-11-29",
+   "pages": 1,
+   "oldest": "",
    "stop": "reached articles checked before"
   },
   {
@@ -302,7 +301,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 20,
+   "checked": 9,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -320,20 +319,20 @@
   },
   {
    "site": "El Correo",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-05-01",
+   "oldest": "2026-05-02",
    "stop": "reached start date"
   },
   {
    "site": "Gigantes",
-   "checked": 0,
+   "checked": 4,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-11-27",
+   "pages": 2,
+   "oldest": "2026-11-28",
    "stop": "reached articles checked before"
   },
   {
@@ -383,6 +382,194 @@
   }
  ],
  "items": [
+  {
+   "id": "f62c89e88832",
+   "url": "https://www.basketnews.lt/news-260426-lietuvos-konkurentu-akistatoje-triuskinantis-rezultatas.html#utm_medium=rss&utm_content=news",
+   "title": "Lietuvos konkurentų akistatoje – triuškinantis rezultatas",
+   "site": "BasketNews.lt",
+   "country": "Lithuania",
+   "published": "2026-11-29",
+   "found": "2026-11-29",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Serbija rudens lango starte 78:97 pralaimėjo Lietuvoje, o prieš italus kardinaliai pakeitė sudėtį – prisijungė 10 Eurolygos žaidėjų ."
+   ],
+   "amounts": [
+    "10 Eurolygos"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [
+    {
+     "name": "Giampaolo Ricci",
+     "sheet": [
+      "25/26 Olimpia Milano: 500,000 €"
+     ]
+    }
+   ],
+   "nba": false
+  },
+  {
+   "id": "4b19231d28fc",
+   "url": "https://www.eurohoops.net/en/fibawc/2042685/omic-on-the-absence-of-sekulic-and-joksimovic-why-are-we-even-playing-if-some-players-are-not-allowed-to-join/",
+   "title": "Omic on Slovenia’s absences: “Why are we even playing if some players are not allowed to join?”",
+   "site": "Eurohoops EN",
+   "country": "Spain",
+   "published": "2026-11-29",
+   "found": "2026-11-29",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "million"
+   ],
+   "snippets": [
+    "We don’t have five million basketball players to choose from."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "FC Barcelona Basquet",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 45,000,000 €, salary budget 36,000,000 €",
+      "25/26: budget 37,787,000 €, salary budget 28,862,000 €",
+      "24/25: budget 41,717,000 €, salary budget 31,602,000 €",
+      "player rows: 26/27 (4), 25/26 (2), 24/25 (14)"
+     ]
+    },
+    {
+     "name": "Saski Baskonia",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 23,000,000 €, salary budget 13,000,000 €",
+      "25/26: budget 17,000,000 €, salary budget 12,000,000 €",
+      "24/25: budget 16,000,000 €, salary budget 11,300,000 €",
+      "player rows: 25/26 (2), 24/25 (2), 23/24 (4)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Alen Omič",
+     "sheet": [
+      "23/24 Metropolitans Basketball Club: 195,000 €",
+      "20/21 JL Bourg Basket: 200,000 €"
+     ]
+    },
+    {
+     "name": "Olivier Nkamhoua",
+     "sheet": [
+      "26/27 FC Barcelona Basquet: 1,250,000 €",
+      "25/26 Pallacanestro Varese: 170,000 €"
+     ]
+    }
+   ],
+   "nba": false
+  },
+  {
+   "id": "df00643b2baa",
+   "url": "https://www.eurohoops.net/en/fibawc/2042591/wc-qualifiers-roundup-huge-win-for-georgia-turkey-beats-iceland/",
+   "title": "WC Qualifiers roundup: Spain eliminates Greece, Guduric leads Serbia over Italy",
+   "site": "Eurohoops EN",
+   "country": "",
+   "published": "2026-11-29",
+   "found": "2026-11-29",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "FIBA World Cup 2027 European Qualifiers"
+   ],
+   "amounts": [
+    "2027 European"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [
+    {
+     "name": "Arnas Butkevičius",
+     "sheet": [
+      "25/26 Žalgiris Kaunas: 350,000 €",
+      "24/25 Žalgiris Kaunas: 300,000 €",
+      "23/24 Žalgiris Kaunas: 350,000 €",
+      "22/23 Žalgiris Kaunas: 230,000 €"
+     ]
+    },
+    {
+     "name": "Dario Brizuela",
+     "sheet": [
+      "26/27 FC Barcelona Basquet: 800,000 €",
+      "24/25 FC Barcelona Basquet: 460,000 €"
+     ]
+    },
+    {
+     "name": "Dmytro Skapintsev",
+     "sheet": [
+      "25/26 Hapoel Jerusalem: 127,500 €"
+     ]
+    }
+   ],
+   "nba": false
+  },
+  {
+   "id": "19653e747989",
+   "url": "https://basketballsphere.com/en/fiba-world-cup-qualifiers-spain-greece-guduric-serbia/",
+   "title": "Spain beats Greece, Guduric shines in FIBA Qualifiers",
+   "site": "Basketball Sphere",
+   "country": "",
+   "published": "2026-11-29",
+   "found": "2026-11-29",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euros",
+    "sum of money"
+   ],
+   "snippets": [
+    "The first 100 euros of a payout are tax free in Greece, and a licensed book withholds the rest at the counter for you."
+   ],
+   "amounts": [
+    "100 euros"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [
+    {
+     "name": "Arnas Butkevičius",
+     "sheet": [
+      "25/26 Žalgiris Kaunas: 350,000 €",
+      "24/25 Žalgiris Kaunas: 300,000 €",
+      "23/24 Žalgiris Kaunas: 350,000 €",
+      "22/23 Žalgiris Kaunas: 230,000 €"
+     ]
+    },
+    {
+     "name": "Dario Brizuela",
+     "sheet": [
+      "26/27 FC Barcelona Basquet: 800,000 €",
+      "24/25 FC Barcelona Basquet: 460,000 €"
+     ]
+    },
+    {
+     "name": "Dmytro Skapintsev",
+     "sheet": [
+      "25/26 Hapoel Jerusalem: 127,500 €"
+     ]
+    }
+   ],
+   "nba": false
+  },
   {
    "id": "cc36e2314142",
    "url": "https://www.basketnews.lt/news-260288-po-idealaus-rinktines-lango-nauji-scenarijai-kas-garantuotu-vieta-pc.html#utm_medium=rss&utm_content=news",
