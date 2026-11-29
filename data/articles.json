@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-29T14:59+00:00",
+ "updated": "2026-11-29T17:04+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 6,
+   "checked": 9,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -13,16 +13,16 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-28",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "BasketNews.com",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -31,31 +31,30 @@
   },
   {
    "site": "Krepsinis.net",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-28",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "15min 24sek",
-   "checked": 0,
-   "found": 0,
+   "checked": 2,
+   "found": 2,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-27",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "PianetaBasket",
-   "checked": 5,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-13",
-   "stop": "reached start date",
-   "skipped_nba": 1
+   "stop": "reached start date"
   },
   {
    "site": "Israel Hayom",
@@ -77,19 +76,19 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 1,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-27",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket Dergisi",
-   "checked": 1,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-11-26",
    "stop": "reached articles checked before"
   },
@@ -104,17 +103,17 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-11-27",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
-   "checked": 3,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-11-28",
@@ -122,17 +121,16 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 3,
-   "found": 2,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-11-28",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "Athletiko",
-   "checked": 19,
+   "checked": 27,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -141,7 +139,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 7,
+   "checked": 10,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -150,7 +148,7 @@
   },
   {
    "site": "Sport24",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -159,7 +157,7 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 4,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -168,21 +166,22 @@
   },
   {
    "site": "Telesport",
-   "checked": 4,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-11-28",
-   "stop": "reached articles checked before"
+   "pages": 1,
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Mozzart Sport",
-   "checked": 2,
+   "checked": 4,
    "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-29",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Meridian Sport",
@@ -190,8 +189,8 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-11-29",
-   "stop": "reached articles checked before"
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Encestando",
@@ -213,7 +212,7 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -222,16 +221,16 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-11-22",
+   "oldest": "2026-11-23",
    "stop": "reached start date"
   },
   {
    "site": "Bild Basketball",
-   "checked": 4,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -240,13 +239,12 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 6,
-   "found": 2,
+   "checked": 0,
+   "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-11-29",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
+   "pages": 1,
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Basket.zoznam.sk",
@@ -268,12 +266,12 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-11-29",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball.hr",
@@ -304,7 +302,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 25,
+   "checked": 27,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -313,7 +311,7 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 2,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -331,10 +329,10 @@
   },
   {
    "site": "Gigantes",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-11-27",
    "stop": "reached articles checked before"
   },
@@ -385,6 +383,244 @@
   }
  ],
  "items": [
+  {
+   "id": "81fa38304f1a",
+   "url": "https://www.15min.lt/24sek/naujiena/lietuva/privaloma-laimeti-lietuvos-rinktine-stoja-i-kova-bosnijoje-ir-hercegovinoje-875-2817124?utm_source=rssfeed_24sek&utm_medium=rss&utm_campaign=rssfeed",
+   "title": "Privaloma laimėti: Lietuvos rinktinė stoja į kovą Bosnijoje ir Hercegovinoje",
+   "site": "15min 24sek",
+   "country": "Lithuania",
+   "published": "2026-11-29",
+   "found": "2026-11-29",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "tukstan"
+   ],
+   "snippets": [
+    "Šeštadienį Bosnijos ir Hercegovinos sostinę plakusi pūga jau nurimo, bet audrą Lietuvos rinktinei žada puspenkto tūkstančio aistringų bosnių sirgalių „Zetra“ arenoje."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [
+    {
+     "name": "Arnas Butkevičius",
+     "sheet": [
+      "25/26 Žalgiris Kaunas: 350,000 €",
+      "24/25 Žalgiris Kaunas: 300,000 €",
+      "23/24 Žalgiris Kaunas: 350,000 €",
+      "22/23 Žalgiris Kaunas: 230,000 €"
+     ]
+    },
+    {
+     "name": "Dovydas Giedraitis",
+     "sheet": [
+      "25/26 Žalgiris Kaunas: 320,000 €",
+      "24/25 Žalgiris Kaunas: 180,000 €",
+      "23/24 Žalgiris Kaunas: 120,000 €",
+      "21/22 Lietkabelis Panevėžys: 60,000 €"
+     ]
+    },
+    {
+     "name": "Margiris Normantas",
+     "sheet": [
+      "24/25 Rytas Vilnius: 180,000 €",
+      "23/24 Rytas Vilnius: 170,000 €",
+      "22/23 Rytas Vilnius: 110,000 €",
+      "21/22 Rytas Vilnius: 100,000 €"
+     ]
+    }
+   ],
+   "nba": false
+  },
+  {
+   "id": "edb184c0aee8",
+   "url": "https://www.15min.lt/24sek/naujiena/nba/milijonai-ir-treneriams-kurie-strategai-nba-uzdirba-maziausiai-ir-kas-daugiausiai-1130-2814236?utm_source=rssfeed_24sek&utm_medium=rss&utm_campaign=rssfeed",
+   "title": "Milijonai ir treneriams: kurie strategai NBA uždirba mažiausiai, o kurie – daugiausiai?",
+   "site": "15min 24sek",
+   "country": "USA",
+   "published": "2026-11-29",
+   "found": "2026-11-29",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "algas",
+    "atlyginim",
+    "doleri",
+    "euru",
+    "milijon",
+    "sum of money",
+    "uzdirb"
+   ],
+   "snippets": [
+    "dolerių per metus, Steve’as Kerras pirmauja tarp daugiausiai uždirbančių NBA trenerių.",
+    "Žinoma, pagal algas jie yra ir pasaulio krepšinio trenerių lyderiai....",
+    "NBA trenerių atlyginimai vis dar ženkliai atsilieka nuo geriausių lygos krepšininkų, bet ir strategų atlygiai auga."
+   ],
+   "amounts": [
+    "17,5 mln",
+    "10 mln",
+    "35 mln",
+    "15 mln",
+    "11 mln",
+    "4 mln",
+    "2 mln",
+    "12 mln"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Dallas Mavericks",
+     "country": "USA",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 26/27 (1)"
+     ]
+    },
+    {
+     "name": "Dubai Basketball",
+     "country": "United Arab Emirates",
+     "sheet": [
+      "26/27: budget 32,000,000 €, salary budget 21,000,000 €",
+      "25/26: budget 27,000,000 €, salary budget 18,500,000 €",
+      "24/25: budget 9,000,000 €, salary budget 4,500,000 €",
+      "player rows: 26/27 (7), 25/26 (2), 24/25 (1)"
+     ]
+    },
+    {
+     "name": "Fenerbahce Istanbul",
+     "country": "Turkey",
+     "sheet": [
+      "26/27: budget 47,700,000 €, salary budget 30,000,000 €",
+      "25/26: budget 39,800,000 €, salary budget 27,000,000 €",
+      "24/25: budget 33,500,000 €, salary budget 22,000,000 €",
+      "player rows: 27/28 (1), 26/27 (10), 25/26 (16)"
+     ]
+    },
+    {
+     "name": "Illawarra Hawks",
+     "country": "Australia",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 3,700,000 €, salary budget 1,732,994 €",
+      "24/25: budget 3,600,000 €, salary budget 1,695,651 €"
+     ]
+    },
+    {
+     "name": "New York Knicks",
+     "country": "USA",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 17/18 (1), 16/17 (1)"
+     ]
+    },
+    {
+     "name": "Panathinaikos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "26/27: budget 64,000,000 €, salary budget 52,600,000 €",
+      "25/26: budget 50,000,000 €, salary budget 39,420,000 €",
+      "24/25: budget 39,360,000 €, salary budget 29,590,000 €",
+      "player rows: 26/27 (18), 25/26 (18), 24/25 (18)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Šarūnas Jasikevičius",
+     "sheet": [
+      "99/00 KK Olimpija: 120,000 €",
+      "98/99 Rytas Vilnius: 63,700 €",
+      "25/26 Fenerbahce Istanbul: 1,000,000 €",
+      "22/23 FC Barcelona Basquet: 1,200,000 €"
+     ]
+    }
+   ],
+   "nba": true
+  },
+  {
+   "id": "2c063ed46b0a",
+   "url": "https://www.eurohoops.net/el/fibawc-el/2042568/bartselona-ke-baskonia-sto-stochastro-ton-slovenon-gia-pion-logo-pezoume/",
+   "title": "Μπαρτσελόνα και Μπασκόνια στο στόχαστρο των Σλοβένων: “Για ποιον λόγο παίζουμε;”",
+   "site": "Eurohoops GR",
+   "country": "Greece",
+   "published": "2026-11-29",
+   "found": "2026-11-29",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "εκατομμυρ"
+   ],
+   "snippets": [
+    "Ο πληθυσμός της Σλοβενίας δεν φτάνει καν τα 10 εκατομμύρια."
+   ],
+   "amounts": [
+    "10 εκατομμύρια"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "b270b5ca159f",
+   "url": "https://www.mozzartsport.com/kosarka/vesti/janaj-predlaze-promene-u-evroligi-treba-nam-panevropska-liga-trejdovi-milijarda-od-tv-prava/560040",
+   "title": "Janaj predlaže promene u Evroligi: Treba nam panevropska liga! Trejdovi, milijarda od TV prava... | Mozzart Sport",
+   "site": "Mozzart Sport",
+   "country": "Turkey",
+   "published": "2026-11-29",
+   "found": "2026-11-29",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "budzet"
+   ],
+   "snippets": [
+    "U ovu sezonu ušlo se sa budžetom od..."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Fenerbahce Istanbul",
+     "country": "Turkey",
+     "sheet": [
+      "26/27: budget 47,700,000 €, salary budget 30,000,000 €",
+      "25/26: budget 39,800,000 €, salary budget 27,000,000 €",
+      "24/25: budget 33,500,000 €, salary budget 22,000,000 €",
+      "player rows: 27/28 (1), 26/27 (10), 25/26 (16)"
+     ]
+    },
+    {
+     "name": "KK Buducnost",
+     "country": "Montenegro",
+     "sheet": [
+      "26/27: budget 7,000,000 €, salary budget 5,400,000 €",
+      "25/26: budget 5,670,000 €, salary budget 4,200,000 €",
+      "24/25: budget 5,200,000 €, salary budget 3,800,000 €",
+      "player rows: 25/26 (1), 24/25 (1), 18/19 (10)"
+     ]
+    },
+    {
+     "name": "Real Madrid Baloncesto",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 67,200,000 €, salary budget 44,400,000 €",
+      "25/26: budget 61,600,000 €, salary budget 40,500,000 €",
+      "24/25: budget 48,424,000 €, salary budget 38,232,000 €",
+      "player rows: 26/27 (4), 25/26 (14), 24/25 (10)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
   {
    "id": "939255fa8691",
    "url": "https://basketfaul.com.tr/turkiye/tbl/kipas-tbl-zirvesinde-en-avantajli-konumda/",
