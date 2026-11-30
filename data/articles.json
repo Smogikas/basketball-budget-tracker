@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T03:20+00:00",
+ "updated": "2026-11-30T05:31+00:00",
  "warnings": [],
  "run": [
   {
@@ -13,16 +13,7 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-11-29",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "BasketNews.com",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -30,22 +21,32 @@
    "stop": "no older pages"
   },
   {
+   "site": "BasketNews.com",
+   "checked": 3,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-11-29",
+   "stop": "no older pages",
+   "skipped_nba": 2
+  },
+  {
    "site": "Krepsinis.net",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-28",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "15min 24sek",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-28",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "PianetaBasket",
@@ -76,30 +77,30 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-28",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7d637e115a90>, 'C",
+   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7e1310876210>, 'C",
    "pages": 0,
    "oldest": "",
    "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
   },
   {
    "site": "TrendBasket",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='trendbasket.net', port=443): Read timed out. (read timeout=10)",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='trendbasket.net', port=443): Read timed out. (read tim"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-11-14",
+   "stop": "reached start date"
   },
   {
    "site": "Eurohoops EN",
@@ -130,10 +131,10 @@
   },
   {
    "site": "Athletiko",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-11-29",
    "stop": "reached articles checked before"
   },
@@ -148,12 +149,12 @@
   },
   {
    "site": "Sport24",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-11-30",
+   "stop": "no older pages"
   },
   {
    "site": "Gazzetta.gr",
@@ -170,8 +171,8 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-11-29",
-   "stop": "reached articles checked before"
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Mozzart Sport",
@@ -188,8 +189,8 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-11-29",
-   "stop": "reached articles checked before"
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Encestando",
@@ -220,7 +221,7 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -229,12 +230,12 @@
   },
   {
    "site": "Bild Basketball",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-27",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basketball Sphere",
@@ -242,8 +243,8 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-11-29",
-   "stop": "reached articles checked before"
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Basket.zoznam.sk",
@@ -265,12 +266,12 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-11-30",
+   "stop": "no older pages"
   },
   {
    "site": "Basketball.hr",
@@ -301,21 +302,21 @@
   },
   {
    "site": "Sporx",
-   "checked": 0,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-11-30",
+   "stop": "no older pages"
   },
   {
    "site": "Walla Sport",
-   "checked": 0,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-11-30",
+   "stop": "no older pages"
   },
   {
    "site": "El Correo",
@@ -382,6 +383,43 @@
   }
  ],
  "items": [
+  {
+   "id": "aeeb73dbdba1",
+   "url": "https://basketfaul.com.tr/blog/omer-kutluay-fibanin-mansetinde/",
+   "title": "Ömer Kutluay FIBA'nın Manşetinde - Basketfaul",
+   "site": "Basketfaul",
+   "country": "Serbia",
+   "published": "2026-11-30",
+   "found": "2026-11-30",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Özgeçmişinde, FIBA ​​U16 EuroBasket’te iki kez sayı krallığına ulaşmasının yanı sıra, son FIBA ​​U17 Basketbol Dünya Kupası’nda All-Star Beşlisi’ne seçilmesi de yer alıyor.",
+    "İstatistikler: 9.9 Sayı, 2.4 asist, 2.0 ribaund, 0.9 top çalma Kutluay, U17 Dünya Kupası’ndaki All-Star performansından sadece birkaç hafta sonra, FIBA ​​U20 EuroBasket 2026’da kendi yaş grubunun üç yaş üstünde oynadı.",
+    "İstatistikler: 24.1 sayı, 6.0 asist, 4.0 ribaund, 2.6 top çalma, 0.3 blok Kutluay, FIBA ​​U16 EuroBasket’te üst üste ikinci yıl sayı krallığında zirvede yer aldı ve maç başına 24.7 sayı ortalamasıyla ikinci sırada yer alırken, maç başına 6.0 asist ortalamasıyla da ikinci oldu."
+   ],
+   "amounts": [
+    "16 EuroBasket",
+    "20 EuroBasket"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "OKK Novi Pazar",
+     "country": "Serbia",
+     "sheet": [
+      "24/25: budget 221,766 €",
+      "23/24: budget 149,795 €"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
   {
    "id": "ba1ffcd693c0",
    "url": "https://www.dnevnik.si/novice/slovenija/luka-mesec-je-novi-serif-v-mestu-2843872/",
