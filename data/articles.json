@@ -1,15 +1,16 @@
 {
- "updated": "2026-11-30T11:24+00:00",
+ "updated": "2026-11-30T13:40+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 7,
-   "found": 0,
+   "checked": 6,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-11-30",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
    "site": "BasketNews.lt",
@@ -17,27 +18,27 @@
    "found": 1,
    "error": "",
    "pages": 1,
-   "oldest": "2026-11-29",
+   "oldest": "2026-11-30",
    "stop": "no older pages"
   },
   {
    "site": "BasketNews.com",
    "checked": 4,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-11-30",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Krepsinis.net",
-   "checked": 3,
    "found": 1,
    "error": "",
    "pages": 1,
-   "oldest": "2026-11-29",
+   "oldest": "2026-11-30",
    "stop": "no older pages",
    "skipped_nba": 1
+  },
+  {
+   "site": "Krepsinis.net",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-11-29",
+   "stop": "no older pages"
   },
   {
    "site": "15min 24sek",
@@ -50,7 +51,7 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 3,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -68,12 +69,12 @@
   },
   {
    "site": "Sport5",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-11-30",
+   "stop": "no older pages"
   },
   {
    "site": "Basketfaul",
@@ -104,25 +105,26 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 1,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-11-28",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
    "site": "Eurohoops GR",
-   "checked": 7,
-   "found": 0,
+   "checked": 4,
+   "found": 1,
    "error": "",
    "pages": 3,
-   "oldest": "2026-11-28",
+   "oldest": "2026-11-29",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops TR",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -131,18 +133,17 @@
   },
   {
    "site": "Athletiko",
-   "checked": 21,
+   "checked": 16,
    "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-11-30",
-   "stop": "reached articles checked before",
-   "skipped_gambling": 2
+   "stop": "reached articles checked before"
   },
   {
    "site": "SDNA",
-   "checked": 4,
-   "found": 1,
+   "checked": 6,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-11-29",
@@ -150,17 +151,16 @@
   },
   {
    "site": "Sport24",
-   "checked": 6,
+   "checked": 8,
    "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-30",
-   "stop": "no older pages",
-   "skipped_gambling": 1
+   "stop": "no older pages"
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 8,
+   "checked": 12,
    "found": 0,
    "error": "",
    "pages": 3,
@@ -169,7 +169,7 @@
   },
   {
    "site": "Telesport",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -178,7 +178,7 @@
   },
   {
    "site": "Mozzart Sport",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -205,17 +205,17 @@
   },
   {
    "site": "Marca",
-   "checked": 5,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 1,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-24",
@@ -223,16 +223,16 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 1,
+   "checked": 23,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-11-23",
+   "pages": 2,
+   "oldest": "2026-11-22",
    "stop": "reached start date"
   },
   {
    "site": "Bild Basketball",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -241,13 +241,12 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 8,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-11-30",
-   "stop": "reached articles checked before",
-   "skipped_gambling": 2
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket.zoznam.sk",
@@ -260,8 +259,8 @@
   },
   {
    "site": "Dnevnik.si",
-   "checked": 5,
-   "found": 1,
+   "checked": 4,
+   "found": 2,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-24",
@@ -269,12 +268,12 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-11-30",
+   "stop": "no older pages"
   },
   {
    "site": "Basketball.hr",
@@ -287,25 +286,25 @@
   },
   {
    "site": "Z Krainy NBA",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-11-27",
+   "pages": 2,
+   "oldest": "2026-11-28",
    "stop": "reached articles checked before"
   },
   {
    "site": "SportoweFakty",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-11-25",
-   "stop": "reached articles checked before"
+   "oldest": "2026-11-26",
+   "stop": "no older pages"
   },
   {
    "site": "Sporx",
-   "checked": 16,
+   "checked": 12,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -314,7 +313,7 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 5,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -323,7 +322,7 @@
   },
   {
    "site": "El Correo",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -332,10 +331,10 @@
   },
   {
    "site": "Gigantes",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-11-29",
    "stop": "reached articles checked before"
   },
@@ -386,6 +385,352 @@
   }
  ],
  "items": [
+  {
+   "id": "abbc522bc64b",
+   "url": "https://sportando.basketball/mark-cuban-valuta-un-investimento-nellhapoel-tel-aviv-primi-contatti/",
+   "title": "Mark Cuban valuta un investimento nell’Hapoel Tel Aviv: primi contatti - Sportando",
+   "site": "Sportando",
+   "country": "Israel",
+   "published": "2026-11-30",
+   "found": "2026-11-30",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Secondo quanto riportato da Calcalist il 18 novembre , il club prepara una raccolta di capitali sulla base di una valutazione fino a 1,8 miliardi di shekel ."
+   ],
+   "amounts": [
+    "1,8 miliardi"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Hapoel Tel Aviv",
+     "country": "Israel",
+     "sheet": [
+      "26/27: budget 70,000,000 €, salary budget 43,700,000 €",
+      "25/26: budget 49,400,000 €, salary budget 31,400,000 €",
+      "24/25: budget 25,000,000 €, salary budget 15,700,000 €",
+      "player rows: 26/27 (22), 25/26 (22), 24/25 (17)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "2681b5f3a042",
+   "url": "https://www.basketnews.lt/news-260456-rinktines-sansai-butini-papildymai-vasari-ir-ar-graiku-nesekme-tikrai-fiasko.html#utm_medium=rss&utm_content=news",
+   "title": "Rinktinės šansai, būtini papildymai vasarį ir ar graikų nesėkmė – tikrai fiasko?",
+   "site": "BasketNews.lt",
+   "country": "Lithuania",
+   "published": "2026-11-30",
+   "found": "2026-11-30",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Jeigu dabar, gana sudėtingomis sąlygomis, surinkome 6 Eurolygos žaidėjus, manau, vasarį privalome išlaikyti kartelę.",
+    "naujiems nariams pirmus 3 mėn., vėliau 6,90 €/mėn."
+   ],
+   "amounts": [
+    "6 Eurolygos",
+    "6,90 €"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "266f40086619",
+   "url": "https://basketnews.com/news-260468-alen-omic-calls-out-spanish-clubs-over-fiba-qualifier-window-controversy.html#utm_medium=rss&utm_content=news",
+   "title": "Slovenia center slams Spanish clubs over FIBA qualifier window controversy",
+   "site": "BasketNews.com",
+   "country": "Spain",
+   "published": "2026-11-30",
+   "found": "2026-11-30",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "million"
+   ],
+   "snippets": [
+    "We don't have five million basketball players."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "FC Barcelona Basquet",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 45,000,000 €, salary budget 36,000,000 €",
+      "25/26: budget 37,787,000 €, salary budget 28,862,000 €",
+      "24/25: budget 41,717,000 €, salary budget 31,602,000 €",
+      "player rows: 26/27 (4), 25/26 (2), 24/25 (14)"
+     ]
+    },
+    {
+     "name": "Saski Baskonia",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 23,000,000 €, salary budget 13,000,000 €",
+      "25/26: budget 17,000,000 €, salary budget 12,000,000 €",
+      "24/25: budget 16,000,000 €, salary budget 11,300,000 €",
+      "player rows: 25/26 (2), 24/25 (2), 23/24 (4)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Alen Omič",
+     "sheet": [
+      "23/24 Metropolitans Basketball Club: 195,000 €",
+      "20/21 JL Bourg Basket: 200,000 €"
+     ]
+    },
+    {
+     "name": "Olivier Nkamhoua",
+     "sheet": [
+      "26/27 FC Barcelona Basquet: 1,250,000 €",
+      "25/26 Pallacanestro Varese: 170,000 €"
+     ]
+    }
+   ],
+   "nba": false
+  },
+  {
+   "id": "8394096b2d2e",
+   "url": "https://www.eurohoops.net/en/euroleague/2042977/ofer-yannay-talks-hapoel-tel-aviv-euroleague/",
+   "title": "Hapoel Tel Aviv owner confirms EuroLeague franchise, floats Monaco relocation",
+   "site": "Eurohoops EN",
+   "country": "France",
+   "published": "2026-11-30",
+   "found": "2026-11-30",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "On the court, the team coached by Dimitris Itoudis holds a 7–7 EuroLeague record, sitting 12th and one game behind the Play-In Showdown zone."
+   ],
+   "amounts": [
+    "7 EuroLeague"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "AS Monaco Basket",
+     "country": "France",
+     "sheet": [
+      "25/26: budget 38,715,000 €, salary budget 20,134,000 €",
+      "24/25: budget 29,375,000 €, salary budget 14,747,000 €",
+      "23/24: budget 27,511,000 €, salary budget 13,099,500 €",
+      "player rows: 25/26 (16), 24/25 (16), 23/24 (14)"
+     ]
+    },
+    {
+     "name": "Hapoel Tel Aviv",
+     "country": "Israel",
+     "sheet": [
+      "26/27: budget 70,000,000 €, salary budget 43,700,000 €",
+      "25/26: budget 49,400,000 €, salary budget 31,400,000 €",
+      "24/25: budget 25,000,000 €, salary budget 15,700,000 €",
+      "player rows: 26/27 (22), 25/26 (22), 24/25 (17)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "7fdab40d3dbd",
+   "url": "https://www.eurohoops.net/el/euroleague-el-2/2042991/franchise-i-chapoel-tel-aviv-ke-skepsis-gia-monako/",
+   "title": "“Franchise η Χάποελ Τελ Αβίβ” και σκέψεις για… Μονακό",
+   "site": "Eurohoops GR",
+   "country": "Greece",
+   "published": "2026-11-30",
+   "found": "2026-11-30",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Θα μπορούσαμε να έχουμε μεγάλα έσοδα, ανάμεσα σε €10.000.000 και €15.000.000 από πωλήσεις διαρκείας και χορηγούς."
+   ],
+   "amounts": [
+    "€10.000.000",
+    "€15.000.000"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "c656f4bf3c36",
+   "url": "https://www.athletiko.gr/trigmoi-sti-chapoel-me-ton-mpraiant-sto-epikentro-as-archisei-na-ascholeitai-me-to-mpasket-119250",
+   "title": "Τριγμοί στη Χάποελ με τον Μπράιαντ στο επίκεντρο: «Ας αρχίσει να ασχολείται με το μπάσκετ» | Athletiko",
+   "site": "Athletiko",
+   "country": "Greece",
+   "published": "2026-11-30",
+   "found": "2026-11-30",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "αποδοχ"
+   ],
+   "snippets": [
+    "Ο Αμερικανός γκαρντ, ο οποίος το περασμένο καλοκαίρι είδε τις αποδοχές του να αυξάνονται μετά την εξαιρετική περσινή του παρουσία, δεν έχει ανταποκριθεί στις προσδοκίες που συνοδεύουν τον νέο του ρόλο."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "04e3a1875709",
+   "url": "https://www.sport24.gr/basket/euroleague-basketball/ti-eipe-o-ofer-gianai-gia-to-franchise-tis-euroleague-kai-ti-nea-edra-tis-xapoel-tel-aviv/",
+   "title": "Tι είπε ο Οφέρ Γιανάι για το franchise της EuroLeague και τη νέα έδρα της Χάποελ Τελ Αβίβ",
+   "site": "Sport24",
+   "country": "Greece",
+   "published": "2026-11-30",
+   "found": "2026-11-30",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "εκατομμυρ",
+    "ευρω"
+   ],
+   "snippets": [
+    "Μπορείς να δημιουργήσεις πολύ καλό εισόδημα εκεί, 10-15 εκατομμύρια ευρώ από συνδρομές και χορηγούς."
+   ],
+   "amounts": [
+    "15 εκατομμύρια"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "5f271990ce55",
+   "url": "https://basketballsphere.com/en/ofer-yannay-hapoel-tel-aviv-euroleague-franchise-monaco/",
+   "title": "Hapoel Tel Aviv eye permanent EuroLeague place",
+   "site": "Basketball Sphere",
+   "country": "France",
+   "published": "2026-11-30",
+   "found": "2026-11-30",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "million",
+    "sum of money"
+   ],
+   "snippets": [
+    "Yannay reveals plans for Monaco and €15 million in revenue"
+   ],
+   "amounts": [
+    "€15 million"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "AS Monaco Basket",
+     "country": "France",
+     "sheet": [
+      "25/26: budget 38,715,000 €, salary budget 20,134,000 €",
+      "24/25: budget 29,375,000 €, salary budget 14,747,000 €",
+      "23/24: budget 27,511,000 €, salary budget 13,099,500 €",
+      "player rows: 25/26 (16), 24/25 (16), 23/24 (14)"
+     ]
+    },
+    {
+     "name": "Hapoel Tel Aviv",
+     "country": "Israel",
+     "sheet": [
+      "26/27: budget 70,000,000 €, salary budget 43,700,000 €",
+      "25/26: budget 49,400,000 €, salary budget 31,400,000 €",
+      "24/25: budget 25,000,000 €, salary budget 15,700,000 €",
+      "player rows: 26/27 (22), 25/26 (22), 24/25 (17)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "ed849722c88d",
+   "url": "https://www.dnevnik.si/novice/slovenija/svarila-lekarn-kako-do-zdravila-ce-ga-na-polici-ne-bo-2844245/",
+   "title": "Svarila lekarn: kako do zdravila, če ga na polici ne bo?",
+   "site": "Dnevnik.si",
+   "country": "Slovenia",
+   "published": "2026-11-30",
+   "found": "2026-11-30",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "evrov",
+    "milijon",
+    "sum of money"
+   ],
+   "snippets": [
+    "Brez ukrepov gre po še neuradnih izračunih za okoli 400 milijonov evrov velik razkorak, in to brez upoštevanja učinkov morebitne potrditve interventnega zakona na referendumu."
+   ],
+   "amounts": [
+    "400 milijonov"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "66161fb853a4",
+   "url": "https://www.dnevnik.si/novice/svet/v-avstriji-odslej-le-se-digitalne-vinjete-2844253/",
+   "title": "V Avstriji odslej le še digitalne vinjete",
+   "site": "Dnevnik.si",
+   "country": "Slovenia",
+   "published": "2026-11-30",
+   "found": "2026-11-30",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "evra",
+    "sum of money"
+   ],
+   "snippets": [
+    "Vozniki si tako lahko še nekaj tednov zagotovijo letno vinjeto za leto 2027 po ceni 106,80 evra, od 1.",
+    "januarja pa bo treba zanjo odšteti 108,90 evra."
+   ],
+   "amounts": [
+    "106,80 evra",
+    "108,90 evra"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
   {
    "id": "498a645e0673",
    "url": "https://www.basketnews.lt/news-260465-paskutines-valandos-tik-siandien-bn-metinems-narystems-22-nuolaida.html#utm_medium=rss&utm_content=news",
