@@ -1,20 +1,20 @@
 {
- "updated": "2026-11-30T07:54+00:00",
+ "updated": "2026-11-30T09:43+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 13,
+   "checked": 12,
    "found": 0,
    "error": "",
    "pages": 3,
-   "oldest": "2026-11-29",
+   "oldest": "2026-11-30",
    "stop": "reached articles checked before"
   },
   {
    "site": "BasketNews.lt",
-   "checked": 2,
-   "found": 1,
+   "checked": 3,
+   "found": 2,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-29",
@@ -22,7 +22,7 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 4,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -32,25 +32,26 @@
   },
   {
    "site": "Krepsinis.net",
-   "checked": 7,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-29",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "15min 24sek",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-28",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "PianetaBasket",
-   "checked": 11,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -77,19 +78,19 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 4,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-28",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket Dergisi",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-11-29",
    "stop": "reached articles checked before"
   },
@@ -104,17 +105,16 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-11-28",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
-   "checked": 1,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -123,21 +123,20 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 7,
-   "found": 0,
+   "checked": 3,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-11-29",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "Athletiko",
-   "checked": 19,
-   "found": 0,
+   "checked": 26,
+   "found": 1,
    "error": "",
    "pages": 2,
-   "oldest": "2026-11-29",
+   "oldest": "2026-11-30",
    "stop": "reached articles checked before"
   },
   {
@@ -151,7 +150,7 @@
   },
   {
    "site": "Sport24",
-   "checked": 8,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -160,8 +159,8 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 6,
-   "found": 0,
+   "checked": 7,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-11-29",
@@ -169,30 +168,29 @@
   },
   {
    "site": "Telesport",
-   "checked": 0,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-11-29",
    "stop": "reached articles checked before"
   },
   {
    "site": "Mozzart Sport",
-   "checked": 4,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-30",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "no older pages"
   },
   {
    "site": "Meridian Sport",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
-   "oldest": "2026-11-29",
+   "oldest": "2026-11-30",
    "stop": "reached articles checked before"
   },
   {
@@ -206,16 +204,16 @@
   },
   {
    "site": "Marca",
-   "checked": 4,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "no older pages"
+   "stop": "reached start date"
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 4,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -233,21 +231,22 @@
   },
   {
    "site": "Bild Basketball",
-   "checked": 1,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-11-27",
+   "oldest": "2026-11-28",
    "stop": "no older pages"
   },
   {
    "site": "Basketball Sphere",
-   "checked": 6,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-11-29",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
    "site": "Basket.zoznam.sk",
@@ -260,7 +259,7 @@
   },
   {
    "site": "Dnevnik.si",
-   "checked": 5,
+   "checked": 4,
    "found": 1,
    "error": "",
    "pages": 1,
@@ -269,7 +268,7 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -287,7 +286,7 @@
   },
   {
    "site": "Z Krainy NBA",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -296,7 +295,7 @@
   },
   {
    "site": "SportoweFakty",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -305,7 +304,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 20,
+   "checked": 9,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -314,7 +313,7 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 2,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -332,11 +331,11 @@
   },
   {
    "site": "Gigantes",
-   "checked": 0,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-11-28",
+   "pages": 2,
+   "oldest": "2026-11-29",
    "stop": "reached articles checked before"
   },
   {
@@ -386,6 +385,268 @@
   }
  ],
  "items": [
+  {
+   "id": "59300f366ce0",
+   "url": "https://www.basketnews.lt/news-260460-turinys-apie-rinktine-vlogas-is-bosnijos-ir-artejantis-derbis.html#utm_medium=rss&utm_content=news",
+   "title": "Turinys apie rinktinę, vlogas iš Bosnijos ir artėjantis derbis",
+   "site": "BasketNews.lt",
+   "country": "United Arab Emirates",
+   "published": "2026-11-30",
+   "found": "2026-11-30",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Savaitės pradžioje mūsų bendruomenėje yra 10,6 tūkst.",
+    "naujiems nariams pirmus 3 mėn., vėliau 6,90 €/mėn."
+   ],
+   "amounts": [
+    "10,6 tūkst",
+    "6,90 €"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Dubai Basketball",
+     "country": "United Arab Emirates",
+     "sheet": [
+      "26/27: budget 32,000,000 €, salary budget 21,000,000 €",
+      "25/26: budget 27,000,000 €, salary budget 18,500,000 €",
+      "24/25: budget 9,000,000 €, salary budget 4,500,000 €",
+      "player rows: 26/27 (7), 25/26 (2), 24/25 (1)"
+     ]
+    },
+    {
+     "name": "Žalgiris Kaunas",
+     "country": "Lithuania",
+     "sheet": [
+      "98/99: budget 910,747€",
+      "26/27: budget 28,600,000 €, salary budget 19,700,000 €",
+      "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
+      "player rows: 26/27 (5), 25/26 (15), 24/25 (15)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "b553cd00dbb8",
+   "url": "https://www.basketnews.lt/news-260429-adomaicio-pasirinkimai-vasario-langui-pasikeitusi-situacija-ir-serbu-gresme.html#utm_medium=rss&utm_content=news",
+   "title": "Adomaičio pasirinkimai vasario langui: pasikeitusi situacija ir serbų grėsmė",
+   "site": "BasketNews.lt",
+   "country": "Lithuania",
+   "published": "2026-11-30",
+   "found": "2026-11-30",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "naujiems nariams pirmus 3 mėn., vėliau 6,90 €/mėn."
+   ],
+   "amounts": [
+    "6,90 €"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [
+    {
+     "name": "Dainius Adomaitis",
+     "sheet": [
+      "22/23 Alvark Tokyo: 280,000 €",
+      "19/20 Rytas Vilnius: 150,000 €"
+     ]
+    }
+   ],
+   "nba": false
+  },
+  {
+   "id": "bb74daed9f41",
+   "url": "https://www.eurohoops.net/tr/ncaa-tr/2042873/ncaadeki-turk-oyuncular-yeni-sezona-nasil-giris-yapti-video/",
+   "title": "NCAA’deki Türk Oyuncular, Yeni Sezona Nasıl Giriş Yaptı? (VIDEO)",
+   "site": "Eurohoops TR",
+   "country": "Turkey",
+   "published": "2026-11-30",
+   "found": "2026-11-30",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "maas"
+   ],
+   "snippets": [
+    "NCAA’in tıpkı profesyonel bir lig gibi genç oyunculara maaş ödemeye başlaması, birçok Avrupalı genç yetenek için ligi çok daha cazip bir hale getirdi."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "521e75357b99",
+   "url": "https://www.athletiko.gr/i-chapoel-tel-aviv-pairnei-adeia-franchise-kai-metakomizei-sto-monte-karlo-119148",
+   "title": "Η Χάποελ Τελ Αβίβ παίρνει άδεια franchise και... μετακομίζει στο Μόντε Κάρλο | Athletiko",
+   "site": "Athletiko",
+   "country": "Greece",
+   "published": "2026-11-30",
+   "found": "2026-11-30",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "εκατομμυρ",
+    "ευρω"
+   ],
+   "snippets": [
+    "Μπορείς να δημιουργήσεις πολύ καλό εισόδημα εκεί, 10-15 εκατομμύρια ευρώ από συνδρομές και χορηγούς."
+   ],
+   "amounts": [
+    "15 εκατομμύρια"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "b606d2c359e9",
+   "url": "https://www.gazzetta.gr/basketball/euroleague/2591017/gianai-prospathoyme-na-metakomisoyme-sto-monako",
+   "title": "Γιανάι: «Προσπαθούμε να μετακομίσουμε στο Μονακό»",
+   "site": "Gazzetta.gr",
+   "country": "Israel",
+   "published": "2026-11-30",
+   "found": "2026-11-30",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "εκατομμυρ",
+    "ευρω"
+   ],
+   "snippets": [
+    "Μπορείς να δημιουργήσεις πολύ καλό εισόδημα εκεί, 10-15 εκατομμύρια ευρώ από συνδρομές και χορηγούς."
+   ],
+   "amounts": [
+    "15 εκατομμύρια"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Hapoel Tel Aviv",
+     "country": "Israel",
+     "sheet": [
+      "26/27: budget 70,000,000 €, salary budget 43,700,000 €",
+      "25/26: budget 49,400,000 €, salary budget 31,400,000 €",
+      "24/25: budget 25,000,000 €, salary budget 15,700,000 €",
+      "player rows: 26/27 (22), 25/26 (22), 24/25 (17)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "cac2658ca969",
+   "url": "https://telesport.rs/2026/11/30/janaj-igraci-su-previse-razmazeni-trosimo-vise-nego-sto-zaradujemo/",
+   "title": "Janaj: Igrači su previše razmaženi, trošimo više nego što zarađujemo - Telesport",
+   "site": "Telesport",
+   "country": "Turkey",
+   "published": "2026-11-30",
+   "found": "2026-11-30",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "evra"
+   ],
+   "snippets": [
+    "Potreban nam je ugovor za TV prava vredan milijardu evra, koji bi odgovarao novoj Evroligi."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Fenerbahce Istanbul",
+     "country": "Turkey",
+     "sheet": [
+      "26/27: budget 47,700,000 €, salary budget 30,000,000 €",
+      "25/26: budget 39,800,000 €, salary budget 27,000,000 €",
+      "24/25: budget 33,500,000 €, salary budget 22,000,000 €",
+      "player rows: 27/28 (1), 26/27 (10), 25/26 (16)"
+     ]
+    },
+    {
+     "name": "Real Madrid Baloncesto",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 67,200,000 €, salary budget 44,400,000 €",
+      "25/26: budget 61,600,000 €, salary budget 40,500,000 €",
+      "24/25: budget 48,424,000 €, salary budget 38,232,000 €",
+      "player rows: 26/27 (4), 25/26 (14), 24/25 (10)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "cb38a0c79374",
+   "url": "https://www.dnevnik.si/novice/svet/pred-obalo-krete-resili-okoli-1200-migrantov-2844149/",
+   "title": "Pred obalo Krete rešili okoli 1200 migrantov",
+   "site": "Dnevnik.si",
+   "country": "Slovenia",
+   "published": "2026-11-30",
+   "found": "2026-11-30",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "milijon"
+   ],
+   "snippets": [
+    "Grški minister za migracije Tanos Plevris je za grško televizijsko postajo Skai povedal, da naj bi bilo v Libiji več kot pol milijona ljudi, ki nameravajo odpotovati v Evropo."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "1543ee77afa4",
+   "url": "https://www.gigantes.com/mas-basket/cyber-monday-suscribete-ofertas/",
+   "title": "Ya está aquí el Cyber Monday: suscríbete hoy desde 11,95 euros",
+   "site": "Gigantes",
+   "country": "Spain",
+   "published": "2026-11-30",
+   "found": "2026-11-30",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euros",
+    "sum of money"
+   ],
+   "snippets": [
+    "La Suscripción Digital estará disponible por 11,95 euros con el cupón CB26DIGITAL ."
+   ],
+   "amounts": [
+    "11,95 euros"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
   {
    "id": "019bb8222316",
    "url": "https://www.basketnews.lt/news-260441-balkanu-egzamina-islaikes-adomaitis-sugrazino-tikejima-lietuvos-rinktine.html#utm_medium=rss&utm_content=news",
