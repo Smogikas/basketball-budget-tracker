@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-30T17:20+00:00",
+ "updated": "2026-11-30T19:24+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 4,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -13,7 +13,16 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 2,
+   "checked": 3,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-11-30",
+   "stop": "no older pages"
+  },
+  {
+   "site": "BasketNews.com",
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -22,27 +31,17 @@
    "skipped_nba": 1
   },
   {
-   "site": "BasketNews.com",
-   "checked": 3,
-   "found": 1,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-11-30",
-   "stop": "no older pages",
-   "skipped_nba": 2
-  },
-  {
    "site": "Krepsinis.net",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-11-29",
+   "oldest": "2026-11-30",
    "stop": "no older pages"
   },
   {
    "site": "15min 24sek",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -69,7 +68,7 @@
   },
   {
    "site": "Sport5",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -87,7 +86,7 @@
   },
   {
    "site": "Basket Dergisi",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -98,14 +97,14 @@
    "site": "TrendBasket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='trendbasket.net', port=443): Read timed out. (read timeout=10)",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='trendbasket.net', port=443): Read timed out. (read tim"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-11-14",
+   "stop": "reached start date"
   },
   {
    "site": "Eurohoops EN",
-   "checked": 2,
+   "checked": 3,
    "found": 1,
    "error": "",
    "pages": 2,
@@ -114,26 +113,26 @@
   },
   {
    "site": "Eurohoops GR",
-   "checked": 1,
+   "checked": 6,
    "found": 1,
    "error": "",
    "pages": 2,
-   "oldest": "2026-11-29",
+   "oldest": "2026-11-30",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops TR",
-   "checked": 4,
-   "found": 1,
+   "checked": 3,
+   "found": 0,
    "error": "",
    "pages": 2,
-   "oldest": "2026-11-29",
+   "oldest": "2026-11-30",
    "stop": "reached articles checked before"
   },
   {
    "site": "Athletiko",
-   "checked": 14,
-   "found": 2,
+   "checked": 30,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-11-30",
@@ -141,7 +140,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 6,
+   "checked": 10,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -150,7 +149,7 @@
   },
   {
    "site": "Sport24",
-   "checked": 9,
+   "checked": 11,
    "found": 1,
    "error": "",
    "pages": 1,
@@ -159,19 +158,19 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 5,
-   "found": 0,
+   "checked": 13,
+   "found": 3,
    "error": "",
-   "pages": 2,
+   "pages": 3,
    "oldest": "2026-11-29",
    "stop": "reached articles checked before"
   },
   {
    "site": "Telesport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-11-30",
    "stop": "reached articles checked before"
   },
@@ -186,35 +185,43 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 3,
-   "found": 0,
+   "checked": 4,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-11-30",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "Encestando",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-11-18",
+   "oldest": "2026-11-19",
    "stop": "reached start date"
   },
   {
    "site": "Marca",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "reached articles checked before"
+   "stop": "reached start date"
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 1,
+   "checked": 2,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-11-25",
+   "stop": "reached start date"
+  },
+  {
+   "site": "Sportacentrs",
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -222,17 +229,8 @@
    "stop": "reached start date"
   },
   {
-   "site": "Sportacentrs",
-   "checked": 2,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-11-23",
-   "stop": "reached start date"
-  },
-  {
    "site": "Bild Basketball",
-   "checked": 6,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -242,7 +240,7 @@
   {
    "site": "Basketball Sphere",
    "checked": 2,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-11-30",
@@ -260,20 +258,20 @@
   {
    "site": "Dnevnik.si",
    "checked": 4,
-   "found": 0,
+   "found": 2,
    "error": "",
    "pages": 1,
-   "oldest": "2026-11-24",
+   "oldest": "2026-11-25",
    "stop": "no older pages"
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-11-30",
+   "stop": "no older pages"
   },
   {
    "site": "Basketball.hr",
@@ -295,16 +293,16 @@
   },
   {
    "site": "SportoweFakty",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-26",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Sporx",
-   "checked": 35,
+   "checked": 16,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -313,7 +311,7 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 7,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -385,6 +383,335 @@
   }
  ],
  "items": [
+  {
+   "id": "ba08ecc85f68",
+   "url": "https://www.eurohoops.net/en/fibawc/2043123/wc-qualifiers-roundup-estonia-beat-finland-in-espoo/",
+   "title": "WC Qualifiers roundup: Estonia and Slovenia tighten Group L race",
+   "site": "Eurohoops EN",
+   "country": "Hungary",
+   "published": "2026-11-30",
+   "found": "2026-11-30",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Monday’s action brings the November window of the FIBA Basketball World Cup 2027 European Qualifiers to a close",
+    "FIBA World Cup 2027 European Qualifiers"
+   ],
+   "amounts": [
+    "2027 European"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Falco Szombathely",
+     "country": "Hungary",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 2,700,000 €, salary budget 1,800,000 €",
+      "24/25: budget 2,719,817 €"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Edon Maxhuni",
+     "sheet": [
+      "25/26 BCM Gravelines - Dunkerque: 135,000 €",
+      "24/25 SIG Strasbourg: 140,000 €",
+      "23/24 ESSM Le Portel: 96,000 €"
+     ]
+    },
+    {
+     "name": "Gregor Hrovat",
+     "sheet": [
+      "26/27 Elan Bearnais Pau - Lacq - Orthez: 240,000 €",
+      "25/26 JDA Dijon Basket: 220,000 €",
+      "24/25 JDA Dijon Basket: 125,000 €",
+      "23/24 JDA Dijon Basket: 160,000 €"
+     ]
+    },
+    {
+     "name": "Henri Drell",
+     "sheet": [
+      "26/27 Neptūnas Klaipėda: 150,000 €"
+     ]
+    }
+   ],
+   "nba": false
+  },
+  {
+   "id": "0e326ce635f2",
+   "url": "https://www.eurohoops.net/el/euroleague-el-2/2043069/gkarmpachosa-gia-omprantovits-lipi-apo-tin-kariera-mou-oti-den-ton-icha-gia-proponiti/",
+   "title": "Γκαρμπαχόσα για Ομπράντοβιτς: “Λείπει από την καριέρα μου ότι δεν τον είχα για προπονητή”",
+   "site": "Eurohoops GR",
+   "country": "Greece",
+   "published": "2026-11-30",
+   "found": "2026-11-30",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "δολαρι",
+    "εκατομμυρ"
+   ],
+   "snippets": [
+    "Ο πρόεδρος της FIBA Europe μίλησε και για τα σχέδια του NBA για να δαπανήσει 10 εκατομμύρια δολάρια για γηπεδικές εγκαταστάσεις στην Ευρώπη : « Μας μελέτησαν."
+   ],
+   "amounts": [
+    "10 εκατομμύρια"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "9e7664e36460",
+   "url": "https://www.sport24.gr/basket/sigkinei-o-sengkelia-den-eimai-iroas/",
+   "title": "Συγκινεί ο Σενγκέλια: \"Δεν είμαι ήρωας\"",
+   "site": "Sport24",
+   "country": "Greece",
+   "published": "2026-11-30",
+   "found": "2026-11-30",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "χιλιαδ"
+   ],
+   "snippets": [
+    "Όλοι περνούν κάτι στη ζωή τους και υπάρχουν τόσοι πολλοί άνθρωποι που αντιμετωπίζουν δυσκολίες που είναι πολύ πιο δύσκολες από το να πετάξουν χιλιάδες μίλια και να παίξουν ένα παιχνίδι μπάσκετ."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [
+    {
+     "name": "Tornike Shengelia",
+     "sheet": [
+      "24/25 Virtus Bologna: 2,000,000 €",
+      "23/24 Virtus Bologna: 1,911,000 €",
+      "22/23 Virtus Bologna: 1,850,000 €",
+      "21/22 CSKA Moscow: 1,530,000 €"
+     ]
+    }
+   ],
+   "nba": false
+  },
+  {
+   "id": "c2dce5e6b6c5",
+   "url": "https://www.gazzetta.gr/basketball/prokrimatika-mundobasket/2591162/apo-metallio-ston-diasyrmo-epimerizontas-tis-eythynes",
+   "title": "Από το μετάλλιο στον διασυρμό: Επιμερίζοντας τις ευθύνες για την απώλεια της πιο «άχαστης» πρόκρισης!",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-11-30",
+   "found": "2026-11-30",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "αποδοχ"
+   ],
+   "snippets": [
+    "Και αυτή η νοοτροπία είχε περάσει και στους στενούς του συνεργάτες με αποτέλεσμα η ομοσπονδία να εκπέμπει μία αλαζονεία και να έχει χάσει μεγάλο μέρος της αποδοχής της στην μπασκετική πιάτσα."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "9e29ae39ba45",
+   "url": "https://www.gazzetta.gr/basketball/basket-league/2591152/fasoylas-i-feromeni-dioikisi-tis-eok-na-kanei-aytonoito-na",
+   "title": "Φασούλας: «Η φερόμενη διοίκηση της ΕΟΚ να κάνει το αυτονόητο: Να διαθέσει χρήματα για τα οδοιπορικά των σωματείων»",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-11-30",
+   "found": "2026-11-30",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "ευρω"
+   ],
+   "snippets": [
+    "Και το χειρότερο είναι ότι ενώ στις αίθουσες των ανακριτών γράφονται οι σελίδες της ντροπής, τα σωματεία, η πραγματική ψυχή του μπάσκετ, παλεύουν να επιβιώσουν, χωρίς πόρους και μετρώντας κάθε ευρώ."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "b1b2a4359841",
+   "url": "https://www.gazzetta.gr/basketball/euroleague/2591149/euroleague-me-symboylio-dia-zosis-ton-dekembri-sti-barkeloni-i",
+   "title": "Το Δεκέμβρio η απόφαση για τα franchises στη Euroleague, νέο format με 24 ομάδες σε δύο ομίλους",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-11-30",
+   "found": "2026-11-30",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "εκατομμυρ"
+   ],
+   "snippets": [
+    "μπάσιμο για τη σύσταση της Euroleague Basketball Summer League προσφέροντας σημαντικό ποσό (που αγγίζει τα 15 εκατομμύρια) για τη διεξαγωγή του τουρνουά."
+   ],
+   "amounts": [
+    "15 εκατομμύρια"
+   ],
+   "seasons": [
+    "27/28"
+   ],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "ec80d5669002",
+   "url": "https://meridiansport.rs/kosarka/sengelija-gruzija-heroj-saigraci/",
+   "title": "Šengelija otvorio dušu: Nisam heroj! Imao sam uz sebe ratnike koji su podelili moj bol",
+   "site": "Meridian Sport",
+   "country": "United Arab Emirates",
+   "published": "2026-11-30",
+   "found": "2026-11-30",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "hiljad"
+   ],
+   "snippets": [
+    "Toliko ljudi se suočava s nečim mnogo težim od toga da preletiš hiljade kilometara i odigraš jednu košarkašku utakmicu."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Dubai Basketball",
+     "country": "United Arab Emirates",
+     "sheet": [
+      "26/27: budget 32,000,000 €, salary budget 21,000,000 €",
+      "25/26: budget 27,000,000 €, salary budget 18,500,000 €",
+      "24/25: budget 9,000,000 €, salary budget 4,500,000 €",
+      "player rows: 26/27 (7), 25/26 (2), 24/25 (1)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Tornike Shengelia",
+     "sheet": [
+      "24/25 Virtus Bologna: 2,000,000 €",
+      "23/24 Virtus Bologna: 1,911,000 €",
+      "22/23 Virtus Bologna: 1,850,000 €",
+      "21/22 CSKA Moscow: 1,530,000 €"
+     ]
+    }
+   ],
+   "nba": false
+  },
+  {
+   "id": "86ffafefaa2c",
+   "url": "https://basketballsphere.com/en/tornike-shengelia-georgia-2/",
+   "title": "Tornike Shengelia: No hero, just a captain who never turns his back on Georgia",
+   "site": "Basketball Sphere",
+   "country": "",
+   "published": "2026-11-30",
+   "found": "2026-11-30",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "thousand"
+   ],
+   "snippets": [
+    "Everyone is going through something in their lives, and there are so many people facing struggles that are far more difficult than flying thousands of miles and playing a basketball game."
+   ],
+   "amounts": [],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [],
+   "players": [
+    {
+     "name": "Tornike Shengelia",
+     "sheet": [
+      "24/25 Virtus Bologna: 2,000,000 €",
+      "23/24 Virtus Bologna: 1,911,000 €",
+      "22/23 Virtus Bologna: 1,850,000 €",
+      "21/22 CSKA Moscow: 1,530,000 €"
+     ]
+    }
+   ],
+   "nba": false
+  },
+  {
+   "id": "1750c3ef017b",
+   "url": "https://www.dnevnik.si/novice/slovenija/kucan-interventni-zakon-je-prevarantski-gre-za-razredni-boj-2844312/",
+   "title": "Kučan: Interventni zakon je prevarantski, gre za razredni boj",
+   "site": "Dnevnik.si",
+   "country": "Slovenia",
+   "published": "2026-11-30",
+   "found": "2026-11-30",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "evrov"
+   ],
+   "snippets": [
+    "Najbolj izprijena se mu zdi misel, da so ljudje pripravljeni za pet evrov izgubiti svoje dostojanstvo in pravice."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "149457e465a5",
+   "url": "https://www.dnevnik.si/novice/ljubljana/mesec-z-ekipo-petih-podzupanov-eno-ime-je-ze-znano-2844311/",
+   "title": "Mesec z ekipo petih podžupanov, eno ime je že znano",
+   "site": "Dnevnik.si",
+   "country": "Slovakia",
+   "published": "2026-11-30",
+   "found": "2026-11-30",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "proracun"
+   ],
+   "snippets": [
+    "Njegova prva prioriteta ostajajo ljubljanske soseske, za katere bi že v prvem letu mandata namenil pet odstotkov mestnega proračuna."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "BK Patrioti Levice",
+     "country": "Slovakia",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 1,006,498 €, salary budget 654,224 €",
+      "24/25: budget 716,082 €, salary budget 501,257 €"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
   {
    "id": "c065421d2213",
    "url": "https://basketnews.com/news-260481-ibrahim-kutluay-warns-of-major-efes-changes-names-only-coach-who-can-succeed.html#utm_medium=rss&utm_content=news",
