@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-30T15:25+00:00",
+ "updated": "2026-11-30T17:20+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 7,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -13,7 +13,7 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -23,17 +23,17 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 4,
+   "checked": 3,
    "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-30",
    "stop": "no older pages",
-   "skipped_nba": 1
+   "skipped_nba": 2
   },
   {
    "site": "Krepsinis.net",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -51,7 +51,7 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 15,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -69,8 +69,8 @@
   },
   {
    "site": "Sport5",
-   "checked": 3,
-   "found": 1,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-30",
@@ -87,35 +87,35 @@
   },
   {
    "site": "Basket Dergisi",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7ecbc49b8350>, 'C",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-11-29",
+   "stop": "reached articles checked before"
   },
   {
    "site": "TrendBasket",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-11-14",
-   "stop": "reached start date"
+   "error": "HTTPSConnectionPool(host='trendbasket.net', port=443): Read timed out. (read timeout=10)",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='trendbasket.net', port=443): Read timed out. (read tim"
   },
   {
    "site": "Eurohoops EN",
-   "checked": 0,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-11-28",
+   "pages": 2,
+   "oldest": "2026-11-29",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
-   "checked": 2,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-11-29",
@@ -123,8 +123,8 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 2,
-   "found": 0,
+   "checked": 4,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-11-29",
@@ -132,8 +132,8 @@
   },
   {
    "site": "Athletiko",
-   "checked": 22,
-   "found": 1,
+   "checked": 14,
+   "found": 2,
    "error": "",
    "pages": 2,
    "oldest": "2026-11-30",
@@ -141,7 +141,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 5,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -150,7 +150,7 @@
   },
   {
    "site": "Sport24",
-   "checked": 6,
+   "checked": 9,
    "found": 1,
    "error": "",
    "pages": 1,
@@ -159,7 +159,7 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 4,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -168,16 +168,16 @@
   },
   {
    "site": "Telesport",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
-   "oldest": "2026-11-29",
+   "oldest": "2026-11-30",
    "stop": "reached articles checked before"
   },
   {
    "site": "Mozzart Sport",
-   "checked": 4,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -186,12 +186,13 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-11-30",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
    "site": "Encestando",
@@ -213,7 +214,7 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -222,16 +223,16 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 12,
-   "found": 1,
+   "checked": 2,
+   "found": 0,
    "error": "",
-   "pages": 5,
-   "oldest": "2026-11-24",
-   "stop": "reached articles checked before"
+   "pages": 2,
+   "oldest": "2026-11-23",
+   "stop": "reached start date"
   },
   {
    "site": "Bild Basketball",
-   "checked": 1,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -240,8 +241,8 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 1,
-   "found": 1,
+   "checked": 2,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-11-30",
@@ -267,12 +268,12 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-11-30",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball.hr",
@@ -303,7 +304,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 15,
+   "checked": 35,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -312,7 +313,7 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 1,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -348,11 +349,11 @@
   },
   {
    "site": "2Playbook Euroliga",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "",
+   "pages": 2,
+   "oldest": "2026-11-30",
    "stop": "reached articles checked before"
   },
   {
@@ -384,6 +385,273 @@
   }
  ],
  "items": [
+  {
+   "id": "c065421d2213",
+   "url": "https://basketnews.com/news-260481-ibrahim-kutluay-warns-of-major-efes-changes-names-only-coach-who-can-succeed.html#utm_medium=rss&utm_content=news",
+   "title": "Ibrahim Kutluay warns of major Efes changes, names only coach who can succeed",
+   "site": "BasketNews.com",
+   "country": "",
+   "published": "2026-11-30",
+   "found": "2026-11-30",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Over that span, he led Efes to consecutive EuroLeague championships in 2021 and 2022, three Turkish League titles in 2019, 2021, and 2023, and the 2019 EuroLeague final."
+   ],
+   "amounts": [
+    "2019 EuroLeague"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [
+    {
+     "name": "Ibrahim Kutluay",
+     "sheet": [
+      "06/07 Fenerbahce Istanbul: 1,027,000 €"
+     ]
+    }
+   ],
+   "nba": false
+  },
+  {
+   "id": "188530d9921c",
+   "url": "https://www.eurohoops.net/en/eurocup/2043034/justin-anderson-leaves-dubai-to-join-paok/",
+   "title": "Justin Anderson leaves Dubai to join PAOK",
+   "site": "Eurohoops EN",
+   "country": "United Arab Emirates",
+   "published": "2026-11-30",
+   "found": "2026-11-30",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "In 88 EuroLeague appearances, he has averaged 6.5 points, 2.7 rebounds and 1.2 assists while shooting 39.4% from three-point range."
+   ],
+   "amounts": [
+    "88 EuroLeague"
+   ],
+   "seasons": [
+    "27/28",
+    "25/26"
+   ],
+   "teams": [
+    {
+     "name": "Dubai Basketball",
+     "country": "United Arab Emirates",
+     "sheet": [
+      "26/27: budget 32,000,000 €, salary budget 21,000,000 €",
+      "25/26: budget 27,000,000 €, salary budget 18,500,000 €",
+      "24/25: budget 9,000,000 €, salary budget 4,500,000 €",
+      "player rows: 26/27 (7), 25/26 (2), 24/25 (1)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Justin Anderson",
+     "sheet": [
+      "25/26 Dubai Basketball: 1,000,000 €",
+      "24/25 FC Barcelona Basquet: 665,000 €"
+     ]
+    }
+   ],
+   "nba": true
+  },
+  {
+   "id": "964380368918",
+   "url": "https://www.eurohoops.net/el/eurocup-el/2043045/tzastin-anterson-plousio-viografiko-me-345-mats-se-nba-evroligka-i-filanthropiki-drasi-tou-stin-afriki/",
+   "title": "Ο Τζάστιν Άντερσον των 345 ματς σε NBA κι Ευρωλίγκα με τη σπουδαία φιλανθρωπική δράση",
+   "site": "Eurohoops GR",
+   "country": "Greece",
+   "published": "2026-11-30",
+   "found": "2026-11-30",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "δολαρι"
+   ],
+   "snippets": [
+    "Οι πέντε τους, στόχευαν να συγκεντρώσουν 225.000 δολάρια μέσω της πρωτοβουλίας « Hoops2O », την οποία ίδρυσε ο Μπρόγκντον .",
+    "Μάλιστα, μέχρι τον Νοέμβριο του ίδιου έτους, το « Hoops2O » είχε συγκεντρώσει σχεδόν 400.000 δολάρια ."
+   ],
+   "amounts": [],
+   "seasons": [
+    "27/28",
+    "15/16",
+    "16/17",
+    "17/18",
+    "18/19"
+   ],
+   "teams": [],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "26a842f27c45",
+   "url": "https://www.eurohoops.net/tr/eurocup-tr/2043065/paok-cedi-osmanin-ikamesini-buldu/",
+   "title": "PAOK, Cedi Osman’ın İkamesini Buldu",
+   "site": "Eurohoops TR",
+   "country": "Spain",
+   "published": "2026-11-30",
+   "found": "2026-11-30",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Dubai’ye katılmadan önce Río Breogán, Valencia ve Barcelona formaları giyen oyuncu, kariyeri boyunca çıktığı 88 EuroLeague maçında %39,4 üçlük isabet oranıyla 6,5 sayı, 2,7 ribaund ve 1,2 asist ortalamaları yakaladı."
+   ],
+   "amounts": [
+    "88 EuroLeague"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Club Baloncesto Breogan",
+     "country": "Spain",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 4,500,000 €, salary budget 3,025,000 €",
+      "24/25: budget 4,170,000 €, salary budget 2,750,000 €",
+      "player rows: 21/22 (1)"
+     ]
+    },
+    {
+     "name": "Dubai Basketball",
+     "country": "United Arab Emirates",
+     "sheet": [
+      "26/27: budget 32,000,000 €, salary budget 21,000,000 €",
+      "25/26: budget 27,000,000 €, salary budget 18,500,000 €",
+      "24/25: budget 9,000,000 €, salary budget 4,500,000 €",
+      "player rows: 26/27 (7), 25/26 (2), 24/25 (1)"
+     ]
+    },
+    {
+     "name": "FC Barcelona Basquet",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 45,000,000 €, salary budget 36,000,000 €",
+      "25/26: budget 37,787,000 €, salary budget 28,862,000 €",
+      "24/25: budget 41,717,000 €, salary budget 31,602,000 €",
+      "player rows: 26/27 (4), 25/26 (2), 24/25 (14)"
+     ]
+    },
+    {
+     "name": "Valencia Basket",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 38,000,000 €, salary budget 21,000,000 €",
+      "25/26: budget 35,000,000 €, salary budget 19,000,000 €",
+      "24/25: budget 26,950,000 €, salary budget 17,000,000 €",
+      "player rows: 26/27 (4), 25/26 (3), 24/25 (4)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Cedi Osman",
+     "sheet": [
+      "26/27 PAOK BC: 3,000,000 €",
+      "25/26 Panathinaikos B.C.: 1,500,000 €",
+      "24/25 Panathinaikos B.C.: 1,600,000 €"
+     ]
+    }
+   ],
+   "nba": true
+  },
+  {
+   "id": "506ede735374",
+   "url": "https://www.athletiko.gr/gkarmpachosa-to-nba-europe-dinei-tin-eykairia-stis-omades-na-kanoyn-to-epomeno-vima-119283",
+   "title": "Γκαρμπαχόσα: «Το NBA Europe δίνει την ευκαιρία στις ομάδες να κάνουν το επόμενο βήμα» | Athletiko",
+   "site": "Athletiko",
+   "country": "Greece",
+   "published": "2026-11-30",
+   "found": "2026-11-30",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "ευρω"
+   ],
+   "snippets": [
+    "Όταν μιλάμε για τα πράγματα που αναφέρατε, είναι ενδιαφέρον ότι 10 δισεκατομμύρια ευρώ θα επενδυθούν στην κατασκευή νέων ή στην ανακαίνιση υπαρχόντων αιθουσών στην Ευρώπη."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "a5a4759b24ce",
+   "url": "https://www.athletiko.gr/kanei-anoigma-stin-euroleague-o-mark-kioympan-exetazei-to-endechomeno-ependysis-sti-chapoel-tel-aviv-119270",
+   "title": "Κάνει «άνοιγμα» στην EuroLeague ο Μαρκ Κιούμπαν: Εξετάζει το ενδεχόμενο επένδυσης στη Χάποελ Τελ Αβίβ | Athletiko",
+   "site": "Athletiko",
+   "country": "Greece",
+   "published": "2026-11-30",
+   "found": "2026-11-30",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "δολαρι",
+    "εκατομμυρ"
+   ],
+   "snippets": [
+    "Να αγοράσει τους Ντάλας Μάβερικς έναντι ενός ποσού των 285 εκατομμυρίων δολαρίων!"
+   ],
+   "amounts": [
+    "285 εκατομμυρίων"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "2c232680e1f0",
+   "url": "https://www.sport24.gr/basket/i-vanesa-braiant-espase-ti-siopi-tis-gia-tin-apousia-tou-lempron-apo-tin-teleti-mnimis-tou-kompi-ton-proskalesa-itan-diki-tou-epilogi/",
+   "title": "Η Βανέσα Μπράιαντ διέψευσε τους ισχυρισμούς για την απουσία του ΛεΜπρόν από την τελετή μνήμης του Κόμπι: \"Τον προσκάλεσα, ήταν δική του επιλογή\"",
+   "site": "Sport24",
+   "country": "Spain",
+   "published": "2026-11-30",
+   "found": "2026-11-30",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "χιλιαδ"
+   ],
+   "snippets": [
+    "Στην τελετή έδωσαν το “παρών” χιλιάδες φίλαθλοι, προσωπικότητες του αθλητισμού και της showbiz, με τον Μάικλ Τζόρνταν και τον Σακίλ Ο’Νιλ να εκφωνούν συγκινητικές ομιλίες και την Μπιγιονσέ να συμμετέχει στο μουσικό αφιέρωμα."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "CB San Pablo Burgos",
+     "country": "Spain",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 5,000,000 €, salary budget 3,000,000 €",
+      "23/24: budget 2,880,000 €"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": true
+  },
   {
    "id": "af30068d688b",
    "url": "https://basketnews.com/news-260477-dubai-basketball-justin-anderson-departure-paok-transfer.html#utm_medium=rss&utm_content=news",
