@@ -1,32 +1,33 @@
 {
- "updated": "2026-12-01T04:21+00:00",
+ "updated": "2026-12-01T08:45+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 0,
+   "checked": 17,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 3,
    "oldest": "2026-11-30",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
    "site": "BasketNews.lt",
-   "checked": 0,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-30",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "BasketNews.com",
-   "checked": 3,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-11-30",
+   "oldest": "2026-12-01",
    "stop": "no older pages",
    "skipped_nba": 1
   },
@@ -34,27 +35,27 @@
    "site": "Krepsinis.net",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-11-30",
-   "stop": "reached articles checked before"
+   "error": "HTTPSConnectionPool(host='www.krepsinis.net', port=443): Read timed out. (read timeout=10)",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='www.krepsinis.net', port=443): Read timed out. (read t"
   },
   {
    "site": "15min 24sek",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-29",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "PianetaBasket",
-   "checked": 0,
+   "checked": 15,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-11-14",
+   "oldest": "2026-11-15",
    "stop": "reached start date"
   },
   {
@@ -68,16 +69,16 @@
   },
   {
    "site": "Sport5",
-   "checked": 0,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-01",
+   "stop": "no older pages"
   },
   {
    "site": "Basketfaul",
-   "checked": 1,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -86,12 +87,12 @@
   },
   {
    "site": "Basket Dergisi",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x74bf74b90d10>, 'C",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-11-29",
+   "stop": "reached articles checked before"
   },
   {
    "site": "TrendBasket",
@@ -104,91 +105,91 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 0,
+   "checked": 4,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-11-30",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
-   "checked": 0,
+   "checked": 6,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-11-30",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops TR",
-   "checked": 0,
+   "checked": 8,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-11-30",
    "stop": "reached articles checked before"
   },
   {
    "site": "Athletiko",
-   "checked": 0,
-   "found": 0,
+   "checked": 45,
+   "found": 3,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-11-30",
    "stop": "reached articles checked before"
   },
   {
    "site": "SDNA",
-   "checked": 5,
-   "found": 0,
+   "checked": 8,
+   "found": 1,
    "error": "",
    "pages": 2,
-   "oldest": "2026-11-29",
+   "oldest": "2026-11-30",
    "stop": "reached articles checked before"
   },
   {
    "site": "Sport24",
-   "checked": 0,
-   "found": 0,
+   "checked": 4,
+   "found": 2,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-01",
+   "stop": "no older pages"
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 0,
+   "checked": 7,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-11-30",
    "stop": "reached articles checked before"
   },
   {
    "site": "Telesport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-11-30",
    "stop": "reached articles checked before"
   },
   {
    "site": "Mozzart Sport",
-   "checked": 0,
-   "found": 0,
+   "checked": 6,
+   "found": 2,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-01",
+   "stop": "no older pages"
   },
   {
    "site": "Meridian Sport",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-11-30",
    "stop": "reached articles checked before"
   },
@@ -203,7 +204,7 @@
   },
   {
    "site": "Marca",
-   "checked": 5,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -212,37 +213,41 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 0,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-25",
-   "stop": "reached start date"
+   "stop": "reached start date",
+   "skipped_nba": 1
   },
   {
    "site": "Sportacentrs",
-   "checked": 0,
-   "found": 0,
+   "checked": 12,
+   "found": 1,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-11-25",
-   "stop": "reached start date"
+   "pages": 3,
+   "oldest": "2026-11-24",
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
    "site": "Bild Basketball",
-   "checked": 1,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-11-28",
-   "stop": "no older pages"
+   "oldest": "2026-11-29",
+   "stop": "no older pages",
+   "skipped_nba": 1,
+   "skipped_gambling": 1
   },
   {
    "site": "Basketball Sphere",
-   "checked": 0,
+   "checked": 9,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-11-30",
    "stop": "reached articles checked before"
   },
@@ -257,21 +262,22 @@
   },
   {
    "site": "Dnevnik.si",
-   "checked": 0,
-   "found": 0,
+   "checked": 5,
+   "found": 2,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-25",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 0,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-01",
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Basketball.hr",
@@ -284,39 +290,39 @@
   },
   {
    "site": "Z Krainy NBA",
-   "checked": 0,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-11-28",
    "stop": "reached articles checked before"
   },
   {
    "site": "SportoweFakty",
-   "checked": 0,
+   "checked": 9,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-11-27",
-   "stop": "reached articles checked before"
+   "oldest": "2026-11-28",
+   "stop": "no older pages"
   },
   {
    "site": "Sporx",
-   "checked": 0,
+   "checked": 22,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-01",
+   "stop": "no older pages"
   },
   {
    "site": "Walla Sport",
-   "checked": 0,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-01",
+   "stop": "no older pages"
   },
   {
    "site": "El Correo",
@@ -329,11 +335,11 @@
   },
   {
    "site": "Gigantes",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-11-29",
+   "pages": 2,
+   "oldest": "2026-11-30",
    "stop": "reached articles checked before"
   },
   {
@@ -384,6 +390,373 @@
  ],
  "items": [
   {
+   "id": "2ae8451b741c",
+   "url": "https://www.athletiko.gr/fasoylas-na-diathesei-i-eok-chrimata-gia-ta-odoiporika-ton-somateion-stis-ekloges-119380",
+   "title": "Φασούλας: «Να διαθέσει η ΕΟΚ χρήματα για τα οδοιπορικά των σωματείων στις εκλογές» | Athletiko",
+   "site": "Athletiko",
+   "country": "Greece",
+   "published": "2026-12-01",
+   "found": "2026-12-01",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "ευρω"
+   ],
+   "snippets": [
+    "Και το χειρότερο είναι ότι ενώ στις αίθουσες των ανακριτών γράφονται οι σελίδες της ντροπής, τα σωματεία, η πραγματική ψυχή του μπάσκετ, παλεύουν να επιβιώσουν, χωρίς πόρους και μετρώντας κάθε ευρώ."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "51ea1183350f",
+   "url": "https://www.athletiko.gr/poios-einai-o-manos-papadopoylos-poy-diekdikei-tin-proedria-tis-eok-119370",
+   "title": "Ποιος είναι ο Μάνος Παπαδόπουλος που διεκδικεί την προεδρία της ΕΟΚ | Athletiko",
+   "site": "Athletiko",
+   "country": "Greece",
+   "published": "2026-12-01",
+   "found": "2026-12-01",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "εκατομμυρ",
+    "ευρω"
+   ],
+   "snippets": [
+    "Ακόμα και αν σου έδινα 100 εκατομμύρια ευρώ σήμερα, δεν θα μπορούσες να φτιάξεις ένα τέτοιο ρόστερ."
+   ],
+   "amounts": [
+    "100 εκατομμύρια"
+   ],
+   "seasons": [
+    "21/22",
+    "20/21"
+   ],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "0f17f5244979",
+   "url": "https://www.athletiko.gr/diazygio-mamoyth-o-palaimachos-asos-tha-dinei-diatrofi-45-000-eyro-ton-mina-gia-ta-tria-paidia-toy-119356",
+   "title": "Διαζύγιο-μαμούθ: Ο παλαίμαχος άσος θα δίνει διατροφή 45.000 ευρώ τον μήνα για τα τρία παιδιά του | Athletiko",
+   "site": "Athletiko",
+   "country": "Greece",
+   "published": "2026-12-01",
+   "found": "2026-12-01",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "δολαρι",
+    "εκατομμυρ",
+    "ευρω"
+   ],
+   "snippets": [
+    "Το δικαστήριο της Μαγιόρκα εξέδωσε προσωρινή απόφαση, σύμφωνα με την οποία ο Μπάστιαν Σβαϊνστάιγκερ θα καταβάλλει 45.000 ευρώ τον μήνα ως διατροφή για τους τρεις γιους που έχει αποκτήσει με την Άνα Ιβάνοβιτς .",
+    "Σύμφωνα με τα γερμανικά μέσα ενημέρωσης, αυτό σημαίνει ότι ο πρώην αρχηγός της εθνικής ομάδας της Γερμανίας θα διαθέτει ετησίως 540.000 ευρώ , δηλαδή 15.000 ευρώ για κάθε παιδί τον μήνα.",
+    "Παρότι πρόκειται για προσωρινή απόφαση και για ένα ποσό που προκαλεί ίλιγγο στους περισσότερους ανθρώπους, η ιστορία του αθλητισμού έχει καταγράψει πολύ πιο δαπανηρά διαζύγια και δικαστικούς συμβιβασμούς, με ποσά που έφτασαν τις δεκάδες ή ακόμη και τις εκατοντάδες εκατομμύρια δολάρια."
+   ],
+   "amounts": [
+    "45.000 ευρώ",
+    "540.000 ευρώ",
+    "15.000 ευρώ",
+    "13 εκατομμύρια",
+    "3 εκατομμύρια",
+    "16 εκατομμύρια",
+    "31 εκατομμύρια",
+    "33 εκατομμύρια"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "cb87c95ea56b",
+   "url": "https://www.sdna.gr/mpasket/1491946_giati-den-bgazoyme-pia-mpasketmpolistes-ypsilotatoy-epipedoy",
+   "title": "Γιατί δεν βγάζουμε (πια) μπασκετμπολίστες υψηλότατου επιπέδου;",
+   "site": "SDNA",
+   "country": "Greece",
+   "published": "2026-12-01",
+   "found": "2026-12-01",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "χιλιαδ"
+   ],
+   "snippets": [
+    "Έγινε σε εκατοντάδες, χιλιάδες περιπτώσεις."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "51912837e5a2",
+   "url": "https://www.sport24.gr/basket/fasoulas-gia-ekloges-i-eok-na-diathesei-xrimata-gia-ta-odoiporika-ton-somateion/",
+   "title": "Φασούλας για εκλογές: \"Η ΕΟΚ να διαθέσει χρήματα για τα οδοιπορικά των σωματείων\"",
+   "site": "Sport24",
+   "country": "Greece",
+   "published": "2026-12-01",
+   "found": "2026-12-01",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "ευρω"
+   ],
+   "snippets": [
+    "Και το χειρότερο είναι ότι ενώ στις αίθουσες των ανακριτών γράφονται οι σελίδες της ντροπής, τα σωματεία, η πραγματική ψυχή του μπάσκετ, παλεύουν να επιβιώσουν, χωρίς πόρους και μετρώντας κάθε ευρώ."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "e5185d92ea35",
+   "url": "https://www.sport24.gr/basket/basketaki-the-league-athens-anatropes-megala-ntermpi-kai-entiposiakes-emfaniseis-se-oles-tis-katigories/",
+   "title": "Basketaki The League Athens: Ανατροπές, μεγάλα ντέρμπι και εντυπωσιακές εμφανίσεις σε όλες τις κατηγορίες",
+   "site": "Sport24",
+   "country": "Lithuania",
+   "published": "2026-12-01",
+   "found": "2026-12-01",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "20euros – Brick City 48-58",
+    "Η Brick City πήρε μια σημαντική νίκη απέναντι στους 20euros, στη μάχη για τις υψηλές θέσεις του πρώτου ομίλου."
+   ],
+   "amounts": [
+    "20euros"
+   ],
+   "seasons": [
+    "55/56",
+    "49/50",
+    "57/58",
+    "40/41",
+    "52/53"
+   ],
+   "teams": [
+    {
+     "name": "Alytus - Vilnius Wolves",
+     "country": "Lithuania",
+     "sheet": [
+      "24/25: budget 4,956,000 €, salary budget 3,333,000 €",
+      "23/24: budget 5,008,000 €, salary budget 3,260,000 €",
+      "22/23: budget 4,000,000 €",
+      "player rows: 24/25 (3), 23/24 (11), 22/23 (1)"
+     ]
+    },
+    {
+     "name": "BC UNICS Kazan",
+     "country": "Russia",
+     "sheet": [
+      "25/26: budget 12,247,000 €",
+      "24/25: budget 13,647,000 €",
+      "23/24: budget 13,610,000 €",
+      "player rows: 21/22 (3), 20/21 (1), 15/16 (1)"
+     ]
+    },
+    {
+     "name": "Charlotte Hornets",
+     "country": "USA",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 21/22 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "a6b44d791754",
+   "url": "https://www.mozzartsport.com/kosarka/vesti/sengelija-nisam-nikakav-heroj-samo-covek-koji-zivi-san/560163",
+   "title": "Šengelija: Nisam nikakav heroj! Samo čovek koji živi san  | Mozzart Sport",
+   "site": "Mozzart Sport",
+   "country": "Serbia",
+   "published": "2026-12-01",
+   "found": "2026-12-01",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "hiljad"
+   ],
+   "snippets": [
+    "Svako od nas prolazi kroz nešto u životu, a mnogo je ljudi koji se suočavaju sa problemima daleko težim od prelaska hiljada kilometara i igranja košarkaške utakmice."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "a6f0f15bafed",
+   "url": "https://www.mozzartsport.com/kosarka/vesti/prva-cetvrtina-kao-zamka-druga-kao-lek-zvezda-pod-statistickom-lupom-pred-put-na-bosfor/560130",
+   "title": "Prva četvrtina kao zamka, druga kao lek: Zvezda pod statističkom lupom pred put na Bosfor | Mozzart Sport",
+   "site": "Mozzart Sport",
+   "country": "Turkey",
+   "published": "2026-12-01",
+   "found": "2026-12-01",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "placa"
+   ],
+   "snippets": [
+    "Pred put u Istanbul poruka je jasna - Zvezda sebi ne može da dozvoli još jedan spor početak i novi minus koji kasnije mora skupo da plaća."
+   ],
+   "amounts": [],
+   "seasons": [
+    "51/52"
+   ],
+   "teams": [
+    {
+     "name": "Fenerbahce Istanbul",
+     "country": "Turkey",
+     "sheet": [
+      "26/27: budget 47,700,000 €, salary budget 30,000,000 €",
+      "25/26: budget 39,800,000 €, salary budget 27,000,000 €",
+      "24/25: budget 33,500,000 €, salary budget 22,000,000 €",
+      "player rows: 27/28 (1), 26/27 (10), 25/26 (16)"
+     ]
+    },
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 26/27 (4), 25/26 (7), 24/25 (15)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "4b9e25f5ee67",
+   "url": "https://www.dnevnik.si/nedeljski/prosti-cas/zdravje/naval-na-hormonsko-zdravljenje-stevilo-receptov-poskocilo-za-141-odstotkov-2844220/",
+   "title": "Naval na hormonsko zdravljenje: število receptov poskočilo za 141 odstotkov",
+   "site": "Dnevnik.si",
+   "country": "Slovenia",
+   "published": "2026-12-01",
+   "found": "2026-12-01",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "milijon",
+    "sum of money"
+   ],
+   "snippets": [
+    "Podatki raziskave, ki jo je vodila Dana Sarnak z Univerze Johns Hopkins, kažejo dramatičen skok: število receptov za zdravljenje simptomov menopavze – zlasti transdermalnih pripravkov, kot so estrogenski obliži – je z 2 milijonov julija 2023 naraslo na kar 4,9 milijona junija letos."
+   ],
+   "amounts": [
+    "2 milijonov",
+    "4,9 milijona"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "8d310557030c",
+   "url": "https://www.dnevnik.si/novice/slovenija/manj-denarja-manj-omejitev-kaj-interventni-zakon-prinasa-zdravstvu-2844196/",
+   "title": "Manj denarja, manj omejitev: kaj interventni zakon prinaša zdravstvu?",
+   "site": "Dnevnik.si",
+   "country": "Slovenia",
+   "published": "2026-12-01",
+   "found": "2026-12-01",
+   "type": [
+    "Budget",
+    "Amount"
+   ],
+   "keywords": [
+    "evrov",
+    "milijon",
+    "proracun",
+    "sum of money"
+   ],
+   "snippets": [
+    "Četrta vlada Janeza Janše pa v zadnjih mesecih vse bolj klesti transferje iz državnega proračuna v zdravstveno blagajno.",
+    "Po spomladanskih ocenah Zavoda za zdravstveno zavarovanje (ZZZS) bi to na letni ravni pomenilo 113 milijonov evrov manj za obvezno zdravstveno zavarovanje.",
+    "V zdravstveni blagajni se že sicer obeta približno 400 milijonov evrov velika luknja, ki se lahko deloma zmanjša z različnimi ukrepi."
+   ],
+   "amounts": [
+    "113 milijonov",
+    "400 milijonov",
+    "20,2 milijona",
+    "61,8 milijona"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "0c21d846b101",
+   "url": "https://zkrainynba.com/anwil-zglasza-do-ligi-nowych-graczy-spory-wydatek/",
+   "title": "Anwil zgłasza do ligi nowych graczy. Spory wydatek - Z Krainy NBA",
+   "site": "Z Krainy NBA",
+   "country": "Poland",
+   "published": "2026-12-01",
+   "found": "2026-12-01",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "tysiec"
+   ],
+   "snippets": [
+    "To oznacza, że klub do kasy PLK wpłaci w najbliższym czasie 160 tysięcy złotych.",
+    "To oznacza, że klub do kasy PLK wpłaci w najbliższym czasie 160 tysięcy złotych.",
+    "To oznacza, że klub do kasy PLK wpłaci w najbliższym czasie 160 tysięcy złotych."
+   ],
+   "amounts": [
+    "45 tys",
+    "15 tys"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Anwil Wloclawek",
+     "country": "Poland",
+     "sheet": [
+      "26/27: budget 3,820,993€, salary budget 2,100,000 €",
+      "25/26: budget 3,360,000 €, salary budget 1,800,000 €",
+      "24/25: budget 3,075,745 €, salary budget 1,585,588 €",
+      "player rows: 25/26 (2), 10/11 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": true
+  },
+  {
    "id": "8caa04de3889",
    "url": "https://telesport.rs/2026/12/01/gocic-za-milione-koje-su-slupali-u-partizan-i-zvezdu-mogli-su/",
    "title": "Gocić: Za milione koje su slupali u Partizan i Zvezdu mogli su... - Telesport",
@@ -412,6 +785,53 @@
       "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
       "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
       "player rows: 27/28 (1), 26/27 (7), 25/26 (14)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "afe4ef15d8a5",
+   "url": "https://sportacentrs.com/basketbols/lbl/30112026-bija_jaizkapj_no_komforta_zonas_saruna_ar",
+   "title": "\"Bija jāizkāpj no komforta zonas.\" Saruna ar \"VEF\" dziedošo sprinteri Džordanu Sīrsu",
+   "site": "Sportacentrs",
+   "country": "Germany",
+   "published": "2026-11-30",
+   "found": "2026-12-01",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "dolar"
+   ],
+   "snippets": [
+    "Man šķiet, ka mēs viņam iedevām 40 vai 50 dolārus.",
+    "Tas viss par 50 dolāriem..."
+   ],
+   "amounts": [],
+   "seasons": [
+    "21/22"
+   ],
+   "teams": [
+    {
+     "name": "BG Gottingen",
+     "country": "Germany",
+     "sheet": [
+      "24/25: budget 4,516,000 €, salary budget 1,706,000 €",
+      "23/24: budget 4,500,000 €, salary budget 2,000,000 €",
+      "21/22: budget 3,000,000 €",
+      "player rows: 20/21 (1)"
+     ]
+    },
+    {
+     "name": "BK VEF Riga",
+     "country": "Latvia",
+     "sheet": [
+      "26/27: budget 2,300,000 €, salary budget 1,000,000 €",
+      "25/26: budget 1,700,000 €, salary budget 750,000 €",
+      "24/25: budget 1,700,000 €",
+      "player rows: 13/14 (1), 12/13 (2)"
      ]
     }
    ],
