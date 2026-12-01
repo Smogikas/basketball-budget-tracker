@@ -1,19 +1,20 @@
 {
- "updated": "2026-12-01T16:19+00:00",
+ "updated": "2026-12-01T20:21+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 14,
-   "found": 2,
+   "checked": 13,
+   "found": 1,
    "error": "",
    "pages": 3,
    "oldest": "2026-12-01",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_nba": 2
   },
   {
    "site": "BasketNews.lt",
-   "checked": 2,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -22,7 +23,7 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 6,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -40,8 +41,8 @@
   },
   {
    "site": "15min 24sek",
-   "checked": 2,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-30",
@@ -49,12 +50,13 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 8,
+   "checked": 13,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-15",
-   "stop": "reached start date"
+   "stop": "reached start date",
+   "skipped_gambling": 1
   },
   {
    "site": "Israel Hayom",
@@ -67,12 +69,12 @@
   },
   {
    "site": "Sport5",
-   "checked": 5,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-01",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketfaul",
@@ -87,10 +89,10 @@
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x72a5d839b080>, 'C",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-11-29",
+   "stop": "reached articles checked before"
   },
   {
    "site": "TrendBasket",
@@ -103,7 +105,7 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 1,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -112,8 +114,8 @@
   },
   {
    "site": "Eurohoops GR",
-   "checked": 6,
-   "found": 1,
+   "checked": 5,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-01",
@@ -121,17 +123,17 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 3,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 2,
-   "oldest": "2026-11-30",
+   "oldest": "2026-12-01",
    "stop": "reached articles checked before"
   },
   {
    "site": "Athletiko",
-   "checked": 38,
-   "found": 2,
+   "checked": 34,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-01",
@@ -140,7 +142,7 @@
   {
    "site": "SDNA",
    "checked": 11,
-   "found": 1,
+   "found": 2,
    "error": "",
    "pages": 2,
    "oldest": "2026-11-30",
@@ -148,8 +150,8 @@
   },
   {
    "site": "Sport24",
-   "checked": 7,
-   "found": 2,
+   "checked": 6,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-01",
@@ -157,8 +159,8 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 8,
-   "found": 1,
+   "checked": 10,
+   "found": 2,
    "error": "",
    "pages": 2,
    "oldest": "2026-11-30",
@@ -166,7 +168,7 @@
   },
   {
    "site": "Telesport",
-   "checked": 3,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -175,12 +177,12 @@
   },
   {
    "site": "Mozzart Sport",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-01",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Meridian Sport",
@@ -202,7 +204,7 @@
   },
   {
    "site": "Marca",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -211,17 +213,16 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-25",
-   "stop": "reached start date",
-   "skipped_nba": 1
+   "stop": "reached start date"
   },
   {
    "site": "Sportacentrs",
-   "checked": 4,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 3,
@@ -230,7 +231,7 @@
   },
   {
    "site": "Bild Basketball",
-   "checked": 8,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -239,12 +240,13 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 4,
-   "found": 0,
+   "checked": 3,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-01",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
    "site": "Basket.zoznam.sk",
@@ -257,12 +259,12 @@
   },
   {
    "site": "Dnevnik.si",
-   "checked": 0,
-   "found": 0,
+   "checked": 4,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-26",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Ekipa Svet24",
@@ -275,34 +277,34 @@
   },
   {
    "site": "Basketball.hr",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-12-01",
+   "pages": 1,
+   "oldest": "",
    "stop": "reached articles checked before"
   },
   {
    "site": "Z Krainy NBA",
-   "checked": 5,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-11-30",
    "stop": "reached articles checked before"
   },
   {
    "site": "SportoweFakty",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-29",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Sporx",
-   "checked": 17,
+   "checked": 8,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -311,7 +313,7 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 7,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -329,11 +331,11 @@
   },
   {
    "site": "Gigantes",
-   "checked": 1,
-   "found": 1,
+   "checked": 3,
+   "found": 0,
    "error": "",
    "pages": 2,
-   "oldest": "2026-11-30",
+   "oldest": "2026-12-01",
    "stop": "reached articles checked before"
   },
   {
@@ -383,6 +385,337 @@
   }
  ],
  "items": [
+  {
+   "id": "68932255c648",
+   "url": "https://sportando.basketball/nba-europe-parla-george-aivazoglou-vogliamo-un-ecosistema-aperto-a-tutti/",
+   "title": "NBA Europe, parla George Aivazoglou: \"Vogliamo un ecosistema aperto a tutti\" - Sportando",
+   "site": "Sportando",
+   "country": "Italy",
+   "published": "2026-12-01",
+   "found": "2026-12-01",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euro",
+    "milion",
+    "sum of money"
+   ],
+   "snippets": [
+    "Sui casi di Real Madrid e Barcellona, il dirigente non ha voluto commentare le trattative riservate, ma ha definito entrambi marchi di enorme valore, con centinaia di milioni di tifosi e una lunga tradizione cestistica.",
+    "Un altro elemento centrale sarà il fondo da 10 miliardi di euro destinato allo sviluppo di impianti moderni, insieme a risorse e competenze per sostenere tutte le società dell’ecosistema."
+   ],
+   "amounts": [
+    "10 miliardi"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "ASD Barcellona Basket",
+     "country": "Italy",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 12/13 (2), 11/12 (1)"
+     ]
+    },
+    {
+     "name": "Club Joventut Badalona",
+     "country": "Spain",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 9,000,000 €, salary budget 6,000,000 €",
+      "24/25: budget 9,150,000 €, salary budget 5,750,000 €",
+      "player rows: 25/26 (1)"
+     ]
+    },
+    {
+     "name": "Real Madrid Baloncesto",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 67,200,000 €, salary budget 44,400,000 €",
+      "25/26: budget 61,600,000 €, salary budget 40,500,000 €",
+      "24/25: budget 48,424,000 €, salary budget 38,232,000 €",
+      "player rows: 26/27 (4), 25/26 (14), 24/25 (10)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "f8defa35c258",
+   "url": "https://www.15min.lt/24sek/naujiena/eurolyga/prie-ispudingos-ribos-artejantis-zalgiris-paskelbe-apie-dar-viena-sold-outa-1362-2818932?utm_source=rssfeed_24sek&utm_medium=rss&utm_campaign=rssfeed",
+   "title": "Prie įspūdingos ribos artėjantis „Žalgiris“ paskelbė apie dar vieną „sold outą“",
+   "site": "15min 24sek",
+   "country": "Lithuania",
+   "published": "2026-12-01",
+   "found": "2026-12-01",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "tukstan"
+   ],
+   "snippets": [
+    "Į abu savaitgalio susitikimus atvykstantys aistruoliai kviečiami pasipuošti žaliai balta „Žalgirio“ atributika, atsinešti savo šalikus ir prieš rungtynių pradžią kartu su tūkstantine minia iškelti juos į viršų."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Žalgiris Kaunas",
+     "country": "Lithuania",
+     "sheet": [
+      "98/99: budget 910,747€",
+      "26/27: budget 28,600,000 €, salary budget 19,700,000 €",
+      "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
+      "player rows: 26/27 (5), 25/26 (15), 24/25 (15)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "6ad3e9b215d1",
+   "url": "https://www.athletiko.gr/aivazogloy-i-porta-gia-tin-euroleague-einai-anoichti-syntoma-tha-yparxoyn-anakoinoseis-gia-to-nba-europe-119477",
+   "title": "Αϊβάζογλου: «Η πόρτα για την EuroLeague είναι ανοιχτή, σύντομα θα υπάρξουν ανακοινώσεις για το NBA Europe» | Athletiko",
+   "site": "Athletiko",
+   "country": "Spain",
+   "published": "2026-12-01",
+   "found": "2026-12-01",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "εκατομμυρ"
+   ],
+   "snippets": [
+    "Με αυτόν τον τρόπο, πιστεύω ότι θα φέρουν μαζί τους τεχνογνωσία, αλλά και τεράστια εμπορικά σήματα, καθώς και δεκάδες, αν όχι εκατοντάδες εκατομμύρια φιλάθλους, όχι μόνο στην Ευρώπη και στις χώρες τους, αλλά σε ολόκληρο τον κόσμο."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Club Deportivo Estela",
+     "country": "Spain",
+     "sheet": [
+      "22/23: budget 700,000 €"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "ecc9a7b8d0bb",
+   "url": "https://www.sdna.gr/mpasket/1492378_aibazogloy-syntoma-tha-yparxoyn-polles-anakoinoseis-gia-nba-europe-panta-anoihti-i",
+   "title": "Αϊβάζογλου: «Σύντομα θα υπάρξουν πολλές ανακοινώσεις για το NBA Europe, πάντα ανοιχτή η πόρτα για την EuroLeague»",
+   "site": "SDNA",
+   "country": "Spain",
+   "published": "2026-12-01",
+   "found": "2026-12-01",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "εκατομμυρ",
+    "ευρω"
+   ],
+   "snippets": [
+    "Και με αυτόν τον τρόπο, νομίζω ότι φέρνουν μαζί τους την τεχνογνωσία, αλλά και τεράστιες μάρκες και δεκάδες, αν όχι εκατοντάδες, εκατομμύρια οπαδούς, όχι μόνο στην Ευρώπη, αλλά και παγκοσμίως.",
+    "Αυτές οι ομάδες θα λάβουν δισεκατομμύρια ευρώ σε καταβολές πρωταθλημάτων τα επόμενα χρόνια.",
+    "Αυτό το ταμείο διαθέτει 10 δισεκατομμύρια ευρώ, αλλά και έναν πλούτο γνώσεων και πόρων, έτσι ώστε κάθε ομάδα στο οικοσύστημά μας – όχι μόνο οι 12 μόνιμες ομάδες, αλλά κάθε ομάδα στο οικοσύστημά μας – να μπορεί να επωφεληθεί αποκλειστικά."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Club Deportivo Estela",
+     "country": "Spain",
+     "sheet": [
+      "22/23: budget 700,000 €"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "570a9bdc53c8",
+   "url": "https://www.sdna.gr/mpasket/1492304_apo-tokio-stin-karditsa-gia-ton-olympiako-i-istoria-tis-ami-apo-tin-iaponia-poy",
+   "title": "Από το Τόκιο στην Καρδίτσα για τον Ολυμπιακό: Η ιστορία της Άμι από την Ιαπωνία που έκανε 19.000 χιλιόμετρα!",
+   "site": "SDNA",
+   "country": "Greece",
+   "published": "2026-12-01",
+   "found": "2026-12-01",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "χιλιαδ"
+   ],
+   "snippets": [
+    "Από το Τόκιο μέχρι την Καρδίτσα, η Αμι έκανε ένα ταξίδι χιλιάδων χιλιομέτρων με έναν σκοπό: να βρεθεί κοντά στον Ολυμπιακό.",
+    "Το βιολογικό της ρολόι έχει προσαρμοστεί στο αγωνιστικό πρόγραμμα μιας ομάδας που βρίσκεται 9.500 χιλιόμετρα μακριά της.",
+    "Άλλωστε, όταν έχεις διανύσει 9.500 χιλιόμετρα για να βρεθείς κοντά στην αγαπημένη σου ομάδα, μερικές ακόμη ώρες στον δρόμο δεν μοιάζουν με ιδιαίτερα μεγάλο εμπόδιο."
+   ],
+   "amounts": [
+    "19.000 χιλιόμετρα",
+    "9.500 χιλιόμετρα"
+   ],
+   "seasons": [
+    "24/25"
+   ],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "cc74eb0c9851",
+   "url": "https://www.gazzetta.gr/basketball/basketball-champions-league/2591450/aibazogloy-syntoma-tha-yparxoyn-polles-anakoinoseis",
+   "title": "Αϊβαζόγλου: «Σύντομα θα υπάρξουν πολλές ανακοινώσεις για το NBA Europe» - Τι είπε για τη Euroleague",
+   "site": "Gazzetta.gr",
+   "country": "Spain",
+   "published": "2026-12-01",
+   "found": "2026-12-01",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "εκατομμυρ",
+    "ευρω"
+   ],
+   "snippets": [
+    "Και με αυτόν τον τρόπο, νομίζω ότι φέρνουν μαζί τους την τεχνογνωσία, αλλά και τεράστιες μάρκες και δεκάδες, αν όχι εκατοντάδες, εκατομμύρια οπαδούς, όχι μόνο στην Ευρώπη, αλλά και παγκοσμίως.",
+    "Αυτές οι ομάδες θα λάβουν δισεκατομμύρια ευρώ σε καταβολές πρωταθλημάτων τα επόμενα χρόνια.",
+    "Αυτό το ταμείο διαθέτει 10 δισεκατομμύρια ευρώ, αλλά και έναν πλούτο γνώσεων και πόρων, έτσι ώστε κάθε ομάδα στο οικοσύστημά μας - όχι μόνο οι 12 μόνιμες ομάδες, αλλά κάθε ομάδα στο οικοσύστημά μας - να μπορεί να επωφεληθεί αποκλειστικά."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Club Deportivo Estela",
+     "country": "Spain",
+     "sheet": [
+      "22/23: budget 700,000 €"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "228e7d324887",
+   "url": "https://www.gazzetta.gr/basketball/nba/2591425/mides-ntontsits-teitoym-i-dyada-poy-anamenetai-na-ftasei-1-dis-dolaria",
+   "title": "Μίδες Ντόντσιτς - Τέιτουμ: Η δυάδα που αναμένεται να φτάσει το 1 δισ. δολάρια",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-12-01",
+   "found": "2026-12-01",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "earn",
+    "salar",
+    "sum of money",
+    "αποδοχ",
+    "δολαρι"
+   ],
+   "snippets": [
+    "*Αυτές είναι προβλέψεις για τις αποδοχές τους (συμβόλαια), όχι εγγυημένα μελλοντικά κέρδη.",
+    "Jayson Tatum & Luka Doncic could become the FIRST NBA players to exceed $1 BILLION in career earnings 💰🤯 Tatum possible pathway to $1B: 🔸 Projected career earnings through 2029–30: $469.5M 🔸 Next five-year maximum contract: Estimated $440M–$475M 🔸 Following three-year contract: Estimated $250M Lu…",
+    "Λούκα Ντόντσιτς και Τζέισον Τέιτουμ μπορεί να γίνουν Μίδες στο τέλος της καριέρας του, φτάνοντας το 1 δις δολάρια από συμβόλαια"
+   ],
+   "amounts": [
+    "$1",
+    "$469.5M",
+    "$440M",
+    "$475M",
+    "$250M",
+    "$359M",
+    "$400M"
+   ],
+   "seasons": [
+    "29/30",
+    "28/29"
+   ],
+   "teams": [],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "51b1c2feecaf",
+   "url": "https://basketballsphere.com/en/dwayne-bacon-panathinaikos-security-controversy/",
+   "title": "Dwayne Bacon revisits Panathinaikos security controversy",
+   "site": "Basketball Sphere",
+   "country": "Greece",
+   "published": "2026-12-01",
+   "found": "2026-12-01",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Bacon averaged 16.6 points per game in 27 EuroLeague appearances during the 2022/23 season, finishing fourth among the competition’s leading scorers."
+   ],
+   "amounts": [
+    "27 EuroLeague"
+   ],
+   "seasons": [
+    "22/23",
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "Panathinaikos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "26/27: budget 64,000,000 €, salary budget 52,600,000 €",
+      "25/26: budget 50,000,000 €, salary budget 39,420,000 €",
+      "24/25: budget 39,360,000 €, salary budget 29,590,000 €",
+      "player rows: 26/27 (18), 25/26 (18), 24/25 (18)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Dwayne Bacon",
+     "sheet": [
+      "21/22 AS Monaco Basket: 265,000 €"
+     ]
+    }
+   ],
+   "nba": true
+  },
+  {
+   "id": "97b2eb95e562",
+   "url": "https://www.dnevnik.si/novice/lokalno/ogrevanje-v-hrastniku-ceste-in-poplavna-varnost-v-litiji-cesa-se-bodo-takoj-lotili-zupani-2844489/",
+   "title": "Ogrevanje v Hrastniku, ceste in poplavna varnost v Litiji: česa se bodo takoj lotili župani?",
+   "site": "Dnevnik.si",
+   "country": "Slovenia",
+   "published": "2026-12-01",
+   "found": "2026-12-01",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "proracun"
+   ],
+   "snippets": [
+    "Že od vstopa v politiko velik pomen daje tudi participativnemu proračunu."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
   {
    "id": "7c3d1264c397",
    "url": "https://sportando.basketball/auxilium-torino-mario-burlo-condannato-in-primo-grado-a-8-anni-e-7-mesi/",
