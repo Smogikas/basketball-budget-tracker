@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T12:30+00:00",
+ "updated": "2026-12-01T16:19+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
    "checked": 14,
-   "found": 1,
+   "found": 2,
    "error": "",
    "pages": 3,
    "oldest": "2026-12-01",
@@ -13,8 +13,8 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 5,
-   "found": 2,
+   "checked": 2,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-01",
@@ -22,8 +22,8 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 7,
-   "found": 2,
+   "checked": 6,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-01",
@@ -40,8 +40,8 @@
   },
   {
    "site": "15min 24sek",
-   "checked": 6,
-   "found": 2,
+   "checked": 2,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-30",
@@ -49,7 +49,7 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 11,
+   "checked": 8,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -67,7 +67,7 @@
   },
   {
    "site": "Sport5",
-   "checked": 2,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -76,21 +76,21 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-29",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basket Dergisi",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-11-29",
-   "stop": "reached articles checked before"
+   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x72a5d839b080>, 'C",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
   },
   {
    "site": "TrendBasket",
@@ -103,7 +103,7 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -112,17 +112,16 @@
   },
   {
    "site": "Eurohoops GR",
-   "checked": 8,
-   "found": 2,
+   "checked": 6,
+   "found": 1,
    "error": "",
    "pages": 2,
-   "oldest": "2026-11-30",
-   "stop": "reached articles checked before",
-   "skipped_gambling": 1
+   "oldest": "2026-12-01",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops TR",
-   "checked": 4,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -131,17 +130,16 @@
   },
   {
    "site": "Athletiko",
-   "checked": 40,
-   "found": 1,
+   "checked": 38,
+   "found": 2,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-01",
-   "stop": "reached articles checked before",
-   "skipped_gambling": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "SDNA",
-   "checked": 9,
+   "checked": 11,
    "found": 1,
    "error": "",
    "pages": 2,
@@ -151,7 +149,7 @@
   {
    "site": "Sport24",
    "checked": 7,
-   "found": 0,
+   "found": 2,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-01",
@@ -159,8 +157,8 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 6,
-   "found": 0,
+   "checked": 8,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-11-30",
@@ -168,16 +166,16 @@
   },
   {
    "site": "Telesport",
-   "checked": 4,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 2,
-   "oldest": "2026-11-30",
+   "oldest": "2026-12-01",
    "stop": "reached articles checked before"
   },
   {
    "site": "Mozzart Sport",
-   "checked": 4,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -186,10 +184,10 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 2,
+   "checked": 6,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 3,
    "oldest": "2026-12-01",
    "stop": "reached articles checked before"
   },
@@ -204,7 +202,7 @@
   },
   {
    "site": "Marca",
-   "checked": 5,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -213,25 +211,26 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 4,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-25",
-   "stop": "reached start date"
+   "stop": "reached start date",
+   "skipped_nba": 1
   },
   {
    "site": "Sportacentrs",
-   "checked": 5,
+   "checked": 4,
    "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-11-24",
-   "stop": "reached start date"
+   "pages": 3,
+   "oldest": "2026-11-25",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Bild Basketball",
-   "checked": 5,
+   "checked": 8,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -240,37 +239,34 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 8,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-01",
-   "stop": "reached articles checked before",
-   "skipped_gambling": 2
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket.zoznam.sk",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-26",
-   "stop": "reached start date",
-   "skipped_nba": 1
+   "stop": "reached start date"
   },
   {
    "site": "Dnevnik.si",
-   "checked": 6,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-26",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 4,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -288,25 +284,25 @@
   },
   {
    "site": "Z Krainy NBA",
-   "checked": 3,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 2,
-   "oldest": "2026-11-29",
+   "oldest": "2026-11-30",
    "stop": "reached articles checked before"
   },
   {
    "site": "SportoweFakty",
-   "checked": 4,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-29",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sporx",
-   "checked": 44,
+   "checked": 17,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -316,7 +312,7 @@
   {
    "site": "Walla Sport",
    "checked": 7,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-01",
@@ -324,7 +320,7 @@
   },
   {
    "site": "El Correo",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -333,8 +329,8 @@
   },
   {
    "site": "Gigantes",
-   "checked": 2,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-11-30",
@@ -387,6 +383,349 @@
   }
  ],
  "items": [
+  {
+   "id": "7c3d1264c397",
+   "url": "https://sportando.basketball/auxilium-torino-mario-burlo-condannato-in-primo-grado-a-8-anni-e-7-mesi/",
+   "title": "Auxilium Torino, Mario Burlò condannato in primo grado a 8 anni e 7 mesi - Sportando",
+   "site": "Sportando",
+   "country": "Italy",
+   "published": "2026-12-01",
+   "found": "2026-12-01",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euro",
+    "milion",
+    "sum of money"
+   ],
+   "snippets": [
+    "Secondo l’accusa, il danno all’Erario ammonta a 21 milioni di euro ."
+   ],
+   "amounts": [
+    "21 milioni"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Auxilium Pallacanestro Torino",
+     "country": "Italy",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 17/18 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "735aa938e257",
+   "url": "https://sportando.basketball/serie-a2-dargenzio-squalificato-multe-a-mestre-pesaro-urania-e-caserta/",
+   "title": "Serie A2, D’Argenzio squalificato: multe a Mestre, Pesaro, Urania e Caserta - Sportando",
+   "site": "Sportando",
+   "country": "Italy",
+   "published": "2026-12-01",
+   "found": "2026-12-01",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euro",
+    "sum of money"
+   ],
+   "snippets": [
+    "Mestre multata di 1.667 euro per offese collettive e frequenti verso un atleta e l’allenatore avversari.",
+    "Pesaro dovrà pagare 750 euro per un coro offensivo contro un giocatore avversario."
+   ],
+   "amounts": [
+    "1.667 euro",
+    "750 euro",
+    "625 euro"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Olimpia Milano",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 40,000,000 €, salary budget 25,000,000 €",
+      "25/26: budget 40,511,000 €, salary budget 26,000,000 €",
+      "24/25: budget 38,611,000 €, salary budget 25,230,000 €",
+      "player rows: 26/27 (7), 25/26 (11), 24/25 (5)"
+     ]
+    },
+    {
+     "name": "Victoria Libertas Pesaro",
+     "country": "Italy",
+     "sheet": [
+      "25/26: row exists, no amounts",
+      "24/25: budget 3,449,000 €, salary budget 1,750,000 €",
+      "23/24: budget 4,182,000 €, salary budget 2,490,000 €",
+      "player rows: 16/17 (2)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "03dfe4c3892b",
+   "url": "https://www.eurohoops.net/el/euroleague-el-2/2043398/apo-tin-iaponia-me-agapi-gia-ton-olimpiako-i-ami-ekane-19-000-chiliometra-gia-tous-erithrolefkous/",
+   "title": "Ολυμπιακός: Η Άμι από την Ιαπωνία έκανε 19.000 χιλιόμετρα  με αγάπη για τους “ερυθρόλευκους”",
+   "site": "Eurohoops GR",
+   "country": "Greece",
+   "published": "2026-12-01",
+   "found": "2026-12-01",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Η Γιαπωνέζα είναι φίλαθλος του Ολυμπιακού από το 2013 όταν κατέκτησε την Ευρωλίγκα στο Λονδίνο και πρόσφατα ταξίδεψε 19.000 χιλιόμετρα σε μία εβδομάδα (!) , προκειμένου να δει την αγαπημένη της ομάδα στην Καρδίτσα για τη Stoiximan GBL και να περάσει χρόνο στο βοηθητικό του ΣΕΦ με τον Γιώργο Μπαρτ…",
+    "Το βιολογικό της ρολόι έχει προσαρμοστεί στο αγωνιστικό πρόγραμμα μιας ομάδας που βρίσκεται 9.500 χιλιόμετρα μακριά της .",
+    "Άλλωστε, όταν έχεις διανύσει 9.500 χιλιόμετρα για να βρεθείς κοντά στην αγαπημένη σου ομάδα, μερικές ακόμη ώρες στον δρόμο δεν μοιάζουν με ιδιαίτερα μεγάλο εμπόδιο."
+   ],
+   "amounts": [
+    "19.000 χιλιόμετρα",
+    "9.500 χιλιόμετρα"
+   ],
+   "seasons": [
+    "24/25"
+   ],
+   "teams": [
+    {
+     "name": "Olympiacos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "26/27: budget 48,000,000 €, salary budget 35,060,000 €",
+      "25/26: budget 44,000,000 €, salary budget 32,600,000 €",
+      "24/25: budget 39,480,000 €, salary budget 29,000,000 €",
+      "player rows: 26/27 (17), 25/26 (19), 24/25 (18)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "3f03dd01da0d",
+   "url": "https://www.athletiko.gr/o-vroytsis-tha-episkefthei-to-pale-synantisi-me-tin-kae-aris-gia-to-gipediko-119447",
+   "title": "Ο Βρούτσης θα επισκεφθεί το Παλέ: Συνάντηση με την ΚΑΕ Αρης για το γηπεδικό | Athletiko",
+   "site": "Athletiko",
+   "country": "Greece",
+   "published": "2026-12-01",
+   "found": "2026-12-01",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "εκατομμυρ",
+    "ευρω"
+   ],
+   "snippets": [
+    "Από την πλευρά της, η «κιτρινόμαυρη» ΚΑΕ αναλαμβάνει την υποχρέωση να επενδύσει τουλάχιστον 1,5 εκατομμύριο ευρώ για το στάδιο, εντός των επόμενων 12 ετών."
+   ],
+   "amounts": [
+    "1,5 εκατομμύριο"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "08100bf95486",
+   "url": "https://www.athletiko.gr/i-ami-taxidepse-19-000-chiliometra-apo-to-tokio-eos-tin-karditsa-gia-na-dei-ton-olympiako-119438",
+   "title": "Η Αμι ταξίδεψε από το Τόκιο έως... την Καρδίτσα για να δει τον Ολυμπιακό | Athletiko",
+   "site": "Athletiko",
+   "country": "Greece",
+   "published": "2026-12-01",
+   "found": "2026-12-01",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "χιλιαδ"
+   ],
+   "snippets": [
+    "Από το Τόκιο μέχρι την Καρδίτσα, η Αμι ταξίδεψε για χιλιάδες χιλιόμετρα με έναν ξεκάθαρο προορισμό: να βρεθεί δίπλα στον Ολυμπιακό .",
+    "Η Ami έκανε 19.000 χιλιόμετρα σε μια εβδομάδα για τον Θρύλο!",
+    "Το βιολογικό της ρολόι έχει προσαρμοστεί στο αγωνιστικό πρόγραμμα μιας ομάδας που βρίσκεται 9.500 χιλιόμετρα μακριά της."
+   ],
+   "amounts": [
+    "19.000 χιλιόμετρα",
+    "9.500 χιλιόμετρα"
+   ],
+   "seasons": [
+    "24/25"
+   ],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "d35ce3fc79c1",
+   "url": "https://www.sdna.gr/mpasket/1492351_aris-o-tsiks-kai-o-epomenos",
+   "title": "Άρης: Ο Τσικς και ο... επόμενος",
+   "site": "SDNA",
+   "country": "Greece",
+   "published": "2026-12-01",
+   "found": "2026-12-01",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Παρά τα 190 εκατοστά του έχει άμεση επαφή με το ριμπάουντ (6,4 φέτος μ.ο.) και τα κλεψίματα (2,1 φέτος μ.ο.) στη βελγική Αντβέρπ, με την οποία αναδείχθηκε κορυφαίος αμυντικός της περσινής σεζόν."
+   ],
+   "amounts": [
+    "190 εκατοστά"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "42f6da9ba9f7",
+   "url": "https://www.sport24.gr/basket/sinantisi-tis-kae-aris-me-ton-gianni-vroutsi-sto-alexandreio-gia-tin-paraxorisi-tou-gipedou/",
+   "title": "Συνάντηση της ΚΑΕ Άρης με τον Γιάννη Βρούτση στο Αλεξάνδρειο για την παραχώρηση του γηπέδου",
+   "site": "Sport24",
+   "country": "Greece",
+   "published": "2026-12-01",
+   "found": "2026-12-01",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "εκατομμυρ",
+    "ευρω"
+   ],
+   "snippets": [
+    "Επιπλέον η ΚΑΕ Άρης υποχρεούται να πραγματοποιήσει επενδύσεις τουλάχιστον 1,5 εκατομμυρίων ευρώ μέσα στα πρώτα 12 χρόνια, ενώ η παραχώρηση περιλαμβάνει το γήπεδο, τους συνοδευτικούς χώρους, τον περιβάλλοντα χώρο και τους χώρους στάθμευσης."
+   ],
+   "amounts": [
+    "1,5 εκατομμυρίων"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "07fed755c827",
+   "url": "https://www.sport24.gr/basket/apo-to-tokio-stin-karditsa-gia-ton-olimpiako-i-istoria-tis-ami-pou-dienise-19-000-xiliometra/",
+   "title": "Από το Τόκιο στην Καρδίτσα για τον Ολυμπιακό: Η ιστορία της Άμι που ταξίδεψε 19.000 χιλιόμετρα",
+   "site": "Sport24",
+   "country": "Greece",
+   "published": "2026-12-01",
+   "found": "2026-12-01",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Η αγάπη για τον αθλητισμό και στη συγκεκριμένη περίπτωση για τον Ολυμπιακό δεν γνωρίζει σύνορα με την ερυθρόλευκη ΚΑΕ να αναβιώνει την ιστορία της Άμι από την Ιαπωνία, η οποία και ταξίδεψε 19.000 χιλιόμετρα για να δει από κοντά τους ερυθρόλευκους.",
+    "Μέσω ενός αφιερώματος στην επίσημη ιστοσελίδα του Ολυμπιακού, η ερυθρόλευκη ΚΑΕ θέλησε να αναβιώσει και να παρουσιάσει την ιστορία της Άμι από την Ιαπωνία η οποία και διένυσε 19.000 χιλιόμετρα για να ζήσει από κοντά μία πρωτόγνωρη εμπειρία με τους Πειραιώτες.",
+    "Γιατί, ακόμη και 9.500 χιλιόμετρα μακριά, είναι μία από εμάς”."
+   ],
+   "amounts": [
+    "19.000 χιλιόμετρα",
+    "9.500 χιλιόμετρα"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Olympiacos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "26/27: budget 48,000,000 €, salary budget 35,060,000 €",
+      "25/26: budget 44,000,000 €, salary budget 32,600,000 €",
+      "24/25: budget 39,480,000 €, salary budget 29,000,000 €",
+      "player rows: 26/27 (17), 25/26 (19), 24/25 (18)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "5c172abafafe",
+   "url": "https://www.gazzetta.gr/basketball/2591382/olympiakos-i-ami-ekane-19000-hiliometra-se-mia-ebdomada-gia-ton-olympiako",
+   "title": "Η Ami έκανε 19.000 χιλιόμετρα σε μια εβδομάδα για τον Ολυμπιακό",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-12-01",
+   "found": "2026-12-01",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Η ΚΑΕ Ολυμπιακός έδειξε την αγάπη για την ομάδα μέσω ενός αφιερώματος για την Άμι από την Ιαπωνία, η οποία έκανε 19.000 χιλιόμετρα για τους Πειραιώτες.",
+    "Το βιολογικό της ρολόι έχει προσαρμοστεί στο αγωνιστικό πρόγραμμα μιας ομάδας που βρίσκεται 9.500 χιλιόμετρα μακριά της.",
+    "Άλλωστε, όταν έχεις διανύσει 9.500 χιλιόμετρα για να βρεθείς κοντά στην αγαπημένη σου ομάδα, μερικές ακόμη ώρες στον δρόμο δεν μοιάζουν με ιδιαίτερα μεγάλο εμπόδιο."
+   ],
+   "amounts": [
+    "19.000 χιλιόμετρα",
+    "9.500 χιλιόμετρα"
+   ],
+   "seasons": [
+    "24/25"
+   ],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "ed12f1f2c21d",
+   "url": "https://www.gigantes.com/liga-endesa/entradas-copa-rey-acb-2027-valencia-precios-cuanto-cuestan-donde-comprar-abonos/",
+   "title": "Entradas Copa del Rey 2027 en Valencia: precios, fechas y dónde comprar abonos",
+   "site": "Gigantes",
+   "country": "Spain",
+   "published": "2026-12-01",
+   "found": "2026-12-01",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euros",
+    "sum of money"
+   ],
+   "snippets": [
+    "Precios desde 155 euros para los siete partidos del torneo."
+   ],
+   "amounts": [
+    "155 euros"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Valencia Basket",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 38,000,000 €, salary budget 21,000,000 €",
+      "25/26: budget 35,000,000 €, salary budget 19,000,000 €",
+      "24/25: budget 26,950,000 €, salary budget 17,000,000 €",
+      "player rows: 26/27 (4), 25/26 (3), 24/25 (4)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
   {
    "id": "81825d9bedcf",
    "url": "https://sportando.basketball/euroleague-24-squadre-conference-simulazione-sportando/",
