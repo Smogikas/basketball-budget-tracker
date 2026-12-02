@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T02:33+00:00",
+ "updated": "2026-12-02T06:22+00:00",
  "warnings": [],
  "run": [
   {
@@ -13,40 +13,39 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-01",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "BasketNews.com",
-   "checked": 10,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-01",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "oldest": "2026-12-02",
+   "stop": "no older pages"
   },
   {
    "site": "Krepsinis.net",
-   "checked": 0,
-   "found": 0,
-   "error": "HTTPSConnectionPool(host='www.krepsinis.net', port=443): Read timed out. (read timeout=10)",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='www.krepsinis.net', port=443): Read timed out. (read t"
+   "checked": 18,
+   "found": 4,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-01",
+   "stop": "no older pages"
   },
   {
    "site": "15min 24sek",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-30",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "PianetaBasket",
@@ -68,12 +67,12 @@
   },
   {
    "site": "Sport5",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-02",
+   "stop": "no older pages"
   },
   {
    "site": "Basketfaul",
@@ -86,12 +85,12 @@
   },
   {
    "site": "Basket Dergisi",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7271f4424d10>, 'C",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-11-29",
+   "stop": "reached articles checked before"
   },
   {
    "site": "TrendBasket",
@@ -104,43 +103,43 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 0,
+   "checked": 6,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-11-30",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-01",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops TR",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-01",
    "stop": "reached articles checked before"
   },
   {
    "site": "Athletiko",
-   "checked": 0,
+   "checked": 18,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-01",
    "stop": "reached articles checked before"
   },
   {
    "site": "SDNA",
-   "checked": 7,
+   "checked": 10,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -149,12 +148,12 @@
   },
   {
    "site": "Sport24",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-02",
+   "stop": "no older pages"
   },
   {
    "site": "Gazzetta.gr",
@@ -176,19 +175,19 @@
   },
   {
    "site": "Mozzart Sport",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-02",
+   "stop": "no older pages"
   },
   {
    "site": "Meridian Sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-01",
    "stop": "reached articles checked before"
   },
@@ -203,16 +202,17 @@
   },
   {
    "site": "Marca",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "reached articles checked before"
+   "stop": "no older pages",
+   "skipped_nba": 2
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -221,12 +221,12 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-11-25",
-   "stop": "reached articles checked before"
+   "stop": "reached start date"
   },
   {
    "site": "Bild Basketball",
@@ -266,12 +266,12 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-02",
+   "stop": "no older pages"
   },
   {
    "site": "Basketball.hr",
@@ -302,21 +302,21 @@
   },
   {
    "site": "Sporx",
-   "checked": 0,
+   "checked": 11,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-02",
+   "stop": "no older pages"
   },
   {
    "site": "Walla Sport",
-   "checked": 0,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-02",
+   "stop": "no older pages"
   },
   {
    "site": "El Correo",
@@ -383,6 +383,153 @@
   }
  ],
  "items": [
+  {
+   "id": "6d0dc351a3e3",
+   "url": "https://www.krepsinis.net/naujiena/eurolygos-treneriai-ant-karstuju-kedziu/354873",
+   "title": "Eurolygos treneriai ant „karštųjų kėdžių“ | Krepsinis.net",
+   "site": "Krepsinis.net",
+   "country": "France",
+   "published": "2026-12-01",
+   "found": "2026-12-02",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "algas",
+    "atlyginim",
+    "doleri",
+    "milijon",
+    "sum of money"
+   ],
+   "snippets": [
+    "JAV dolerių metinis atlyginimas.",
+    "Jeigu klubas atleistų strategą, turėtų jam išmokėti ne tik šio sezono algas, bet ir kito.",
+    "„Maccabi“ situacija su 4 pergalėmis ir 10 pralaimėjimų nėra gera, o Izraelio specialistą nuo atleidimo stabdo jo 1 mln."
+   ],
+   "amounts": [
+    "1 mln"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "ASVEL Basket",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 24,778,000 €, salary budget 7,884,000 €",
+      "25/26: budget 18,689,000 €, salary budget 4,546,000 €",
+      "24/25: budget 16,223,000 €, salary budget 5,584,000 €",
+      "player rows: 26/27 (17), 25/26 (15), 24/25 (14)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "c4e210998171",
+   "url": "https://www.krepsinis.net/naujiena/rungtynes-su-dubai-vyks-sausakimsoje-arenoje/354878",
+   "title": "Rungtynės su „Dubai“ vyks sausakimšoje arenoje | Krepsinis.net",
+   "site": "Krepsinis.net",
+   "country": "United Arab Emirates",
+   "published": "2026-12-01",
+   "found": "2026-12-02",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "tukstan"
+   ],
+   "snippets": [
+    "Į abu savaitgalio susitikimus atvykstantys aistruoliai kviečiami pasipuošti žaliai balta „Žalgirio“ atributika, atsinešti savo šalikus ir prieš rungtynių pradžią kartu su tūkstantine minia iškelti juos į viršų."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Dubai Basketball",
+     "country": "United Arab Emirates",
+     "sheet": [
+      "26/27: budget 32,000,000 €, salary budget 21,000,000 €",
+      "25/26: budget 27,000,000 €, salary budget 18,500,000 €",
+      "24/25: budget 9,000,000 €, salary budget 4,500,000 €",
+      "player rows: 26/27 (7), 25/26 (2), 24/25 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "6c85e725f715",
+   "url": "https://www.krepsinis.net/naujiena/e-bryantas-nenori-kad-klubas-keltusi-i-monaka/354871",
+   "title": "E.Bryantas nenori, kad klubas keltųsi į Monaką | Krepsinis.net",
+   "site": "Krepsinis.net",
+   "country": "Lithuania",
+   "published": "2026-12-01",
+   "found": "2026-12-02",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "atlyginim"
+   ],
+   "snippets": [
+    "Taip pat atletas sulaukė kritikos dėl kritusios formos ir tai siejama su tuo, jog vasarą sulaukė atlyginimo pakėlimo ir naujo kontrakto."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "bf468e6b321f",
+   "url": "https://www.krepsinis.net/naujiena/vadoveliniai-patriotai-be-poilsio-zaide-ir-kosminius-kilometrus-lange-sukore-zaidejai/354794",
+   "title": "Vadovėliniai patriotai: be poilsio žaidę ir kosminius kilometrus „lange“ sukorę žaidėjai | Krepsinis.net",
+   "site": "Krepsinis.net",
+   "country": "Lithuania",
+   "published": "2026-12-01",
+   "found": "2026-12-02",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "tukstan"
+   ],
+   "snippets": [
+    "Atrankoje kovėsi dar būrys Europoje rungtyniaujančių krepšininkų, jų nukeliautus kilometrus ore suskaičiavome nuo rekordinio iki siekusio bent jau 10 tūkstančių.",
+    "Jei kartelę leistume žemiau, prisidėtų dar nemažas kiekis Ispanijoje žaidžiančių krepšininkų, kurių kelionės dėl lokacijos buvo kiek trumpesnės (apie 8–9 tūkst.",
+    "Ricky Lindo , rungtyniaujantis Vilniaus „Ryte“, įveikė daugiau nei 10 tūkst."
+   ],
+   "amounts": [
+    "10 tūkst",
+    "9 tūkst"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Vilniaus Sakalai",
+     "country": "Lithuania",
+     "sheet": [
+      "12/13: budget 202,720 €",
+      "10/11: budget 217,215 €",
+      "09/10: budget 115,848 €",
+      "player rows: 12/13 (1)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Ricky Lindo",
+     "sheet": [
+      "25/26 JL Bourg Basket: 175,000 €"
+     ]
+    }
+   ],
+   "nba": false
+  },
   {
    "id": "8c87c2cc8d16",
    "url": "https://www.athletiko.gr/mazis-adikithikame-axizame-ti-niki-feygoyme-me-to-kefali-psila-apo-to-champions-league-119515",
