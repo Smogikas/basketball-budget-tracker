@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T14:33+00:00",
+ "updated": "2026-12-02T18:07+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 18,
-   "found": 1,
+   "checked": 14,
+   "found": 3,
    "error": "",
    "pages": 3,
    "oldest": "2026-12-02",
@@ -14,7 +14,7 @@
   {
    "site": "BasketNews.lt",
    "checked": 2,
-   "found": 2,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-01",
@@ -22,16 +22,17 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 4,
-   "found": 1,
+   "checked": 5,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-02",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 3
   },
   {
    "site": "Krepsinis.net",
-   "checked": 5,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -41,21 +42,20 @@
   {
    "site": "15min 24sek",
    "checked": 2,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-11-30",
+   "oldest": "2026-12-01",
    "stop": "no older pages"
   },
   {
    "site": "PianetaBasket",
-   "checked": 16,
+   "checked": 10,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-16",
-   "stop": "reached start date",
-   "skipped_nba": 2
+   "stop": "reached start date"
   },
   {
    "site": "Israel Hayom",
@@ -68,7 +68,7 @@
   },
   {
    "site": "Sport5",
-   "checked": 6,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -82,11 +82,12 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-11-30",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Basket Dergisi",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -104,7 +105,7 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 3,
+   "checked": 4,
    "found": 1,
    "error": "",
    "pages": 2,
@@ -113,35 +114,35 @@
   },
   {
    "site": "Eurohoops GR",
-   "checked": 7,
-   "found": 1,
+   "checked": 8,
+   "found": 3,
    "error": "",
    "pages": 2,
-   "oldest": "2026-12-01",
+   "oldest": "2026-12-02",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops TR",
-   "checked": 7,
+   "checked": 5,
    "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-01",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Athletiko",
-   "checked": 35,
-   "found": 2,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-02",
    "stop": "reached articles checked before",
-   "skipped_gambling": 1
+   "skipped_nba": 1
+  },
+  {
+   "site": "Athletiko",
+   "checked": 46,
+   "found": 2,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-02",
+   "stop": "reached articles checked before"
   },
   {
    "site": "SDNA",
-   "checked": 13,
+   "checked": 15,
    "found": 2,
    "error": "",
    "pages": 2,
@@ -150,7 +151,7 @@
   },
   {
    "site": "Sport24",
-   "checked": 12,
+   "checked": 10,
    "found": 1,
    "error": "",
    "pages": 1,
@@ -159,41 +160,40 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 22,
+   "checked": 12,
    "found": 2,
    "error": "",
-   "pages": 3,
+   "pages": 2,
    "oldest": "2026-12-01",
    "stop": "reached articles checked before"
   },
   {
    "site": "Telesport",
    "checked": 2,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-01",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "Mozzart Sport",
-   "checked": 7,
-   "found": 0,
+   "checked": 4,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-02",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "no older pages"
   },
   {
    "site": "Meridian Sport",
-   "checked": 8,
-   "found": 1,
+   "checked": 4,
+   "found": 0,
    "error": "",
-   "pages": 3,
+   "pages": 2,
    "oldest": "2026-12-02",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
    "site": "Encestando",
@@ -201,13 +201,13 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-11-20",
+   "oldest": "2026-11-21",
    "stop": "reached start date"
   },
   {
    "site": "Marca",
-   "checked": 4,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
@@ -215,38 +215,35 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 6,
-   "found": 0,
+   "checked": 5,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-26",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "no older pages"
   },
   {
    "site": "Sportacentrs",
-   "checked": 12,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 3,
-   "oldest": "2026-11-25",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
+   "pages": 2,
+   "oldest": "2026-11-26",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Bild Basketball",
-   "checked": 5,
+   "checked": 9,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-30",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "no older pages"
   },
   {
    "site": "Basketball Sphere",
-   "checked": 3,
-   "found": 1,
+   "checked": 5,
+   "found": 2,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-02",
@@ -272,12 +269,13 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 0,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-02",
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Basketball.hr",
@@ -295,21 +293,20 @@
    "error": "",
    "pages": 2,
    "oldest": "2026-12-01",
-   "stop": "reached articles checked before",
-   "skipped_gambling": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "SportoweFakty",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-30",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sporx",
-   "checked": 26,
+   "checked": 10,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -318,8 +315,8 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 8,
-   "found": 1,
+   "checked": 7,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-02",
@@ -390,6 +387,762 @@
   }
  ],
  "items": [
+  {
+   "id": "ebd7e7f90b34",
+   "url": "https://sportando.basketball/fortitudo-bologna-e-macron-in-visita-a-bimbo-tu-una-giornata-allinsegna-della-solidarieta/",
+   "title": "Fortitudo Bologna e Macron in visita a Bimbo Tu: una giornata all'insegna della solidarietà - Sportando",
+   "site": "Sportando",
+   "country": "Italy",
+   "published": "2026-12-02",
+   "found": "2026-12-02",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euro",
+    "sum of money"
+   ],
+   "snippets": [
+    "Il progetto “Bimbo Tu Edition”, attraverso la donazione iniziale e la partecipazione dei tifosi che hanno scelto di acquistare le canotte, ha permesso di destinare ad oggi un contributo complessivo di 5.140 euro all’Associazione, dando ulteriore concretezza al legame che da tempo unisce Macron e …",
+    "La comunità biancoblù potrà così continuare a essere parte attiva del progetto solidale attraverso la formula prevista al lancio dell’iniziativa: per ogni canotta acquistata, 10 euro saranno devoluti all’Associazione a sostegno del progetto “La Quinta Dimensione”, finalizzato alla riqualificazion…"
+   ],
+   "amounts": [
+    "5.140 euro",
+    "10 euro"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "Fortitudo Bologna",
+     "country": "Italy",
+     "sheet": [
+      "25/26: row exists, no amounts",
+      "24/25: budget 5,400,000 €, salary budget 2,390,000 €",
+      "23/24: budget 4,400,000 €, salary budget 1,630,000 €",
+      "player rows: 08/09 (2)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "a81380e0685b",
+   "url": "https://sportando.basketball/pippo-ricci-scende-in-campo-per-la-tanzania-il-12-12-torna-amani-christmas-event/",
+   "title": "Pippo Ricci scende in campo per la Tanzania: il 12/12 torna Amani Christmas Event - Sportando",
+   "site": "Sportando",
+   "country": "Spain",
+   "published": "2026-12-02",
+   "found": "2026-12-02",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euro",
+    "sum of money"
+   ],
+   "snippets": [
+    "La partecipazione prevede una donazione minima di 15 euro, l’intero ricavato sosterrà la Kisaki Secondary School, nelle regione di Singida."
+   ],
+   "amounts": [
+    "15 euro"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "CB San Pablo Burgos",
+     "country": "Spain",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 5,000,000 €, salary budget 3,000,000 €",
+      "23/24: budget 2,880,000 €"
+     ]
+    },
+    {
+     "name": "Olimpia Milano",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 40,000,000 €, salary budget 25,000,000 €",
+      "25/26: budget 40,511,000 €, salary budget 26,000,000 €",
+      "24/25: budget 38,611,000 €, salary budget 25,230,000 €",
+      "player rows: 26/27 (7), 25/26 (11), 24/25 (5)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Giampaolo Ricci",
+     "sheet": [
+      "25/26 Olimpia Milano: 500,000 €"
+     ]
+    }
+   ],
+   "nba": false
+  },
+  {
+   "id": "059a9a8ae595",
+   "url": "https://sportando.basketball/bayern-monaco-gavel-avverte-contro-il-paris-serviranno-grinta-e-fisicita/",
+   "title": "Bayern Monaco, Gavel avverte: “Contro il Paris serviranno grinta e fisicità” - Sportando",
+   "site": "Sportando",
+   "country": "France",
+   "published": "2026-12-02",
+   "found": "2026-12-02",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "budget"
+   ],
+   "snippets": [
+    "“Come noi, anche il Paris non dispone del budget più elevato, ma negli anni ha costruito un’identità e compete con grande intensità."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "AS Monaco Basket",
+     "country": "France",
+     "sheet": [
+      "25/26: budget 38,715,000 €, salary budget 20,134,000 €",
+      "24/25: budget 29,375,000 €, salary budget 14,747,000 €",
+      "23/24: budget 27,511,000 €, salary budget 13,099,500 €",
+      "player rows: 25/26 (16), 24/25 (16), 23/24 (14)"
+     ]
+    },
+    {
+     "name": "Bayern Munich",
+     "country": "Germany",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 48,420,000 €, salary budget 18,030,000 €",
+      "24/25: budget 46,266,939 €, salary budget 22,915,705 €",
+      "player rows: 26/27 (1), 25/26 (3), 24/25 (2)"
+     ]
+    },
+    {
+     "name": "Paris Basketball",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 30,858,000 €, salary budget 8,177,000 €",
+      "25/26: budget 28,883,000 €, salary budget 7,970,000 €",
+      "24/25: budget 18,885,000 €, salary budget 5,625,000 €",
+      "player rows: 26/27 (16), 25/26 (17), 24/25 (15)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "7f814e25bd65",
+   "url": "https://www.eurohoops.net/en/euroleague/2043770/chus-bueno-confirmed-that-talks-with-the-nba-are-ongoing-we-need-to-find-a-formula-of-integration-rather-than-a-takeover/",
+   "title": "Chus Bueno confirmed that talks with the NBA are ongoing: “We need to find a formula of integration, rather than a takeover”",
+   "site": "Eurohoops EN",
+   "country": "Belgium",
+   "published": "2026-12-02",
+   "found": "2026-12-02",
+   "type": [
+    "Budget",
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "budget",
+    "million",
+    "salar",
+    "salary cap",
+    "sum of money"
+   ],
+   "snippets": [
+    "Bueno’s agenda in Brussels also seeks to ensure the new model fits within EU franchise, salary cap, and access to competition laws based on sporting merit.",
+    "Bueno assured that the EuroLeague has 90% of its budget guaranteed for the next three years through contracts.",
+    "The question is who creates the value and who captures the created value,” said Bueno, who estimates there are 75 million basketball fans in Europe."
+   ],
+   "amounts": [
+    "75 million"
+   ],
+   "seasons": [
+    "27/28"
+   ],
+   "teams": [
+    {
+     "name": "Brussels Basketball",
+     "country": "Belgium",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 16/17 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "84e2dd5c5527",
+   "url": "https://www.eurohoops.net/el/ellada/2043837/delimpaltadakis-se-fasoula-i-eok-den-ine-tileoptiko-stountio/",
+   "title": "Δελημπαλταδάκης σε Φασούλα: “Η ΕΟΚ δεν είναι τηλεοπτικό στούντιο”",
+   "site": "Eurohoops GR",
+   "country": "Greece",
+   "published": "2026-12-02",
+   "found": "2026-12-02",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "χιλιαδ"
+   ],
+   "snippets": [
+    "Είναι ένας κορυφαίος αθλητικός θεσμός, με χιλιάδες σωματεία, αθλητές, προπονητές, διαιτητές και ανθρώπους που καθημερινά κρατούν ζωντανό το ελληνικό μπάσκετ."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "8c648b9e8fef",
+   "url": "https://www.eurohoops.net/el/nba-news-el/2043818/aivazoglou-ton-oktovrio-tou-2027-xekina-to-nba-europe-echoume-epafes-me-polles-istorikes-omades/",
+   "title": "Αϊβάζογλου: “Τον Οκτώβριο του 2027 ξεκινά το NBA Europe – Έχουμε επαφές με πολλές ιστορικές ομάδες”",
+   "site": "Eurohoops GR",
+   "country": "Greece",
+   "published": "2026-12-02",
+   "found": "2026-12-02",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "εκατομμυρ",
+    "ευρω"
+   ],
+   "snippets": [
+    "Μάλιστα, αποκάλυψε ότι την προηγούμενη εβδομάδα ανακοινώθηκε η δημιουργία ενός επενδυτικού ταμείου άνω των 10 δισεκατομμυρίων ευρώ, το οποίο θα χρηματοδοτήσει την αναβάθμιση των γηπέδων σε ολόκληρη την Ευρώπη.",
+    "Ως χαρακτηριστικό παράδειγμα χρησιμοποίησε ξανά τη Ρεάλ Μαδρίτης, επισημαίνοντας ότι διαθέτει εκατοντάδες εκατομμύρια φίλους σε ολόκληρο τον κόσμο και όχι μόνο στην Ισπανία."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "e63d00a2e1b2",
+   "url": "https://www.eurohoops.net/el/euroleague-el-2/2043783/tsous-boueno-chriazomaste-ensomatosi-me-to-nba-ochi-exagora-tha-apotichi-an-epichirisi-na-ektopisi-ta-megala-evropaika-klamp/",
+   "title": "Τσους Μπουένο: “Το NBA πρέπει να συνεργαστεί με τη EuroLeague, όχι να την εξαγοράσει”",
+   "site": "Eurohoops GR",
+   "country": "Greece",
+   "published": "2026-12-02",
+   "found": "2026-12-02",
+   "type": [
+    "Budget",
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "εκατομμυρ",
+    "μισθ",
+    "προυπολογισμ"
+   ],
+   "snippets": [
+    "Ένα από τα ζητήματα που εξετάζονται στις επαφές με τους ευρωπαϊκούς θεσμούς είναι η συμβατότητα του μοντέλου franchise με το ευρωπαϊκό νομικό πλαίσιο, ειδικά σε ό,τι αφορά τα μισθολογικά όρια και την πρόσβαση στις διοργανώσεις με βάση την αγωνιστική αξία.",
+    "Ο Μπουένο εμφανίστηκε, επίσης, καθησυχαστικός αναφορικά με την οικονομική σταθερότητα της διοργάνωσης, υποστηρίζοντας ότι το 90% του προϋπολογισμού της για την επόμενη τριετία είναι ήδη εξασφαλισμένο μέσω συμβολαίων.",
+    "Το ζήτημα είναι ποιος δημιουργεί την αξία και ποιος καρπώνεται τα οφέλη της” , ανέφερε, εκτιμώντας παράλληλα ότι το ευρωπαϊκό μπάσκετ διαθέτει περίπου 75 εκατομμύρια φιλάθλους."
+   ],
+   "amounts": [
+    "75 εκατομμύρια"
+   ],
+   "seasons": [
+    "27/28"
+   ],
+   "teams": [],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "9f702b075012",
+   "url": "https://www.athletiko.gr/protodiki-dikaiosi-gia-ivan-savvidi-stin-ypothesi-ton-2-1-ekat-eyro-tis-kae-paok-efesi-apo-mystakidi-119651",
+   "title": "Πρωτόδικη δικαίωση για Ιβάν Σαββίδη στην υπόθεση των 2,1 εκατ. ευρώ της ΚΑΕ ΠΑΟΚ - Εφεση από Μυστακίδη | Athletiko",
+   "site": "Athletiko",
+   "country": "Greece",
+   "published": "2026-12-02",
+   "found": "2026-12-02",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "εκατομμυρ",
+    "ευρω"
+   ],
+   "snippets": [
+    "Δικαστική αντιπαράθεση ανάμεσα στον Ιβάν Σαββίδη και τον Αριστοτέλη Μυστακίδη, με αφορμή την οφειλή ύψους περίπου 2,1 εκατ.",
+    "ευρώ που συνδέεται με την εξαγορά της ΚΑΕ ΠΑΟΚ.",
+    "Νέα τροπή παίρνει η δικαστική διαμάχη ανάμεσα σε Ιβάν Σαββίδη και Αριστοτέλη Μυστακίδη , με επίκεντρο την οφειλή ύψους περίπου 2,1 εκατ."
+   ],
+   "amounts": [
+    "2,1 εκατ",
+    "2,1 εκατομμυρίων"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "ef3238cb9173",
+   "url": "https://www.athletiko.gr/delimpaltadakis-to-pragmatiko-debate-tha-ginei-sto-telos-tis-thiteias-119645",
+   "title": "Δελημπαλταδάκης: «Το πραγματικό debate θα γίνει στο τέλος της θητείας» | Athletiko",
+   "site": "Athletiko",
+   "country": "Greece",
+   "published": "2026-12-02",
+   "found": "2026-12-02",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "χιλιαδ"
+   ],
+   "snippets": [
+    "Είναι ένας κορυφαίος αθλητικός θεσμός, με χιλιάδες σωματεία, αθλητές, προπονητές, διαιτητές και ανθρώπους που καθημερινά κρατούν ζωντανό το ελληνικό μπάσκετ."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "9f558393c6a4",
+   "url": "https://www.sdna.gr/mpasket/1492642_dikaiosi-sabbidi-enanti-mystakidi-gia-ta-21-ekat-eyro-tis-kae-paok",
+   "title": "Δικαίωση Σαββίδη έναντι Μυστακίδη για τα 2,1 εκατ. ευρώ της ΚΑΕ ΠΑΟΚ",
+   "site": "SDNA",
+   "country": "Greece",
+   "published": "2026-12-02",
+   "found": "2026-12-02",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "εκατομμυρ",
+    "ευρω"
+   ],
+   "snippets": [
+    "Η πλευρά του Ιβάν Σαββίδη δικαιώθηκε σε πρώτο βαθμό για την οικονομική εκκρεμότητα των 2,1 εκατομμυρίων ευρώ, με εκείνη του Αριστοτέλη Μυστακίδη να καταθέτει έφεση.",
+    "Νέα τροπή παίρνει η δικαστική διαμάχη ανάμεσα στον Ιβάν Σαββίδη και τον Αριστοτέλη Μυστακίδη, με αντικείμενο το ποσό των περίπου 2,1 εκατομμυρίων ευρώ που αφορά παλαιότερη οικονομική ενίσχυση του μπασκετικού ΠΑΟΚ από τον ιδιοκτήτη της «ασπρόμαυρης» ΠΑΕ."
+   ],
+   "amounts": [
+    "2,1 εκατ",
+    "2,1 εκατομμυρίων"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "598ebec68d1f",
+   "url": "https://www.sdna.gr/mpasket/1492576_aibazogloy-den-tha-thysiasoyme-tin-paradosi-tin-istoria-kai-tin-aythentikotita-toy",
+   "title": "Αϊβάζογλου: «Δεν θα θυσιάσουμε την παράδοση, την ιστορία και την αυθεντικότητα του ευρωπαϊκού μπάσκετ»",
+   "site": "SDNA",
+   "country": "Greece",
+   "published": "2026-12-02",
+   "found": "2026-12-02",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "εκατομμυρ",
+    "ευρω"
+   ],
+   "snippets": [
+    "Γι' αυτό δημιουργήσαμε ένα ταμείο για να βοηθήσουμε στη χρηματοδότηση αυτών των νέων υποδομών, οι οποίες πιστεύουμε ότι θα φέρουν δεκάδες δισεκατομμύρια ευρώ στις ευρωπαϊκές πόλεις.",
+    "Για τις πληροφορίες που θέλουν την πρόταση που απέρριψε η Euroleague στη λίμνη Κόμο να μην αγγίζει τα 500 εκατομμύρια, ο Γιώργος Αϊβάζογλου απάντησε: «Από τη δική μας οπτική γωνία, αυτό που μπορώ να πω είναι ότι πιστεύω ότι κάναμε μια γενναιόδωρη, πολύ ελκυστική προσφορά.",
+    "Την περασμένη εβδομάδα, ανακοινώσαμε τη δημιουργία ενός ταμείου με πλέον των 10 δισεκατομμυρίων ευρώ για την ανάπτυξη υποδομών, για τη μετατροπή των γηπέδων σε όλη την Ευρώπη."
+   ],
+   "amounts": [
+    "500 εκατομμύρια"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "04f2b8faf7e9",
+   "url": "https://www.sport24.gr/basket/apantisi-delimpaltadaki-ston-fasoula-to-pragmatiko-debate-tha-ginei-sto-telos-tis-thiteias/",
+   "title": "Tι απάντησε ο Τάσος Δελημπαλταδάκης στην πρόσκληση του Παναγιώτη Φασούλα για debate",
+   "site": "Sport24",
+   "country": "Greece",
+   "published": "2026-12-02",
+   "found": "2026-12-02",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "χιλιαδ"
+   ],
+   "snippets": [
+    "Είναι ένας κορυφαίος αθλητικός θεσμός, με χιλιάδες σωματεία, αθλητές, προπονητές, διαιτητές και ανθρώπους που καθημερινά κρατούν ζωντανό το ελληνικό μπάσκετ."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "f0d97b36a580",
+   "url": "https://www.gazzetta.gr/2591711/paok-nea-exelixi-sti-dikastiki-diamahi-sabbidi-mystakidi",
+   "title": "Πρωτόδικη δικαίωση για Σαββίδη στη διαμάχη με Μυστακίδη - Άσκησε έφεση η πλευρά του ιδιοκτήτη της ΚΑΕ ΠΑΟΚ",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-12-02",
+   "found": "2026-12-02",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "εκατομμυρ",
+    "ευρω"
+   ],
+   "snippets": [
+    "Σε νέο κεφάλαιο περνά η δικαστική αντιπαράθεση ανάμεσα στον Ιβάν Σαββίδη και τον Αριστοτέλη Μυστακίδη, με αφορμή την οφειλή ύψους περίπου 2,1 εκατομμυρίων ευρώ που συνδέεται με την εξαγορά της ΚΑΕ ΠΑΟΚ.",
+    "Νέο επεισόδιο μεταξύ των δύο πλευρών άρχισε να εκτυλίσσεται και αυτό με αφορμή την οφειλή των περίπου 2,1 εκατομμυρίων ευρώ από την εξαγορά της ΚΑΕ ΠΑΟΚ.",
+    "Σύμφωνα με πληροφορίες, την προηγούμενη εβδομάδα εκδόθηκε πρωτόδικη απόφαση που δικαιώνει την πλευρά του Ιβάν Σαββίδη ως προς τη διεκδίκηση, των 1,6 εκατ."
+   ],
+   "amounts": [
+    "2,1 εκατομμυρίων",
+    "1,6 εκατ"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "ed8826450925",
+   "url": "https://www.gazzetta.gr/basketball/basket-league/2591713/delimpaltadakis-pragmatiko-debate-tha-ginei-sto-telos-tis-thiteias",
+   "title": "Η απάντηση του Δελημπαλταδάκη στην πρόταση του Φασούλα για debate: «Το πραγματικό debate θα γίνει στο τέλος της θητείας»",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-12-02",
+   "found": "2026-12-02",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "χιλιαδ"
+   ],
+   "snippets": [
+    "Είναι ένας κορυφαίος αθλητικός θεσμός, με χιλιάδες σωματεία, αθλητές, προπονητές, διαιτητές και ανθρώπους που καθημερινά κρατούν ζωντανό το ελληνικό μπάσκετ."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "63a7074d8271",
+   "url": "https://telesport.rs/2026/12/02/izdato-saopstenje-navedeno-13-razloga-za-smenu-covica/",
+   "title": "Izdato saopštenje: Navedeno 13 razloga za smenu Čovića! - Telesport",
+   "site": "Telesport",
+   "country": "Serbia",
+   "published": "2026-12-02",
+   "found": "2026-12-02",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "milion",
+    "sum of money",
+    "zarada"
+   ],
+   "snippets": [
+    "Delegati su ukazali i na povećanje zarada rukovodstva, kao i na nepoštovanje odluka Skupštine.",
+    "Delegati su ukazali i na povećanje zarada rukovodstva, kao i na nepoštovanje odluka Skupštine.",
+    "Među najvažnijim zamerkama nalaze se sporne finansijske transakcije, poput uplata KK FMP-u u iznosu od 10 miliona dinara i ŽKK Crvena zvezda od 64 miliona dinara, kao i trošenje više od 871 milion dinara bez usvojenog finansijskog plana."
+   ],
+   "amounts": [
+    "10 miliona",
+    "64 miliona",
+    "871 milion"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 26/27 (4), 25/26 (7), 24/25 (15)"
+     ]
+    },
+    {
+     "name": "KK Plana",
+     "country": "Serbia",
+     "sheet": [
+      "25/26: budget 85,700 €, salary budget 66,846 €",
+      "24/25: budget 54,309 €",
+      "23/24: budget 41,655 €"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "7922416fe6d5",
+   "url": "https://www.mozzartsport.com/kosarka/vesti/teske-optuzbe-iz-skupstine-kss-covic-izgubio-poverenje-vecine-traze-se-novi-izbori/560287",
+   "title": "Teške optužbe iz Skupštine KSS: Čović izgubio poverenje većine, traže se novi izbori | Mozzart Sport",
+   "site": "Mozzart Sport",
+   "country": "Serbia",
+   "published": "2026-12-02",
+   "found": "2026-12-02",
+   "type": [
+    "Budget",
+    "Amount"
+   ],
+   "keywords": [
+    "budzet",
+    "evra",
+    "milion",
+    "sum of money"
+   ],
+   "snippets": [
+    "Jedan od ključnih razloga za neusvajanje završnog računa bilo je nedostavljanje kompletne finansijske dokumentacije Nadzornom odboru KSS, uključujući izvode sa budžetskog računa sa kojeg su vršene uplate pojedinim klubovima bez odluka nadležnih organa Saveza.",
+    "Posebno je ukazano na pitanje ravnopravnog tretmana klubova koji se takmiče u istom rangu takmičenja, kao i na usklađenost takvog raspolaganja budžetskim sredstvima sa Zakonom o sportu.",
+    "\"Ko je odredio da klubovima prve lige treba da se daje po 100.000 evra, klubovima ženske lige po 50.000 dinara, da samo dve lige dobiju novac, a da ga ne dobiju treća i četvrta liga?"
+   ],
+   "amounts": [
+    "100.000 evra",
+    "64 miliona"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 26/27 (4), 25/26 (7), 24/25 (15)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "a18c5482f463",
+   "url": "https://www.marca.com/baloncesto/euroliga/2026/12/02/euroliga-advierte-nba-conquista-baloncesto-europeo.html",
+   "title": "La Euroliga advierte a la NBA contra una \"conquista\" del baloncesto europeo",
+   "site": "Marca",
+   "country": "Spain",
+   "published": "2026-12-02",
+   "found": "2026-12-02",
+   "type": [
+    "Budget",
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "millon",
+    "presupuest",
+    "salar",
+    "sum of money"
+   ],
+   "snippets": [
+    "La agenda de Bueno en Bruselas busca también garantizar el encaje del nuevo modelo en la legislación comunitaria en materia de franquicias, límites salariales y acceso a la competición por méritos deportivos.",
+    "Bueno aseguró que la Euroliga tiene garantizado mediante contratos el 90 % de su presupuesto para los próximos tres años.",
+    "La cuestión es quién crea el valor y quién captura el valor creado\", señaló Bueno, quien cifra en 75 millones los aficionados al baloncesto en Europa."
+   ],
+   "amounts": [
+    "75 millones"
+   ],
+   "seasons": [
+    "27/28",
+    "36/37"
+   ],
+   "teams": [
+    {
+     "name": "FC Barcelona Basquet",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 45,000,000 €, salary budget 36,000,000 €",
+      "25/26: budget 37,787,000 €, salary budget 28,862,000 €",
+      "24/25: budget 41,717,000 €, salary budget 31,602,000 €",
+      "player rows: 26/27 (4), 25/26 (2), 24/25 (14)"
+     ]
+    },
+    {
+     "name": "Valencia Basket",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 38,000,000 €, salary budget 21,000,000 €",
+      "25/26: budget 35,000,000 €, salary budget 19,000,000 €",
+      "24/25: budget 26,950,000 €, salary budget 17,000,000 €",
+      "player rows: 26/27 (4), 25/26 (3), 24/25 (4)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "21c7d07facde",
+   "url": "https://www.mundodeportivo.com/baloncesto/euroliga/20261202/1004258384/bueno-no-hay-acuerdo-nba-habra-competir-preparados.html",
+   "title": "Bueno: \"Si no hay acuerdo con la NBA habrá que competir; estamos preparados\"",
+   "site": "Mundo Deportivo",
+   "country": "Spain",
+   "published": "2026-12-02",
+   "found": "2026-12-02",
+   "type": [
+    "Budget",
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "millon",
+    "presupuest",
+    "salar",
+    "sum of money"
+   ],
+   "snippets": [
+    "La agenda de Bueno en Bruselas busca también garantizar el encaje del nuevo modelo en la legislación comunitaria en materia de franquicias, límites salariales y acceso a la competición por méritos deportivos.",
+    "Bueno aseguró que la Euroliga tiene garantizado mediante contratos el 90 % de su presupuesto para los próximos tres años.",
+    "La cuestión es quién crea el valor y quién captura el valor creado\", señaló Bueno , quien cifra en 75 millones los aficionados al baloncesto en Europa ."
+   ],
+   "amounts": [
+    "75 millones"
+   ],
+   "seasons": [
+    "27/28",
+    "36/37"
+   ],
+   "teams": [
+    {
+     "name": "FC Barcelona Basquet",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 45,000,000 €, salary budget 36,000,000 €",
+      "25/26: budget 37,787,000 €, salary budget 28,862,000 €",
+      "24/25: budget 41,717,000 €, salary budget 31,602,000 €",
+      "player rows: 26/27 (4), 25/26 (2), 24/25 (14)"
+     ]
+    },
+    {
+     "name": "Valencia Basket",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 38,000,000 €, salary budget 21,000,000 €",
+      "25/26: budget 35,000,000 €, salary budget 19,000,000 €",
+      "24/25: budget 26,950,000 €, salary budget 17,000,000 €",
+      "player rows: 26/27 (4), 25/26 (3), 24/25 (4)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "da8595901474",
+   "url": "https://basketballsphere.com/en/chus-bueno-euroleague-talks/",
+   "title": "Chus Bueno confirms ongoing NBA-EuroLeague talks",
+   "site": "Basketball Sphere",
+   "country": "Serbia",
+   "published": "2026-12-02",
+   "found": "2026-12-02",
+   "type": [
+    "Budget",
+    "Amount"
+   ],
+   "keywords": [
+    "budget",
+    "million",
+    "sum of money"
+   ],
+   "snippets": [
+    "The CEO revealed that approximately 90% of EuroLeague’s budget for the next three years is already secured through existing contracts.",
+    "He pointed to the large existing fan base and infrastructure surrounding European basketball, estimating that the continent has approximately 75 million basketball supporters."
+   ],
+   "amounts": [
+    "75 million"
+   ],
+   "seasons": [
+    "27/28",
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 26/27 (4), 25/26 (7), 24/25 (15)"
+     ]
+    },
+    {
+     "name": "KK Split",
+     "country": "Croatia",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 2,737,831 €, salary budget 1,700,000 €",
+      "24/25: budget 2,274,226 €",
+      "player rows: 10/11 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "0347c4798955",
+   "url": "https://basketballsphere.com/en/euroleague-26-27-round-15-tactical-battles/",
+   "title": "El Clasico leads three tactical battles to watch in EuroLeague Round 15",
+   "site": "Basketball Sphere",
+   "country": "",
+   "published": "2026-12-02",
+   "found": "2026-12-02",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "salar"
+   ],
+   "snippets": [
+    "Vasilije Micic and the problem with judging players by their salaries"
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [
+    {
+     "name": "Vasilije Micič",
+     "sheet": [
+      "26/27 Hapoel Tel Aviv: 5,104,000 €",
+      "25/26 Hapoel Tel Aviv: 4,930,000 €",
+      "22/23 Anadolu Efes S.K.: 3,300,000 €",
+      "21/22 Anadolu Efes S.K.: 2,550,000 €"
+     ]
+    }
+   ],
+   "nba": false
+  },
   {
    "id": "1d0522b7ef1f",
    "url": "https://sportando.basketball/virtus-bologna-trent-frazier-e-il-retroscena-valencia-contratto-11-e-ruolo-centrale-a-bologna/",
