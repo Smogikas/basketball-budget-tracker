@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-02T20:15+00:00",
+ "updated": "2026-12-02T22:13+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 11,
-   "found": 1,
+   "checked": 8,
+   "found": 0,
    "error": "",
-   "pages": 3,
+   "pages": 2,
    "oldest": "2026-12-02",
    "stop": "reached articles checked before"
   },
   {
    "site": "BasketNews.lt",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -22,12 +22,13 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 4,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-02",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Krepsinis.net",
@@ -40,21 +41,22 @@
   },
   {
    "site": "15min 24sek",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-01",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "PianetaBasket",
-   "checked": 4,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-16",
-   "stop": "reached start date"
+   "stop": "reached start date",
+   "skipped_nba": 1
   },
   {
    "site": "Israel Hayom",
@@ -67,21 +69,21 @@
   },
   {
    "site": "Sport5",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-02",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketfaul",
-   "checked": 2,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-01",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket Dergisi",
@@ -103,16 +105,16 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 0,
-   "found": 0,
+   "checked": 4,
+   "found": 1,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-12-01",
+   "pages": 2,
+   "oldest": "2026-12-02",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
-   "checked": 1,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -121,7 +123,16 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 2,
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-02",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Athletiko",
+   "checked": 38,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -129,17 +140,8 @@
    "stop": "reached articles checked before"
   },
   {
-   "site": "Athletiko",
-   "checked": 30,
-   "found": 1,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-02",
-   "stop": "reached articles checked before"
-  },
-  {
    "site": "SDNA",
-   "checked": 8,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -157,8 +159,8 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 6,
-   "found": 0,
+   "checked": 10,
+   "found": 1,
    "error": "",
    "pages": 3,
    "oldest": "2026-12-02",
@@ -166,7 +168,7 @@
   },
   {
    "site": "Telesport",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -175,19 +177,20 @@
   },
   {
    "site": "Mozzart Sport",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-02",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 2
   },
   {
    "site": "Meridian Sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-02",
    "stop": "reached articles checked before"
   },
@@ -202,16 +205,16 @@
   },
   {
    "site": "Marca",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -220,7 +223,7 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 6,
+   "checked": 9,
    "found": 0,
    "error": "",
    "pages": 3,
@@ -238,8 +241,8 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 3,
-   "found": 1,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-02",
@@ -256,12 +259,12 @@
   },
   {
    "site": "Dnevnik.si",
-   "checked": 4,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-27",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Ekipa Svet24",
@@ -274,11 +277,11 @@
   },
   {
    "site": "Basketball.hr",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "",
+   "pages": 2,
+   "oldest": "2026-12-02",
    "stop": "reached articles checked before"
   },
   {
@@ -292,16 +295,16 @@
   },
   {
    "site": "SportoweFakty",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-30",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sporx",
-   "checked": 7,
+   "checked": 11,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -310,7 +313,7 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 5,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -328,13 +331,12 @@
   },
   {
    "site": "Gigantes",
-   "checked": 4,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-02",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "2Playbook ACB",
@@ -383,6 +385,68 @@
   }
  ],
  "items": [
+  {
+   "id": "c494cf95ed2d",
+   "url": "https://www.eurohoops.net/en/euroleague/2043886/euroleague-releases-injury-updates-before-round-15-start/",
+   "title": "EuroLeague releases injury updates before Round 15 start",
+   "site": "Eurohoops EN",
+   "country": "Croatia",
+   "published": "2026-12-02",
+   "found": "2026-12-02",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Roster adjustments across the league in the Round 15 of the 2026–27 EuroLeague Regular Season",
+    "Euroleague Basketball has posted the official injury report on Wednesday evening, 24 hours before tipoff for Round 15 of the 2026–27 EuroLeague Regular Season."
+   ],
+   "amounts": [
+    "27 EuroLeague"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "KK Split",
+     "country": "Croatia",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 2,737,831 €, salary budget 1,700,000 €",
+      "24/25: budget 2,274,226 €",
+      "player rows: 10/11 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "ac9eb4d8f82b",
+   "url": "https://www.gazzetta.gr/basketball/a2-mpasket-elite-league/2591764/karagiannis-timi-moy-poy-eimai-ston-panionio",
+   "title": "Καραγιάννης: «Τιμή μου που είμαι στον Πανιώνιο, να τον πάμε εκεί που αξίζει»",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-12-02",
+   "found": "2026-12-02",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "μπατζετ"
+   ],
+   "snippets": [
+    "Καλό είναι να υπάρχουν τα μπάτζετ, αλλά το παν είναι να έχεις μια ομάδα με παίκτες που είναι ταπεινοί, γιατί σ’ αυτήν την κατηγορία μπορείς να χάσεις απ’ τον καθένα."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
   {
    "id": "7c9beb5a379d",
    "url": "https://sportando.basketball/chus-bueno-le-squadre-hanno-costruito-questa-euroleague-per-26-anni-adesso-tutti-vediamo-lopportunita-di-guadagnare-molti-soldi/",
