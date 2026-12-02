@@ -1,15 +1,16 @@
 {
- "updated": "2026-12-02T06:22+00:00",
+ "updated": "2026-12-02T10:46+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 0,
+   "checked": 27,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 4,
    "oldest": "2026-12-01",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
    "site": "BasketNews.lt",
@@ -27,20 +28,22 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-12-02",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Krepsinis.net",
-   "checked": 18,
-   "found": 4,
+   "checked": 4,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-01",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "15min 24sek",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -49,7 +52,7 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 0,
+   "checked": 23,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -67,7 +70,7 @@
   },
   {
    "site": "Sport5",
-   "checked": 3,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -76,7 +79,7 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 2,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -103,25 +106,25 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 6,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-11-30",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Eurohoops GR",
-   "checked": 1,
-   "found": 0,
+   "checked": 5,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-01",
    "stop": "reached articles checked before"
   },
   {
+   "site": "Eurohoops GR",
+   "checked": 9,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-01",
+   "stop": "page 2 failed: HTTPSConnectionPool(host='www.eurohoops.net', port=443): Read timed out. (read t"
+  },
+  {
    "site": "Eurohoops TR",
-   "checked": 1,
+   "checked": 9,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -130,7 +133,16 @@
   },
   {
    "site": "Athletiko",
-   "checked": 18,
+   "checked": 45,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-02",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "SDNA",
+   "checked": 8,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -138,17 +150,8 @@
    "stop": "reached articles checked before"
   },
   {
-   "site": "SDNA",
-   "checked": 10,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-11-30",
-   "stop": "reached articles checked before"
-  },
-  {
    "site": "Sport24",
-   "checked": 3,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -157,25 +160,26 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 0,
+   "checked": 19,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-11-30",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Telesport",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
+   "pages": 3,
    "oldest": "2026-12-01",
    "stop": "reached articles checked before"
   },
   {
+   "site": "Telesport",
+   "checked": 4,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-01",
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
+  },
+  {
    "site": "Mozzart Sport",
-   "checked": 2,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -184,35 +188,35 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 1,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 2,
-   "oldest": "2026-12-01",
+   "oldest": "2026-12-02",
    "stop": "reached articles checked before"
   },
   {
    "site": "Encestando",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-11-19",
+   "oldest": "2026-11-20",
    "stop": "reached start date"
   },
   {
    "site": "Marca",
-   "checked": 3,
+   "checked": 10,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
    "stop": "no older pages",
-   "skipped_nba": 2
+   "skipped_nba": 1
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -221,30 +225,33 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 3,
-   "found": 0,
+   "checked": 10,
+   "found": 1,
    "error": "",
-   "pages": 2,
+   "pages": 3,
    "oldest": "2026-11-25",
-   "stop": "reached start date"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Bild Basketball",
-   "checked": 0,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-11-29",
-   "stop": "reached articles checked before"
+   "oldest": "2026-11-30",
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Basketball Sphere",
-   "checked": 0,
-   "found": 0,
+   "checked": 22,
+   "found": 1,
    "error": "",
-   "pages": 1,
+   "pages": 4,
    "oldest": "2026-12-01",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_gambling": 5,
+   "skipped_nba": 1
   },
   {
    "site": "Basket.zoznam.sk",
@@ -257,16 +264,16 @@
   },
   {
    "site": "Dnevnik.si",
-   "checked": 0,
-   "found": 0,
+   "checked": 5,
+   "found": 2,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-26",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -284,25 +291,25 @@
   },
   {
    "site": "Z Krainy NBA",
-   "checked": 0,
+   "checked": 4,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-11-30",
+   "pages": 2,
+   "oldest": "2026-12-01",
    "stop": "reached articles checked before"
   },
   {
    "site": "SportoweFakty",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-11-29",
-   "stop": "reached articles checked before"
+   "oldest": "2026-11-30",
+   "stop": "no older pages"
   },
   {
    "site": "Sporx",
-   "checked": 11,
+   "checked": 33,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -311,8 +318,8 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 6,
-   "found": 0,
+   "checked": 8,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-02",
@@ -320,7 +327,7 @@
   },
   {
    "site": "El Correo",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -329,12 +336,13 @@
   },
   {
    "site": "Gigantes",
-   "checked": 0,
+   "checked": 5,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-01",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
    "site": "2Playbook ACB",
@@ -356,21 +364,21 @@
   },
   {
    "site": "2Playbook FIBA",
-   "checked": 0,
-   "found": 0,
+   "checked": 3,
+   "found": 1,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2025-08-27",
+   "stop": "reached start date"
   },
   {
    "site": "2Playbook BCL",
-   "checked": 0,
-   "found": 0,
+   "checked": 3,
+   "found": 1,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2025-08-27",
+   "stop": "reached start date"
   },
   {
    "site": "2Playbook LEB Oro",
@@ -383,6 +391,291 @@
   }
  ],
  "items": [
+  {
+   "id": "af537b4ca8bb",
+   "url": "https://www.eurohoops.net/en/ncaa/2043631/luigi-suigo-scores-32-points-villanova-ncaa/",
+   "title": "Italian Wemby Luigi Suigo erupts for 32 points in 25 minutes",
+   "site": "Eurohoops EN",
+   "country": "Australia",
+   "published": "2026-12-02",
+   "found": "2026-12-02",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Already labeled the ‘Italian Wemby’ for his rare frame and modern skill set, Suigo previously won silver at the FIBA U17 World Cup 2024, competed in the FIBA U18 EuroBasket 2024, and made four appearances debuting with Italy’s senior national team during the FIBA World Cup 2027 Qualifiers."
+   ],
+   "amounts": [
+    "18 EuroBasket"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "Perth Wildcats",
+     "country": "Australia",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 5,700,000 €, salary budget 2,706,020 €",
+      "24/25: budget 5,150,000 €, salary budget 2,412,347 €",
+      "player rows: 25/26 (2)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "eb1989b4e380",
+   "url": "http://sportacentrs.com/basketbols/02122026-ka_valsts_astonu_gadu_garuma_apdalijusi_s",
+   "title": "\"Divi procenti...\" Cipruss kritizē valsts atbalstu sporta nozarei",
+   "site": "Sportacentrs",
+   "country": "Latvia",
+   "published": "2026-12-02",
+   "found": "2026-12-02",
+   "type": [
+    "Budget",
+    "Salary"
+   ],
+   "keywords": [
+    "atalgojum",
+    "budzet"
+   ],
+   "snippets": [
+    "gadam ir pieaudzis valsts budžeta programmas “Sports” finansējums.",
+    "Izglītības un zinātnes ministrijas budžets, kurā ietilpst arī sports, kopā ar izglītības mērķdotācijām pašvaldībām šajos gados ir audzis par 73 %.",
+    "Pēdējās nedēļās esmu rūpīgi pārskatījis sporta budžetu, un, jo vairāk iedziļinos, jo skaidrāk saprotu - šī nav saruna tikai par sportu."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "e7ed7b306e2a",
+   "url": "https://basketballsphere.com/en/euroleague-dubai-transfer-business-model/",
+   "title": "Nobody in the EuroLeague does transfer business like Dubai - but is it sustainable?",
+   "site": "Basketball Sphere",
+   "country": "United Arab Emirates",
+   "published": "2026-12-02",
+   "found": "2026-12-02",
+   "type": [
+    "Budget",
+    "Salary"
+   ],
+   "keywords": [
+    "budget",
+    "salar"
+   ],
+   "snippets": [
+    "Budgets are concentrated on immediate contributors and established stars – if you are late to the market, you settle for what is left.",
+    "The receiving teams typically cover part or all of their salaries, gaining an immediate rotation piece in exchange.",
+    "Even without the highest player budget in the EuroLeague – at least based on available figures – Dubai is trying to stay ahead of the market."
+   ],
+   "amounts": [],
+   "seasons": [
+    "27/28"
+   ],
+   "teams": [
+    {
+     "name": "Dubai Basketball",
+     "country": "United Arab Emirates",
+     "sheet": [
+      "26/27: budget 32,000,000 €, salary budget 21,000,000 €",
+      "25/26: budget 27,000,000 €, salary budget 18,500,000 €",
+      "24/25: budget 9,000,000 €, salary budget 4,500,000 €",
+      "player rows: 26/27 (7), 25/26 (2), 24/25 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "982ab08cfb4b",
+   "url": "https://www.dnevnik.si/novice/posel/banke-v-regiji-in-sloveniji-vse-bolj-uporabljajo-umetno-inteligenco-2844741/",
+   "title": "Banke v regiji in Sloveniji vse bolj stavijo na umetno inteligenco",
+   "site": "Dnevnik.si",
+   "country": "Slovenia",
+   "published": "2026-12-02",
+   "found": "2026-12-02",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "dolar"
+   ],
+   "snippets": [
+    "V zadnjem desetletju je v umetno inteligenco in podatkovno infrastrukturo vložila več kot tri milijarde ameriških dolarjev."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "088be47456b0",
+   "url": "https://www.dnevnik.si/nedeljski/aktualno/dvesto-daril-za-lepse-praznike-2840770/",
+   "title": "Dvesto daril za lepše praznike",
+   "site": "Dnevnik.si",
+   "country": "Slovenia",
+   "published": "2026-12-02",
+   "found": "2026-12-02",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "evrov"
+   ],
+   "snippets": [
+    "Tudi v tej tiskani številki vas že čaka kupon, s katerim se lahko potegujete za privlačno nagrado – sredi decembra bo namreč kar 200 srečnežev prejelo Lidlovo vrednostno kartico v vrednosti 40 evrov za nakup izbranih prazničnih dobrot.",
+    "Med vsemi prejetimi pravilno izpolnjenimi kuponi bo izžrebanih 200 nagrajencev, ki bodo prejeli vrednostno kartico Lidla Slovenija z naloženo vrednostjo 40 evrov."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "0bdba07833b6",
+   "url": "https://sports.walla.co.il/item/3878311",
+   "title": "התחזות, תמונות עירום וקאמבק שמסעיר את הכדורסל האירופי - וואלה ספורט",
+   "site": "Walla Sport",
+   "country": "Israel",
+   "published": "2026-12-02",
+   "found": "2026-12-02",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "דולר"
+   ],
+   "snippets": [
+    "דמארקוס דמוניה חשוד שהתחזה לאישה ודרש מגבר 5,000 דולר באיומים.",
+    "זמן קצר לאחר מכן נדרש הגבר להעביר 5,000 דולר.",
+    "הגבר העביר תשלום חלקי בסך 2,000 דולר ולאחר מכן הגיש תלונה במשטרה."
+   ],
+   "amounts": [
+    "5,000 דולר",
+    "2,000 דולר"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "2494ab355deb",
+   "url": "https://www.2playbook.com/competiciones/malaga-se-queda-con-final-four-champions-league-fiba-junta-aporta-400000-euros_24487_102.html",
+   "title": "Málaga se queda con la Final Four de la Champions League de la FIBA y la Junta aporta 400.000 euros",
+   "site": "2Playbook FIBA",
+   "country": "Spain",
+   "published": "2026-12-02",
+   "found": "2026-12-02",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euros",
+    "sum of money"
+   ],
+   "snippets": [
+    "La Junta de Andalucía pagará 400.000 euros por acoger este evento el próximo mes de mayo de 2027, según datos recabados por Intelligence 2P, la unidad de estrategia e inteligencia de mercado de 2Playbook .",
+    "Se desconoce la aportación de la Diputación de Málaga y el Ayuntamiento de Málaga, si bien Badalona pagó 900.000 euros por albergar el evento en 2026.",
+    "Para la edición de 2023, el consistorio y la institución provincial aportaron 150.000 euros cada una , por lo que se calcula que el canon para la edición de 2027 no se alejará de las cifras de la temporada previa."
+   ],
+   "amounts": [
+    "400.000 euros",
+    "900.000 euros",
+    "150.000 euros",
+    "300.000 euros"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Club Joventut Badalona",
+     "country": "Spain",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 9,000,000 €, salary budget 6,000,000 €",
+      "24/25: budget 9,150,000 €, salary budget 5,750,000 €",
+      "player rows: 25/26 (1)"
+     ]
+    },
+    {
+     "name": "Unicaja Malaga",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 19,000,000 €, salary budget 13,000,000 €",
+      "25/26: budget 17,000,000 €, salary budget 11,500,000 €",
+      "24/25: budget 15,200,000 €, salary budget 10,600,000 €",
+      "player rows: 25/26 (1), 19/20 (1), 17/18 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "2494ab355deb",
+   "url": "https://www.2playbook.com/competiciones/malaga-se-queda-con-final-four-champions-league-fiba-junta-aporta-400000-euros_24487_102.html",
+   "title": "Málaga se queda con la Final Four de la Champions League de la FIBA y la Junta aporta 400.000 euros",
+   "site": "2Playbook BCL",
+   "country": "Spain",
+   "published": "2026-12-02",
+   "found": "2026-12-02",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euros",
+    "sum of money"
+   ],
+   "snippets": [
+    "La Junta de Andalucía pagará 400.000 euros por acoger este evento el próximo mes de mayo de 2027, según datos recabados por Intelligence 2P, la unidad de estrategia e inteligencia de mercado de 2Playbook .",
+    "Se desconoce la aportación de la Diputación de Málaga y el Ayuntamiento de Málaga, si bien Badalona pagó 900.000 euros por albergar el evento en 2026.",
+    "Para la edición de 2023, el consistorio y la institución provincial aportaron 150.000 euros cada una , por lo que se calcula que el canon para la edición de 2027 no se alejará de las cifras de la temporada previa."
+   ],
+   "amounts": [
+    "400.000 euros",
+    "900.000 euros",
+    "150.000 euros",
+    "300.000 euros"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Club Joventut Badalona",
+     "country": "Spain",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 9,000,000 €, salary budget 6,000,000 €",
+      "24/25: budget 9,150,000 €, salary budget 5,750,000 €",
+      "player rows: 25/26 (1)"
+     ]
+    },
+    {
+     "name": "Unicaja Malaga",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 19,000,000 €, salary budget 13,000,000 €",
+      "25/26: budget 17,000,000 €, salary budget 11,500,000 €",
+      "24/25: budget 15,200,000 €, salary budget 10,600,000 €",
+      "player rows: 25/26 (1), 19/20 (1), 17/18 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": true
+  },
   {
    "id": "6d0dc351a3e3",
    "url": "https://www.krepsinis.net/naujiena/eurolygos-treneriai-ant-karstuju-kedziu/354873",
