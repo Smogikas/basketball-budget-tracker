@@ -1,19 +1,28 @@
 {
- "updated": "2026-12-02T22:13+00:00",
+ "updated": "2026-12-03T00:14+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 8,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-02",
    "stop": "reached articles checked before"
   },
   {
    "site": "BasketNews.lt",
-   "checked": 1,
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-02",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "BasketNews.com",
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -21,23 +30,13 @@
    "stop": "no older pages"
   },
   {
-   "site": "BasketNews.com",
-   "checked": 3,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-02",
-   "stop": "no older pages",
-   "skipped_nba": 1
-  },
-  {
    "site": "Krepsinis.net",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-01",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "15min 24sek",
@@ -50,13 +49,12 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 6,
-   "found": 0,
+   "checked": 9,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-16",
-   "stop": "reached start date",
-   "skipped_nba": 1
+   "stop": "reached start date"
   },
   {
    "site": "Israel Hayom",
@@ -105,24 +103,6 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 4,
-   "found": 1,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-02",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Eurohoops GR",
-   "checked": 4,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-02",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Eurohoops TR",
    "checked": 0,
    "found": 0,
    "error": "",
@@ -131,8 +111,26 @@
    "stop": "reached articles checked before"
   },
   {
+   "site": "Eurohoops GR",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-02",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Eurohoops TR",
+   "checked": 1,
+   "found": 1,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-02",
+   "stop": "reached articles checked before"
+  },
+  {
    "site": "Athletiko",
-   "checked": 38,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -141,26 +139,26 @@
   },
   {
    "site": "SDNA",
-   "checked": 5,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
-   "oldest": "2026-12-01",
+   "oldest": "2026-12-02",
    "stop": "reached articles checked before"
   },
   {
    "site": "Sport24",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-02",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 10,
-   "found": 1,
+   "checked": 3,
+   "found": 0,
    "error": "",
    "pages": 3,
    "oldest": "2026-12-02",
@@ -182,15 +180,14 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-12-02",
-   "stop": "no older pages",
-   "skipped_nba": 2
+   "stop": "no older pages"
   },
   {
    "site": "Meridian Sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-02",
    "stop": "reached articles checked before"
   },
@@ -205,16 +202,16 @@
   },
   {
    "site": "Marca",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -223,7 +220,7 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 9,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 3,
@@ -241,12 +238,13 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 1,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-02",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_gambling": 2
   },
   {
    "site": "Basket.zoznam.sk",
@@ -268,20 +266,20 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-02",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball.hr",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-12-02",
+   "pages": 1,
+   "oldest": "",
    "stop": "reached articles checked before"
   },
   {
@@ -304,21 +302,21 @@
   },
   {
    "site": "Sporx",
-   "checked": 11,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-02",
+   "oldest": "2026-12-03",
    "stop": "no older pages"
   },
   {
    "site": "Walla Sport",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-02",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "El Correo",
@@ -385,6 +383,88 @@
   }
  ],
  "items": [
+  {
+   "id": "a863dcadc848",
+   "url": "https://www.pianetabasket.com/euroleague/virtus-bologna-e-olimpia-milano-parte-il-dicembre-di-euroleague-sei-partite-e-la-complessita-dei-calendari",
+   "title": "Virtus Bologna e Olimpia Milano, parte il dicembre di EuroLeague: sei partite e la complessità dei calendari",
+   "site": "PianetaBasket",
+   "country": "Italy",
+   "published": "2026-12-02",
+   "found": "2026-12-03",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Sei partite di EuroLeague nel mese di dicembre per Virtus Bologna e Olimpia Milano, con il derby italiano del 30 dicembre a chiudere il 2026 europeo delle due formazioni."
+   ],
+   "amounts": [
+    "2026 europeo"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Olimpia Milano",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 40,000,000 €, salary budget 25,000,000 €",
+      "25/26: budget 40,511,000 €, salary budget 26,000,000 €",
+      "24/25: budget 38,611,000 €, salary budget 25,230,000 €",
+      "player rows: 26/27 (7), 25/26 (11), 24/25 (5)"
+     ]
+    },
+    {
+     "name": "Virtus Bologna",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 25,000,000 €, salary budget 14,000,000 €",
+      "25/26: budget 29,300,000 €, salary budget 15,000,000 €",
+      "24/25: budget 30,200,000 €, salary budget 20,510,000 €",
+      "player rows: 26/27 (3), 25/26 (9), 24/25 (6)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "48155c74be47",
+   "url": "https://www.eurohoops.net/tr/euroleague-tr/2043947/baskoniada-filistin-bayragi-yasagi-kalkti-polis-geri-adim-atti/",
+   "title": "Baskonia’da Filistin Bayrağı Yasağı Kalktı: Polis Geri Adım Attı",
+   "site": "Eurohoops TR",
+   "country": "Spain",
+   "published": "2026-12-02",
+   "found": "2026-12-03",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "15 binden fazla seyirci kapasitesine sahip Fernando Buesa Arena’da yaklaşık 9 bin kombine sahibinin tribünde yerini alması bekleniyor."
+   ],
+   "amounts": [
+    "9 bin"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Saski Baskonia",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 23,000,000 €, salary budget 13,000,000 €",
+      "25/26: budget 17,000,000 €, salary budget 12,000,000 €",
+      "24/25: budget 16,000,000 €, salary budget 11,300,000 €",
+      "player rows: 25/26 (2), 24/25 (2), 23/24 (4)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
   {
    "id": "c494cf95ed2d",
    "url": "https://www.eurohoops.net/en/euroleague/2043886/euroleague-releases-injury-updates-before-round-15-start/",
