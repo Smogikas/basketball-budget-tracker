@@ -1,28 +1,26 @@
 {
- "updated": "2026-12-04T23:18+00:00",
+ "updated": "2026-12-05T07:55+00:00",
  "warnings": [
-  "Could not read sheet tab Budgets 25/26: 400 Client Error: Bad Request for url: https://doc-0c-9k-sheets.googleusercontent.com/export/3ropqptqom1b57lc45egbob1oo/2ndbbbb760gp96sihn7qlojme8/1796426285000/108586003137531519851/*/1Qt4ijFGDmvoLLHb-gCbcAF9KGts6ZC-RHwWzQw68cZI?format=csv&gid=1153494097"
+  "Could not read sheet tab Budgets 25/26: 400 Client Error: Bad Request for url: https://doc-0c-9k-sheets.googleusercontent.com/export/3ropqptqom1b57lc45egbob1oo/ptaveggqg1fjnlkdmob3djcjrg/1796457320000/108586003137531519851/*/1Qt4ijFGDmvoLLHb-gCbcAF9KGts6ZC-RHwWzQw68cZI?format=csv&gid=1153494097"
  ],
  "run": [
   {
    "site": "Sportando",
-   "checked": 31,
-   "found": 2,
+   "checked": 6,
+   "found": 1,
    "error": "",
-   "pages": 5,
+   "pages": 2,
    "oldest": "2026-12-04",
-   "stop": "reached articles checked before",
-   "skipped_nba": 2
+   "stop": "reached articles checked before"
   },
   {
    "site": "BasketNews.lt",
-   "checked": 9,
-   "found": 5,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-04",
-   "stop": "no older pages",
-   "skipped_gambling": 1
+   "stop": "no older pages"
   },
   {
    "site": "BasketNews.com",
@@ -30,13 +28,13 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-04",
+   "oldest": "2026-12-05",
    "stop": "no older pages"
   },
   {
    "site": "Krepsinis.net",
-   "checked": 8,
-   "found": 0,
+   "checked": 4,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-04",
@@ -44,16 +42,16 @@
   },
   {
    "site": "15min 24sek",
-   "checked": 10,
-   "found": 2,
+   "checked": 2,
+   "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-03",
+   "oldest": "2026-12-04",
    "stop": "no older pages"
   },
   {
    "site": "PianetaBasket",
-   "checked": 32,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -75,28 +73,26 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-04",
+   "oldest": "2026-12-05",
    "stop": "no older pages"
   },
   {
    "site": "Basketfaul",
-   "checked": 6,
-   "found": 0,
+   "checked": 5,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-03",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "no older pages"
   },
   {
    "site": "Basket Dergisi",
-   "checked": 7,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-03",
-   "stop": "reached articles checked before",
-   "skipped_nba": 2
+   "stop": "reached articles checked before"
   },
   {
    "site": "TrendBasket",
@@ -110,24 +106,24 @@
   {
    "site": "Eurohoops EN",
    "checked": 6,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 2,
-   "oldest": "2026-12-03",
+   "oldest": "2026-12-04",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
-   "checked": 26,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 3,
+   "pages": 2,
    "oldest": "2026-12-04",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops TR",
-   "checked": 10,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -136,8 +132,8 @@
   },
   {
    "site": "Athletiko",
-   "checked": 50,
-   "found": 1,
+   "checked": 14,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-04",
@@ -145,34 +141,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 0,
-   "found": 0,
-   "error": "HTTP 403 for https://www.sdna.gr/googlenews.xml",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://www.sdna.gr/googlenews.xml"
-  },
-  {
-   "site": "Sport24",
-   "checked": 38,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-04",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Gazzetta.gr",
-   "checked": 61,
-   "found": 2,
-   "error": "",
-   "pages": 4,
-   "oldest": "2026-12-03",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Telesport",
-   "checked": 4,
+   "checked": 69,
    "found": 1,
    "error": "",
    "pages": 2,
@@ -180,17 +149,44 @@
    "stop": "reached articles checked before"
   },
   {
-   "site": "Mozzart Sport",
-   "checked": 17,
-   "found": 1,
+   "site": "Sport24",
+   "checked": 7,
+   "found": 0,
    "error": "",
    "pages": 1,
+   "oldest": "2026-12-05",
+   "stop": "no older pages"
+  },
+  {
+   "site": "Gazzetta.gr",
+   "checked": 14,
+   "found": 1,
+   "error": "",
+   "pages": 3,
    "oldest": "2026-12-04",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Telesport",
+   "checked": 3,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-04",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Mozzart Sport",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-05",
    "stop": "no older pages"
   },
   {
    "site": "Meridian Sport",
-   "checked": 13,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -203,13 +199,12 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-11-22",
-   "stop": "reached start date",
-   "skipped_nba": 1
+   "oldest": "2026-11-23",
+   "stop": "reached start date"
   },
   {
    "site": "Marca",
-   "checked": 6,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -218,7 +213,7 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 6,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -227,16 +222,16 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 13,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 5,
-   "oldest": "2026-11-28",
-   "stop": "reached articles checked before"
+   "pages": 1,
+   "oldest": "2026-11-29",
+   "stop": "reached start date"
   },
   {
    "site": "Bild Basketball",
-   "checked": 6,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -245,13 +240,13 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 40,
-   "found": 3,
+   "checked": 2,
+   "found": 0,
    "error": "",
-   "pages": 5,
+   "pages": 2,
    "oldest": "2026-12-04",
    "stop": "reached articles checked before",
-   "skipped_gambling": 7
+   "skipped_gambling": 1
   },
   {
    "site": "Basket.zoznam.sk",
@@ -265,7 +260,7 @@
   {
    "site": "Dnevnik.si",
    "checked": 4,
-   "found": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-30",
@@ -273,34 +268,34 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-04",
+   "oldest": "2026-12-05",
    "stop": "no older pages"
   },
   {
    "site": "Basketball.hr",
-   "checked": 4,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
-   "oldest": "2026-12-04",
+   "oldest": "2026-12-05",
    "stop": "reached articles checked before"
   },
   {
    "site": "Z Krainy NBA",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-03",
    "stop": "reached articles checked before"
   },
   {
    "site": "SportoweFakty",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -309,20 +304,20 @@
   },
   {
    "site": "Sporx",
-   "checked": 44,
+   "checked": 11,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-04",
+   "oldest": "2026-12-05",
    "stop": "no older pages"
   },
   {
    "site": "Walla Sport",
-   "checked": 5,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-04",
+   "oldest": "2026-12-05",
    "stop": "no older pages"
   },
   {
@@ -390,6 +385,326 @@
   }
  ],
  "items": [
+  {
+   "id": "7dc2ec22f52e",
+   "url": "https://sportando.basketball/andrea-bargnani-sul-55-e-il-66-uno-deve-sempre-tenere-gli-occhi-aperti-e-adeguarsi-ai-cambiamenti/",
+   "title": "Andrea Bargnani sul 5+5 e il 6+6: Uno deve sempre tenere gli occhi aperti e adeguarsi ai cambiamenti - Sportando",
+   "site": "Sportando",
+   "country": "Italy",
+   "published": "2026-12-05",
+   "found": "2026-12-05",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euro",
+    "sum of money"
+   ],
+   "snippets": [
+    "«Se io spendo 50.000 euro per prendere un giocatore a 12 anni e poi questo va via e io ne prendo 20 e quindi ne perdo 30, poi smetterò di farlo."
+   ],
+   "amounts": [
+    "50.000 euro"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Andrea Costa Imola",
+     "country": "Italy",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 11/12 (1), 10/11 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "99d9ffe0b04d",
+   "url": "https://www.basketnews.lt/news-260744-parkeris-spaudos-konferencijoje-neuzsibuvo-atsisveikino-kandzia-fraze.html#utm_medium=rss&utm_content=news",
+   "title": "Parkeris spaudos konferencijoje neužsibuvo: atsisveikino kandžia fraze",
+   "site": "BasketNews.lt",
+   "country": "France",
+   "published": "2026-12-05",
+   "found": "2026-12-05",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Kalėdiniai rinkiniai nuo 49 €!"
+   ],
+   "amounts": [
+    "49 €"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "ASVEL Basket",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 24,778,000 €, salary budget 7,884,000 €",
+      "25/26: budget 18,689,000 €, salary budget 4,546,000 €",
+      "24/25: budget 16,223,000 €, salary budget 5,584,000 €",
+      "player rows: 26/27 (17), 25/26 (15), 24/25 (14)"
+     ]
+    },
+    {
+     "name": "Panathinaikos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "26/27: budget 64,000,000 €, salary budget 52,600,000 €",
+      "25/26: budget 50,000,000 €, salary budget 39,420,000 €",
+      "24/25: budget 45,154,593 €, salary budget 29,590,000 €",
+      "player rows: 26/27 (18), 25/26 (18), 24/25 (18)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "4a6824f95dac",
+   "url": "https://www.krepsinis.net/naujiena/zalgirio-pazymiai-apstumdyti-aukstaugiai-ir-puolima-bandes-gelbeti-c-edwardsas/354946",
+   "title": "„Žalgirio“ pažymiai: apstumdyti aukštaūgiai ir puolimą bandęs gelbėti C.Edwardsas | Krepsinis.net",
+   "site": "Krepsinis.net",
+   "country": "United Arab Emirates",
+   "published": "2026-12-05",
+   "found": "2026-12-05",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "tukstan"
+   ],
+   "snippets": [
+    "Tokios kūno kalbos negali būti prieš 15 tūkstančių sirgalių ir E.Ulanovas buvo vienas iš tų, kurie bent jau rodė kovingumą."
+   ],
+   "amounts": [
+    "15 tūkst"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Dubai Basketball",
+     "country": "United Arab Emirates",
+     "sheet": [
+      "26/27: budget 32,000,000 €, salary budget 21,000,000 €",
+      "25/26: budget 27,000,000 €, salary budget 18,500,000 €",
+      "24/25: budget 9,000,000 €, salary budget 4,500,000 €",
+      "player rows: 26/27 (7), 25/26 (2), 24/25 (1)"
+     ]
+    },
+    {
+     "name": "Kauno Baltai",
+     "country": "Lithuania",
+     "sheet": [
+      "10/11: budget 173,772 €",
+      "09/10: budget 130,329 €",
+      "08/09: budget 347,544 €"
+     ]
+    },
+    {
+     "name": "Žalgiris Kaunas",
+     "country": "Lithuania",
+     "sheet": [
+      "98/99: budget 910,747€",
+      "26/27: budget 28,600,000 €, salary budget 19,700,000 €",
+      "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
+      "player rows: 26/27 (5), 25/26 (15), 24/25 (15)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Arnas Butkevičius",
+     "sheet": [
+      "25/26 Žalgiris Kaunas: 350,000 €",
+      "24/25 Žalgiris Kaunas: 300,000 €",
+      "23/24 Žalgiris Kaunas: 350,000 €",
+      "22/23 Žalgiris Kaunas: 230,000 €"
+     ]
+    },
+    {
+     "name": "Ąžuolas Tubelis",
+     "sheet": [
+      "26/27 Žalgiris Kaunas: 2,000,000 €",
+      "25/26 Žalgiris Kaunas: 430,000 €",
+      "24/25 Rytas Vilnius: 280,000 €",
+      "23/24 Neptūnas Klaipėda: 98,000 €"
+     ]
+    },
+    {
+     "name": "Edgaras Ulanovas",
+     "sheet": [
+      "26/27 Žalgiris Kaunas: 400,000 €",
+      "25/26 Žalgiris Kaunas: 500,000 €",
+      "24/25 Žalgiris Kaunas: 650,000 €",
+      "23/24 Žalgiris Kaunas: 650,000 €"
+     ]
+    }
+   ],
+   "nba": false
+  },
+  {
+   "id": "d220437ea159",
+   "url": "https://basketfaul.com.tr/blog/tony-perkerdan-basin-toplantisinda-bos-koltuklara-ilk-soru/",
+   "title": "Tony Perker'dan Basın Toplantısında Boş Koltuklara: İlk Soru? - Basketfaul",
+   "site": "Basketfaul",
+   "country": "France",
+   "published": "2026-12-05",
+   "found": "2026-12-05",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "butce"
+   ],
+   "snippets": [
+    "Bilindiği gibi Tony Parker’ın Asya’dan bulduğu esrarengiz bir  kaynak Asvel’e  ciddi yatırım yapacaktı sezon başında; öyle ki Francisco, NW Babb ,Armoni Brooks, Daniel Theis  vs   hep Asvel ile anlaşmışlardı ama bu plan  devlet tarafından veto edilip engellenince Asvel bütçeyi düşürmeye mecbur ol…"
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "ASVEL Basket",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 24,778,000 €, salary budget 7,884,000 €",
+      "25/26: budget 18,689,000 €, salary budget 4,546,000 €",
+      "24/25: budget 16,223,000 €, salary budget 5,584,000 €",
+      "player rows: 26/27 (17), 25/26 (15), 24/25 (14)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Armoni Brooks",
+     "sheet": [
+      "26/27 Valencia Basket: 2,300,000 €"
+     ]
+    },
+    {
+     "name": "Daniel Theis",
+     "sheet": [
+      "26/27 Maccabi Tel Aviv: 1,936,000 €",
+      "25/26 AS Monaco Basket: 1,750,000 €"
+     ]
+    },
+    {
+     "name": "Tony Parker",
+     "sheet": [
+      "26/27 ASVEL Basket: 250,000 €"
+     ]
+    }
+   ],
+   "nba": false
+  },
+  {
+   "id": "fcc72532231a",
+   "url": "https://www.dnevnik.si/novice/slovenija/poste-kakrsno-smo-poznali-ni-vec-2845338/",
+   "title": "Poštarji, ki ne zvonijo več: storitve se krčijo, nezadovoljstvo uporabnikov raste",
+   "site": "Dnevnik.si",
+   "country": "Slovenia",
+   "published": "2026-12-05",
+   "found": "2026-12-05",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "evrov",
+    "milijon",
+    "sum of money"
+   ],
+   "snippets": [
+    "Če so pismonoše leta 1996 raznesli 1,2 milijona pisemskih pošiljk na (delovni) dan, število pisemskih pošiljk pa je naslednja leta še raslo, danes v povprečju dnevno raznosijo dobrega pol milijona pisem.",
+    "Ali manj kot 150 milijonov na leto.",
+    "V letnem poročilu za leto 2025 so na paketnem trgu v notranjem poštnem prometu (sem sodijo tudi pošiljke, ki pridejo iz tujine, nato pa jih pošta dostavi) našteli okoli 31 milijonov paketov, kar pomeni, da glede na njen tržni delež Pošta Slovenije po neuradnih informacijah dostavi okoli 20 milijo…"
+   ],
+   "amounts": [
+    "1,2 milijona",
+    "150 milijonov",
+    "31 milijonov",
+    "20 milijonov",
+    "15 milijonov",
+    "500 milijonov"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "cd87763ab153",
+   "url": "https://www.sdna.gr/mpasket/1493345_tessera-prostima-ston-paok-apo-ton-athlitiko-dikasti-apagoreysi-eisodoy-gia-12",
+   "title": "Τέσσερα πρόστιμα στον ΠΑΟΚ από τον αθλητικό δικαστή – Απαγόρευση εισόδου για 12 μήνες σε φίλαθλο του Ηρακλή",
+   "site": "SDNA",
+   "country": "Greece",
+   "published": "2026-12-04",
+   "found": "2026-12-05",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "ευρω",
+    "χιλιαδ"
+   ],
+   "snippets": [
+    "Ο αθλητικός δικαστής του ΕΣΑΚΕ επέβαλε χρηματικές ποινές συνολικού ύψους 19.100 ευρώ στην ΚΑΕ ΠΑΟΚ και 2.900 ευρώ στην ΚΑΕ Ηρακλής.",
+    "ΗΡΑΚΛΗΣ ΚΑΕ): α) χρηματική ποινή τετρακοσίων (400,00) ευρώ για την πειθαρχική παράβαση της εκφοράς υβριστικών συνθημάτων που είχαν ως αποδέκτη μη φυσικό πρόσωπο και β) χρηματική ποινή δύο χιλιάδων πεντακοσίων (2.500,00) ευρώ για την πειθαρχική παράβαση της ρίψης αντικειμένου που είναι ικανό να πρ…",
+    "ΠΑΟΚ 2004 ΚΑΕ): α) χρηματική ποινή εξακοσίων (600,00) ευρώ για την πειθαρχική παράβαση της εκφοράς απαγορευμένων συνθημάτων που είχαν ως αποδέκτη μη φυσικά πρόσωπα, β) χρηματική ποινή τριών χιλιάδων (3.000,00) ευρώ για την πειθαρχική παράβαση της εκφοράς απαγορευμένων συνθημάτων με αποδέκτη φυσικ…"
+   ],
+   "amounts": [
+    "19.100 ευρώ",
+    "2.900 ευρώ"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "bce931587068",
+   "url": "https://www.gazzetta.gr/basketball/euroleague/2592241/sef-poies-einai-oi-megales-allages-poy-entopistikan-kai-pote-tha",
+   "title": "Νέο ΣΕΦ: Ποιες είναι οι μεγάλες αλλαγές που εντοπίστηκαν και πότε θα μπορεί να μπει ο Ολυμπιακός στην έδρα του",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-12-04",
+   "found": "2026-12-05",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "χιλιαδ"
+   ],
+   "snippets": [
+    "Στις φωτογραφίες, φαίνεται που θα βρίσκονται οι οργανωμένοι φίλοι του Ολυμπιακού , ενώ η χωρητικότητα του γηπέδου θα αυξηθεί και θα πλησιάζει τις 16 χιλιάδες."
+   ],
+   "amounts": [
+    "16 χιλιάδες"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Olympiacos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "26/27: budget 48,000,000 €, salary budget 35,060,000 €",
+      "25/26: budget 44,000,000 €, salary budget 32,600,000 €",
+      "24/25: budget 43,502,143 €, salary budget 29,000,000 €",
+      "player rows: 26/27 (17), 25/26 (19), 24/25 (18)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
   {
    "id": "e984f7c07148",
    "url": "https://sportando.basketball/napoli-faggian-lo-spogliatoio-e-la-nostra-forza-daremo-fastidio/",
