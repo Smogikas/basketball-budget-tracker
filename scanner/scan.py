@@ -34,9 +34,8 @@ CONFIG = os.path.join(ROOT, "config")
 DATA = os.path.join(ROOT, "data")
 
 SHEET_ID = "1Qt4ijFGDmvoLLHb-gCbcAF9KGts6ZC-RHwWzQw68cZI"
-BUDGET_TABS = [
-    ("Budgets 26/27", "269873761", "26/27"),
-    ("Budgets 25/26", "1153494097", "25/26"),
+BUDGET_TABS = [   # (tab name, gid, season used when a section title has no season)
+    ("Budgets current season", "269873761", "26/27"),
     ("Historical Budgets", "1365128025", None),
 ]
 PLAYER_TAB = "207447642"
@@ -307,7 +306,7 @@ def parse_budgets(rows, tab, default_season):
         if not club or norm(club) in ("club", "total", "average"):
             continue
         m = re.search(r"(\d{2})\s?/\s?(\d{2})", section)
-        season = default_season or (f"{m.group(1)}/{m.group(2)}" if m else "")
+        season = f"{m.group(1)}/{m.group(2)}" if m else (default_season or "")
 
         def cell(key):
             i = cols.get(key)
@@ -918,6 +917,15 @@ def main():
     items = new_items + [i for i in previous.get("items", [])
                          if i["id"] not in known and i.get("found", "") >= cutoff]
     items = [i for i in items if i["id"] not in removed]
+    if sheet.budgets or sheet.players:   # refresh "In your sheet" on older rows with today's sheet
+        for i in items:
+            for t in i.get("teams", []):
+                if t.get("name") in sheet.team_rows or sheet.team_country.get(t.get("name")):
+                    t["sheet"] = sheet.team_summary(t["name"])
+            for p in i.get("players", []):
+                key = norm(p.get("name", ""))
+                if key in sheet.player_rows:
+                    p["name"], p["sheet"] = sheet.player_summary(key)
     items.sort(key=lambda i: (i.get("found", ""), i.get("published", "")), reverse=True)
 
     seen_cutoff = (now - dt.timedelta(days=KEEP_SEEN_DAYS)).date().isoformat()
