@@ -1,23 +1,22 @@
 {
- "updated": "2026-12-06T00:09+00:00",
+ "updated": "2026-12-06T07:41+00:00",
  "warnings": [
-  "Could not read sheet tab Budgets 25/26: 400 Client Error: Bad Request for url: https://doc-0c-9k-sheets.googleusercontent.com/export/3ropqptqom1b57lc45egbob1oo/pgebh6447p06515j2c36uebnec/1796515800000/108586003137531519851/*/1Qt4ijFGDmvoLLHb-gCbcAF9KGts6ZC-RHwWzQw68cZI?format=csv&gid=1153494097"
+  "Could not read sheet tab Budgets 25/26: 400 Client Error: Bad Request for url: https://doc-0c-9k-sheets.googleusercontent.com/export/3ropqptqom1b57lc45egbob1oo/ivp7n5sc6ms5hrtug79eh3p87o/1796542890000/108586003137531519851/*/1Qt4ijFGDmvoLLHb-gCbcAF9KGts6ZC-RHwWzQw68cZI?format=csv&gid=1153494097"
  ],
  "run": [
   {
    "site": "Sportando",
-   "checked": 14,
-   "found": 1,
+   "checked": 4,
+   "found": 0,
    "error": "",
-   "pages": 3,
+   "pages": 2,
    "oldest": "2026-12-05",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "BasketNews.lt",
-   "checked": 5,
-   "found": 5,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-05",
@@ -25,16 +24,17 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 3,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-05",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Krepsinis.net",
-   "checked": 15,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -43,7 +43,7 @@
   },
   {
    "site": "15min 24sek",
-   "checked": 4,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -52,7 +52,7 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 32,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -70,11 +70,11 @@
   },
   {
    "site": "Sport5",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-05",
+   "oldest": "2026-12-06",
    "stop": "no older pages"
   },
   {
@@ -88,7 +88,7 @@
   },
   {
    "site": "Basket Dergisi",
-   "checked": 7,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -106,69 +106,24 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-04",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
-   "checked": 14,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-05",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops TR",
-   "checked": 2,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-05",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Athletiko",
-   "checked": 48,
-   "found": 2,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-05",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "SDNA",
-   "checked": 27,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-04",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Sport24",
-   "checked": 21,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-05",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Gazzetta.gr",
-   "checked": 31,
-   "found": 2,
-   "error": "",
-   "pages": 3,
-   "oldest": "2026-12-05",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Telesport",
    "checked": 4,
    "found": 0,
    "error": "",
@@ -177,17 +132,62 @@
    "stop": "reached articles checked before"
   },
   {
-   "site": "Mozzart Sport",
-   "checked": 7,
+   "site": "Athletiko",
+   "checked": 20,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-05",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "SDNA",
+   "checked": 10,
+   "found": 1,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-05",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Sport24",
+   "checked": 3,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-06",
+   "stop": "no older pages"
+  },
+  {
+   "site": "Gazzetta.gr",
+   "checked": 6,
+   "found": 0,
+   "error": "",
+   "pages": 3,
+   "oldest": "2026-12-05",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Telesport",
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-05",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Mozzart Sport",
+   "checked": 3,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-06",
    "stop": "no older pages"
   },
   {
    "site": "Meridian Sport",
-   "checked": 7,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -205,7 +205,7 @@
   },
   {
    "site": "Marca",
-   "checked": 5,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -214,16 +214,16 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 7,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-30",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sportacentrs",
-   "checked": 6,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -236,18 +236,18 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-03",
-   "stop": "no older pages"
+   "oldest": "2026-12-04",
+   "stop": "no older pages",
+   "skipped_gambling": 1
   },
   {
    "site": "Basketball Sphere",
-   "checked": 13,
-   "found": 4,
+   "checked": 1,
+   "found": 0,
    "error": "",
-   "pages": 3,
+   "pages": 2,
    "oldest": "2026-12-05",
-   "stop": "reached articles checked before",
-   "skipped_gambling": 2
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket.zoznam.sk",
@@ -273,16 +273,17 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-05",
-   "stop": "no older pages"
+   "oldest": "2026-12-06",
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Basketball.hr",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-12-06",
+   "pages": 1,
+   "oldest": "",
    "stop": "reached articles checked before"
   },
   {
@@ -291,34 +292,34 @@
    "found": 0,
    "error": "",
    "pages": 2,
-   "oldest": "2026-12-03",
+   "oldest": "2026-12-04",
    "stop": "reached articles checked before"
   },
   {
    "site": "SportoweFakty",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-01",
+   "oldest": "2026-12-02",
    "stop": "no older pages"
   },
   {
    "site": "Sporx",
-   "checked": 34,
+   "checked": 10,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-05",
+   "oldest": "2026-12-06",
    "stop": "no older pages"
   },
   {
    "site": "Walla Sport",
-   "checked": 6,
-   "found": 0,
+   "checked": 8,
+   "found": 1,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-05",
+   "oldest": "2017-04-15",
    "stop": "no older pages"
   },
   {
@@ -386,6 +387,172 @@
   }
  ],
  "items": [
+  {
+   "id": "b934ae611571",
+   "url": "https://www.basketnews.lt/news-260783-ncaa-rekordus-kartojes-butka-ir-pergalingas-stonkaus-benefisas.html#utm_medium=rss&utm_content=news",
+   "title": "NCAA – rekordus kartojęs Butka ir pergalingas Stonkaus benefisas",
+   "site": "BasketNews.lt",
+   "country": "Finland",
+   "published": "2026-12-06",
+   "found": "2026-12-06",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Kalėdiniai rinkiniai nuo 49 €!"
+   ],
+   "amounts": [
+    "49 €"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Bisons Loimaa",
+     "country": "Finland",
+     "sheet": [
+      "26/27: budget 383,000 €, salary budget 289,000 €",
+      "25/26: budget 382,500 €, salary budget 294,000 €",
+      "24/25: budget 325,800 €, salary budget 255,000 €"
+     ]
+    },
+    {
+     "name": "Rytas Vilnius",
+     "country": "Lithuania",
+     "sheet": [
+      "26/27: budget 10,535,000 €, salary budget 5,320,000 €",
+      "25/26: budget 7,078,706 €, salary budget 3,601,701 €",
+      "24/25: budget 5,908,327 €, salary budget 2,952,200 €",
+      "player rows: 98/99 (1), 26/27 (8), 25/26 (13)"
+     ]
+    },
+    {
+     "name": "Saitama Broncos",
+     "country": "Japan",
+     "sheet": [
+      "26/27: salary budget 1,272,498 €",
+      "25/26: budget 3,628,986 €, salary budget 1,094,461 €",
+      "24/25: budget 1,878,147 €, salary budget 619,251 €"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "322bdc48551c",
+   "url": "https://www.sdna.gr/mpasket/1493747_xanthopoylos-den-prepei-na-ta-isopedonoyme-ola-gia-tin-ethniki",
+   "title": "Ξανθόπουλος: «Δεν πρέπει να τα ισοπεδώνουμε όλα για την Εθνική»",
+   "site": "SDNA",
+   "country": "Greece",
+   "published": "2026-12-06",
+   "found": "2026-12-06",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "κασε"
+   ],
+   "snippets": [
+    "Δεν είναι εύκολο γιατί στις δύσκολες στιγμές οι Έλληνες θα σε κρατήσουν, αλλά από την άλλη δε βοηθάει όλο με τους έξι Έλληνες έξι ξένους γιατί ανεβάζουν τα κασέ και αντί να σκεφτούν να πάνε σε μία ομάδα να παίξουν, εμείς βλέπετε χρησιμοποιούμε πάρα πολύ τους Έλληνες, πηγαίνουν στα πολλά λεφτά και…"
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "fc5d0f15487f",
+   "url": "https://www.dnevnik.si/novice/svet/azijski-riz-preplavlja-evropo-italijanski-pridelovalci-pa-ostajajo-s-polnimi-skladisci-2845437/",
+   "title": "Azijski riž preplavlja Evropo, italijanski pridelovalci pa s polnimi skladišči",
+   "site": "Dnevnik.si",
+   "country": "Slovenia",
+   "published": "2026-12-06",
+   "found": "2026-12-06",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "evrov"
+   ],
+   "snippets": [
+    "Turčija je denimo uvedla carino v višini 630 evrov na tono riža, s čimer je praktično ustavila njegov uvoz iz Evrope."
+   ],
+   "amounts": [],
+   "seasons": [
+    "25/26"
+   ],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "7eb93f6b48c9",
+   "url": "https://www.dnevnik.si/nedeljski/prosti-cas/avstrijsko-smucisce-kjer-so-snemali-jamesa-bonda-skriva-prav-posebno-atrakcijo-2844899/",
+   "title": "Avstrijsko smučišče, kjer so snemali Jamesa Bonda, skriva prav posebno atrakcijo",
+   "site": "Dnevnik.si",
+   "country": "Slovenia",
+   "published": "2026-12-06",
+   "found": "2026-12-06",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "evra",
+    "evrov",
+    "sum of money"
+   ],
+   "snippets": [
+    "V sezoni 2026/27 je treba za dnevno smučarsko vozovnico za odrasle v glavni sezoni odšteti 84,50 evra, na vrhuncu sezone pa 86,50 evra.",
+    "Za mladino se cene gibljejo od 67,50 do 69 evrov, za otroke pa od 46,50 do 47,50 evra."
+   ],
+   "amounts": [
+    "84,50 evra",
+    "86,50 evra",
+    "47,50 evra"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "7205e909b322",
+   "url": "https://sports.walla.co.il/item/3878660",
+   "title": "טיילר דורסי בדרך החוצה? ההצעה שהוגשה לאולימפיאקוס - וואלה ספורט",
+   "site": "Walla Sport",
+   "country": "Israel",
+   "published": "2026-12-06",
+   "found": "2026-12-06",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "דולר",
+    "יורו",
+    "מיליון"
+   ],
+   "snippets": [
+    "פאוק סלוניקי מוכנה לפצות את האדומים ב-1.5 מיליון דולר, ולהציע לגארד האמריקאי-יווני כ-3 מיליון דולר לעונה.",
+    "לפי הדיווח באתר \"גזאטה\" היווני, פאוק מוכנה לשלם 1.5 מיליון יורו תמורת השחקן.",
+    "לפי הדיווח, הקבוצה מסלוניקי כבר גיבשה לדורסי הצעה אישית משמעותית במיוחד, הכוללת חוזה רב-שנתי בשווי של יותר מ-3 מיליון יורו לעונה."
+   ],
+   "amounts": [
+    "1.5 מיליון",
+    "3 מיליון",
+    "4 מיליון"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
   {
    "id": "6e9ad6f76c58",
    "url": "https://sportando.basketball/hapoel-gerusalemme-al-lavoro-per-blindare-kenny-lofton-jr-anche-lhapoel-tel-aviv-tra-i-team-interessati-per-la-prossima-stagione/",
