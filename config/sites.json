@@ -32,7 +32,7 @@
     {"name": "Bild Basketball", "country": "Germany", "type": "rss", "url": "https://www.bild.de/feed/sport-mix.xml", "section": "https://www.bild.de/sport/mehr-sport/basketball/startseite-sport-sport-mix-basketball-26394584.bild.html", "general": true},
     {"name": "Basketball Sphere", "country": "", "type": "rss", "url": "https://basketballsphere.com/en/feed/", "section": "https://basketballsphere.com/en/", "next_page": "https://basketballsphere.com/en/feed/?paged={n}"},
     {"name": "Basket.zoznam.sk", "country": "Slovakia", "type": "rss", "url": "https://basket.zoznam.sk/feed/", "section": "https://basket.zoznam.sk/", "next_page": "https://basket.zoznam.sk/feed/?paged={n}"},
-    {"name": "Dnevnik.si", "country": "Slovenia", "type": "rss", "url": "https://www.dnevnik.si/sport/kosarka/rss.xml", "section": "https://www.dnevnik.si/sport/kosarka/"},
+    {"name": "Dnevnik.si", "country": "Slovenia", "type": "listing", "url": "https://www.dnevnik.si/sport/kosarka/", "link_pattern": "/sport/kosarka/.+", "note": "the site's RSS is the whole-site feed, so the basketball section page is read instead"},
     {"name": "Ekipa Svet24", "country": "Slovenia", "type": "listing", "url": "https://ekipa.svet24.si/sport/kosarka", "link_pattern": "/sport/kosarka/"},
     {"name": "Basketball.hr", "country": "Croatia", "type": "listing", "url": "https://basketball.hr/", "link_pattern": "/vijesti/", "next_page": "https://basketball.hr/?page={n}"},
     {"name": "Z Krainy NBA", "country": "Poland", "type": "rss", "url": "https://zkrainynba.com/feed/", "section": "https://zkrainynba.com/", "next_page": "https://zkrainynba.com/feed/?paged={n}"},
