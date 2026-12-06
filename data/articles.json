@@ -1,52 +1,50 @@
 {
- "updated": "2026-12-05T17:15+00:00",
+ "updated": "2026-12-06T00:09+00:00",
  "warnings": [
-  "Could not read sheet tab Budgets 25/26: 400 Client Error: Bad Request for url: https://doc-0c-9k-sheets.googleusercontent.com/export/2plit517she982ovllbgk7mlc8/ckt48uk7cv84ehklnvg7r5admg/1796490955000/108586003137531519851/*/1Qt4ijFGDmvoLLHb-gCbcAF9KGts6ZC-RHwWzQw68cZI?format=csv&gid=1153494097"
+  "Could not read sheet tab Budgets 25/26: 400 Client Error: Bad Request for url: https://doc-0c-9k-sheets.googleusercontent.com/export/3ropqptqom1b57lc45egbob1oo/pgebh6447p06515j2c36uebnec/1796515800000/108586003137531519851/*/1Qt4ijFGDmvoLLHb-gCbcAF9KGts6ZC-RHwWzQw68cZI?format=csv&gid=1153494097"
  ],
  "run": [
   {
    "site": "Sportando",
-   "checked": 34,
+   "checked": 14,
    "found": 1,
    "error": "",
-   "pages": 5,
+   "pages": 3,
    "oldest": "2026-12-05",
    "stop": "reached articles checked before",
-   "skipped_nba": 2
+   "skipped_nba": 1
   },
   {
    "site": "BasketNews.lt",
-   "checked": 9,
+   "checked": 5,
    "found": 5,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-05",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "no older pages"
   },
   {
    "site": "BasketNews.com",
-   "checked": 9,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-05",
-   "stop": "no older pages",
-   "skipped_nba": 2
+   "stop": "no older pages"
   },
   {
    "site": "Krepsinis.net",
-   "checked": 12,
-   "found": 1,
+   "checked": 15,
+   "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-04",
+   "oldest": "2026-12-05",
    "stop": "no older pages"
   },
   {
    "site": "15min 24sek",
-   "checked": 6,
-   "found": 1,
+   "checked": 4,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-04",
@@ -54,11 +52,11 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 49,
+   "checked": 32,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-11-19",
+   "oldest": "2026-11-20",
    "stop": "reached start date"
   },
   {
@@ -72,7 +70,7 @@
   },
   {
    "site": "Sport5",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -81,21 +79,21 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 7,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-03",
+   "oldest": "2026-12-04",
    "stop": "no older pages"
   },
   {
    "site": "Basket Dergisi",
-   "checked": 0,
+   "checked": 7,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x71786838e120>, 'C",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-04",
+   "stop": "reached articles checked before"
   },
   {
    "site": "TrendBasket",
@@ -108,8 +106,8 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 5,
-   "found": 2,
+   "checked": 3,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-04",
@@ -117,8 +115,8 @@
   },
   {
    "site": "Eurohoops GR",
-   "checked": 20,
-   "found": 1,
+   "checked": 14,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-05",
@@ -126,29 +124,26 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 14,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-05",
-   "stop": "reached articles checked before",
-   "skipped_nba": 2,
-   "skipped_gambling": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "Athletiko",
-   "checked": 66,
-   "found": 0,
+   "checked": 48,
+   "found": 2,
    "error": "",
-   "pages": 3,
+   "pages": 2,
    "oldest": "2026-12-05",
-   "stop": "reached articles checked before",
-   "skipped_gambling": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "SDNA",
-   "checked": 37,
-   "found": 2,
+   "checked": 27,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-04",
@@ -156,7 +151,7 @@
   },
   {
    "site": "Sport24",
-   "checked": 25,
+   "checked": 21,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -165,45 +160,43 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 41,
-   "found": 3,
+   "checked": 31,
+   "found": 2,
    "error": "",
-   "pages": 2,
+   "pages": 3,
    "oldest": "2026-12-05",
    "stop": "reached articles checked before"
   },
   {
    "site": "Telesport",
+   "checked": 4,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-05",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Mozzart Sport",
+   "checked": 7,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-05",
+   "stop": "no older pages"
+  },
+  {
+   "site": "Meridian Sport",
    "checked": 7,
    "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-04",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
-  },
-  {
-   "site": "Mozzart Sport",
-   "checked": 12,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-05",
-   "stop": "no older pages",
-   "skipped_nba": 2
-  },
-  {
-   "site": "Meridian Sport",
-   "checked": 9,
-   "found": 1,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-03",
    "stop": "reached articles checked before"
   },
   {
    "site": "Encestando",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -212,7 +205,7 @@
   },
   {
    "site": "Marca",
-   "checked": 3,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -221,11 +214,11 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 9,
-   "found": 1,
+   "checked": 7,
+   "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-11-29",
+   "oldest": "2026-11-30",
    "stop": "no older pages"
   },
   {
@@ -234,12 +227,12 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-11-29",
+   "oldest": "2026-11-30",
    "stop": "reached start date"
   },
   {
    "site": "Bild Basketball",
-   "checked": 15,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -248,13 +241,13 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 46,
-   "found": 3,
+   "checked": 13,
+   "found": 4,
    "error": "",
-   "pages": 6,
-   "oldest": "2026-12-04",
+   "pages": 3,
+   "oldest": "2026-12-05",
    "stop": "reached articles checked before",
-   "skipped_gambling": 7
+   "skipped_gambling": 2
   },
   {
    "site": "Basket.zoznam.sk",
@@ -267,35 +260,34 @@
   },
   {
    "site": "Dnevnik.si",
-   "checked": 0,
-   "found": 0,
+   "checked": 4,
+   "found": 2,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-30",
-   "stop": "reached start date"
+   "stop": "no older pages"
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-05",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "no older pages"
   },
   {
    "site": "Basketball.hr",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "",
+   "pages": 2,
+   "oldest": "2026-12-06",
    "stop": "reached articles checked before"
   },
   {
    "site": "Z Krainy NBA",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -304,7 +296,7 @@
   },
   {
    "site": "SportoweFakty",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -313,7 +305,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 82,
+   "checked": 34,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -322,8 +314,8 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 11,
-   "found": 1,
+   "checked": 6,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-05",
@@ -331,7 +323,7 @@
   },
   {
    "site": "El Correo",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -394,6 +386,717 @@
   }
  ],
  "items": [
+  {
+   "id": "6e9ad6f76c58",
+   "url": "https://sportando.basketball/hapoel-gerusalemme-al-lavoro-per-blindare-kenny-lofton-jr-anche-lhapoel-tel-aviv-tra-i-team-interessati-per-la-prossima-stagione/",
+   "title": "Hapoel Gerusalemme al lavoro per blindare Kenny Lofton Jr, anche l'Hapoel Tel Aviv tra i team interessati per la prossima stagione - Sportando",
+   "site": "Sportando",
+   "country": "Israel",
+   "published": "2026-12-05",
+   "found": "2026-12-06",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "dollar",
+    "milion",
+    "sum of money"
+   ],
+   "snippets": [
+    "Lofton Jr la scorsa estate ha firmato un annuale da circa 1.3 milioni di dollari."
+   ],
+   "amounts": [
+    "1.3 milioni"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Hapoel Tel Aviv",
+     "country": "Israel",
+     "sheet": [
+      "26/27: budget 70,000,000 €, salary budget 43,700,000 €",
+      "25/26: budget 49,400,000 €, salary budget 31,400,000 €",
+      "24/25: budget 25,000,000 €, salary budget 15,700,000 €",
+      "player rows: 26/27 (22), 25/26 (22), 24/25 (17)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "42d009e07f05",
+   "url": "https://www.basketnews.lt/news-260776-murauskas-pagerino-universiteto-rekorda.html#utm_medium=rss&utm_content=news",
+   "title": "Murauskas pagerino universiteto rekordą",
+   "site": "BasketNews.lt",
+   "country": "Italy",
+   "published": "2026-12-05",
+   "found": "2026-12-06",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Kalėdiniai rinkiniai nuo 49 €!"
+   ],
+   "amounts": [
+    "49 €"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Olimpia Milano",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 40,000,000 €, salary budget 25,000,000 €",
+      "25/26: budget 40,511,000 €, salary budget 26,000,000 €",
+      "24/25: budget 38,611,000 €, salary budget 25,230,000 €",
+      "player rows: 26/27 (7), 25/26 (11), 24/25 (5)"
+     ]
+    },
+    {
+     "name": "Perth Wildcats",
+     "country": "Australia",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 5,700,000 €, salary budget 2,706,020 €",
+      "24/25: budget 5,150,000 €, salary budget 2,412,347 €",
+      "player rows: 25/26 (2)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "c3ddfcacb40c",
+   "url": "https://www.basketnews.lt/news-260775-i-antraja-ukrainos-lyga-persikeles-zelionis-surenge-solidu-pasirodyma.html#utm_medium=rss&utm_content=news",
+   "title": "Į antrąją Ukrainos lygą persikėlęs Želionis surengė solidų pasirodymą",
+   "site": "BasketNews.lt",
+   "country": "Ukraine",
+   "published": "2026-12-05",
+   "found": "2026-12-06",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Kalėdiniai rinkiniai nuo 49 €!"
+   ],
+   "amounts": [
+    "49 €"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "BC Khimik",
+     "country": "Ukraine",
+     "sheet": [
+      "08/09: budget 2,600,000 €"
+     ]
+    },
+    {
+     "name": "Rytas Vilnius",
+     "country": "Lithuania",
+     "sheet": [
+      "26/27: budget 10,535,000 €, salary budget 5,320,000 €",
+      "25/26: budget 7,078,706 €, salary budget 3,601,701 €",
+      "24/25: budget 5,908,327 €, salary budget 2,952,200 €",
+      "player rows: 98/99 (1), 26/27 (8), 25/26 (13)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Edgaras Želionis",
+     "sheet": [
+      "21/22 Neptūnas Klaipėda: 75,000 €",
+      "19/20 Afyon Belediyespor: 175,500 €",
+      "19/20 Al Ittihad Alexandria: 36,000 €",
+      "19/20 Al Wehda Mecca: 225,000 €"
+     ]
+    }
+   ],
+   "nba": false
+  },
+  {
+   "id": "9132bd89c778",
+   "url": "https://www.basketnews.lt/news-260774-ispanijos-acb-lygoje-debiutavo-18-metis-lietuvis.html#utm_medium=rss&utm_content=news",
+   "title": "Ispanijos ACB lygoje debiutavo 18-metis lietuvis",
+   "site": "BasketNews.lt",
+   "country": "Spain",
+   "published": "2026-12-05",
+   "found": "2026-12-06",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Kalėdiniai rinkiniai nuo 49 €!"
+   ],
+   "amounts": [
+    "49 €"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Bilbao Surne Basket",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 5,400,000 €, salary budget 2,390,000 €",
+      "25/26: budget 5,400,000 €, salary budget 2,392,576 €",
+      "24/25: budget 4,013,347 €, salary budget 2,155,000 €",
+      "player rows: 21/22 (1), 12/13 (1)"
+     ]
+    },
+    {
+     "name": "CB Tenerife",
+     "country": "Spain",
+     "sheet": [
+      "04/05: budget 3,350,000 €"
+     ]
+    },
+    {
+     "name": "Rytas Vilnius",
+     "country": "Lithuania",
+     "sheet": [
+      "26/27: budget 10,535,000 €, salary budget 5,320,000 €",
+      "25/26: budget 7,078,706 €, salary budget 3,601,701 €",
+      "24/25: budget 5,908,327 €, salary budget 2,952,200 €",
+      "player rows: 98/99 (1), 26/27 (8), 25/26 (13)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Aurimas Majauskas",
+     "sheet": [
+      "25/26 Neptūnas Klaipėda: 50,000 €"
+     ]
+    },
+    {
+     "name": "Ignas Brazdeikis",
+     "sheet": [
+      "25/26 Žalgiris Kaunas: 900,000 €",
+      "24/25 Žalgiris Kaunas: 1,000,000 €",
+      "23/24 Olympiacos B.C.: 900,000 €",
+      "22/23 Žalgiris Kaunas: 700,000 €"
+     ]
+    },
+    {
+     "name": "Laurynas Birutis",
+     "sheet": [
+      "25/26 Žalgiris Kaunas: 400,000 €",
+      "24/25 Žalgiris Kaunas: 350,000 €",
+      "23/24 Žalgiris Kaunas: 220,000 €",
+      "22/23 Žalgiris Kaunas: 170,000 €"
+     ]
+    }
+   ],
+   "nba": false
+  },
+  {
+   "id": "98bbbd70c034",
+   "url": "https://www.basketnews.lt/news-260771-utenoje-nepaluzes-lietkabelis-ir-kosminis-juventus-centro-sou.html#utm_medium=rss&utm_content=news",
+   "title": "Utenoje – nepalūžęs „Lietkabelis“ ir kosminis „Juventus“ centro šou",
+   "site": "BasketNews.lt",
+   "country": "Lithuania",
+   "published": "2026-12-05",
+   "found": "2026-12-06",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Kalėdiniai rinkiniai nuo 49 €!"
+   ],
+   "amounts": [
+    "49 €"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Lietkabelis Panevėžys",
+     "country": "Lithuania",
+     "sheet": [
+      "26/27: budget 2,600,000 €, salary budget 1,200,000 €",
+      "25/26: budget 2,600,000 €, salary budget 1,200,000 €",
+      "24/25: budget 2,300,000 €",
+      "player rows: 26/27 (1), 23/24 (3), 22/23 (1)"
+     ]
+    },
+    {
+     "name": "Utena Juventus",
+     "country": "Lithuania",
+     "sheet": [
+      "26/27: budget 2,200,000 €, salary budget 1,300,000 €",
+      "25/26: budget 1,600,000 €, salary budget 950,000 €",
+      "24/25: budget 1,500,000 €",
+      "player rows: 26/27 (1), 24/25 (1), 23/24 (2)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "461d3e07abb7",
+   "url": "https://www.basketnews.lt/news-260767-pastiprinimas-klaipedoje-neptunas-pasikviete-eurolygos-patirties-turinti-centra.html#utm_medium=rss&utm_content=news",
+   "title": "Pastiprinimas Klaipėdoje: „Neptūnas“ pasikvietė Eurolygos patirties turintį centrą",
+   "site": "BasketNews.lt",
+   "country": "Lithuania",
+   "published": "2026-12-05",
+   "found": "2026-12-06",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Kalėdiniai rinkiniai nuo 49 €!"
+   ],
+   "amounts": [
+    "49 €"
+   ],
+   "seasons": [
+    "16/17",
+    "21/22",
+    "19/20",
+    "23/24",
+    "25/26"
+   ],
+   "teams": [
+    {
+     "name": "Neptūnas Klaipėda",
+     "country": "Lithuania",
+     "sheet": [
+      "26/27: budget 3,308,000 €, salary budget 1,900,000 €",
+      "25/26: budget 2,800,000 €, salary budget 1,220,000 €",
+      "24/25: budget 2,600,000 €",
+      "player rows: 26/27 (3), 25/26 (7), 24/25 (3)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "afe77b859990",
+   "url": "https://www.athletiko.gr/anoigma-fasoyla-se-gio-emvlimatikoy-paragonta-toy-paok-120416",
+   "title": "Ανοιγμα Φασούλα σε γιο εμβληματικού παράγοντα του ΠΑΟΚ για την ΕΟΚ | Athletiko",
+   "site": "Athletiko",
+   "country": "Greece",
+   "published": "2026-12-05",
+   "found": "2026-12-06",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "αποδοχ"
+   ],
+   "snippets": [
+    "Από την πλευρά του, ο Βασίλης Οικονομίδης εξετάζει το ενδεχόμενο αποδοχής της πρότασης."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "25a921a64da6",
+   "url": "https://www.athletiko.gr/xemplokarei-i-ypothesi-ntorsei-gia-ton-paok-to-neo-buyout-poy-zita-o-olympiakos-120398",
+   "title": "«Ξεμπλοκάρει η υπόθεση Ντόρσεϊ για τον ΠΑΟΚ - Το νέο buyout που ζητά ο Ολυμπιακός» | Athletiko",
+   "site": "Athletiko",
+   "country": "Greece",
+   "published": "2026-12-05",
+   "found": "2026-12-06",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "εκατομμυρ",
+    "ευρω"
+   ],
+   "snippets": [
+    "Οι αρχικές του απαιτήσεις, σύμφωνα με την εν λόγω πηγή, κυμαίνονταν σ τα τέσσερα εκατομμύρια ευρώ , ενώ πλέον δεν είναι απίθανο να βρεθεί η «χρυσή τομή» μέσω ενός ποσού που θα ξεπερνάει το 1,5 εκατομμύριο ευρώ .",
+    "Τέλος, το ιταλικό Μέσο ξεκαθαρίζει ότι ο ΠΑΟΚ σκοπεύει να προσφέρει στον 30χρονο σουτέρ με το ελληνικό διαβατήριο, περισσότερα από τρία εκατομμύρια ευρώ σε ετήσια βάση.",
+    "τρέξει τις διαδικασίες, είναι τα δύο εκατομμύρια ευρώ ."
+   ],
+   "amounts": [
+    "1,5 εκατομμύριο"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "54b3383e7822",
+   "url": "https://www.gazzetta.gr/basketball/euroleague/2592642/ntorsei-o-paok-ehei-rixei-sto-trapezi-tin-teliki-toy-protasi-oi-nees",
+   "title": "Ο ΠΑΟΚ έχει ρίξει στο τραπέζι την τελική του πρόταση για τον Ντόρσεϊ - Οι νέες σκέψεις στον Ολυμπιακό",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-12-05",
+   "found": "2026-12-06",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "ευρω"
+   ],
+   "snippets": [
+    "Σε ό,τι αφορά την αποζημίωση που θα χρειαστεί να καταβληθεί στον Ολυμπιακό για να αποδεσμεύσει τον Ντόρσεϊ , οι πληροφορίες του Gazzetta αναφέρουν πως ο ΠΑΟΚ έχει φτάσει μέχρι το 1.500.000 ευρώ.",
+    "Πρόκειται για το ποσό στο οποίο έχουν τοποθετήσει οι «ασπρόμαυροι» το ταβάνι τους, έχοντας παράλληλα διαμορφώσει μια ιδιαίτερα ισχυρή πρόταση προς την πλευρά του παίκτη, με πολυετές συμβόλαιο που ξεπερνά τα 3.000.000 ευρώ ετησίως.",
+    "Αξίζει να επισημανθεί πως στο αρχικό στάδιο των συζητήσεων είχε κυκλοφορήσει από τον ιταλικό Τύπο ως σημείο αναφοράς ένα ποσό της τάξεως των 4.000.000 ευρώ για την αποδέσμευσή του."
+   ],
+   "amounts": [
+    "1.500.000 ευρώ",
+    "3.000.000 ευρώ",
+    "4.000.000 ευρώ"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "a95446ce8a5e",
+   "url": "https://www.gazzetta.gr/basketball/basket-league/2592622/xanthopoylos-oi-ellines-den-pane-se-omada-na-paixoyn-anapayontai",
+   "title": "Ξανθόπουλος: «Οι Έλληνες αντί να πάνε σε μία ομάδα να παίξουν πάνε στα πολλά λεφτά, οι Φενταγίν ζητάνε και το ευρωπαϊκό»",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-12-05",
+   "found": "2026-12-06",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "κασε"
+   ],
+   "snippets": [
+    "Δεν είναι εύκολο γιατί στις δύσκολες στιγμές οι Έλληνες θα σε κρατήσουν, αλλά από την άλλη δε βοηθάει όλο με τους έξι Έλληνες έξι ξένους γιατί ανεβάζουν τα κασέ και αντί να σκεφτούν να πάνε σε μία ομάδα να παίξουν, εμείς βλέπετε χρησιμοποιούμε πάρα πολύ τους Έλληνες, πηγαίνουν στα πολλά λεφτά και…"
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "a1657e156ea2",
+   "url": "https://basketballsphere.com/en/euroleague-turnover-rankings-best-worst-ball-handlers/",
+   "title": "EuroLeague turnover rankings: Top 5 ball-handlers and players at the other end of the list",
+   "site": "Basketball Sphere",
+   "country": "Serbia",
+   "published": "2026-12-05",
+   "found": "2026-12-06",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Based on The Buzzer Lab’s 2026–27 EuroLeague data, the rankings include players with at least 100 field-goal attempts.",
+    "Top 5 EuroLeague players carrying the biggest offensive load"
+   ],
+   "amounts": [
+    "27 EuroLeague",
+    "5 EuroLeague"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 26/27 (4), 25/26 (7), 24/25 (15)"
+     ]
+    },
+    {
+     "name": "Valencia Basket",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 38,000,000 €, salary budget 21,000,000 €",
+      "25/26: budget 35,000,000 €, salary budget 19,000,000 €",
+      "24/25: budget 26,950,000 €, salary budget 17,000,000 €",
+      "player rows: 26/27 (4), 25/26 (3), 24/25 (4)"
+     ]
+    },
+    {
+     "name": "Žalgiris Kaunas",
+     "country": "Lithuania",
+     "sheet": [
+      "98/99: budget 910,747€",
+      "26/27: budget 28,600,000 €, salary budget 19,700,000 €",
+      "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
+      "player rows: 26/27 (5), 25/26 (15), 24/25 (15)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Arijan Lakič",
+     "sheet": [
+      "24/25 KK Partizan: 200,000 €"
+     ]
+    },
+    {
+     "name": "Armoni Brooks",
+     "sheet": [
+      "26/27 Valencia Basket: 2,300,000 €"
+     ]
+    },
+    {
+     "name": "Ąžuolas Tubelis",
+     "sheet": [
+      "26/27 Žalgiris Kaunas: 2,000,000 €",
+      "25/26 Žalgiris Kaunas: 430,000 €",
+      "24/25 Rytas Vilnius: 280,000 €",
+      "23/24 Neptūnas Klaipėda: 98,000 €"
+     ]
+    }
+   ],
+   "nba": false
+  },
+  {
+   "id": "6f9401962f73",
+   "url": "https://basketballsphere.com/en/dimitris-itoudis-antonio-blakeney-hapoel-tel-aviv-tensions/",
+   "title": "Dimitris Itoudis and Antonio Blakeney address Hapoel Tel Aviv practice incident",
+   "site": "Basketball Sphere",
+   "country": "Israel",
+   "published": "2026-12-05",
+   "found": "2026-12-06",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "The uncertainty surrounding Itoudis intensified after Hapoel Tel Aviv suffered an 83–74 EuroLeague defeat to Milano , their sixth loss in seven games in the competition.",
+    "Top 5 EuroLeague players carrying the biggest offensive load"
+   ],
+   "amounts": [
+    "74 EuroLeague",
+    "5 EuroLeague"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "Hapoel Tel Aviv",
+     "country": "Israel",
+     "sheet": [
+      "26/27: budget 70,000,000 €, salary budget 43,700,000 €",
+      "25/26: budget 49,400,000 €, salary budget 31,400,000 €",
+      "24/25: budget 25,000,000 €, salary budget 15,700,000 €",
+      "player rows: 26/27 (22), 25/26 (22), 24/25 (17)"
+     ]
+    },
+    {
+     "name": "Olimpia Milano",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 40,000,000 €, salary budget 25,000,000 €",
+      "25/26: budget 40,511,000 €, salary budget 26,000,000 €",
+      "24/25: budget 38,611,000 €, salary budget 25,230,000 €",
+      "player rows: 26/27 (7), 25/26 (11), 24/25 (5)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Antonio Blakeney",
+     "sheet": [
+      "26/27 Hapoel Tel Aviv: 1,936,000 €",
+      "25/26 Hapoel Tel Aviv: 1,190,000 €",
+      "24/25 Hapoel Tel Aviv: 920,000 €"
+     ]
+    }
+   ],
+   "nba": false
+  },
+  {
+   "id": "239e3cfdff04",
+   "url": "https://basketballsphere.com/en/paris-sign-rodrigue-beaubois/",
+   "title": "Rodrigue Beaubois officially joins Paris after Tyson Etienne injury",
+   "site": "Basketball Sphere",
+   "country": "France",
+   "published": "2026-12-05",
+   "found": "2026-12-06",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Top 5 EuroLeague players carrying the biggest offensive load"
+   ],
+   "amounts": [
+    "5 EuroLeague"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "Paris Basketball",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 30,858,000 €, salary budget 8,177,000 €",
+      "25/26: budget 28,883,000 €, salary budget 7,970,000 €",
+      "24/25: budget 18,885,000 €, salary budget 5,625,000 €",
+      "player rows: 26/27 (17), 25/26 (17), 24/25 (16)"
+     ]
+    },
+    {
+     "name": "Saint - Etienne Basket",
+     "country": "France",
+     "sheet": [
+      "08/09: budget 1,723,000€, salary budget 481,000€",
+      "07/08: salary budget 385,000€",
+      "06/07: salary budget 421,564€"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Tyson Etienne",
+     "sheet": [
+      "26/27 Paris Basketball: 440,000 €"
+     ]
+    }
+   ],
+   "nba": true
+  },
+  {
+   "id": "54b9e1da78bf",
+   "url": "https://basketballsphere.com/en/euroleague-top-offensive-players-nadir-hifi-jared-butler/",
+   "title": "Top 5 EuroLeague players carrying the biggest offensive load",
+   "site": "Basketball Sphere",
+   "country": "France",
+   "published": "2026-12-05",
+   "found": "2026-12-06",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "earn",
+    "million",
+    "salar",
+    "sum of money"
+   ],
+   "snippets": [
+    "Earning an estimated €1.1 million net per season , he could arguably be one of the best-value signings in European basketball.",
+    "For a club getting this level of production and offensive responsibility from a player on that salary, the return on investment is exceptional.",
+    "Paris are getting superstar-level production without having to pay anything close to the salaries commanded by Europe’s highest-paid stars."
+   ],
+   "amounts": [
+    "5 EuroLeague",
+    "€1.1 million"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "Paris Basketball",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 30,858,000 €, salary budget 8,177,000 €",
+      "25/26: budget 28,883,000 €, salary budget 7,970,000 €",
+      "24/25: budget 18,885,000 €, salary budget 5,625,000 €",
+      "player rows: 26/27 (17), 25/26 (17), 24/25 (16)"
+     ]
+    },
+    {
+     "name": "Valencia Basket",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 38,000,000 €, salary budget 21,000,000 €",
+      "25/26: budget 35,000,000 €, salary budget 19,000,000 €",
+      "24/25: budget 26,950,000 €, salary budget 17,000,000 €",
+      "player rows: 26/27 (4), 25/26 (3), 24/25 (4)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Armoni Brooks",
+     "sheet": [
+      "26/27 Valencia Basket: 2,300,000 €"
+     ]
+    }
+   ],
+   "nba": false
+  },
+  {
+   "id": "3105331a3c9b",
+   "url": "https://www.dnevnik.si/sport/hadjar-prvic-s-prvega-mesta-2845558/",
+   "title": "Hadjar prvič s prvega mesta",
+   "site": "Dnevnik.si",
+   "country": "Slovenia",
+   "published": "2026-12-05",
+   "found": "2026-12-06",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "tisoc"
+   ],
+   "snippets": [
+    "Britanec George Russell (Mercedes) je bil tretji z zaostankom 0,204 sekunde, štirikratni svetovni prvak, Nizozemec Max Verstappen (Red Bull), je na četrtem zaostal vsega štiri tisočinke sekunde več."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "9f82ff75cdcb",
+   "url": "https://www.dnevnik.si/nedeljski/prosti-cas/magazin/v-cem-je-skrivnost-znacilnega-letenja-gosi-v-obliki-crke-v-2845559/",
+   "title": "V čem je skrivnost značilnega letenja gosi v obliki črke V?",
+   "site": "Dnevnik.si",
+   "country": "Slovenia",
+   "published": "2026-12-05",
+   "found": "2026-12-06",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "tisoc"
+   ],
+   "snippets": [
+    "Pri dolgih selitvah, ki lahko trajajo več tisoč kilometrov, je takšen prihranek lahko odločilen."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
   {
    "id": "ca2bd8d889ef",
    "url": "https://sportando.basketball/il-mattino-lingresso-di-napoli-in-eurolega-potrebbe-slittare-di-una-stagione/",
