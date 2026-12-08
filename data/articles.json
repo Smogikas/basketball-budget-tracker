@@ -1,26 +1,25 @@
 {
- "updated": "2026-12-07T15:15+00:00",
+ "updated": "2026-12-08T04:25+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 43,
-   "found": 3,
+   "checked": 23,
+   "found": 0,
    "error": "",
-   "pages": 6,
-   "oldest": "2026-12-06",
+   "pages": 4,
+   "oldest": "2026-12-07",
    "stop": "reached articles checked before",
-   "skipped_gambling": 1
+   "skipped_nba": 2
   },
   {
    "site": "BasketNews.lt",
-   "checked": 9,
+   "checked": 5,
    "found": 3,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-06",
+   "oldest": "2026-12-07",
    "stop": "no older pages",
-   "skipped_gambling": 1,
    "skipped_nba": 1
   },
   {
@@ -34,30 +33,30 @@
   },
   {
    "site": "Krepsinis.net",
-   "checked": 15,
+   "checked": 7,
    "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-07",
+   "stop": "no older pages"
+  },
+  {
+   "site": "15min 24sek",
+   "checked": 6,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-06",
    "stop": "no older pages",
-   "skipped_gambling": 1
-  },
-  {
-   "site": "15min 24sek",
-   "checked": 4,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-05",
-   "stop": "no older pages"
+   "skipped_nba": 2
   },
   {
    "site": "PianetaBasket",
-   "checked": 41,
-   "found": 0,
+   "checked": 26,
+   "found": 2,
    "error": "",
    "pages": 1,
-   "oldest": "2026-11-21",
+   "oldest": "2026-11-22",
    "stop": "reached start date",
    "skipped_nba": 1
   },
@@ -72,8 +71,8 @@
   },
   {
    "site": "Sport5",
-   "checked": 8,
-   "found": 1,
+   "checked": 7,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-07",
@@ -85,14 +84,14 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-05",
+   "oldest": "2026-12-06",
    "stop": "no older pages"
   },
   {
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7154f54d9d30>, 'C",
+   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x737abc7a04a0>, 'C",
    "pages": 0,
    "oldest": "",
    "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
@@ -108,47 +107,46 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 8,
-   "found": 1,
+   "checked": 9,
+   "found": 2,
    "error": "",
    "pages": 2,
-   "oldest": "2026-12-05",
+   "oldest": "2026-12-06",
    "stop": "reached articles checked before",
-   "skipped_nba": 1
+   "skipped_nba": 3
   },
   {
    "site": "Eurohoops GR",
-   "checked": 13,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-06",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Eurohoops TR",
    "checked": 15,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-06",
-   "stop": "reached articles checked before",
-   "skipped_nba": 2,
-   "skipped_gambling": 1
-  },
-  {
-   "site": "Athletiko",
-   "checked": 50,
-   "found": 1,
+   "found": 3,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-07",
    "stop": "reached articles checked before"
   },
   {
+   "site": "Eurohoops TR",
+   "checked": 5,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-07",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Athletiko",
+   "checked": 59,
+   "found": 3,
+   "error": "",
+   "pages": 4,
+   "oldest": "2026-12-07",
+   "stop": "reached articles checked before",
+   "skipped_gambling": 1
+  },
+  {
    "site": "SDNA",
-   "checked": 22,
-   "found": 2,
+   "checked": 35,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-06",
@@ -157,7 +155,7 @@
   },
   {
    "site": "Sport24",
-   "checked": 26,
+   "checked": 18,
    "found": 1,
    "error": "",
    "pages": 1,
@@ -166,28 +164,26 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 34,
-   "found": 0,
+   "checked": 30,
+   "found": 3,
    "error": "",
-   "pages": 4,
+   "pages": 3,
    "oldest": "2026-12-06",
-   "stop": "reached articles checked before",
-   "skipped_gambling": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "Telesport",
-   "checked": 6,
-   "found": 0,
+   "checked": 9,
+   "found": 1,
    "error": "",
    "pages": 2,
-   "oldest": "2026-12-06",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
+   "oldest": "2026-12-07",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Mozzart Sport",
-   "checked": 11,
-   "found": 0,
+   "checked": 10,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-07",
@@ -196,75 +192,72 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 15,
-   "found": 2,
+   "checked": 11,
+   "found": 1,
    "error": "",
    "pages": 2,
-   "oldest": "2026-12-05",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
+   "oldest": "2026-12-06",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Encestando",
-   "checked": 0,
-   "found": 0,
+   "checked": 3,
+   "found": 1,
    "error": "",
    "pages": 1,
-   "oldest": "2026-11-25",
+   "oldest": "2026-11-26",
    "stop": "reached start date"
   },
   {
    "site": "Marca",
-   "checked": 8,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "no older pages",
-   "skipped_gambling": 1
+   "stop": "reached start date"
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 9,
-   "found": 0,
+   "checked": 6,
+   "found": 4,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-02",
-   "stop": "no older pages",
-   "skipped_gambling": 1
+   "stop": "no older pages"
   },
   {
    "site": "Sportacentrs",
-   "checked": 8,
+   "checked": 48,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-12-01",
+   "pages": 2,
+   "oldest": "2026-11-28",
    "stop": "reached start date",
-   "skipped_nba": 2
+   "skipped_nba": 3
   },
   {
    "site": "Bild Basketball",
-   "checked": 12,
+   "checked": 11,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-05",
+   "oldest": "2026-12-06",
    "stop": "no older pages"
   },
   {
    "site": "Basketball Sphere",
-   "checked": 17,
-   "found": 3,
+   "checked": 26,
+   "found": 4,
    "error": "",
-   "pages": 3,
-   "oldest": "2026-12-06",
+   "pages": 4,
+   "oldest": "2026-12-07",
    "stop": "reached articles checked before",
-   "skipped_gambling": 2
+   "skipped_gambling": 5
   },
   {
    "site": "Basket.zoznam.sk",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -273,24 +266,6 @@
   },
   {
    "site": "Dnevnik.si",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-07",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Ekipa Svet24",
-   "checked": 5,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-07",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Basketball.hr",
    "checked": 0,
    "found": 0,
    "error": "",
@@ -299,27 +274,45 @@
    "stop": "reached articles checked before"
   },
   {
-   "site": "Z Krainy NBA",
-   "checked": 5,
-   "found": 1,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-06",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
-  },
-  {
-   "site": "SportoweFakty",
-   "checked": 1,
+   "site": "Ekipa Svet24",
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-02",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Basketball.hr",
+   "checked": 2,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-07",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Z Krainy NBA",
+   "checked": 3,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-06",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "SportoweFakty",
+   "checked": 5,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-04",
+   "stop": "no older pages",
+   "skipped_gambling": 1
   },
   {
    "site": "Sporx",
-   "checked": 58,
+   "checked": 32,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -328,8 +321,8 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 12,
-   "found": 0,
+   "checked": 8,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-07",
@@ -337,7 +330,7 @@
   },
   {
    "site": "El Correo",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -346,13 +339,12 @@
   },
   {
    "site": "Gigantes",
-   "checked": 6,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-06",
-   "stop": "reached articles checked before",
-   "skipped_nba": 2
+   "stop": "reached articles checked before"
   },
   {
    "site": "2Playbook ACB",
@@ -374,13 +366,12 @@
   },
   {
    "site": "2Playbook FIBA",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-12-07",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
+   "pages": 1,
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "2Playbook BCL",
@@ -402,6 +393,1161 @@
   }
  ],
  "items": [
+  {
+   "id": "40001f5561f2",
+   "url": "https://www.eurohoops.net/en/nba-news/2046260/giannis-antetokounmpo-investments-chicago-nba/",
+   "title": "Giannis’ family office reportedly invests $60 million in Chicago real estate",
+   "site": "Eurohoops EN",
+   "country": "Italy",
+   "published": "2026-12-08",
+   "found": "2026-12-08",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "million",
+    "sum of money"
+   ],
+   "snippets": [
+    "Spending $60 million on Chicago apartments, Giannis Antetokounmpo’s family office Ante Inc.",
+    "Giannis Antetokounmpo does not live in Chicago, though his family office, Ante Inc., spent roughly $60 million on three Uptown apartment buildings in 2026.",
+    "As recently reported by The Real Deal, the family business and investment company paid $17.6 million to JAB Real Estate for The Balaban Apartments at West Lawrence Avenue."
+   ],
+   "amounts": [
+    "$60 million",
+    "$17.6 million",
+    "$19.25 million",
+    "$324,000",
+    "$21 million",
+    "$13.5 million",
+    "$1.8 million"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "Andrea Costa Imola",
+     "country": "Italy",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 11/12 (1), 10/11 (1)"
+     ]
+    },
+    {
+     "name": "Sporting Athens B.C.",
+     "country": "Greece",
+     "sheet": [
+      "99/00: budget 1,230,126 €"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "cd575c493e17",
+   "url": "https://www.sdna.gr/mpasket/1494423_o-maikl-tzorntan-ekane-dorea-20-ekat-dolarion-gia-ti-stirixi-proin-paikton-toy-nba",
+   "title": "Ο Μάικλ Τζόρνταν έκανε δωρεά 20 εκατ. δολαρίων για τη στήριξη πρώην παικτών του NBA",
+   "site": "SDNA",
+   "country": "Greece",
+   "published": "2026-12-08",
+   "found": "2026-12-08",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "δολαρι",
+    "εκατομμυρ"
+   ],
+   "snippets": [
+    "Σε μία σπουδαία κίνηση κοινωνικής προσφοράς προχώρησε ο ζωντανός θρύλος του παγκόσμιου μπάσκετ, Μάικλ Τζόρνταν, καθώς δώρισε 20 εκατομμύρια δολάρια στο NBA Players Legacy Fund."
+   ],
+   "amounts": [
+    "20 εκατ",
+    "20 εκατομμύρια"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "7eec3f383481",
+   "url": "https://telesport.rs/2026/12/08/bruks-i-njegova-buducnost-vec-dolaze-na-dnevni-red/",
+   "title": "Bruks i njegova budućnost već dolaze na dnevni red? - Telesport",
+   "site": "Telesport",
+   "country": "Montenegro",
+   "published": "2026-12-08",
+   "found": "2026-12-08",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "evra",
+    "milion",
+    "sum of money",
+    "ugovor"
+   ],
+   "snippets": [
+    "Za francuski klub ga veže druga godina ugovora po kojoj bi prihodovao 2,5 miliona evra neto, navodi pomenuti španski portal."
+   ],
+   "amounts": [
+    "2,5 miliona"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Buducnost",
+     "country": "Montenegro",
+     "sheet": [
+      "26/27: budget 7,000,000 €, salary budget 5,400,000 €",
+      "25/26: budget 5,670,000 €, salary budget 4,200,000 €",
+      "24/25: budget 5,200,000 €, salary budget 3,800,000 €",
+      "player rows: 25/26 (1), 24/25 (1), 18/19 (10)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "4e0bc4152381",
+   "url": "https://www.basketnews.lt/news-260859-itampos-kreciamoje-hapoel-itoudzio-zinute-apie-butinus-pokycius.html#utm_medium=rss&utm_content=news",
+   "title": "Įtampos krečiamoje „Hapoel“ – Itoudžio žinutė apie būtinus pokyčius",
+   "site": "BasketNews.lt",
+   "country": "France",
+   "published": "2026-12-07",
+   "found": "2026-12-08",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Kalėdiniai rinkiniai nuo 49 €!"
+   ],
+   "amounts": [
+    "49 €"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "ASVEL Basket",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 24,778,000 €, salary budget 7,884,000 €",
+      "25/26: budget 18,689,000 €, salary budget 4,546,000 €",
+      "24/25: budget 16,223,000 €, salary budget 5,584,000 €",
+      "player rows: 26/27 (17), 25/26 (15), 24/25 (14)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "fccaa128a06a",
+   "url": "https://www.basketnews.lt/news-260853-siauliu-situacija-europos-taureje-ivertines-songaila-bukime-biedni-bet-teisingi.html#utm_medium=rss&utm_content=news",
+   "title": "Songaila – apie „Šiaulių“ nesėkmių seriją: „Viskas susidėlioja į savo vietas“",
+   "site": "BasketNews.lt",
+   "country": "Lithuania",
+   "published": "2026-12-07",
+   "found": "2026-12-08",
+   "type": [
+    "Budget",
+    "Amount"
+   ],
+   "keywords": [
+    "biudzet",
+    "sum of money"
+   ],
+   "snippets": [
+    "Kur mes esame ir prieš kokias organizacijas žaidžiame – su patirtimi, su biudžetais, su istorija.",
+    "Kalėdiniai rinkiniai nuo 49 €!"
+   ],
+   "amounts": [
+    "49 €"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "BC Šiauliai",
+     "country": "Lithuania",
+     "sheet": [
+      "26/27: budget 2,300,000 €, salary budget 1,200,000 €",
+      "25/26: budget 2,000,000 €, salary budget 1,100,000 €",
+      "24/25: budget 1,500,000 €, salary budget 808,539 €",
+      "player rows: 26/27 (1), 25/26 (2), 22/23 (3)"
+     ]
+    },
+    {
+     "name": "Frankfurt Skyliners",
+     "country": "Germany",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 6,380,000 €, salary budget 2,210,000 €",
+      "24/25: budget 5,200,000 €, salary budget 2,240,000 €",
+      "player rows: 24/25 (1), 21/22 (1)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Darius Songaila",
+     "sheet": [
+      "14/15 Žalgiris Kaunas: 100,000 €",
+      "08/09 Washington Wizards: 1,430,000 €"
+     ]
+    }
+   ],
+   "nba": false
+  },
+  {
+   "id": "e4acc74be8d0",
+   "url": "https://www.basketnews.lt/news-260851-pries-maca-kaune-i-baskonia-rikiuote-grizo-sedekerskis-ir-vidurio-puolejas.html#utm_medium=rss&utm_content=news",
+   "title": "Prieš mačą Kaune į „Baskonia“ rikiuotę grįžo Sedekerskis ir vidurio puolėjas",
+   "site": "BasketNews.lt",
+   "country": "Spain",
+   "published": "2026-12-07",
+   "found": "2026-12-08",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Kalėdiniai rinkiniai nuo 49 €!"
+   ],
+   "amounts": [
+    "49 €"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Saski Baskonia",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 23,000,000 €, salary budget 13,000,000 €",
+      "25/26: budget 17,000,000 €, salary budget 12,000,000 €",
+      "24/25: budget 16,000,000 €, salary budget 11,300,000 €",
+      "player rows: 25/26 (2), 24/25 (3), 23/24 (4)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "92e8fddb0abd",
+   "url": "https://www.15min.lt/24sek/naujiena/lietuva/songaila-apie-pavojingus-vokiecius-isibegejusius-centrus-ir-realybe-europos-taureje-875-2823292?utm_source=rssfeed_24sek&utm_medium=rss&utm_campaign=rssfeed",
+   "title": "Songaila – apie pavojingus vokiečius, įsibėgėjusius centrus ir realybę Europos taurėje",
+   "site": "15min 24sek",
+   "country": "Lithuania",
+   "published": "2026-12-07",
+   "found": "2026-12-08",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "biudzet"
+   ],
+   "snippets": [
+    "Kur mes esame ir prieš kokias organizacijas žaidžiame – su patirtimi, su biudžetais, su istorija."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "BC Šiauliai",
+     "country": "Lithuania",
+     "sheet": [
+      "26/27: budget 2,300,000 €, salary budget 1,200,000 €",
+      "25/26: budget 2,000,000 €, salary budget 1,100,000 €",
+      "24/25: budget 1,500,000 €, salary budget 808,539 €",
+      "player rows: 26/27 (1), 25/26 (2), 22/23 (3)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Darius Songaila",
+     "sheet": [
+      "14/15 Žalgiris Kaunas: 100,000 €",
+      "08/09 Washington Wizards: 1,430,000 €"
+     ]
+    }
+   ],
+   "nba": false
+  },
+  {
+   "id": "dd0f018b130a",
+   "url": "https://www.pianetabasket.com/nba/michael-jordan-1984-venduta-allasta-una-storica-copertina-di-sports-illustrated-per-561000",
+   "title": "Michael Jordan 1984. Venduta all'asta una storica copertina di Sports Illustrated per $ 561.000",
+   "site": "PianetaBasket",
+   "country": "Italy",
+   "published": "2026-12-07",
+   "found": "2026-12-08",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "milion",
+    "sum of money"
+   ],
+   "snippets": [
+    "Dalle maglie indossate durante le partite alle figurine, passando per le scarpe autografate e le riviste storiche, il mercato dei memorabilia sportivi è diventato un business milionario.",
+    "10, 1984 Sports Illustrated Michael Jordan 1st Pro Cover (Newsstand): $561,200"
+   ],
+   "amounts": [
+    "$ 561.000",
+    "$561,200"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "e84c642edcee",
+   "url": "https://www.pianetabasket.com/mercato/barcellona-autorizza-un-extra-budget-per-un-rinforzo-dainja-resta-nel-mirino",
+   "title": "Barcellona autorizza un extra budget per un rinforzo: Dainja resta nel mirino",
+   "site": "PianetaBasket",
+   "country": "Italy",
+   "published": "2026-12-07",
+   "found": "2026-12-08",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "budget"
+   ],
+   "snippets": [],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "ASD Barcellona Basket",
+     "country": "Italy",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 12/13 (2), 11/12 (1)"
+     ]
+    },
+    {
+     "name": "CB Girona",
+     "country": "Spain",
+     "sheet": [
+      "07/08: budget 7,500,000 €",
+      "04/05: budget 3,600,000 €",
+      "player rows: 05/06 (1)"
+     ]
+    },
+    {
+     "name": "FC Barcelona Basquet",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 45,000,000 €, salary budget 36,000,000 €",
+      "25/26: budget 37,787,000 €, salary budget 28,862,000 €",
+      "24/25: budget 41,717,000 €, salary budget 31,602,000 €",
+      "player rows: 97/98 (2), 26/27 (5), 25/26 (2)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "911827dd4819",
+   "url": "https://www.eurohoops.net/en/eurocup/2046089/luka-pavicevic-takes-over-as-slask-wroclaw-head-coach/",
+   "title": "Slask Wroclaw appoints Luka Pavicevic, signs AJ Slaughter",
+   "site": "Eurohoops EN",
+   "country": "Poland",
+   "published": "2026-12-07",
+   "found": "2026-12-08",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "The experienced American-born Polish international has made 127 EuroCup appearances, scoring 1,577 points."
+   ],
+   "amounts": [
+    "127 EuroCup"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "Slask Wroclaw",
+     "country": "Poland",
+     "sheet": [
+      "26/27: budget 3,820,993€, salary budget 2,100,000 €",
+      "25/26: budget 3,082,889 €, salary budget 1,600,000 €",
+      "24/25: budget 2,956,515 €",
+      "player rows: 19/20 (1)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "AJ Slaughter",
+     "sheet": [
+      "18/19 ASVEL Basket: 257,776 €",
+      "16/17 SIG Strasbourg: 220,000 €",
+      "14/15 Panathinaikos B.C.: 225,000 €"
+     ]
+    }
+   ],
+   "nba": false
+  },
+  {
+   "id": "6e905dc9a2f6",
+   "url": "https://www.eurohoops.net/el/trademarks-el/2046086/euroleague-legends-by-stoiximan-gia-spanouli-ine-o-protos-pou-kani-kritiki-ston-idio-ton-eafto-tou/",
+   "title": "Euroleague Legends by Stoiximan για Σπανούλη: “Είναι ο πρώτος που κάνει κριτική στον ίδιο τον εαυτό του”",
+   "site": "Eurohoops GR",
+   "country": "Greece",
+   "published": "2026-12-07",
+   "found": "2026-12-08",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "εκατομμυρ"
+   ],
+   "snippets": [
+    "Όλοι πάνω-κάτω γνωρίζουν ο ένας τον άλλον και ξέρουν πόσα εκατομμύρια ώρες έχουν αφιερώσει και ο Βασίλης και ο Νίκος στο κομμάτι του μπάσκετ."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "72428ad73e2f",
+   "url": "https://www.eurohoops.net/el/euroleague-el-2/2046074/evroligka-nba-fantazi-apithani-i-metaxi-tous-sinergasia/",
+   "title": "Ευρωλίγκα & NBA: Φαντάζει απίθανη η μεταξύ τους συνεργασία",
+   "site": "Eurohoops GR",
+   "country": "Greece",
+   "published": "2026-12-07",
+   "found": "2026-12-08",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "δολαρι"
+   ],
+   "snippets": [
+    "Από την πλευρά τους, τα στελέχη της Ευρωλίγκας υποστηρίζουν ότι το NBA χρειάζεται τη συνεργασία τους για να πετύχει, δεδομένου ότι το κόστος εισόδου για τις ομάδες είναι πολύ υψηλό και ενδεχομένως να ξεπερνά το 1 δισεκατομμύριο δολάρια ."
+   ],
+   "amounts": [],
+   "seasons": [
+    "28/29"
+   ],
+   "teams": [],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "bc92d54a64e4",
+   "url": "https://www.eurohoops.net/el/ellada/2046076/o-d-papanikolaou-ke-thrili-tou-ellinikou-basket-enonoun-tis-dinamis-tous-gia-kalo-skopo-ston-dioniso/",
+   "title": "Ο Δ. Παπανικολάου και θρύλοι του ελληνικού μπάσκετ ενώνουν τις δυνάμεις τους για καλό σκοπό στον Διόνυσο",
+   "site": "Eurohoops GR",
+   "country": "Greece",
+   "published": "2026-12-07",
+   "found": "2026-12-08",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "αποδοχ"
+   ],
+   "snippets": [
+    "Με κεντρικό μήνυμα «Τα παιδιά παίζουν και προσφέρουν» , την Κυριακή 13 Δεκεμβρίου στις 12:00 , σπουδαίοι αθλητές, ανάμεσά τους και ο Δημήτρης Παπανικολάου , δίνουν το δικό τους παράδειγμα προσφοράς και αλληλεγγύης μέσα από το μπάσκετ, αναδεικνύοντας παράλληλα τη σημασία της αποδοχής και της συμπε…"
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "57a82a45d231",
+   "url": "https://www.athletiko.gr/i-asist-toy-maikl-tzorntan-dorise-20-ekatommyria-sto-tameio-klironomias-ton-paikton-toy-nba-120966",
+   "title": "Η… ασίστ του Μάικλ Τζόρνταν: Δώρισε 20 εκατομμύρια στο «Ταμείο Κληρονομιάς» των παικτών του NBA | Athletiko",
+   "site": "Athletiko",
+   "country": "Greece",
+   "published": "2026-12-07",
+   "found": "2026-12-08",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "δολαρι",
+    "εκατομμυρ"
+   ],
+   "snippets": [
+    "Ο θρύλος του NBA ενισχύει με 20 εκατομμύρια δολάρια τη στήριξη πρώην παικτών που αντιμετωπίζουν σοβαρές δυσκολίες.",
+    "Αυτή τη φορά όμως, επέλεξε να βάλει το χέρι στην τσέπη κι όταν το έβγαλε κρατούσε 20 εκατομμύρια δολάρια, τα οποία τα δώρισε στο Ταμείο Κληρονομιάς των Παικτών του NBA (Players Legacy Fund)."
+   ],
+   "amounts": [
+    "20 εκατομμύρια"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "d4659af0e067",
+   "url": "https://www.athletiko.gr/to-sports-illustrated-toy-1984-me-ton-maikl-tzorntan-sto-exofyllo-axizei-mia-perioysia-120940",
+   "title": "Το Sports Illustrated του 1984 με τον Μάικλ Τζόρνταν στο εξώφυλλο αξίζει μία περιουσία | Athletiko",
+   "site": "Athletiko",
+   "country": "Greece",
+   "published": "2026-12-07",
+   "found": "2026-12-08",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "δολαρι",
+    "εκατομμυρ"
+   ],
+   "snippets": [
+    "ατσαλάκωτο και συλλεκτικό τεύχος του ιστορικού περιοδικού πωλήθηκε για περισσότερα από 500.000 δολάρια!",
+    "Πίσω από τον κόσμο των αθλητικών memorabilia έχει αναπτυχθεί μια ολόκληρη αγορά, με δημοπρασίες εκατομμυρίων, εξειδικευμένους οίκους, εταιρείες πιστοποίησης και τιμές που ανεβοκατεβαίνουν ανάλογα με τη σπανιότητα, την ιστορία και τη ζήτηση.",
+    "Το τελευταίο εντυπωσιακό παράδειγμα έρχεται από τον Μάικλ Τζόρνταν (ποιον άλλον;) και ένα ιστορικό εξώφυλλο του «Sports Illustrated», που άλλαξε χέρια έναντι ποσού άνω του μισού εκατομμυρίου δολαρίων."
+   ],
+   "amounts": [
+    "2,19 εκατομμυρίων",
+    "14 εκατομμυρίων",
+    "24,12 εκατομμυρίων"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "a7b2a55c19ed",
+   "url": "https://www.athletiko.gr/i-istoriki-vareze-epistrefei-sto-proskinio-kai-o-karntinale-ependyei-gia-na-mpei-sto-nba-europe-120916",
+   "title": "Η ιστορική Βαρέζε επιστρέφει στο προσκήνιο και ο Καρντινάλε επενδύει για να μπει στο NBA Europe | Athletiko",
+   "site": "Athletiko",
+   "country": "Greece",
+   "published": "2026-12-07",
+   "found": "2026-12-08",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "δολαρι"
+   ],
+   "snippets": [
+    "Η επενδυτική του εταιρεία, που διαχειρίζεται κεφάλαια άνω των 21 δισεκατομμυρίων δολαρίων, έχει ήδη παρουσία σε σημαντικούς αθλητικούς οργανισμούς, όπως οι Boston Red Sox και η Λίβερπουλ , μέσω του Fenway Sports Group ."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "7fb8cc044e7e",
+   "url": "https://www.sport24.gr/basket/olimpiakos-ti-marka-einai-kai-poso-kostizei-to-entiposiako-palto-tou-fournie-pou-magnitise-ta-vlemmata-stin-premiera-tou-13-years-later/",
+   "title": "Ολυμπιακός: Τι μάρκα είναι και πόσο κοστίζει το εντυπωσιακό παλτό του Φουρνιέ που μαγνήτισε τα βλέμματα στην πρεμιέρα του \"13 Years Later\"",
+   "site": "Sport24",
+   "country": "Greece",
+   "published": "2026-12-07",
+   "found": "2026-12-08",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "ευρω"
+   ],
+   "snippets": [
+    "Πρόκειται για το μοντέλο Short Carcoat, που ανήκει στη χειμερινή συλλογή του οίκου για το 2026 και η τιμή του στην επίσημη ιστοσελίδα της εταιρείας ανέρχεται στα 3.300 ευρώ ."
+   ],
+   "amounts": [
+    "3.300 ευρώ"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "2c3b91fc8a08",
+   "url": "https://www.gazzetta.gr/basketball/euroleague/2593222/itoydis-mitsits-enas-polemos-poy-apeilei-na-tinaxei-ti-hapoel-tel",
+   "title": "Μύλος στη Χάποελ: Ιτούδης και Μίτσιτς σε τροχιά σύγκρουσης, η δύσκολη εξίσωση του Γιανάι",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-12-07",
+   "found": "2026-12-08",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "εκατομμυρ",
+    "ευρω",
+    "συμβολαι"
+   ],
+   "snippets": [
+    "Ο Ιτούδης ή ο Μίτσιτς; Στη μέση βρίσκεται ο Οφέρ Γιανάι και ένα συμβόλαιο 4,5 εκατομμυρίων ευρώ τον χρόνο.",
+    "Το συμβόλαιο του Μίτσιτς, που φτάνει τα 4.5 εκατομμύρια ευρώ ετησίως, δεν επιτρέπει εύκολες κινήσεις ούτε αφήνει πολλά περιθώρια για μια απλή λύση του προβλήματος."
+   ],
+   "amounts": [
+    "4,5 εκατομμυρίων",
+    "4.5 εκατομμύρια"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "873085c2c2f8",
+   "url": "https://www.gazzetta.gr/basketball/euroleague/2593204/nba-europe-kai-euroleague-giati-einai-se-oriako-simeio-oi",
+   "title": "Σε «τεντωμένο σκοινί» οι διαπραγματεύσεις για συμφωνία ανάμεσα στο ΝΒΑ Europe και την Euroleague",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-12-07",
+   "found": "2026-12-08",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "δολαρι",
+    "εκατομμυρ"
+   ],
+   "snippets": [
+    "Οι ομάδες θα κληθούν να καταβάλουν αντίτιμο εισόδου που θα ανέρχεται σε εκατοντάδες εκατομμύρια δολάρια και, σε ορισμένες περιπτώσεις, ενδέχεται να φτάσει ακόμη και το ένα δισεκατομμύριο δολάρια.",
+    "Το NBA έχει ανακοινώσει ότι προετοιμάζει επενδυτικό ταμείο ύψους σχεδόν 11 δισεκατομμυρίων δολαρίων για την κατασκευή νέων γηπέδων και την αναβάθμιση υφιστάμενων εγκαταστάσεων στην Ευρώπη, με τη συμμετοχή κορυφαίων αμερικανικών επενδυτικών εταιρειών."
+   ],
+   "amounts": [],
+   "seasons": [
+    "28/29"
+   ],
+   "teams": [],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "d4db50d92e51",
+   "url": "https://www.gazzetta.gr/basketball/nba/2593157/gia-ayto-einai-o-goat-o-maikl-tzorntan-dorise-20-ekat-dolaria-gia-ti-stirixi",
+   "title": "Η μυθική κίνηση του GOAT: Ο Μάικλ Τζόρνταν έκανε δωρεά 20 εκατ. δολαρίων για να στηρίξει πρώην παίκτες του ΝΒΑ που δυσκολεύονται!",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-12-07",
+   "found": "2026-12-08",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "δολαρι",
+    "εκατομμυρ"
+   ],
+   "snippets": [
+    "Ο έξι φορές πρωταθλητής του NBA ανακοίνωσε μια σπουδαία δωρεά ύψους 20 εκατομμυρίων δολαρίων, με στόχο να στηρίξει πρώην παίκτες του NBA και του ABA που βρίσκονται αντιμέτωποι με οικονομικές και άλλες δυσκολίες.",
+    "Συγκεκριμένα, ο «Air Jordan» παρουσίασε το πρόγραμμα Jordan Assist , μέσω του οποίου θα συνεισφέρει 20 εκατομμύρια δολάρια στο NBA Players’ Legacy Fund, ενισχύοντας ουσιαστικά τους πρώην επαγγελματίες καλαθοσφαιριστές που έχουν ανάγκη.",
+    "Με τη δωρεά των 20 εκατομμυρίων δολαρίων, στέλνει ένα ηχηρό μήνυμα σε όσους συνέβαλαν στην ιστορία του αθλήματος πως η προσφορά τους δεν ξεχνιέται και κανείς δεν πρέπει να αισθάνεται εγκαταλελειμμένος μετά το τέλος της καριέρας του."
+   ],
+   "amounts": [
+    "20 εκατ",
+    "20 εκατομμυρίων",
+    "20 εκατομμύρια"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "276249ec339d",
+   "url": "https://www.mozzartsport.com/kosarka/vesti/kss-izneo-niz-teskih-optuzbi-na-racun-ivana-grujina-i-zatrazio-vanredne-izbore-u-ksv/560766",
+   "title": "KSS izneo niz teških optužbi na račun Ivana Grujina i zatražio vanredne izbore u KSV | Mozzart Sport",
+   "site": "Mozzart Sport",
+   "country": "Serbia",
+   "published": "2026-12-07",
+   "found": "2026-12-08",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "budzet"
+   ],
+   "snippets": [
+    "Prijava je podneta Pokrajinskom sekretarijatu – Pokrajinskoj sportskoj inspekciji, Ministarstvu finansija RS – Sektoru za budžetsku inspekciju, Agenciji za sprečavanje korupcije i Višem javnom tužilaštvu u Novom Sadu – Posebnom odeljenju za suzbijanje korupcije."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 26/27 (4), 25/26 (7), 24/25 (15)"
+     ]
+    },
+    {
+     "name": "KK Dinamo Pančevo",
+     "country": "Serbia",
+     "sheet": [
+      "25/26: budget 139,428 €, salary budget 108,754 €",
+      "24/25: budget 42,867 €",
+      "23/24: budget 69,317 €"
+     ]
+    },
+    {
+     "name": "KK Hercegovac",
+     "country": "Serbia",
+     "sheet": [
+      "25/26: budget 146,041 €, salary budget 113,912 €",
+      "24/25: budget 37,884 €",
+      "23/24: budget 67,747 €"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "af3ffd03f3e0",
+   "url": "https://meridiansport.rs/kosarka/valensija-zvezda-bruks-evroliga/",
+   "title": "Valensijina bitka za Bruksa: Zvezda na vidiku, pet miliona razloga za brigu",
+   "site": "Meridian Sport",
+   "country": "Serbia",
+   "published": "2026-12-07",
+   "found": "2026-12-08",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "evra",
+    "milion",
+    "plata",
+    "sum of money",
+    "ugovor"
+   ],
+   "snippets": [
+    "Bruks ima ugovor sa klubom Tonija Parkera i za sezonu 2027/28, vredan oko 2.500.000 evra neto.",
+    "Prema računici španskog lista, zbog poreskih propisa ista plata bi Valensiju koštala oko 5.420.000 evra bruto, što izlazi iz okvira finansijskih mogućnosti kluba."
+   ],
+   "amounts": [
+    "2.500.000 evra",
+    "5.420.000 evra"
+   ],
+   "seasons": [
+    "27/28"
+   ],
+   "teams": [
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 26/27 (4), 25/26 (7), 24/25 (15)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "e84b762b6704",
+   "url": "https://encestando.es/el-barcelona-aprueba-un-gasto-en-fichajes-la-parcela-deportiva-debate-nombres-y-posiciones/",
+   "title": "El Barcelona aprueba un moderado gasto extra para un fichaje; la parcela deportiva debate nombres",
+   "site": "Encestando",
+   "country": "Spain",
+   "published": "2026-12-07",
+   "found": "2026-12-08",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "salar"
+   ],
+   "snippets": [
+    "Se ha preguntado también por jugadores de la propia Euroliga y de la Eurocup, aunque tocaría pagar cláusulas y salarios altos."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "FC Barcelona Basquet",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 45,000,000 €, salary budget 36,000,000 €",
+      "25/26: budget 37,787,000 €, salary budget 28,862,000 €",
+      "24/25: budget 41,717,000 €, salary budget 31,602,000 €",
+      "player rows: 97/98 (2), 26/27 (5), 25/26 (2)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "0901018daddf",
+   "url": "https://www.mundodeportivo.com/baloncesto/acb/20261207/1004260329/encuentra-pide-ambicion-visitar-barca-derrota-creer-peores-no-verdad.html",
+   "title": "Encuentra pide ambición antes de visitar al Barça: \"Cada derrota nos hace creer que somos peores y no es verdad\"",
+   "site": "Mundo Deportivo",
+   "country": "Spain",
+   "published": "2026-12-07",
+   "found": "2026-12-08",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "dolar",
+    "millon",
+    "sum of money"
+   ],
+   "snippets": [
+    "La mejor asistencia de Michael Jordan: dona 20 millones de dólares para apoyar a ex jugadores"
+   ],
+   "amounts": [
+    "20 millones"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [
+    {
+     "name": "James Batemon",
+     "sheet": [
+      "21/22 Tours Metropole Basket: 53,000 €",
+      "20/21 JA Vichy Basket: 47,000 €"
+     ]
+    }
+   ],
+   "nba": false
+  },
+  {
+   "id": "1f2242581082",
+   "url": "https://www.mundodeportivo.com/baloncesto/nba/20261207/1004260326/mejor-asistencia-michael-jordan-dona-20-millones-dolares-apoyar-ex-jugadores.html",
+   "title": "La mejor asistencia de Michael Jordan: dona 20 millones de dólares para apoyar a ex jugadores",
+   "site": "Mundo Deportivo",
+   "country": "Finland",
+   "published": "2026-12-07",
+   "found": "2026-12-08",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "dolar",
+    "millon",
+    "sum of money"
+   ],
+   "snippets": [
+    "La NBA y la Asociación Nacional de Jugadores de Baloncesto ( NBPA ) anunciaron este lunes que el miembro del Salón de la Fama y seis veces campeón con los Chicago Bulls ha donado 20 millones de dólares al Fondo de Legado de los Jugadores de la NBA ( NBA Players Legacy Fund )."
+   ],
+   "amounts": [
+    "20 millones"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Salon Vilpas",
+     "country": "Finland",
+     "sheet": [
+      "26/27: budget 965,000 €, salary budget 495,800 €",
+      "25/26: budget 781,400 €, salary budget 434,700 €",
+      "24/25: budget 699,600 €, salary budget 413,600 €",
+      "player rows: 26/27 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "5fc2eea35a87",
+   "url": "https://www.mundodeportivo.com/baloncesto/acb/20261207/1004260289/umude-mantenernos-unidos-completar-partido-40-minutos.html",
+   "title": "Umude: “Tenemos que mantenernos unidos y completar un partido de 40 minutos”",
+   "site": "Mundo Deportivo",
+   "country": "Spain",
+   "published": "2026-12-07",
+   "found": "2026-12-08",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "dolar"
+   ],
+   "snippets": [
+    "\"Aposté unos 500.000 dólares en un solo partido."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Club Joventut Badalona",
+     "country": "Spain",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 9,000,000 €, salary budget 6,000,000 €",
+      "24/25: budget 9,150,000 €, salary budget 5,750,000 €",
+      "player rows: 25/26 (1), 08/09 (2)"
+     ]
+    },
+    {
+     "name": "Fenerbahce Istanbul",
+     "country": "Turkey",
+     "sheet": [
+      "98/99: budget 9,080,000 €",
+      "26/27: budget 47,700,000 €, salary budget 30,000,000 €",
+      "25/26: budget 39,800,000 €, salary budget 27,000,000 €",
+      "player rows: 27/28 (1), 26/27 (10), 25/26 (16)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "ef8ed1f20a13",
+   "url": "https://www.mundodeportivo.com/baloncesto/acb/20261207/1004260283/debut-adams-ultima-esperanza-joventut-limite.html",
+   "title": "El debut de Adams, última esperanza de un Joventut al límite",
+   "site": "Mundo Deportivo",
+   "country": "Spain",
+   "published": "2026-12-07",
+   "found": "2026-12-08",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "dolar"
+   ],
+   "snippets": [
+    "\"Aposté unos 500.000 dólares en un solo partido."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Club Joventut Badalona",
+     "country": "Spain",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 9,000,000 €, salary budget 6,000,000 €",
+      "24/25: budget 9,150,000 €, salary budget 5,750,000 €",
+      "player rows: 25/26 (1), 08/09 (2)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "8cbc1cbcb491",
+   "url": "https://basketballsphere.com/en/barcelona-center-transfer-target/",
+   "title": "Three centers Barcelona should target right now",
+   "site": "Basketball Sphere",
+   "country": "Spain",
+   "published": "2026-12-07",
+   "found": "2026-12-08",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "salar"
+   ],
+   "snippets": [
+    "Given that it is already late in the calendar year and their financial flexibility is likely still somewhat constrained, they should target players who can join without a massive buyout, do not carry an exorbitant salary, and would view a move to the EuroLeague as a coveted challenge."
+   ],
+   "amounts": [],
+   "seasons": [
+    "25/26"
+   ],
+   "teams": [
+    {
+     "name": "FC Barcelona Basquet",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 45,000,000 €, salary budget 36,000,000 €",
+      "25/26: budget 37,787,000 €, salary budget 28,862,000 €",
+      "24/25: budget 41,717,000 €, salary budget 31,602,000 €",
+      "player rows: 97/98 (2), 26/27 (5), 25/26 (2)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "a2d1964100b6",
+   "url": "https://basketballsphere.com/en/euroleague-teams-transformed-elijah-bryant/",
+   "title": "Two EuroLeague teams that could be transformed by Elijah Bryant",
+   "site": "Basketball Sphere",
+   "country": "Israel",
+   "published": "2026-12-07",
+   "found": "2026-12-08",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "million"
+   ],
+   "snippets": [
+    "This is a player with a buyout worth three to four million.\""
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Hapoel Tel Aviv",
+     "country": "Israel",
+     "sheet": [
+      "26/27: budget 70,000,000 €, salary budget 43,700,000 €",
+      "25/26: budget 49,400,000 €, salary budget 31,400,000 €",
+      "24/25: budget 25,000,000 €, salary budget 15,700,000 €",
+      "player rows: 26/27 (22), 25/26 (23), 24/25 (17)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Elijah Bryant",
+     "sheet": [
+      "26/27 Hapoel Tel Aviv: 4,400,000 €",
+      "25/26 Hapoel Tel Aviv: 2,380,000 €",
+      "21/22 Anadolu Efes S.K.: 700,000 €",
+      "20/21 Maccabi Tel Aviv: 522,000 €"
+     ]
+    }
+   ],
+   "nba": true
+  },
+  {
+   "id": "b4216a4d855b",
+   "url": "https://basketballsphere.com/en/talen-horton-tucker-sarunas-jasikevicius/",
+   "title": "Talen Horton-Tucker contrasts Sarunas Jasikevicius with NBA coaches",
+   "site": "Basketball Sphere",
+   "country": "Turkey",
+   "published": "2026-12-07",
+   "found": "2026-12-08",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Still, that does not diminish his opinion of the 2025 EuroLeague champion with Fenerbahce."
+   ],
+   "amounts": [
+    "2025 EuroLeague"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Fenerbahce Istanbul",
+     "country": "Turkey",
+     "sheet": [
+      "98/99: budget 9,080,000 €",
+      "26/27: budget 47,700,000 €, salary budget 30,000,000 €",
+      "25/26: budget 39,800,000 €, salary budget 27,000,000 €",
+      "player rows: 27/28 (1), 26/27 (10), 25/26 (16)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Šarūnas Jasikevičius",
+     "sheet": [
+      "99/00 KK Olimpija: 120,000 €",
+      "98/99 Rytas Vilnius: 63,700 €",
+      "25/26 Fenerbahce Istanbul: 1,000,000 €",
+      "22/23 FC Barcelona Basquet: 1,200,000 €"
+     ]
+    },
+    {
+     "name": "Talen Horton - Tucker",
+     "sheet": [
+      "25/26 Fenerbahce Istanbul: 1,400,000 €"
+     ]
+    }
+   ],
+   "nba": true
+  },
+  {
+   "id": "4bd8dd2a72a4",
+   "url": "https://basketballsphere.com/en/le-mans-vs-tortona-prediction-odds-eurocup-december-8-2026/",
+   "title": "Le Mans vs Tortona Prediction & Odds: Eurocup, December 8, 2026",
+   "site": "Basketball Sphere",
+   "country": "",
+   "published": "2026-12-07",
+   "found": "2026-12-08",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Le Mans hold a 4–4 EuroCup record and sit third in Group A, but four teams are separated by just one win, with only the top four advancing to the playoffs."
+   ],
+   "amounts": [
+    "4 EuroCup"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [
+    {
+     "name": "Guillaume Vizade",
+     "sheet": [
+      "26/27 Le Mans Sarthe Basket: 130,000 €",
+      "25/26 Le Mans Sarthe Basket: 110,000 €",
+      "21/22 JA Vichy Basket: 48,000 €",
+      "20/21 JA Vichy Basket: 45,000 €"
+     ]
+    }
+   ],
+   "nba": false
+  },
+  {
+   "id": "711865a53c82",
+   "url": "https://sports.walla.co.il/item/3878833",
+   "title": "\"הוא רכז אמיתי\": קטש על התגבור האפשרי לסגל ועל מצב הפצועים - וואלה ספורט",
+   "site": "Walla Sport",
+   "country": "Israel",
+   "published": "2026-12-07",
+   "found": "2026-12-08",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "שקל"
+   ],
+   "snippets": [
+    "מאוד חשוב בכדורסל לקלוע, בניגוד למשחק נגד ראשון שקלענו ב-1 מ-18 ל-3 ושם הפסדנו."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
   {
    "id": "df4a8c085c3b",
    "url": "https://sportando.basketball/cantu-arena-anche-il-giro-ditalia-prevista-una-partenza-di-tappa-dallinterno/",
