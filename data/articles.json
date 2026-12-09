@@ -1,25 +1,24 @@
 {
- "updated": "2026-12-08T22:11+00:00",
+ "updated": "2026-12-09T02:36+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 14,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
-   "pages": 3,
+   "pages": 1,
    "oldest": "2026-12-08",
    "stop": "reached articles checked before"
   },
   {
    "site": "BasketNews.lt",
-   "checked": 5,
-   "found": 3,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-08",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "BasketNews.com",
@@ -33,7 +32,7 @@
   },
   {
    "site": "Krepsinis.net",
-   "checked": 9,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -42,22 +41,21 @@
   },
   {
    "site": "15min 24sek",
-   "checked": 4,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-07",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "PianetaBasket",
-   "checked": 18,
-   "found": 0,
+   "checked": 5,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-23",
-   "stop": "reached start date",
-   "skipped_nba": 1
+   "stop": "reached start date"
   },
   {
    "site": "Israel Hayom",
@@ -70,34 +68,34 @@
   },
   {
    "site": "Sport5",
-   "checked": 6,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-08",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketfaul",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-07",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Basket Dergisi",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-06",
    "stop": "reached articles checked before"
   },
   {
+   "site": "Basket Dergisi",
+   "checked": 0,
+   "found": 0,
+   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7d88a4ab5d90>, 'C",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
+  },
+  {
    "site": "TrendBasket",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -106,18 +104,17 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 5,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-07",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
-   "checked": 12,
-   "found": 1,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-08",
@@ -125,52 +122,52 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 4,
-   "found": 2,
+   "checked": 0,
+   "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-07",
    "stop": "reached articles checked before"
   },
   {
    "site": "Athletiko",
-   "checked": 67,
-   "found": 2,
-   "error": "",
-   "pages": 4,
-   "oldest": "2026-12-08",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "SDNA",
-   "checked": 21,
-   "found": 1,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-07",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Sport24",
-   "checked": 24,
-   "found": 2,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-08",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Gazzetta.gr",
-   "checked": 34,
-   "found": 1,
+   "checked": 25,
+   "found": 0,
    "error": "",
    "pages": 3,
    "oldest": "2026-12-08",
    "stop": "reached articles checked before"
   },
   {
+   "site": "SDNA",
+   "checked": 2,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-08",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Sport24",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Gazzetta.gr",
+   "checked": 2,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-08",
+   "stop": "reached articles checked before"
+  },
+  {
    "site": "Telesport",
-   "checked": 4,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -179,26 +176,25 @@
   },
   {
    "site": "Mozzart Sport",
-   "checked": 10,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-08",
-   "stop": "no older pages",
-   "skipped_nba": 2
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Meridian Sport",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-07",
    "stop": "reached articles checked before"
   },
   {
    "site": "Encestando",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -207,7 +203,7 @@
   },
   {
    "site": "Marca",
-   "checked": 5,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -216,40 +212,40 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 7,
-   "found": 2,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-03",
+   "oldest": "2026-12-04",
    "stop": "no older pages"
   },
   {
    "site": "Sportacentrs",
-   "checked": 17,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-12-02",
-   "stop": "reached start date",
-   "skipped_nba": 1
+   "pages": 1,
+   "oldest": "2026-12-03",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Bild Basketball",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-07",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball Sphere",
-   "checked": 11,
-   "found": 3,
+   "checked": 4,
+   "found": 0,
    "error": "",
-   "pages": 3,
+   "pages": 2,
    "oldest": "2026-12-08",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_gambling": 4
   },
   {
    "site": "Basket.zoznam.sk",
@@ -271,15 +267,6 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 3,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-08",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Basketball.hr",
    "checked": 0,
    "found": 0,
    "error": "",
@@ -288,14 +275,22 @@
    "stop": "reached articles checked before"
   },
   {
-   "site": "Z Krainy NBA",
-   "checked": 1,
+   "site": "Basketball.hr",
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
+   "oldest": "2026-12-09",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Z Krainy NBA",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
    "oldest": "2026-12-07",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "SportoweFakty",
@@ -308,21 +303,21 @@
   },
   {
    "site": "Sporx",
-   "checked": 45,
+   "checked": 20,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-08",
+   "oldest": "2026-12-09",
    "stop": "no older pages"
   },
   {
    "site": "Walla Sport",
-   "checked": 7,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2020-06-29",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "El Correo",
@@ -335,10 +330,10 @@
   },
   {
    "site": "Gigantes",
-   "checked": 5,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-08",
    "stop": "reached articles checked before"
   },
@@ -388,5 +383,118 @@
    "stop": "reached articles checked before"
   }
  ],
- "items": []
+ "items": [
+  {
+   "id": "0fc04717713d",
+   "url": "https://basketnews.com/news-260936-what-happened-to-jalen-johnson-hawks-star-suddenly-exits-nba-cup-semis-vs-celtics.html#utm_medium=rss&utm_content=news",
+   "title": "What happened to Jalen Johnson? Hawks star suffers injury in NBA Cup Semis vs Celtics",
+   "site": "BasketNews.com",
+   "country": "Australia",
+   "published": "2026-12-09",
+   "found": "2026-12-09",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Or a 50€ PS Store card or a jersey of your choice!",
+    "or a 50€ PS Store card or a jersey!"
+   ],
+   "amounts": [
+    "50€"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Illawarra Hawks",
+     "country": "Australia",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 3,700,000 €, salary budget 1,732,994 €",
+      "24/25: budget 3,600,000 €, salary budget 1,695,651 €"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "3ca9db563892",
+   "url": "https://basketnews.com/news-260930-dejounte-murray-set-for-phoenix-suns-debut.html#utm_medium=rss&utm_content=news",
+   "title": "Dejounte Murray set for Phoenix Suns debut",
+   "site": "BasketNews.com",
+   "country": "France",
+   "published": "2026-12-09",
+   "found": "2026-12-09",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "million",
+    "sum of money"
+   ],
+   "snippets": [
+    "Last week, the Phoenix Suns have officially acquired Dejounte Murray, a future second-round pick, and a second-round pick swap from the New Orleans Pelicans in exchange for guard Jalen Green and $3 million in cash.",
+    "Or a 50€ PS Store card or a jersey of your choice!",
+    "or a 50€ PS Store card or a jersey!"
+   ],
+   "amounts": [
+    "$3 million",
+    "50€"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Orleans Loiret Basket",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 7,131,000 €, salary budget 1,950,000 €",
+      "25/26: budget 5,254,000 €, salary budget 1,385,000 €",
+      "24/25: budget 4,839,000 €, salary budget 1,243,000 €",
+      "player rows: 25/26 (10), 24/25 (11), 23/24 (12)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "9224e342f51c",
+   "url": "https://www.pianetabasket.com/euroleague/partizan-e-stella-rossa-chiedono-altri-22-milioni-di-euro-di-fondi-pubblici-e-torna-il-tema-delle-licenze",
+   "title": "Partizan e Stella Rossa chiedono altri 2,2 milioni di euro di fondi pubblici. E torna il tema delle licenze",
+   "site": "PianetaBasket",
+   "country": "Serbia",
+   "published": "2026-12-08",
+   "found": "2026-12-09",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euro",
+    "milion",
+    "sum of money"
+   ],
+   "snippets": [],
+   "amounts": [
+    "2,2 milioni"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Partizan",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 28,000,000 €, salary budget 18,000,000 €",
+      "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
+      "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
+      "player rows: 97/98 (1), 27/28 (1), 26/27 (7)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  }
+ ]
 }
