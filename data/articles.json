@@ -1,41 +1,38 @@
 {
- "updated": "2026-12-09T16:36+00:00",
+ "updated": "2026-12-10T06:51+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 53,
-   "found": 3,
+   "checked": 16,
+   "found": 0,
    "error": "",
-   "pages": 7,
-   "oldest": "2026-12-08",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
+   "pages": 3,
+   "oldest": "2026-12-09",
+   "stop": "reached articles checked before"
   },
   {
    "site": "BasketNews.lt",
-   "checked": 10,
+   "checked": 5,
    "found": 2,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-09",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "no older pages"
   },
   {
    "site": "BasketNews.com",
-   "checked": 9,
-   "found": 2,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-09",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "checked": 0,
+   "found": 0,
+   "error": "HTTP 403 for https://basketnews.com/news/rss",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTP 403 for https://basketnews.com/news/rss"
   },
   {
    "site": "Krepsinis.net",
-   "checked": 18,
-   "found": 3,
+   "checked": 13,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-09",
@@ -44,23 +41,22 @@
   },
   {
    "site": "15min 24sek",
-   "checked": 16,
-   "found": 2,
+   "checked": 5,
+   "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-08",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "oldest": "2026-12-09",
+   "stop": "no older pages"
   },
   {
    "site": "PianetaBasket",
-   "checked": 41,
+   "checked": 30,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-24",
    "stop": "reached start date",
-   "skipped_nba": 1
+   "skipped_gambling": 1
   },
   {
    "site": "Israel Hayom",
@@ -73,7 +69,7 @@
   },
   {
    "site": "Sport5",
-   "checked": 3,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -82,22 +78,21 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 9,
-   "found": 1,
+   "checked": 12,
+   "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-07",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "oldest": "2026-12-08",
+   "stop": "no older pages"
   },
   {
    "site": "Basket Dergisi",
-   "checked": 3,
-   "found": 1,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-07",
-   "stop": "reached articles checked before"
+   "checked": 0,
+   "found": 0,
+   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7f2184fdd4c0>, 'C",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
   },
   {
    "site": "TrendBasket",
@@ -110,37 +105,37 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 14,
-   "found": 3,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-08",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Eurohoops GR",
-   "checked": 20,
-   "found": 1,
-   "error": "",
-   "pages": 3,
-   "oldest": "2026-12-08",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Eurohoops TR",
-   "checked": 22,
-   "found": 2,
+   "checked": 10,
+   "found": 0,
    "error": "",
    "pages": 3,
    "oldest": "2026-12-08",
    "stop": "reached articles checked before",
-   "skipped_nba": 1,
+   "skipped_gambling": 1
+  },
+  {
+   "site": "Eurohoops GR",
+   "checked": 13,
+   "found": 1,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-09",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Eurohoops TR",
+   "checked": 9,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-09",
+   "stop": "reached articles checked before",
    "skipped_gambling": 1
   },
   {
    "site": "Athletiko",
-   "checked": 60,
-   "found": 4,
+   "checked": 54,
+   "found": 1,
    "error": "",
    "pages": 3,
    "oldest": "2026-12-09",
@@ -148,17 +143,18 @@
   },
   {
    "site": "SDNA",
-   "checked": 32,
-   "found": 4,
+   "checked": 29,
+   "found": 2,
    "error": "",
    "pages": 2,
-   "oldest": "2026-12-08",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-09",
+   "stop": "reached articles checked before",
+   "skipped_gambling": 1
   },
   {
    "site": "Sport24",
-   "checked": 26,
-   "found": 2,
+   "checked": 21,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-09",
@@ -166,45 +162,44 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 37,
-   "found": 8,
+   "checked": 24,
+   "found": 2,
    "error": "",
    "pages": 3,
-   "oldest": "2026-12-08",
+   "oldest": "2026-12-09",
    "stop": "reached articles checked before"
   },
   {
    "site": "Telesport",
-   "checked": 4,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-08",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Mozzart Sport",
-   "checked": 16,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-08",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "oldest": "",
+   "stop": "no more pages"
+  },
+  {
+   "site": "Mozzart Sport",
+   "checked": 7,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-09",
+   "stop": "no older pages"
   },
   {
    "site": "Meridian Sport",
-   "checked": 13,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-12-07",
-   "stop": "reached articles checked before"
+   "pages": 1,
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Encestando",
-   "checked": 2,
-   "found": 1,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-29",
@@ -212,51 +207,51 @@
   },
   {
    "site": "Marca",
-   "checked": 10,
+   "checked": 8,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Mundo Deportivo",
-   "checked": 12,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-04",
    "stop": "no older pages",
-   "skipped_nba": 2
-  },
-  {
-   "site": "Sportacentrs",
-   "checked": 19,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-02",
-   "stop": "reached start date",
+   "skipped_gambling": 1,
    "skipped_nba": 1
   },
   {
-   "site": "Bild Basketball",
-   "checked": 16,
+   "site": "Mundo Deportivo",
+   "checked": 11,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-07",
+   "oldest": "2026-12-05",
+   "stop": "no older pages"
+  },
+  {
+   "site": "Sportacentrs",
+   "checked": 44,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-03",
+   "stop": "reached start date",
+   "skipped_nba": 2
+  },
+  {
+   "site": "Bild Basketball",
+   "checked": 10,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-08",
    "stop": "no older pages"
   },
   {
    "site": "Basketball Sphere",
-   "checked": 15,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
-   "pages": 3,
-   "oldest": "2026-12-08",
-   "stop": "reached articles checked before",
-   "skipped_gambling": 5
+   "pages": 1,
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Basket.zoznam.sk",
@@ -269,17 +264,17 @@
   },
   {
    "site": "Dnevnik.si",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-09",
+   "stop": "no older pages"
   },
   {
    "site": "Ekipa Svet24",
    "checked": 5,
-   "found": 2,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-09",
@@ -287,35 +282,36 @@
   },
   {
    "site": "Basketball.hr",
-   "checked": 0,
-   "found": 0,
+   "checked": 9,
+   "found": 1,
    "error": "",
-   "pages": 1,
-   "oldest": "",
+   "pages": 3,
+   "oldest": "2026-12-09",
    "stop": "reached articles checked before"
   },
   {
    "site": "Z Krainy NBA",
-   "checked": 4,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-07",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "SportoweFakty",
-   "checked": 2,
-   "found": 0,
+   "checked": 10,
+   "found": 1,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-04",
-   "stop": "no older pages"
+   "oldest": "2026-12-06",
+   "stop": "no older pages",
+   "skipped_nba": 1,
+   "skipped_gambling": 1
   },
   {
    "site": "Sporx",
-   "checked": 60,
+   "checked": 56,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -324,8 +320,8 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 19,
-   "found": 1,
+   "checked": 13,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-09",
@@ -333,17 +329,18 @@
   },
   {
    "site": "El Correo",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-05-19",
-   "stop": "reached start date"
+   "stop": "reached start date",
+   "skipped_gambling": 1
   },
   {
    "site": "Gigantes",
-   "checked": 3,
-   "found": 1,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-08",
@@ -360,12 +357,12 @@
   },
   {
    "site": "2Playbook Euroliga",
-   "checked": 3,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2024-08-12",
-   "stop": "reached start date"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "2Playbook FIBA",
@@ -396,6 +393,480 @@
   }
  ],
  "items": [
+  {
+   "id": "f52a8309da49",
+   "url": "https://www.krepsinis.net/naujiena/bundantys-autsaideriai-kaip-baskonia-pakeite-zaidimo-dinamika/355032",
+   "title": "Bundantys autsaideriai: kaip „Baskonia“ pakeitė žaidimo dinamiką? | Krepsinis.net",
+   "site": "Krepsinis.net",
+   "country": "Spain",
+   "published": "2026-12-10",
+   "found": "2026-12-10",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euru",
+    "sum of money"
+   ],
+   "snippets": [
+    "Taip pat „Baskonia“ už 2 mln.",
+    "eurų atsisveikino su brangiausiu savo žaidėju Markusu Howardu, kuris pastaraisiais metais tapo vienu didžiausiu Eurolygos nusivylimų."
+   ],
+   "amounts": [
+    "2 mln"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Saski Baskonia",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 23,000,000 €, salary budget 13,000,000 €",
+      "25/26: budget 17,000,000 €, salary budget 12,000,000 €",
+      "24/25: budget 16,000,000 €, salary budget 11,300,000 €",
+      "player rows: 25/26 (2), 24/25 (3), 23/24 (4)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "48a80a0189eb",
+   "url": "https://basketball.hr/vijesti/derbi-iz-zadarskog-kuta-vidjet-cemo-u-busu-tko-ide/20924",
+   "title": "Derbi iz zadarskog kuta: Vidjet ćemo u busu tko ide - Basketball.hr",
+   "site": "Basketball.hr",
+   "country": "Croatia",
+   "published": "2026-12-10",
+   "found": "2026-12-10",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "budzet",
+    "proracun"
+   ],
+   "snippets": [
+    "Zagrepčani su u novu sezonu ušli s velikim ambicijama i većim proračunom, no kako rezultati nisu pratili ambicije, rastali su se s trenerom Ivanom Rudežom i doveli Ivana Tomasa.",
+    "Složili su respektabilan tim, puno je tu dobrih igrača, individualaca, imaju velik budžet."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Cibona",
+     "country": "Croatia",
+     "sheet": [
+      "26/27: budget 2,272,731 €, salary budget 1,684,308 €",
+      "25/26: budget 3,205,402 €, salary budget 807,667 €",
+      "24/25: budget 2,916,903 €",
+      "player rows: 20/21 (1), 18/19 (1), 17/18 (2)"
+     ]
+    },
+    {
+     "name": "KK Zadar",
+     "country": "Croatia",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 3,000,000 €, salary budget 1,360,000 €",
+      "24/25: budget 2,948,273 €, salary budget 1,360,000 €",
+      "player rows: 10/11 (1), 09/10 (2)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "d43085065ba8",
+   "url": "https://sportowefakty.wp.pl/koszykowka/1288512/on-znowu-to-zrobil-musisz-zobaczyc-ten-rzut-garrisona",
+   "title": "On znowu to zrobił! Musisz zobaczyć ten rzut Garrisona",
+   "site": "SportoweFakty",
+   "country": "Poland",
+   "published": "2026-12-10",
+   "found": "2026-12-10",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "tysiac"
+   ],
+   "snippets": [
+    "Ponad 4 tysiące fanów w hali CRS w Zielonej Górze zamarło, żeby po chwili eksplodować z radości."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Zastal Zielona Gora",
+     "country": "Poland",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 1,800,000 €, salary budget 1,080,000 €",
+      "24/25: budget 1,517,709 €",
+      "player rows: 19/20 (1), 18/19 (4), 14/15 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "48258450ccd3",
+   "url": "https://www.basketnews.lt/news-260975-didziuli-deficita-istirpdes-lietkabelis-patiese-romos-kluba.html#utm_medium=rss&utm_content=news",
+   "title": "Didžiulį deficitą ištirpdęs „Lietkabelis“ patiesė Romos klubą",
+   "site": "BasketNews.lt",
+   "country": "Lithuania",
+   "published": "2026-12-09",
+   "found": "2026-12-10",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Kalėdiniai rinkiniai nuo 49 €!"
+   ],
+   "amounts": [
+    "49 €"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Lietkabelis Panevėžys",
+     "country": "Lithuania",
+     "sheet": [
+      "26/27: budget 2,600,000 €, salary budget 1,200,000 €",
+      "25/26: budget 2,600,000 €, salary budget 1,200,000 €",
+      "24/25: budget 2,300,000 €",
+      "player rows: 26/27 (1), 23/24 (3), 22/23 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "cdbc6a95ea15",
+   "url": "https://www.basketnews.lt/news-260969-taurageje-dominave-gargzdai-viena-koja-kmt-ketvirtfinalyje.html#utm_medium=rss&utm_content=news",
+   "title": "Tauragėje laimėję „Gargždai“ – viena koja KMT ketvirtfinalyje",
+   "site": "BasketNews.lt",
+   "country": "Lithuania",
+   "published": "2026-12-09",
+   "found": "2026-12-10",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Kalėdiniai rinkiniai nuo 49 €!"
+   ],
+   "amounts": [
+    "49 €"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "BC Gargždai",
+     "country": "Lithuania",
+     "sheet": [
+      "23/24: budget 600,000 €",
+      "22/23: budget 600,000 €",
+      "21/22: budget 200,000 €"
+     ]
+    },
+    {
+     "name": "Gargždai Basketball",
+     "country": "Lithuania",
+     "sheet": [
+      "26/27: budget 1,000,000 €, salary budget 650,000 €",
+      "25/26: budget 1,000,000 €, salary budget 700,000 €",
+      "player rows: 26/27 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "efcb7e869786",
+   "url": "https://www.eurohoops.net/el/euroleague-el-2/2046970/tais-diimeri-adia-apo-ti-simea-gia-ta-genethlia-tou-giou-tou-ke-prostimo-apo-ti-makampi/",
+   "title": "Τάις: Διήμερη άδεια από τη… σημαία για τα γενέθλια του γιου του και πρόστιμο από τη Μακάμπι",
+   "site": "Eurohoops GR",
+   "country": "Greece",
+   "published": "2026-12-09",
+   "found": "2026-12-10",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "ευρω"
+   ],
+   "snippets": [
+    "Ο Ντάνιελ είναι αφοσιωμένος στην ομάδα και συνεχίζει να εργάζεται σκληρά και να βοηθά την ομάδα να κερδίζει “, εξήγησε ο μάνατζέρ του, Ναντάρ Μορ , χαρακτηρίζοντας τις 10.000 ευρώ ως ένα μικρό τίμημα για να βρεθεί ο Ταίς με την οικογένειά του στα γενέθλια του γιου του."
+   ],
+   "amounts": [
+    "10.000 ευρώ"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "4d97aa2c7c70",
+   "url": "https://www.athletiko.gr/ta-vasilika-aytokinita-ton-paikton-tis-real-poso-kostizei-o-stolos-ton-panakrivon-bmw-me-ta-opoia-kykloforoyn-121311",
+   "title": "Τα... βασιλικά αυτοκίνητα των παικτών της Ρεάλ: Πόσο κοστίζει ο στόλος των πανάκριβων BMW με τα οποία κυκλοφορούν | Athletiko",
+   "site": "Athletiko",
+   "country": "Greece",
+   "published": "2026-12-09",
+   "found": "2026-12-10",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "εκατομμυρ",
+    "ευρω"
+   ],
+   "snippets": [
+    "Ιδιαίτερα εντυπωσιακός είναι ο νέος στόλος αυτοκινήτων που παρέλαβε η μπασκετική Ρεάλ Μαδρίτης από την BMW Ισπανίας για τη σεζόν 2026-27, με την εκτιμώμενη εμπορική αξί α των 17 μοντέλων που έχουν προσδιοριστεί να ξεπερνά τα δύο εκατομμύρια ευρώ.",
+    "Ανάμεσα στα αυτοκίνητα που ξεχωρίζουν βρίσκονται τα δύο BMW XM Label, η τιμή των οποίων υπολογίζεται στα 192.850 ευρώ έκαστο, ανεβάζοντας το συνολικό κόστος τους στα 385.700 ευρώ.",
+    "Παράλληλα, τα δύο BMW M5 Touring, με τιμή εκκίνησης 170.300 ευρώ το καθένα, αντιστοιχούν σε ακόμη 340.600 ευρώ."
+   ],
+   "amounts": [
+    "192.850 ευρώ",
+    "385.700 ευρώ",
+    "170.300 ευρώ",
+    "340.600 ευρώ",
+    "141.750 ευρώ",
+    "567.000 ευρώ",
+    "647.400 ευρώ",
+    "219.450 ευρώ"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "578a65a3b78b",
+   "url": "https://www.sdna.gr/mpasket/1495031_xespase-kata-delimpaltadaki-o-karamanlis-katastratigise-ton-athlitiko-nomo-kai",
+   "title": "Ξέσπασε κατά Δελημπαλταδάκη ο Καραμανλής: «Καταστρατήγησε τον αθλητικό νόμο και παραπλάνησε τη δικαιοσύνη!»",
+   "site": "SDNA",
+   "country": "Greece",
+   "published": "2026-12-09",
+   "found": "2026-12-10",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "εκατομμυρ"
+   ],
+   "snippets": [
+    "Τότε, κάποιοι κρύφτηκαν πίσω από παρένθετα πρόσωπα, ξεγέλασαν τους δικαστές του ΑΣΕΑΔ και οδήγησαν την ιστορική ΑΕΚ στον πιο άδικο εξωαγωνιστικό υποβιβασμό της ιστορίας της, νομίζοντας πως μπορούν να παίζουν με την ιστορία και τον κόσμο της ΑΕΚ, με εκατομμύρια φιλάθλους που δεν ξεχνούν και δεν συ…"
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "f98bfdd7cc72",
+   "url": "https://www.sdna.gr/mpasket/1495028_lykogiannis-poly-simantiki-prokrisi-gia-ton-syllogo-mas",
+   "title": "Λυκογιάννης: «Πολύ σημαντική πρόκριση για τον σύλλογό μας»",
+   "site": "SDNA",
+   "country": "Greece",
+   "published": "2026-12-09",
+   "found": "2026-12-10",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "μπατζετ"
+   ],
+   "snippets": [
+    "Είναι ένα πάρα πολύ δύσκολο ματς απέναντι σε μια ομάδα που διαθέτει περίπου δεκαπλάσιο μπάτζετ από εμάς."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "877c89ffc209",
+   "url": "https://www.sport24.gr/basket/zagklis-eimaste-etoimoi-se-epixeirisiako-epipedo-gia-tin-enarxi-tis-neas-ligkas-to-2027/",
+   "title": "Ζαγκλής: \"Είμαστε έτοιμοι σε επιχειρησιακό επίπεδο για την έναρξη της νέας Λίγκας το 2027\"",
+   "site": "Sport24",
+   "country": "Italy",
+   "published": "2026-12-09",
+   "found": "2026-12-10",
+   "type": [
+    "Budget",
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "εκατομμυρ",
+    "μισθ",
+    "προυπολογισμ",
+    "χιλιαδ"
+   ],
+   "snippets": [
+    "Είναι μία από τις μεγαλύτερες γραμμές κόστους, αν μου επιτρέπετε να το πω, στον ετήσιο προϋπολογισμό της FIBA, αλλά είναι επένδυση.",
+    "Διότι στα περισσότερα συμβόλαια —το γνωρίζουμε, ήμουν δικηγόρος που συνέτασσε αυτά τα συμβόλαια πριν από πάρα πολλά χρόνια— οι σύλλογοι υπόσχονται εγγυημένο μισθό στον παίκτη· επομένως, αν, χτύπα ξύλο, συμβεί κάτι στον παίκτη, οι σύλλογοι πρέπει να πληρώσουν και έπειτα η FIBA πληρώνει την ασφάλιση.",
+    "Επομένως, από την 21η ημέρα αρχίζουμε να πληρώνουμε τις αμοιβές, τους μισθούς του παίκτη."
+   ],
+   "amounts": [
+    "450 εκατομμύρια",
+    "15 χιλιάδες",
+    "20 χιλιάδες"
+   ],
+   "seasons": [
+    "27/28"
+   ],
+   "teams": [
+    {
+     "name": "Eurobasket Roma",
+     "country": "Italy",
+     "sheet": [
+      "19/20: budget 1,200,000 €",
+      "18/19: budget 1,428,000 €",
+      "17/18: budget 1,492,000 €"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "5da8e81e3b09",
+   "url": "https://www.gazzetta.gr/basketball/2593847/zagklis-den-exetazoyme-endehomeno-metaforas-toy-pagkosmioy-kypelloy-ektos-katar",
+   "title": "Ζαγκλής: ​​«Δεν εξετάζουμε το ενδεχόμενο μεταφοράς του Παγκοσμίου Κυπέλλου εκτός Κατάρ»",
+   "site": "Gazzetta.gr",
+   "country": "Italy",
+   "published": "2026-12-09",
+   "found": "2026-12-10",
+   "type": [
+    "Budget",
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "εκατομμυρ",
+    "μισθ",
+    "προυπολογισμ",
+    "χιλιαδ"
+   ],
+   "snippets": [
+    "Είναι μία από τις μεγαλύτερες γραμμές κόστους, αν μου επιτρέπετε να το πω, στον ετήσιο προϋπολογισμό της FIBA, αλλά είναι επένδυση.",
+    "Διότι στα περισσότερα συμβόλαια —το γνωρίζουμε, ήμουν δικηγόρος που συνέτασσε αυτά τα συμβόλαια πριν από πάρα πολλά χρόνια— οι σύλλογοι υπόσχονται εγγυημένο μισθό στον παίκτη· επομένως, αν, χτύπα ξύλο, συμβεί κάτι στον παίκτη, οι σύλλογοι πρέπει να πληρώσουν και έπειτα η FIBA πληρώνει την ασφάλιση.",
+    "Επομένως, από την 21η ημέρα αρχίζουμε να πληρώνουμε τις αμοιβές, τους μισθούς του παίκτη."
+   ],
+   "amounts": [
+    "450 εκατομμύρια",
+    "15 χιλιάδες",
+    "20 χιλιάδες"
+   ],
+   "seasons": [
+    "27/28"
+   ],
+   "teams": [
+    {
+     "name": "Eurobasket Roma",
+     "country": "Italy",
+     "sheet": [
+      "19/20: budget 1,200,000 €",
+      "18/19: budget 1,428,000 €",
+      "17/18: budget 1,492,000 €"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "2cd913136858",
+   "url": "https://www.gazzetta.gr/basketball/euroleague/2593786/hapoel-tel-abib-endiaferon-gia-ti-diexagogi-ton-agonon-tis-stin-kypro",
+   "title": "Η Χάποελ Τελ Αβίβ έδειξε ενδιαφέρον να παίξει στην Κύπρο, το ίδιο και η εθνική ομάδα του Ισραήλ",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-12-09",
+   "found": "2026-12-10",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "ευρω"
+   ],
+   "snippets": [
+    "Από την πλευρά του ΚΟΑ, ο γενικός διευθυντής Βάσος Κουτσιούντας εξήγησε ότι η Μακάμπι καταβάλλει 10.000 ευρώ για κάθε αγώνα, ποσό που περιλαμβάνει και πρόσθετες απαιτήσεις, ενώ η συνηθισμένη χρέωση για αθλητικές εκδηλώσεις είναι 2.500 ευρώ την προηγούμενη ημέρα και 5.000 ευρώ την ημέρα διεξαγωγής."
+   ],
+   "amounts": [
+    "10.000 ευρώ",
+    "2.500 ευρώ",
+    "5.000 ευρώ"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "d07d7656f4e8",
+   "url": "https://zkrainynba.com/garrison-daje-zwyciestwo-zastalowi-plk-31-europa/",
+   "title": "Garrison daje zwycięstwo Zastalowi! PLK 3:1 Europa - Z Krainy NBA",
+   "site": "Z Krainy NBA",
+   "country": "Poland",
+   "published": "2026-12-09",
+   "found": "2026-12-10",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [],
+   "amounts": [
+    "1 Europa"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Dziki Warszawa",
+     "country": "Poland",
+     "sheet": [
+      "26/27: budget 2,350,000 €, salary budget 1,292,500 €",
+      "25/26: budget 2,116,165 €, salary budget 1,163,891 €",
+      "24/25: budget 2,142,008 €",
+      "player rows: 26/27 (1)"
+     ]
+    },
+    {
+     "name": "Zastal Zielona Gora",
+     "country": "Poland",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 1,800,000 €, salary budget 1,080,000 €",
+      "24/25: budget 1,517,709 €",
+      "player rows: 19/20 (1), 18/19 (4), 14/15 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": true
+  },
   {
    "id": "19584d980ff9",
    "url": "https://sportando.basketball/maccabi-tel-aviv-multa-da-10-000-dollari-per-daniel-theis-torna-disponibile-contro-la-virtus/",
