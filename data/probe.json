@@ -1,255 +1,73 @@
 [
  {
-  "input": "https://palco23.mundodeportivo.com/baloncesto",
-  "status": 404,
-  "final": "https://palco23.mundodeportivo.com/baloncesto",
-  "bytes": 42519,
-  "robots_sitemaps": [
-   "https://palco23.mundodeportivo.com/sitemap.xml",
-   "https://palco23.mundodeportivo.com/rss.xml",
-   "https://palco23.mundodeportivo.com/sitemap_perfiles.xml",
-   "https://palco23.mundodeportivo.com/sitemap_temas.xml",
-   "https://palco23.mundodeportivo.com/sitemap_google_news.xml"
-  ],
-  "feeds": [
-   {
-    "url": "https://palco23.mundodeportivo.com/rss.xml",
-    "kind": "rss",
-    "items": 20,
-    "newest": [
-     "Sat, 12 Dec 2026 05:00:00 CET"
-    ],
-    "sample": [
-     {
-      "title": "Mapa de los medios deportivos de 2026: Saturados por la IA y nuevas plataformas",
-      "link": "https://palco23.mundodeportivo.com/media/mapa-de-los-medios-deportivos-de-2026-saturados-por-la-ia-y-nuevas-plataformas"
-     },
-     {
-      "title": "Body Factory estima aumentar su facturación hasta los 15,2 millones de euros en 2026",
-      "link": "https://palco23.mundodeportivo.com/fitness/body-factory-estima-aumentar-su-facturacion-hasta-los-152-millones-de-euros-en-2026"
-     },
-     {
-      "title": "El presidente de la FIBA y las diferencias entre NBA y Euroliga: “Es desafortunada\"",
-      "link": "https://palco23.mundodeportivo.com/competiciones/el-presidente-de-la-fiba-y-las-diferencias-entre-la-nba-y-euroliga-es-una-situacion-desafortunada"
-     },
-     {
-      "title": "El Betis aprueba unas cuentas récord de 162,9 millones, pero cierra el ejercicio con pérdi",
-      "link": "https://palco23.mundodeportivo.com/clubes/el-betis-aprueba-unas-cuentas-record-de-1629-millones-pero-cierra-el-ejercicio-con-perdidas-de-15-millones"
-     }
-    ]
-   },
-   {
-    "url": "https://palco23.mundodeportivo.com/sitemap_google_news.xml",
-    "kind": "sitemap",
-    "urls": 17,
-    "children": [],
-    "sample": [
-     "https://palco23.mundodeportivo.com/media/mapa-de-los-medios-deportivos-de-2026-saturados-por-la-ia-y-nuevas-plataformas",
-     "https://palco23.mundodeportivo.com/general/fira-de-barcelona-gana-27-millones-en-2026-un-82-mas-tras-facturar-mas-de-380-millones",
-     "https://palco23.mundodeportivo.com/general/el-uso-de-la-ia-se-dispara-pero-su-integracion-en-el-trabajo-es-baja-dice-la-ocde",
-     "https://palco23.mundodeportivo.com/general/la-ue-suaviza-la-obligacion-de-informar-a-hacienda-de-las-ventas-de-segunda-mano-en-linea"
-    ]
-   }
-  ]
- },
- {
-  "input": "https://palco23.mundodeportivo.com/temas/baloncesto",
-  "status": 404,
-  "final": "https://palco23.mundodeportivo.com/temas/baloncesto",
-  "bytes": 42614,
-  "robots_sitemaps": [
-   "https://palco23.mundodeportivo.com/sitemap.xml",
-   "https://palco23.mundodeportivo.com/rss.xml",
-   "https://palco23.mundodeportivo.com/sitemap_perfiles.xml",
-   "https://palco23.mundodeportivo.com/sitemap_temas.xml",
-   "https://palco23.mundodeportivo.com/sitemap_google_news.xml"
-  ],
-  "feeds": [
-   {
-    "url": "https://palco23.mundodeportivo.com/rss.xml",
-    "kind": "rss",
-    "items": 20,
-    "newest": [
-     "Sat, 12 Dec 2026 05:00:00 CET"
-    ],
-    "sample": [
-     {
-      "title": "Mapa de los medios deportivos de 2026: Saturados por la IA y nuevas plataformas",
-      "link": "https://palco23.mundodeportivo.com/media/mapa-de-los-medios-deportivos-de-2026-saturados-por-la-ia-y-nuevas-plataformas"
-     },
-     {
-      "title": "Body Factory estima aumentar su facturación hasta los 15,2 millones de euros en 2026",
-      "link": "https://palco23.mundodeportivo.com/fitness/body-factory-estima-aumentar-su-facturacion-hasta-los-152-millones-de-euros-en-2026"
-     },
-     {
-      "title": "El presidente de la FIBA y las diferencias entre NBA y Euroliga: “Es desafortunada\"",
-      "link": "https://palco23.mundodeportivo.com/competiciones/el-presidente-de-la-fiba-y-las-diferencias-entre-la-nba-y-euroliga-es-una-situacion-desafortunada"
-     },
-     {
-      "title": "El Betis aprueba unas cuentas récord de 162,9 millones, pero cierra el ejercicio con pérdi",
-      "link": "https://palco23.mundodeportivo.com/clubes/el-betis-aprueba-unas-cuentas-record-de-1629-millones-pero-cierra-el-ejercicio-con-perdidas-de-15-millones"
-     }
-    ]
-   },
-   {
-    "url": "https://palco23.mundodeportivo.com/sitemap_google_news.xml",
-    "kind": "sitemap",
-    "urls": 17,
-    "children": [],
-    "sample": [
-     "https://palco23.mundodeportivo.com/media/mapa-de-los-medios-deportivos-de-2026-saturados-por-la-ia-y-nuevas-plataformas",
-     "https://palco23.mundodeportivo.com/general/fira-de-barcelona-gana-27-millones-en-2026-un-82-mas-tras-facturar-mas-de-380-millones",
-     "https://palco23.mundodeportivo.com/general/el-uso-de-la-ia-se-dispara-pero-su-integracion-en-el-trabajo-es-baja-dice-la-ocde",
-     "https://palco23.mundodeportivo.com/general/la-ue-suaviza-la-obligacion-de-informar-a-hacienda-de-las-ventas-de-segunda-mano-en-linea"
-    ]
-   }
-  ]
- },
- {
-  "input": "https://palco23.mundodeportivo.com/sitemap_temas.xml",
+  "input": "https://www.ynet.co.il/Integration/StoryRss3.xml",
   "status": 200,
-  "final": "https://palco23.mundodeportivo.com/sitemap_temas.xml",
-  "bytes": 263,
-  "article_links": 0,
-  "article_sample": [],
-  "robots_sitemaps": [
-   "https://palco23.mundodeportivo.com/sitemap.xml",
-   "https://palco23.mundodeportivo.com/rss.xml",
-   "https://palco23.mundodeportivo.com/sitemap_perfiles.xml",
-   "https://palco23.mundodeportivo.com/sitemap_temas.xml",
-   "https://palco23.mundodeportivo.com/sitemap_google_news.xml"
-  ],
-  "feeds": [
-   {
-    "url": "https://palco23.mundodeportivo.com/sitemap_temas.xml/feed",
-    "kind": "sitemap",
-    "urls": 0,
-    "children": [
-     "https://palco23.mundodeportivo.com/sitemap/temas_1.xml"
-    ],
-    "sample": []
-   },
-   {
-    "url": "https://palco23.mundodeportivo.com/sitemap_temas.xml/rss",
-    "kind": "sitemap",
-    "urls": 0,
-    "children": [
-     "https://palco23.mundodeportivo.com/sitemap/temas_1.xml"
-    ],
-    "sample": []
-   },
-   {
-    "url": "https://palco23.mundodeportivo.com/sitemap_temas.xml/rss.xml",
-    "kind": "sitemap",
-    "urls": 0,
-    "children": [
-     "https://palco23.mundodeportivo.com/sitemap/temas_1.xml"
-    ],
-    "sample": []
-   }
-  ]
- },
- {
-  "input": "https://www.lrt.lt/naujienos/sportas",
-  "status": 200,
-  "final": "https://www.lrt.lt/naujienos/sportas",
-  "bytes": 364052,
-  "article_links": 63,
+  "final": "https://www.ynet.co.il/Integration/StoryRss3.xml",
+  "bytes": 40898,
+  "article_links": 5,
   "article_sample": [
-   "https://www.lrt.lt/naujienos/sportas/10/3141222/oficialu-masiulis-pasitrauke-is-zalgirio-trenerio-posto",
-   "https://www.lrt.lt/naujienos/sportas/10/3141210/jonavos-hipocredit-lyderis-johnsonas-karjera-tes-izraelyje",
-   "https://www.lrt.lt/naujienos/sportas/10/3141188/apie-kelia-krepsinyje-pasakojes-ryto-puolejas-lindo-labai-gera-jausti-tokia-meile",
-   "https://www.lrt.lt/naujienos/sportas/10/3141164/apie-nuleistas-zalgirieciu-rankas-kalbejes-ulanovas-nebuvome-komanda",
-   "https://www.lrt.lt/naujienos/sportas/10/3141139/19-uoju-pasaulio-sachmatu-cempionu-tapo-21-eriu-sindarovas",
-   "https://www.lrt.lt/naujienos/sportas/10/3141079/po-pralaimejimo-sirgaliu-gesta-tribunose-aptares-tubelis-kurie-iseina-gali-ir-nebegrizti",
-   "https://www.lrt.lt/naujienos/sportas/10/3141082/ispanijos-lygoje-ryskus-normantas-ir-blankus-lukosiaus-pasirodymas",
-   "https://www.lrt.lt/naujienos/sportas/10/3141048/namu-arenoje-nepralaimintis-jasikevicius-gynyboje-galejome-buti-geresni"
+   "https://www.ynet.co.il/sport/article/one541451",
+   "https://www.ynet.co.il/sport/article/one541441",
+   "https://www.ynet.co.il/sport/article/one541383",
+   "https://www.ynet.co.il/sport/article/yokra14978744",
+   "https://www.ynet.co.il/sport/article/one541380"
   ],
   "robots_sitemaps": [
-   "https://www.lrt.lt/servisai/sitemap/sitemap-index.xml"
-  ],
-  "feeds": [
-   {
-    "url": "https://www.lrt.lt/naujienos/sportas?rss",
-    "kind": "rss",
-    "items": 100,
-    "newest": [
-     "Sat, 12 Dec 2026 10:05:00 +0200"
-    ],
-    "sample": [
-     {
-      "title": "\n\t\t\t\t\n\t\t\t\tGebeno dvigubas dviženklis padėjo Žironos klubui išplėšti pergalę pratęsime\n\t\t\t\t",
-      "link": "https://www.lrt.lt/naujienos/sportas/10/3142028/gebeno-dvigubas-dvizenklis-padejo-zironos-klubui-isplesti-pergale-pratesime"
-     },
-     {
-      "title": "\n\t\t\t\t\n\t\t\t\tDebiutą naujoje arenoje „Virtus“ pažymėjo pergale prieš būsimus „Žalgirio“ varžo",
-      "link": "https://www.lrt.lt/naujienos/sportas/10/3142020/debiuta-naujoje-arenoje-virtus-pazymejo-pergale-pries-busimus-zalgirio-varzovus"
-     },
-     {
-      "title": "\n\t\t\t\t\n\t\t\t\tIlgai laukta, bet žiūrovus nuvylusi bokso dvikova baigėsi Joshua pergale prieš F",
-      "link": "https://www.lrt.lt/naujienos/sportas/10/3142012/ilgai-laukta-bet-ziurovus-nuvylusi-bokso-dvikova-baigesi-joshua-pergale-pries-fury"
-     },
-     {
-      "title": "\n\t\t\t\t\n\t\t\t\tWembanyamos vedamą „Spurs“ ekipą įveikę „Celtics“ krepšininkai – NBA taurės čemp",
-      "link": "https://www.lrt.lt/naujienos/sportas/10/3142009/wembanyamos-vedama-spurs-ekipa-iveike-celtics-krepsininkai-nba-taures-cempionai"
-     }
-    ]
-   }
-  ]
- },
- {
-  "input": "https://www.lrt.lt/tema/krepsinis",
-  "status": 200,
-  "final": "https://www.lrt.lt/tema/krepsinis",
-  "bytes": 44474,
-  "article_links": 0,
-  "article_sample": [],
-  "robots_sitemaps": [
-   "https://www.lrt.lt/servisai/sitemap/sitemap-index.xml"
+   "https://www.ynet.co.il/iphone/json/api/20m/google_site_map/8-2-3-6-538-1208-550-544-4003",
+   "https://www.ynet.co.il/api/google_site_map_image",
+   "https://www.ynet.co.il/api/google_site_map_video"
   ],
   "feeds": []
  },
  {
-  "input": "https://www.tv3.lt/sportas",
+  "input": "https://www.ynet.co.il/Integration/StoryRss1208.xml",
   "status": 200,
-  "final": "https://www.tv3.lt/rubrika/naujienos/sportas",
-  "bytes": 370795,
-  "article_links": 106,
+  "final": "https://www.ynet.co.il/Integration/StoryRss1208.xml",
+  "bytes": 46652,
+  "article_links": 7,
   "article_sample": [
-   "https://www.tv3.lt/rubrika/naujienos/sportas/pasaulio-futbolo-cempionatas-fifa-2026",
-   "https://www.tv3.lt/1006km-lenktynes",
-   "https://www.tv3.lt/kalendorius/2026-12-12",
-   "https://www.tv3.lt/rubrika/naujienos/gyvenimas/kaledos-2026?a_source=bubble",
-   "https://www.tv3.lt/rubrika/naujienos/sportas/fifa-2026",
-   "https://www.tv3.lt/rubrika/naujienos/sportas/aurum-1006-km-lenktynes",
-   "https://www.tv3.lt/naujiena/sportas/juventus-ir-neptunas-utenoje-ieskos-atspirties-tasko-n1575834",
-   "https://www.tv3.lt/naujiena/sportas/juventus-ir-neptunas-utenoje-ieskos-atspirties-tasko-n1575834?komentarai=1"
+   "https://www.ynet.co.il/health/article/yokra14984802",
+   "https://www.ynet.co.il/health/article/yokra14982260",
+   "https://www.ynet.co.il/health/article/yokra14983991",
+   "https://www.ynet.co.il/health/article/by5j1100sxql",
+   "https://www.ynet.co.il/health/article/yokra14982681",
+   "https://www.ynet.co.il/health/article/s19825gg7g",
+   "https://www.ynet.co.il/health/article/yokra4378215"
   ],
   "robots_sitemaps": [
-   "https://www.tv3.lt/sitemap.xml",
-   "https://www.tv3.lt/sitemap_news.xml"
+   "https://www.ynet.co.il/iphone/json/api/20m/google_site_map/8-2-3-6-538-1208-550-544-4003",
+   "https://www.ynet.co.il/api/google_site_map_image",
+   "https://www.ynet.co.il/api/google_site_map_video"
   ],
-  "feeds": [
-   {
-    "url": "https://www.tv3.lt/sitemap_news.xml",
-    "kind": "sitemap",
-    "urls": 1000,
-    "children": [],
-    "sample": [
-     "https://www.tv3.lt/naujiena/gyvenimas/nostradamo-pranasystes-2027-metams-neramina-sekejus-stai-ka-zadejo-pasauliui-n1574791",
-     "https://www.tv3.lt/naujiena/gyvenimas/issukis-ar-isspresite-sestadienio-kryziazodi-gruodzio-12-d-n1574055",
-     "https://www.tv3.lt/naujiena/zmones/seimo-narys-vytautas-grubliauskas-skubiai-ispeja-visus-n1576319",
-     "https://www.tv3.lt/naujiena/verslas/taurimas-valys-regionai-patys-rinkosi-es-investiciju-kryptis-n1576320"
-    ]
-   }
-  ]
+  "feeds": []
  },
  {
-  "input": "https://sport1.maariv.co.il/feed/",
+  "input": "https://www.ynet.co.il/sport",
   "status": 200,
-  "final": "https://sport1.maariv.co.il/",
-  "bytes": 528418,
-  "article_links": 76,
+  "final": "https://www.ynet.co.il/sport",
+  "bytes": 196717,
+  "article_links": 6,
+  "article_sample": [
+   "https://www.ynet.co.il/home/0,7340,L-201,00.html",
+   "https://www.ynet.co.il/home/0,7340,L-8,00.html",
+   "https://www.ynet.co.il/sport/article/one541380",
+   "https://www.ynet.co.il/sport/article/one541383",
+   "https://www.ynet.co.il/sport/article/one541451",
+   "https://www.ynet.co.il/sport/article/one541441"
+  ],
+  "robots_sitemaps": [
+   "https://www.ynet.co.il/iphone/json/api/20m/google_site_map/8-2-3-6-538-1208-550-544-4003",
+   "https://www.ynet.co.il/api/google_site_map_image",
+   "https://www.ynet.co.il/api/google_site_map_video"
+  ],
+  "feeds": []
+ },
+ {
+  "input": "https://sport1.maariv.co.il/israeli-basketball/winner-basketball-league/",
+  "status": 200,
+  "final": "https://sport1.maariv.co.il/israeli-basketball/winner-basketball-league/",
+  "bytes": 144349,
+  "article_links": 31,
   "article_sample": [
    "https://sport1.maariv.co.il/profile/786630-2/",
    "https://sport1.maariv.co.il/%d7%aa%d7%a7%d7%a0%d7%95%d7%9f-%d7%a2%d7%91%d7%95%d7%a8-%d7%a4%d7%a2%d7%99%d7%9c%d7%95%d7%aa-%d7%a1%d7%a4%d7%95%d7%a8%d7%98-1-%d7%90%d7%9c%d7%a7%d7%98%d7%a8%d7%94-%d7%94%d7%97%d7%9c-%d7%9e/",
@@ -264,280 +82,27 @@
   "feeds": []
  },
  {
-  "input": "https://www.sportbuzzbusiness.fr/category/basket",
+  "input": "https://www.maariv.co.il/Rss/RssFeedsSport",
   "status": 200,
-  "final": "https://www.sportbuzzbusiness.fr/category/basket",
-  "bytes": 214677,
-  "article_links": 29,
-  "article_sample": [
-   "https://www.sportbuzzbusiness.fr/publiez-vos-offres-de-stage-emploi-sport-business-marketing-sportif-sponsoring",
-   "https://www.sportbuzzbusiness.fr/annoncez-sur-sport-buzz-business",
-   "https://www.sportbuzzbusiness.fr/nba-europe-un-programme-dinvestissement-de-10-milliards-deuros-pour-developper-les-arenas.html",
-   "https://www.sportbuzzbusiness.fr/basket-athletica-accueillera-ladidas-next-generation-tournament-2027.html",
-   "https://www.sportbuzzbusiness.fr/un-parquet-rose-et-bleu-maillots-speciaux-le-miami-heat-se-met-aux-couleurs-de-gta-vi.html",
-   "https://www.sportbuzzbusiness.fr/457-millions-dimpressions-motorola-et-leuroleague-rempilent-pour-une-quatrieme-saison.html",
-   "https://www.sportbuzzbusiness.fr/leuroleague-et-panini-prolongent-leur-partenariat-ce-qui-attend-les-collectionneurs-de-stickers-et-de-cartes-des-decembre.html",
-   "https://www.sportbuzzbusiness.fr/basket-la-lnb-renouvelle-sa-confiance-a-lasource-jusquen-2031-et-mise-sur-la-data.html"
-  ],
-  "robots_sitemaps": [],
-  "feeds": [
-   {
-    "url": "https://www.sportbuzzbusiness.fr/feed",
-    "kind": "rss",
-    "items": 10,
-    "newest": [
-     "Thu, 10 Dec 2026 13:15:59 +0000"
-    ],
-    "sample": [
-     {
-      "title": "Maillots collectors, enchères et appels aux dons : le dispositif solidaire du Boxing Day d",
-      "link": "https://www.sportbuzzbusiness.fr/maillots-collectors-encheres-et-appels-aux-dons-le-dispositif-solidaire-du-boxing-day-du-top-14.html"
-     },
-     {
-      "title": "Reprise, trêve hivernale, barrages : les grandes dates de la saison 2027-2028 de Ligue 1 e",
-      "link": "https://www.sportbuzzbusiness.fr/reprise-treve-hivernale-barrages-les-grandes-dates-de-la-saison-2027-2028-de-ligue-1-et-ligue-2.html"
-     },
-     {
-      "title": "« Le Netflix du stade » : le DFCO lance Footix+, un abonnement mensuel sans engagement dès",
-      "link": "https://www.sportbuzzbusiness.fr/le-netflix-du-stade-le-dfco-lance-footix-un-abonnement-mensuel-sans-engagement-des-9-euros.html"
-     },
-     {
-      "title": "Antoine Dupont, Fiducial et le Stade Toulousain au cœur d’une nouvelle affaire de salary c",
-      "link": "https://www.sportbuzzbusiness.fr/salary-cap-cet-embarrassant-contrat-dimage-dantoine-dupont-qui-pourrait-couter-cher-au-stade-toulousain.html"
-     }
-    ]
-   },
-   {
-    "url": "https://www.sportbuzzbusiness.fr/comments/feed",
-    "kind": "rss",
-    "items": 10,
-    "newest": [
-     "Tue, 22 Jul 2025 20:00:20 +0000"
-    ],
-    "sample": [
-     {
-      "title": "\n\t\tCommentaires sur Le Toulouse FC soutient l’école Tremplins du Sport par Le Toulouse FC ",
-      "link": "https://www.sportbuzzbusiness.fr/le-toulouse-fc-soutient-lecole-tremplins-du-sport.html#comment-36524"
-     },
-     {
-      "title": "\n\t\tCommentaires sur Présentation du Nouveau Logo de l’OGC Nice par belani\t\t",
-      "link": "https://www.sportbuzzbusiness.fr/presentation-du-nouveau-logo-de-logc-nice.html#comment-27815"
-     },
-     {
-      "title": "\n\t\tCommentaires sur Présentation du Nouveau Logo de l’OGC Nice par belani\t\t",
-      "link": "https://www.sportbuzzbusiness.fr/presentation-du-nouveau-logo-de-logc-nice.html#comment-27814"
-     },
-     {
-      "title": "\n\t\tCommentaires sur Présentation du Nouveau Logo de l’OGC Nice par belani\t\t",
-      "link": "https://www.sportbuzzbusiness.fr/presentation-du-nouveau-logo-de-logc-nice.html#comment-27813"
-     }
-    ]
-   },
-   {
-    "url": "https://www.sportbuzzbusiness.fr/category/actus/sports-actus/basket/feed",
-    "kind": "rss",
-    "items": 10,
-    "newest": [
-     "Wed, 25 Nov 2026 15:44:51 +0000"
-    ],
-    "sample": [
-     {
-      "title": "NBA Europe : un programme d’investissement de 10 milliards d’euros pour développer les are",
-      "link": "https://www.sportbuzzbusiness.fr/nba-europe-un-programme-dinvestissement-de-10-milliards-deuros-pour-developper-les-arenas.html"
-     },
-     {
-      "title": "Basket : Athletica accueillera l’adidas Next Generation Tournament 2027",
-      "link": "https://www.sportbuzzbusiness.fr/basket-athletica-accueillera-ladidas-next-generation-tournament-2027.html"
-     },
-     {
-      "title": "Parquet rose et bleu, maillots spéciaux… le Miami Heat aux couleurs de GTA VI pour la sort",
-      "link": "https://www.sportbuzzbusiness.fr/un-parquet-rose-et-bleu-maillots-speciaux-le-miami-heat-se-met-aux-couleurs-de-gta-vi.html"
-     },
-     {
-      "title": "457 millions d’impressions : Motorola et l’EuroLeague rempilent pour une quatrième saison",
-      "link": "https://www.sportbuzzbusiness.fr/457-millions-dimpressions-motorola-et-leuroleague-rempilent-pour-une-quatrieme-saison.html"
-     }
-    ]
-   }
-  ]
- },
- {
-  "input": "https://www.one.co.il/Cat/Basketball/",
-  "status": 404,
-  "final": "https://www.one.co.il/Cat/Basketball/",
-  "bytes": 3133,
-  "robots_sitemaps": [
-   "https://www.one.co.il/sitemap.xml",
-   "https://www.one.co.il/sitemapnews"
-  ],
-  "feeds": [
-   {
-    "url": "https://www.one.co.il/rss",
-    "kind": "rss",
-    "items": 53,
-    "newest": [
-     "Sat, 12 Dec 2026 11:05:00 +0200"
-    ],
-    "sample": [
-     {
-      "title": "אוצר של האחר: אמורים חווה פריחה מחודשת במילאן",
-      "link": "https://www.one.co.il/Article/541430.html?ref=rss"
-     },
-     {
-      "title": "חוט אחד ורובוט: הסוד מאחורי הנעליים של אמבפה",
-      "link": "https://www.one.co.il/Article/541473.html?ref=rss"
-     },
-     {
-      "title": "בר\"ג דרוכים: חיפה אחרי ניצחון זו משימה קשה",
-      "link": "https://www.one.co.il/Article/541472.html?ref=rss"
-     },
-     {
-      "title": "הפועל י-ם פותחת סיבוב: נצטרך להיות גברים במגרש",
-      "link": "https://www.one.co.il/Article/541471.html?ref=rss"
-     }
-    ]
-   },
-   {
-    "url": "https://www.one.co.il/sitemapnews",
-    "kind": "sitemap",
-    "urls": 45,
-    "children": [],
-    "sample": [
-     "https://www.one.co.il/Article/541430.html",
-     "https://www.one.co.il/Article/541473.html",
-     "https://www.one.co.il/Article/541472.html",
-     "https://www.one.co.il/Article/541471.html"
-    ]
-   }
-  ]
- },
- {
-  "input": "https://hotsport.rs/category/kosarka/",
-  "status": 200,
-  "final": "https://hotsport.rs/2015/12/03/kosarka-bez-granica-aranitovic-na-prestiznom-kampu/",
-  "bytes": 335910,
-  "article_links": 34,
-  "article_sample": [
-   "https://hotsport.rs/2026/12/12/partizan-barselona-vanja-marinkovic/",
-   "https://hotsport.rs/2026/12/12/nemanja-matic-baric-eksplozija/",
-   "https://hotsport.rs/2026/12/12/boston-osvojio-nba-kup/",
-   "https://hotsport.rs/2026/12/12/karlik-dzons-partizan-barselona/",
-   "https://hotsport.rs/2026/12/12/mirko-ivanic-zvezda-poruka-baric-nesreca/",
-   "https://hotsport.rs/2026/12/11/penjaroja-partizan-barselona-pobeda-evroliga/",
-   "https://hotsport.rs/2026/12/11/obradovic-panatinaikos-pobeda-olimpijakos-derbi/",
-   "https://hotsport.rs/2026/12/11/tvitovi-partizan-dusko-vujosevic/"
-  ],
-  "robots_sitemaps": [],
-  "feeds": [
-   {
-    "url": "https://hotsport.rs/feed/",
-    "kind": "rss",
-    "items": 40,
-    "newest": [
-     "Sat, 12 Dec 2026 08:43:57 +0000"
-    ],
-    "sample": [
-     {
-      "title": "OD TRIBINA DO PARKETA: Vanja Marinković otkrio zanimljiv detalj nakon velike pobede nad Ba",
-      "link": "https://hotsport.rs/2026/12/12/partizan-barselona-vanja-marinkovic/"
-     },
-     {
-      "title": "MATIĆ U NEVERICI: Bivši reprezentativac Srbije oglasio se nakon katastrofe u Bariču! (FOTO",
-      "link": "https://hotsport.rs/2026/12/12/nemanja-matic-baric-eksplozija/"
-     },
-     {
-      "title": "BOSTON ISPISAO ISTORIJU: Seltiksi srušili San Antonio i osvojili trofej koji im je do sada",
-      "link": "https://hotsport.rs/2026/12/12/boston-osvojio-nba-kup/"
-     },
-     {
-      "title": "KARLIK OTKLONIO SVE DILEME: Amerikanac govorio o interesovanju Olimpijakosa i poslao snažn",
-      "link": "https://hotsport.rs/2026/12/12/karlik-dzons-partizan-barselona/"
-     }
-    ]
-   },
-   {
-    "url": "https://hotsport.rs/comments/feed/",
-    "kind": "rss",
-    "items": 40,
-    "newest": [
-     "Mon, 18 Aug 2025 09:29:28 +0000"
-    ],
-    "sample": [
-     {
-      "title": "\n\t\tКоментар на NOVAK JE PRE TAČNO 19 GODINA OSVOJIO SVOJ PRVI ATP TROFEJ: „Pivo, vino? ‘Aj",
-      "link": "https://hotsport.rs/2025/07/23/novak-je-pre-tacno-19-godina-osvojio-svoj-prvi-atp-trofej-pivo-vino-ajde-molim-te-to-je-preslabo-uzecu-nesto-mnogo-jace-video/comment-page-1/#comment-621093"
-     },
-     {
-      "title": "\n\t\tКоментар на OTKAZ ZA BLAGOJEVIĆA? Mijatović se oglasio i sve otkrio! од стране Joca\t\t",
-      "link": "https://hotsport.rs/2025/08/16/otkaz-za-blagojevica-mijatovic-se-oglasio-i-sve-otkrio/comment-page-1/#comment-621091"
-     },
-     {
-      "title": "\n\t\tКоментар на OTKAZ ZA BLAGOJEVIĆA? Mijatović se oglasio i sve otkrio! од стране Partizan",
-      "link": "https://hotsport.rs/2025/08/16/otkaz-za-blagojevica-mijatovic-se-oglasio-i-sve-otkrio/comment-page-1/#comment-621088"
-     },
-     {
-      "title": "\n\t\tКоментар на POZNAT ISHOD KIPARSKE TRANSFER BOMBE: Oglasio se sportski direktor! од стра",
-      "link": "https://hotsport.rs/2025/08/17/poznat-ishod-kiparske-transfer-bombe-oglasio-se-sportski-direktor/comment-page-1/#comment-621082"
-     }
-    ]
-   },
-   {
-    "url": "https://hotsport.rs/2015/12/03/kosarka-bez-granica-aranitovic-na-prestiznom-kampu/feed/",
-    "kind": "rss",
-    "items": 2,
-    "newest": [
-     "Thu, 03 Dec 2015 21:37:05 +0000"
-    ],
-    "sample": [
-     {
-      "title": "\n\t\tОд: Rile\t\t",
-      "link": "https://hotsport.rs/2015/12/03/kosarka-bez-granica-aranitovic-na-prestiznom-kampu/comment-page-1/#comment-77477"
-     },
-     {
-      "title": "\n\t\tОд: Thanks\t\t",
-      "link": "https://hotsport.rs/2015/12/03/kosarka-bez-granica-aranitovic-na-prestiznom-kampu/comment-page-1/#comment-77472"
-     }
-    ]
-   }
-  ]
- },
- {
-  "input": "https://sportime.gr/basket/feed",
-  "status": 200,
-  "final": "https://sportime.gr/basket/feed",
-  "bytes": 63955,
+  "final": "https://www.maariv.co.il/rss/rssfeedssport",
+  "bytes": 29856,
   "article_links": 0,
   "article_sample": [],
   "robots_sitemaps": [
-   "https://sportime.gr/sitemap.xml"
+   "https://www.maariv.co.il/sitemap.xml"
   ],
-  "feeds": [
-   {
-    "url": "https://sportime.gr/feed",
-    "kind": "rss",
-    "items": 50,
-    "newest": [
-     "Sat, 12 Dec 2026 10:51:02 +0200"
-    ],
-    "sample": [
-     {
-      "title": "Ολυμπιακός: Πώς ο Τζος Τσίλντρες άφησε το NBA για 20 εκατ. δολάρια καθαρά",
-      "link": "https://sportime.gr/basket/olimpiakos-pos-o-tzos-tsilntres-afise-to-nba-gia-20-ekat-dolaria-kathara?utm_source=rss&utm_medium=feed&utm_campaign=feed_all"
-     },
-     {
-      "title": "Παναθηναϊκός, ΑΕΚ, ΠΑΟΚ: Στα ραντάρ ο Ροντρίγκες της Καλαμάτας",
-      "link": "https://sportime.gr/podosfairo/panathinaikos-aek-paok-sta-rantar-o-rontrigkes-tis-kalamatas?utm_source=rss&utm_medium=feed&utm_campaign=feed_all"
-     },
-     {
-      "title": "Ολυμπιακός: Αποθέωση για τον Τάιλερ Ντόρσεϊ από τους οπαδούς του Παναθηναϊκού",
-      "link": "https://sportime.gr/podosfairo/olimpiakos-apotheosi-gia-ton-tailer-ntorsei-apo-tous-opadous-tou-panathinaikou?utm_source=rss&utm_medium=feed&utm_campaign=feed_all"
-     },
-     {
-      "title": "Τρένο η Μίλαν του Ρούμπεν Αμορίμ που… πάτησε και τον Ολυμπιακό κάπου στα μισά",
-      "link": "https://sportime.gr/podosfairo/treno-i-milan-tou-roumpen-amorim-pou-patise-ke-ton-olimpiako-kapou-sta-misa?utm_source=rss&utm_medium=feed&utm_campaign=feed_all"
-     }
-    ]
-   }
-  ]
+  "feeds": []
+ },
+ {
+  "input": "https://www.basketeurope.com/sitemap-posts.xml",
+  "status": 200,
+  "final": "https://www.basketeurope.com/sitemap-posts.xml",
+  "bytes": 4014080,
+  "article_links": 0,
+  "article_sample": [],
+  "robots_sitemaps": [
+   "https://www.basketeurope.com/sitemap.xml"
+  ],
+  "feeds": []
  }
 ]
