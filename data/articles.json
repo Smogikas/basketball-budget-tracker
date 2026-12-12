@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-12T16:53+00:00",
+ "updated": "2026-12-12T17:53+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 6,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -13,17 +13,17 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 0,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "BasketNews.com",
    "checked": 1,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
@@ -31,11 +31,11 @@
   },
   {
    "site": "Krepsinis.net",
-   "checked": 1,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-11",
+   "oldest": "2026-12-12",
    "stop": "no older pages"
   },
   {
@@ -67,16 +67,16 @@
   },
   {
    "site": "Sport5",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-12",
+   "stop": "no older pages"
   },
   {
    "site": "Basketfaul",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -85,11 +85,11 @@
   },
   {
    "site": "Basket Dergisi",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-12-11",
+   "pages": 2,
+   "oldest": "2026-12-07",
    "stop": "reached articles checked before"
   },
   {
@@ -112,7 +112,7 @@
   },
   {
    "site": "Eurohoops GR",
-   "checked": 3,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -121,8 +121,8 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 1,
-   "found": 1,
+   "checked": 2,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-12",
@@ -130,8 +130,8 @@
   },
   {
    "site": "Athletiko",
-   "checked": 16,
-   "found": 0,
+   "checked": 22,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-12",
@@ -139,16 +139,16 @@
   },
   {
    "site": "SDNA",
-   "checked": 0,
+   "checked": 15,
    "found": 0,
-   "error": "HTTP 403 for https://www.sdna.gr/googlenews.xml",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://www.sdna.gr/googlenews.xml"
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-11",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sport24",
-   "checked": 6,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -157,8 +157,8 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 7,
-   "found": 0,
+   "checked": 6,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-11",
@@ -220,17 +220,16 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 3,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 3,
    "oldest": "2026-12-07",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "Bild Basketball",
-   "checked": 4,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -239,13 +238,13 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 3,
-   "found": 1,
+   "checked": 17,
+   "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 3,
    "oldest": "2026-12-12",
    "stop": "reached articles checked before",
-   "skipped_gambling": 2
+   "skipped_gambling": 17
   },
   {
    "site": "Basket.zoznam.sk",
@@ -294,16 +293,16 @@
   },
   {
    "site": "SportoweFakty",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-08",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Sporx",
-   "checked": 9,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -312,12 +311,12 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-12",
+   "stop": "no older pages"
   },
   {
    "site": "El Correo",
@@ -429,39 +428,39 @@
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-11",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "LRT sportas",
    "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-09",
+   "oldest": "2026-12-12",
    "stop": "no older pages"
   },
   {
-   "site": "ONE",
+   "site": "LRT sportas",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "oldest": "2026-12-09",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "ONE",
+   "checked": 11,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-03",
+   "stop": "no older pages"
   },
   {
    "site": "Ynet sport",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-11",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Lucentum Blogging",
@@ -492,6 +491,154 @@
   }
  ],
  "items": [
+  {
+   "id": "51334853e7a9",
+   "url": "https://www.basketnews.lt/news-261123-serniaus-debiute-didziausia-zalgirio-sezono-pergale.html#utm_medium=rss&utm_content=news",
+   "title": "Šerniaus debiute – didžiausia „Žalgirio“ sezono pergalė",
+   "site": "BasketNews.lt",
+   "country": "Lithuania",
+   "published": "2026-12-12",
+   "found": "2026-12-12",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Kalėdiniai rinkiniai nuo 49 €!"
+   ],
+   "amounts": [
+    "49 €"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "BC Tauragė",
+     "country": "Lithuania",
+     "sheet": [
+      "26/27: budget 1,200,000 €, salary budget 750,000 €"
+     ]
+    },
+    {
+     "name": "Žalgiris Kaunas",
+     "country": "Lithuania",
+     "sheet": [
+      "98/99: budget 910,747 €",
+      "26/27: budget 28,600,000 €, salary budget 19,700,000 €",
+      "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
+      "player rows: 26/27 (5), 25/26 (15), 24/25 (15)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Arnas Butkevičius",
+     "sheet": [
+      "25/26 Žalgiris Kaunas: 350,000 €",
+      "24/25 Žalgiris Kaunas: 300,000 €",
+      "23/24 Žalgiris Kaunas: 350,000 €",
+      "22/23 Žalgiris Kaunas: 230,000 €"
+     ]
+    },
+    {
+     "name": "Ąžuolas Tubelis",
+     "sheet": [
+      "26/27 Žalgiris Kaunas: 2,000,000 €",
+      "25/26 Žalgiris Kaunas: 430,000 €",
+      "24/25 Rytas Vilnius: 280,000 €",
+      "23/24 Neptūnas Klaipėda: 98,000 €"
+     ]
+    },
+    {
+     "name": "Benas Griciūnas",
+     "sheet": [
+      "21/22 Neptūnas Klaipėda: 65,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "b4d362df2b15",
+   "url": "https://basketnews.com/news-261131-report-reveals-what-the-cavs-believe-is-the-main-problem-in-their-team.html#utm_medium=rss&utm_content=news",
+   "title": "Report reveals what the Cavs believe is the main problem in their team",
+   "site": "BasketNews.com",
+   "country": "",
+   "published": "2026-12-12",
+   "found": "2026-12-12",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Or a 50€ PS Store card or a jersey of your choice!",
+    "or a 50€ PS Store card or a jersey!"
+   ],
+   "amounts": [
+    "50€"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "bbb149e5631c",
+   "url": "https://www.athletiko.gr/to-minyma-tis-kae-panathinaikos-gia-tin-tragodia-sti-servia-oi-skepseis-mas-einai-me-ton-lao-121998",
+   "title": "Το μήνυμα της ΚΑΕ Παναθηναϊκός για την τραγωδία στη Σερβία: «Οι σκέψεις μας είναι με τον λαό...» | Athletiko",
+   "site": "Athletiko",
+   "country": "Greece",
+   "published": "2026-12-12",
+   "found": "2026-12-12",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Tα ξημερώματα του Σαββάτου (12/12), ισχυρή έκρηξη σημειώθηκε σε εργοστάσιο με εκρηκτικά, σε περιοχή περίπου 30 χιλιόμετρα μακριά από την πρωτεύουσα, Βελιγράδι."
+   ],
+   "amounts": [
+    "30 χιλιόμετρα"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "31972901d161",
+   "url": "https://www.gazzetta.gr/basketball/basket-league/2594643/lykogiannis-katathesi-psyhis-oi-paiktes-den-fobomaste-kanenan",
+   "title": "Λυκογιάννης: «Κατάθεση ψυχής οι παίκτες, δεν έχουμε έπαρση αλλά δεν φοβόμαστε κανέναν»",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-12-12",
+   "found": "2026-12-12",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "αποδοχ"
+   ],
+   "snippets": [
+    "Υπάρχει μία αποδοχή, γνωριζόμαστε, οπότε νομίζω ότι είναι φυσιολογικό."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "370253f77bde",
    "url": "https://www.eurohoops.net/tr/euroleague-tr/2048582/milanoya-istanbul-turu-oncesi-marko-guduricten-kotu-haber/",
