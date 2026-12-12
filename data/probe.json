@@ -1,168 +1,1318 @@
 [
  {
-  "input": "https://sports.walla.co.il/category/151?r=1",
+  "input": "https://www.basketeurope.com/",
   "status": 200,
-  "final": "https://sports.walla.co.il/category/151?r=1",
-  "bytes": 430974,
-  "article_links": 64,
+  "final": "https://www.basketeurope.com/",
+  "bytes": 140738,
+  "article_links": 24,
   "article_sample": [
-   "https://sports.walla.co.il/league/2913",
-   "https://sports.walla.co.il/item/3621014",
-   "https://sports.walla.co.il/item/2773378",
-   "https://sports.walla.co.il/item/3875678",
-   "https://sports.walla.co.il/item/3875655",
-   "https://sports.walla.co.il/item/3875645",
-   "https://sports.walla.co.il/item/3875644",
-   "https://sports.walla.co.il/item/3875643"
+   "https://www.basketeurope.com/adam-silver-et-la-nba-europe-tout-ce-que-nous-observons-laisse-presager-un-succes/",
+   "https://www.basketeurope.com/dubai-besiktas-103-82-okobo-blossomgame-euroleague/",
+   "https://www.basketeurope.com/pas-de-nba-cup-pour-les-spurs-de-victor-wembanyama/",
+   "https://www.basketeurope.com/fiba-ranking-mondial-des-jeunes-masculins-la-france-reprend-place-sur-le-podium/",
+   "https://www.basketeurope.com/hapoel-tel-aviv-vasilije-micic-ou-dimitris-itoudis-qui-va-perdre-son-job/",
+   "https://www.basketeurope.com/tomas-masiulis-quitte-zalgiris-kaunas-mantas-sernius-interim/",
+   "https://www.basketeurope.com/panathinaikos-olympiakos-83-76-francisco-yabusele-fournier-euroleague/",
+   "https://www.basketeurope.com/betclic-elite-un-final-four-a-partir-de-la-saison-2027-28/"
   ],
   "robots_sitemaps": [
-   "https://sports.walla.co.il/sitemap/3/today.xml",
-   "https://sports.walla.co.il/sitemap/3/newsmap.xml",
-   "https://sports.walla.co.il/sitemap/3/index.xml"
+   "https://www.basketeurope.com/sitemap.xml"
   ],
   "feeds": [
    {
-    "url": "https://sports.walla.co.il/sitemap/3/newsmap.xml",
-    "kind": "sitemap",
-    "urls": 114,
-    "children": [],
+    "url": "https://www.basketeurope.com/latest/rss/",
+    "kind": "rss",
+    "items": 15,
+    "newest": [
+     "Sat, 12 Dec 2026 08:32:00 GMT"
+    ],
     "sample": [
-     "https://sports.walla.co.il/item/3875396",
-     "https://sports.walla.co.il/item/3875394",
-     "https://sports.walla.co.il/item/3875392",
-     "https://sports.walla.co.il/item/3875390"
+     {
+      "title": "Adam Silver et la NBA Europe : \"tout ce que nous observons laisse présager un succès\"",
+      "link": "https://www.basketeurope.com/adam-silver-et-la-nba-europe-tout-ce-que-nous-observons-laisse-presager-un-succes/"
+     },
+     {
+      "title": "Elie Okobo à 3 sur 3 à trois-points, Dubaï écrase le Besiktas",
+      "link": "https://www.basketeurope.com/dubai-besiktas-103-82-okobo-blossomgame-euroleague/"
+     },
+     {
+      "title": "Pas de NBA Cup pour les Spurs de Victor Wembanyama",
+      "link": "https://www.basketeurope.com/pas-de-nba-cup-pour-les-spurs-de-victor-wembanyama/"
+     },
+     {
+      "title": "Le Panathinaikos met fin à la série de l'Olympiakos",
+      "link": "https://www.basketeurope.com/panathinaikos-olympiakos-83-76-francisco-yabusele-fournier-euroleague/"
+     }
     ]
    }
   ]
  },
  {
-  "input": "https://sports.walla.co.il/archive/151?year=2026",
+  "input": "https://maxibasket.fr/",
   "status": 200,
-  "final": "https://sports.walla.co.il/archive/151?year=2026",
-  "bytes": 451330,
-  "article_links": 42,
+  "final": "https://maxibasket.fr/",
+  "bytes": 76613,
+  "article_links": 7,
   "article_sample": [
-   "https://sports.walla.co.il/league/2913",
-   "https://sports.walla.co.il/item/3621014",
-   "https://sports.walla.co.il/item/2773378",
-   "https://sports.walla.co.il/item/3875375",
-   "https://sports.walla.co.il/item/3875328",
-   "https://sports.walla.co.il/item/3875342",
-   "https://sports.walla.co.il/item/3874413",
-   "https://sports.walla.co.il/item/3874408"
+   "https://maxibasket.fr/produit/abonnement-mensuel-maxibasket-magazine-web/",
+   "https://maxibasket.fr/categorie-produit/abonnement-magazine-maxi-basket/",
+   "https://maxibasket.fr/itw-alexis-ajinca-etre-le-premier-francais-coach-dune-franchise-nba-ca-aurait-de-la-gueule/",
+   "https://maxibasket.fr/victor-wembanyama-loeil-de-pascal-donnadieu-sur-le-jeu-de-lalien/",
+   "https://maxibasket.fr/les-francaises-a-la-conquete-de-lamerique-le-nouveau-hors-serie-maxibasket/",
+   "https://maxibasket.fr/jacques-paris-et-maxi-basket-devoilent-beyond-the-highlights-un-poster-pour-raconter-tout-ce-qui-se-cache-derriere-un-moment-de-legende/",
+   "https://maxibasket.fr/produit/guide-saison-2026-2027-lnb-et-lfb/"
   ],
   "robots_sitemaps": [
-   "https://sports.walla.co.il/sitemap/3/today.xml",
-   "https://sports.walla.co.il/sitemap/3/newsmap.xml",
-   "https://sports.walla.co.il/sitemap/3/index.xml"
+   "https://maxibasket.fr/sitemap_index.xml"
   ],
   "feeds": [
    {
-    "url": "https://sports.walla.co.il/sitemap/3/newsmap.xml",
-    "kind": "sitemap",
-    "urls": 114,
-    "children": [],
+    "url": "https://maxibasket.fr/feed/",
+    "kind": "rss",
+    "items": 10,
+    "newest": [
+     "Sat, 12 Dec 2026 08:09:00 +0000"
+    ],
     "sample": [
-     "https://sports.walla.co.il/item/3875396",
-     "https://sports.walla.co.il/item/3875394",
-     "https://sports.walla.co.il/item/3875392",
-     "https://sports.walla.co.il/item/3875390"
+     {
+      "title": "ITW Alexis Ajinça : « Être le premier Français coach d’une franchise NBA, ça aurait de la ",
+      "link": "https://maxibasket.fr/itw-alexis-ajinca-etre-le-premier-francais-coach-dune-franchise-nba-ca-aurait-de-la-gueule/"
+     },
+     {
+      "title": "Victor Wembanyama : l’œil de Pascal Donnadieu sur le jeu de l’Alien",
+      "link": "https://maxibasket.fr/victor-wembanyama-loeil-de-pascal-donnadieu-sur-le-jeu-de-lalien/"
+     },
+     {
+      "title": "Les Français(es) à la conquête de l’Amérique : le nouveau hors-série Maxi Basket !",
+      "link": "https://maxibasket.fr/les-francaises-a-la-conquete-de-lamerique-le-nouveau-hors-serie-maxibasket/"
+     },
+     {
+      "title": "Avec Jacques Paris, Maxi Basket dévoile « Beyond The Highlights » : un poster pour raconte",
+      "link": "https://maxibasket.fr/jacques-paris-et-maxi-basket-devoilent-beyond-the-highlights-un-poster-pour-raconter-tout-ce-qui-se-cache-derriere-un-moment-de-legende/"
+     }
+    ]
+   },
+   {
+    "url": "https://maxibasket.fr/comments/feed/",
+    "kind": "rss",
+    "items": 3,
+    "newest": [
+     "Sun, 27 Sep 2026 17:25:08 +0000"
+    ],
+    "sample": [
+     {
+      "title": "\n\t\tCommentaires sur Podcast Maxi Basket – Éric Judor : « J’ai battu le père de Wemby ! » p",
+      "link": "https://maxibasket.fr/podcast-maxi-basket-eric-judor-jai-battu-le-pere-de-wemby/#comment-12345"
+     },
+     {
+      "title": "\n\t\tCommentaires sur Podcast Maxi Basket – Éric Judor : « J’ai battu le père de Wemby ! » p",
+      "link": "https://maxibasket.fr/podcast-maxi-basket-eric-judor-jai-battu-le-pere-de-wemby/#comment-12217"
+     },
+     {
+      "title": "\n\t\tCommentaires sur Valéry Demory : « J’ai vécu l’âge d’or de la ligue féminine » par Deus",
+      "link": "https://maxibasket.fr/valery-demory-jai-vecu-lage-dor-de-la-ligue-feminine/#comment-5078"
+     }
     ]
    }
   ]
  },
  {
-  "input": "https://sports.walla.co.il/archive/151?year=2026&page=2",
+  "input": "https://palco23.mundodeportivo.com/",
   "status": 200,
-  "final": "https://sports.walla.co.il/archive/151?year=2026&page=2",
-  "bytes": 450828,
-  "article_links": 42,
+  "final": "https://palco23.mundodeportivo.com/",
+  "bytes": 147516,
+  "article_links": 89,
   "article_sample": [
-   "https://sports.walla.co.il/league/2913",
-   "https://sports.walla.co.il/item/3621014",
-   "https://sports.walla.co.il/item/2773378",
-   "https://sports.walla.co.il/item/3875375",
-   "https://sports.walla.co.il/item/3875328",
-   "https://sports.walla.co.il/item/3875342",
-   "https://sports.walla.co.il/item/3874413",
-   "https://sports.walla.co.il/item/3874408"
+   "https://palco23.mundodeportivo.com/competiciones/el-valor-medio-de-las-escuderias-de-la-formula-1-crece-un-124-desde-el-limite-de-costes-de-2021",
+   "https://palco23.mundodeportivo.com/clubes/el-valencia-activa-tres-operaciones-para-cambiar-su-futuro-pitchwise-acciona-y-el-mundial-2030",
+   "https://palco23.mundodeportivo.com/clubes/renovar-el-olimpic-y-mirada-al-futuro-las-prioridades-del-nuevo-propietario-del-joventut-badalona",
+   "https://palco23.mundodeportivo.com/media/mapa-de-los-medios-deportivos-de-2026-saturados-por-la-ia-y-nuevas-plataformas",
+   "https://palco23.mundodeportivo.com/media/las-plataformas-deportivas-y-las-tendencias-del-2027-democratizacion-de-los-derechos-y-personalizacion-de-los-contenidos",
+   "https://palco23.mundodeportivo.com/fitness/comprar-integrar-y-crecer-las-plataformas-marcan-el-ritmo-del-ma",
+   "https://palco23.mundodeportivo.com/media/las-plataformas-de-deporte-espanolas-no-cumplen-la-normativa-audiovisual-segun-avc",
+   "https://palco23.mundodeportivo.com/fitness/body-factory-estima-aumentar-su-facturacion-hasta-los-152-millones-de-euros-en-2026"
   ],
   "robots_sitemaps": [
-   "https://sports.walla.co.il/sitemap/3/today.xml",
-   "https://sports.walla.co.il/sitemap/3/newsmap.xml",
-   "https://sports.walla.co.il/sitemap/3/index.xml"
+   "https://palco23.mundodeportivo.com/sitemap.xml",
+   "https://palco23.mundodeportivo.com/rss.xml",
+   "https://palco23.mundodeportivo.com/sitemap_perfiles.xml",
+   "https://palco23.mundodeportivo.com/sitemap_temas.xml",
+   "https://palco23.mundodeportivo.com/sitemap_google_news.xml"
   ],
   "feeds": [
    {
-    "url": "https://sports.walla.co.il/sitemap/3/newsmap.xml",
+    "url": "https://palco23.mundodeportivo.com/rss.xml",
+    "kind": "rss",
+    "items": 20,
+    "newest": [
+     "Sat, 12 Dec 2026 05:00:00 CET"
+    ],
+    "sample": [
+     {
+      "title": "Mapa de los medios deportivos de 2026: Saturados por la IA y nuevas plataformas",
+      "link": "https://palco23.mundodeportivo.com/media/mapa-de-los-medios-deportivos-de-2026-saturados-por-la-ia-y-nuevas-plataformas"
+     },
+     {
+      "title": "Body Factory estima aumentar su facturación hasta los 15,2 millones de euros en 2026",
+      "link": "https://palco23.mundodeportivo.com/fitness/body-factory-estima-aumentar-su-facturacion-hasta-los-152-millones-de-euros-en-2026"
+     },
+     {
+      "title": "El presidente de la FIBA y las diferencias entre NBA y Euroliga: “Es desafortunada\"",
+      "link": "https://palco23.mundodeportivo.com/competiciones/el-presidente-de-la-fiba-y-las-diferencias-entre-la-nba-y-euroliga-es-una-situacion-desafortunada"
+     },
+     {
+      "title": "El Betis aprueba unas cuentas récord de 162,9 millones, pero cierra el ejercicio con pérdi",
+      "link": "https://palco23.mundodeportivo.com/clubes/el-betis-aprueba-unas-cuentas-record-de-1629-millones-pero-cierra-el-ejercicio-con-perdidas-de-15-millones"
+     }
+    ]
+   },
+   {
+    "url": "https://palco23.mundodeportivo.com/sitemap_google_news.xml",
     "kind": "sitemap",
-    "urls": 114,
+    "urls": 17,
     "children": [],
     "sample": [
-     "https://sports.walla.co.il/item/3875396",
-     "https://sports.walla.co.il/item/3875394",
-     "https://sports.walla.co.il/item/3875392",
-     "https://sports.walla.co.il/item/3875390"
+     "https://palco23.mundodeportivo.com/media/mapa-de-los-medios-deportivos-de-2026-saturados-por-la-ia-y-nuevas-plataformas",
+     "https://palco23.mundodeportivo.com/general/fira-de-barcelona-gana-27-millones-en-2026-un-82-mas-tras-facturar-mas-de-380-millones",
+     "https://palco23.mundodeportivo.com/general/el-uso-de-la-ia-se-dispara-pero-su-integracion-en-el-trabajo-es-baja-dice-la-ocde",
+     "https://palco23.mundodeportivo.com/general/la-ue-suaviza-la-obligacion-de-informar-a-hacienda-de-las-ventas-de-segunda-mano-en-linea"
     ]
    }
   ]
  },
  {
-  "input": "https://www.sporx.com/sitemaps/posts.xml",
-  "status": 200,
-  "final": "https://www.sporx.com/sitemaps/posts.xml",
-  "bytes": 2587,
-  "article_links": 0,
-  "article_sample": [],
+  "input": "https://www.lrt.lt/naujienos/sportas/10",
+  "status": 404,
+  "final": "https://www.lrt.lt/naujienos/sportas/10",
+  "bytes": 65234,
   "robots_sitemaps": [
-   "https://www.sporx.com/sitemaps/GaleriSitemap.php",
-   "https://www.sporx.com/sitemaps/GoogleNewsSitemap.php",
-   "https://www.sporx.com/sitemaps/posts.xml"
+   "https://www.lrt.lt/servisai/sitemap/sitemap-index.xml"
+  ],
+  "feeds": []
+ },
+ {
+  "input": "https://www.tv3.lt/sportas/krepsinis",
+  "status": 404,
+  "final": "https://www.tv3.lt/sportas/krepsinis",
+  "bytes": 34763,
+  "robots_sitemaps": [
+   "https://www.tv3.lt/sitemap.xml",
+   "https://www.tv3.lt/sitemap_news.xml"
   ],
   "feeds": [
    {
-    "url": "https://www.sporx.com/sitemaps/GoogleNewsSitemap.php",
+    "url": "https://www.tv3.lt/sitemap_news.xml",
     "kind": "sitemap",
-    "urls": 435,
+    "urls": 1000,
     "children": [],
     "sample": [
-     "https://www.sporx.com/a-milli-futbol-takimi-gazi-mustafa-kemal-ataturk-u-andi-SXHBQ1182428SXQ",
-     "https://www.sporx.com/haftanin-yildizi-besiktas-SXHBQ1182427SXQ",
-     "https://www.sporx.com/besiktas-ta-orkun-kokcu-nun-hedefi-derbi-SXHBQ1182425SXQ",
-     "https://www.sporx.com/emre-belozoglu-na-milli-ara-piyangosu-SXHBQ1182423SXQ"
+     "https://www.tv3.lt/naujiena/gyvenimas/nostradamo-pranasystes-2027-metams-neramina-sekejus-stai-ka-zadejo-pasauliui-n1574791",
+     "https://www.tv3.lt/naujiena/gyvenimas/issukis-ar-isspresite-sestadienio-kryziazodi-gruodzio-12-d-n1574055",
+     "https://www.tv3.lt/naujiena/zmones/seimo-narys-vytautas-grubliauskas-skubiai-ispeja-visus-n1576319",
+     "https://www.tv3.lt/naujiena/verslas/taurimas-valys-regionai-patys-rinkosi-es-investiciju-kryptis-n1576320"
     ]
    }
   ]
  },
  {
-  "input": "https://www.2playbook.com/tag/acb?page=2",
+  "input": "https://sport1.maariv.co.il/israeli-basketball/",
   "status": 200,
-  "final": "https://www.2playbook.com/tag/acb?page=2",
-  "bytes": 281277,
+  "final": "https://sport1.maariv.co.il/israeli-basketball/",
+  "bytes": 144145,
+  "article_links": 31,
+  "article_sample": [
+   "https://sport1.maariv.co.il/profile/786630-2/",
+   "https://sport1.maariv.co.il/%d7%aa%d7%a7%d7%a0%d7%95%d7%9f-%d7%a2%d7%91%d7%95%d7%a8-%d7%a4%d7%a2%d7%99%d7%9c%d7%95%d7%aa-%d7%a1%d7%a4%d7%95%d7%a8%d7%98-1-%d7%90%d7%9c%d7%a7%d7%98%d7%a8%d7%94-%d7%94%d7%97%d7%9c-%d7%9e/",
+   "https://sport1.maariv.co.il/%d7%aa%d7%a7%d7%a0%d7%95%d7%9f-%d7%a2%d7%91%d7%95%d7%a8-%d7%a4%d7%a2%d7%99%d7%9c%d7%95%d7%aa-%d7%a1%d7%a4%d7%95%d7%a8%d7%98-1-%d7%9e%d7%a8%d7%9c%d7%9f/",
+   "https://sport1.maariv.co.il/privacy-policy/%d7%aa%d7%a7%d7%a0%d7%95%d7%9f-%d7%a2%d7%91%d7%95%d7%a8-%d7%a4%d7%a2%d7%99%d7%9c%d7%95%d7%aa-%d7%a1%d7%a4%d7%95%d7%a8%d7%98-1-%d7%94%d7%97%d7%9c-%d7%9e%d7%99%d7%95%d7%9d-1-9-2021/",
+   "https://sport1.maariv.co.il/%d7%91%d7%a7%d7%a9%d7%aa-%d7%a8%d7%a9%d7%99%d7%95%d7%9f-%d7%9c%d7%94%d7%a7%d7%a8%d7%a0%d7%aa-%d7%aa%d7%9b%d7%a0%d7%99-%d7%a6%d7%a8%d7%9c%d7%98%d7%95%d7%9f-%d7%91%d7%a2%d7%a1%d7%a7/",
+   "https://sport1.maariv.co.il/soccer/teams/40674/",
+   "https://sport1.maariv.co.il/soccer/teams/40675/",
+   "https://sport1.maariv.co.il/soccer/teams/40673/"
+  ],
+  "robots_sitemaps": [],
+  "feeds": []
+ },
+ {
+  "input": "https://www.one.co.il/Basketball/",
+  "status": 404,
+  "final": "https://www.one.co.il/Basketball/",
+  "bytes": 3133,
+  "robots_sitemaps": [
+   "https://www.one.co.il/sitemap.xml",
+   "https://www.one.co.il/sitemapnews"
+  ],
+  "feeds": [
+   {
+    "url": "https://www.one.co.il/rss",
+    "kind": "rss",
+    "items": 53,
+    "newest": [
+     "Sat, 12 Dec 2026 10:47:00 +0200"
+    ],
+    "sample": [
+     {
+      "title": "בר\"ג דרוכים: חיפה אחרי ניצחון זו משימה קשה",
+      "link": "https://www.one.co.il/Article/541472.html?ref=rss"
+     },
+     {
+      "title": "הפועל י-ם פותחת סיבוב: נצטרך להיות גברים במגרש",
+      "link": "https://www.one.co.il/Article/541471.html?ref=rss"
+     },
+     {
+      "title": "טימור חוזר לסגל הפועל ת\"א, בלאט ממשיך להיעדר",
+      "link": "https://www.one.co.il/Article/541470.html?ref=rss"
+     },
+     {
+      "title": "דאגה במכבי ת\"א: וארלה בספק להפועל ירושלים",
+      "link": "https://www.one.co.il/Article/541469.html?ref=rss"
+     }
+    ]
+   },
+   {
+    "url": "https://www.one.co.il/sitemapnews",
+    "kind": "sitemap",
+    "urls": 45,
+    "children": [],
+    "sample": [
+     "https://www.one.co.il/Article/541430.html",
+     "https://www.one.co.il/Article/541473.html",
+     "https://www.one.co.il/Article/541472.html",
+     "https://www.one.co.il/Article/541471.html"
+    ]
+   }
+  ]
+ },
+ {
+  "input": "https://www.ynet.co.il/sport/israelibasketball",
+  "status": 200,
+  "final": "https://www.ynet.co.il/sport/israelibasketball",
+  "bytes": 145988,
+  "article_links": 3,
+  "article_sample": [
+   "https://www.ynet.co.il/home/0,7340,L-201,00.html",
+   "https://www.ynet.co.il/home/0,7340,L-8,00.html",
+   "https://www.ynet.co.il/sport/israelibasketball/article/sjt8s11017g"
+  ],
+  "robots_sitemaps": [
+   "https://www.ynet.co.il/iphone/json/api/20m/google_site_map/8-2-3-6-538-1208-550-544-4003",
+   "https://www.ynet.co.il/api/google_site_map_image",
+   "https://www.ynet.co.il/api/google_site_map_video"
+  ],
+  "feeds": []
+ },
+ {
+  "input": "https://cronicaglobal.elespanol.com/culemania/palco/",
+  "status": 200,
+  "final": "https://cronicaglobal.elespanol.com/culemania/palco/",
+  "bytes": 107948,
+  "article_links": 32,
+  "article_sample": [
+   "https://cronicaglobal.elespanol.com/ranking-5000-empresas-catalanas/",
+   "https://cronicaglobal.elespanol.com/ranking-15000-empresas-espana/",
+   "https://cronicaglobal.elespanol.com/culemania/palco/20261212/goldman-sachs-montjuic-asfixian-barca-millones-devolver/1003742819840_0.html",
+   "https://cronicaglobal.elespanol.com/culemania/palco/20261212/peligro-enfrenta-barca-cubierta-spotify-camp-nou-instalacion-membrana/1003742819776_0.html",
+   "https://cronicaglobal.elespanol.com/culemania/palco/20261211/intrahistoria-barca-dani-alves-laporta-rectificacion-bambalinas/1003742819741_0.html",
+   "https://cronicaglobal.elespanol.com/culemania/palco/20261211/limak-instalacion-cubierta-spotify-camp-nou-membrana/1003742819469_0.html",
+   "https://cronicaglobal.elespanol.com/culemania/palco/20261210/laporta-mourinho-comida-navidad-barca-real-madrid/1003742819354_0.html",
+   "https://cronicaglobal.elespanol.com/culemania/palco/20261210/barca-asiatico-liquidar-hong-kong-laporta-millonarios/1003742819146_0.html"
+  ],
+  "robots_sitemaps": [
+   "https://cronicaglobal.elespanol.com/sitemap_google_news.xml"
+  ],
+  "feeds": [
+   {
+    "url": "https://cronicaglobal.elespanol.com/rss/culemania/palco/",
+    "kind": "rss",
+    "items": 30,
+    "newest": [
+     "Sat, 12 Dec 2026 01:25:00 +0100"
+    ],
+    "sample": [
+     {
+      "title": "La deuda con Goldman Sachs y el regreso a Montjuïc asfixian las cuentas del Barça: más de ",
+      "link": "https://cronicaglobal.elespanol.com/culemania/palco/20261212/goldman-sachs-montjuic-asfixian-barca-millones-devolver/1003742819840_0.html"
+     },
+     {
+      "title": "El gran peligro al que se enfrenta el Barça con la cubierta del Spotify Camp Nou: instalac",
+      "link": "https://cronicaglobal.elespanol.com/culemania/palco/20261212/peligro-enfrenta-barca-cubierta-spotify-camp-nou-instalacion-membrana/1003742819776_0.html"
+     },
+     {
+      "title": "La intrahistoria del portazo del Barça a Dani Alves: llamada a Laporta y rectificación ent",
+      "link": "https://cronicaglobal.elespanol.com/culemania/palco/20261211/intrahistoria-barca-dani-alves-laporta-rectificacion-bambalinas/1003742819741_0.html"
+     },
+     {
+      "title": "Limak prevé la instalación de la cubierta del Spotify Camp Nou en dos fases: la membrana s",
+      "link": "https://cronicaglobal.elespanol.com/culemania/palco/20261211/limak-instalacion-cubierta-spotify-camp-nou-membrana/1003742819469_0.html"
+     }
+    ]
+   },
+   {
+    "url": "https://cronicaglobal.elespanol.com/rss/",
+    "kind": "rss",
+    "items": 30,
+    "newest": [
+     "Fri, 11 Dec 2026 15:16:14 +0100"
+    ],
+    "sample": [
+     {
+      "title": "Carles Puigdemont regresa este sábado a Cataluña, última hora en directo",
+      "link": "https://cronicaglobal.elespanol.com/politica/20261211/carles-puigdemont-regresa-sabado-cataluna-ultima-directo/1003742819692_10.html"
+     },
+     {
+      "title": "Puigdemont regresa belicoso a una Cataluña indiferente en un avión croata que cuesta 13.00",
+      "link": "https://cronicaglobal.elespanol.com/politica/20261212/avion-lleva-puigdemont-vuelta-espana-croata-cuesta/1003742819850_0.html"
+     },
+     {
+      "title": "Junts pide dinero para pagar la agenda de Puigdemont en Cataluña por las \"trabas del Gover",
+      "link": "https://cronicaglobal.elespanol.com/politica/20261210/junts-dinero-agenda-puigdemont-cataluna-govern-illa/1003742819524_0.html"
+     },
+     {
+      "title": "Puigdemont se desdice e insiste en pagar con dinero público su conferencia en el Fòrum",
+      "link": "https://cronicaglobal.elespanol.com/politica/20261210/puigdemont-desdice-insiste-dinero-publico-conferencia-forum/1003742819479_0.html"
+     }
+    ]
+   },
+   {
+    "url": "https://cronicaglobal.elespanol.com/sitemap_google_news.xml",
+    "kind": "sitemap",
+    "urls": 89,
+    "children": [],
+    "sample": [
+     "https://cronicaglobal.elespanol.com/culemania/culemaniacos/20261212/ver-malaga-barca-gratis-directo/1003742819864_0.html",
+     "https://cronicaglobal.elespanol.com/vida/20261212/paciente-aislado-hospital-clinic-presunto-hantavirus-negativo/1003742819865_0.html",
+     "https://cronicaglobal.elespanol.com/culemania/hablemos-del-barca/20261212/hansi-flick-alquimista/1003742819863_13.html",
+     "https://cronicaglobal.elespanol.com/culemania/historias-del-barca/20261212/johan-cruyff-malaga-escandalo-melero-indigno-barcelonismo/1003742819246_0.html"
+    ]
+   }
+  ]
+ },
+ {
+  "input": "https://cronicavasca.elespanol.com/deportes/",
+  "status": 200,
+  "final": "https://cronicavasca.elespanol.com/deportes/",
+  "bytes": 119964,
+  "article_links": 41,
+  "article_sample": [
+   "https://cronicavasca.elespanol.com/empresas/20261212/jainaga-acaricia-navarra-azkoyen-consolidar-imperio-empresarial/1003742819240_0.html?utm_cmp_rs=trends",
+   "https://cronicavasca.elespanol.com/politica/20261212/gobierno-ejecuta-desahucios-viviendas-alquiler-asequible-finales/1003742819617_0.html?utm_cmp_rs=trends",
+   "https://cronicavasca.elespanol.com/empresas/20261211/multinacional-garnica-sopesa-maderas-llodio-despedir-trabajadores/1003742819601_0.html?utm_cmp_rs=trends",
+   "https://cronicavasca.elespanol.com/empresas/20261211/sidenor-basauri-convenio-apoyar-plantilla-acuerdo-referendum/1003742819698_0.html?utm_cmp_rs=trends",
+   "https://cronicavasca.elespanol.com/empresas/20261211/ccoo-elecciones-plantas-bridgestone-delegados-basauri-usansolo/1003742819697_0.html?utm_cmp_rs=trends",
+   "https://cronicavasca.elespanol.com/deportes/20261212/vascos-cupula-futbol-arteta-emery-tecnicos-pagados/1003742819407_0.html?utm_cmp_rs=trends",
+   "https://cronicavasca.elespanol.com/deportes/20261212/vascos-cupula-futbol-arteta-emery-tecnicos-pagados/1003742819407_0.html",
+   "https://cronicavasca.elespanol.com/deportes/20261210/vitoria-mundial-selecciones-usaran-campos-entrenamiento-alaves/1003742818916_0.html"
+  ],
+  "robots_sitemaps": [
+   "https://cronicavasca.elespanol.com/sitemap_google_news.xml"
+  ],
+  "feeds": [
+   {
+    "url": "https://cronicavasca.elespanol.com/rss/deportes/",
+    "kind": "rss",
+    "items": 30,
+    "newest": [
+     "Sat, 12 Dec 2026 05:00:00 +0100"
+    ],
+    "sample": [
+     {
+      "title": "Dos vascos en la cúpula del fútbol: Arteta y Emery, entre los cuatro técnicos mejor pagado",
+      "link": "https://cronicavasca.elespanol.com/deportes/20261212/vascos-cupula-futbol-arteta-emery-tecnicos-pagados/1003742819407_0.html"
+     },
+     {
+      "title": "Vitoria también será 'sede' del Mundial: las selecciones usarán los campos de entrenamient",
+      "link": "https://cronicavasca.elespanol.com/deportes/20261210/vitoria-mundial-selecciones-usaran-campos-entrenamiento-alaves/1003742818916_0.html"
+     },
+     {
+      "title": "Rahm espera el veredicto del PGA Tour: la vuelta podría costarle 5 millones y un año de sa",
+      "link": "https://cronicavasca.elespanol.com/deportes/20261208/rahm-veredicto-pga-tour-costarle-millones-sancion/1003742818446_0.html"
+     },
+     {
+      "title": "La Real Sociedad invirtió 10 millones en ampliar Anoeta para el Mundial 2030 al que renunc",
+      "link": "https://cronicavasca.elespanol.com/deportes/20261204/real-sociedad-invirtio-millones-anoeta-mundial-donostia/1003742817407_0.html"
+     }
+    ]
+   },
+   {
+    "url": "https://cronicavasca.elespanol.com/rss/",
+    "kind": "rss",
+    "items": 30,
+    "newest": [
+     "Sat, 12 Dec 2026 05:00:00 +0100"
+    ],
+    "sample": [
+     {
+      "title": "Jainaga acaricia la compra de la navarra Azkoyen para consolidar su imperio empresarial",
+      "link": "https://cronicavasca.elespanol.com/empresas/20261212/jainaga-acaricia-navarra-azkoyen-consolidar-imperio-empresarial/1003742819240_0.html"
+     },
+     {
+      "title": "El Gobierno vasco ejecuta 84 desahucios en viviendas de alquiler asequible desde finales d",
+      "link": "https://cronicavasca.elespanol.com/politica/20261212/gobierno-ejecuta-desahucios-viviendas-alquiler-asequible-finales/1003742819617_0.html"
+     },
+     {
+      "title": "Dos vascos en la cúpula del fútbol: Arteta y Emery, entre los cuatro técnicos mejor pagado",
+      "link": "https://cronicavasca.elespanol.com/deportes/20261212/vascos-cupula-futbol-arteta-emery-tecnicos-pagados/1003742819407_0.html"
+     },
+     {
+      "title": "Y todos dando saltos de alegría",
+      "link": "https://cronicavasca.elespanol.com/opinion/20261212/dando-saltos-alegria/1003742819708_12.html"
+     }
+    ]
+   },
+   {
+    "url": "https://cronicavasca.elespanol.com/sitemap_google_news.xml",
+    "kind": "sitemap",
+    "urls": 30,
+    "children": [],
+    "sample": [
+     "https://cronicavasca.elespanol.com/rutas/20261212/ciudad-bosque-visitar-elementos-iluminados-mercadillo-navidad/1003742819400_0.html",
+     "https://cronicavasca.elespanol.com/opinion/20261212/dando-saltos-alegria/1003742819708_12.html",
+     "https://cronicavasca.elespanol.com/bateria/agotado/20261212/pp-vox-sin-palabras-eta-manifestacion-sare/1003742819625_0.html",
+     "https://cronicavasca.elespanol.com/bateria/tope-carga/20261212/sistiaga-aramburu-memorial-vitoria-premiados-defensa-victimas/1003742819619_0.html"
+    ]
+   }
+  ]
+ },
+ {
+  "input": "https://realolimpiamilano.com/",
+  "status": 200,
+  "final": "https://realolimpiamilano.com/",
+  "bytes": 350157,
+  "article_links": 100,
+  "article_sample": [
+   "https://realolimpiamilano.com/2026/12/12/simone-fontecchio-miami-heat-non-mollo-non-rinnego-scelta/",
+   "https://realolimpiamilano.com/2026/12/12/la-gazzetta-dello-sport-primeggiare-sul-doppio-fronte-costa-e-non-e-detto-che-i-soldi-bastino/",
+   "https://realolimpiamilano.com/2026/12/12/chicca-macchi-intervista-radio24-12-dicembre-2026/",
+   "https://realolimpiamilano.com/2026/12/12/olimpia-milano-giornata-chiave-12-dicembre-2026/",
+   "https://realolimpiamilano.com/2026/12/11/lolimpia-milano-aggancia-besiktas-e-anadolus-efes-e-sale-a-2-dal-decimo-posto-wright-ancora-mvp/",
+   "https://realolimpiamilano.com/2026/12/11/cinque-considerazioni-su-olimpia-milano-bayern-monaco-11-dicembre-2026/",
+   "https://realolimpiamilano.com/2026/12/10/olimpia-milano-bayern-10-dicembre-2026-luca-banchi/",
+   "https://realolimpiamilano.com/2026/12/10/pagelle-olimpia-milano-bayern-monaco-euroleague-26-27/"
+  ],
+  "robots_sitemaps": [
+   "https://realolimpiamilano.com/sitemap.xml",
+   "https://realolimpiamilano.com/news-sitemap.xml",
+   "https://realolimpiamilano.com/sitemap_index.xml"
+  ],
+  "feeds": [
+   {
+    "url": "https://realolimpiamilano.com/feed/",
+    "kind": "rss",
+    "items": 10,
+    "newest": [
+     "Sat, 12 Dec 2026 09:00:00 +0000"
+    ],
+    "sample": [
+     {
+      "title": "Simone Fontecchio: Non mollo, non rinnego la scelta di Miami. Sono qui per un motivo",
+      "link": "https://realolimpiamilano.com/2026/12/12/simone-fontecchio-miami-heat-non-mollo-non-rinnego-scelta/"
+     },
+     {
+      "title": "La Gazzetta dello Sport: Primeggiare sul doppio fronte costa, e non è detto che i soldi ba",
+      "link": "https://realolimpiamilano.com/2026/12/12/la-gazzetta-dello-sport-primeggiare-sul-doppio-fronte-costa-e-non-e-detto-che-i-soldi-bastino/"
+     },
+     {
+      "title": "Chicca Macchi a Radio24: Bolmaro ha rinnovato, ma sarà difficile trattenerlo",
+      "link": "https://realolimpiamilano.com/2026/12/12/chicca-macchi-intervista-radio24-12-dicembre-2026/"
+     },
+     {
+      "title": "Olimpia Milano, é una giornata chiave: attesa per Guduric, le ultime su Peters e Wright in",
+      "link": "https://realolimpiamilano.com/2026/12/12/olimpia-milano-giornata-chiave-12-dicembre-2026/"
+     }
+    ]
+   },
+   {
+    "url": "https://realolimpiamilano.com/comments/feed/",
+    "kind": "rss",
+    "items": 10,
+    "newest": [
+     "Sat, 12 Dec 2026 07:28:54 +0000"
+    ],
+    "sample": [
+     {
+      "title": "\n\t\tCommenti su Pokerissimo Olimpia: dominio sul Bayern, ma si ferma Guduric di Dark Style\t",
+      "link": "https://realolimpiamilano.com/2026/12/10/olimpia-milano-bayern-10-dicembre-2026-risultato-cronaca/#comment-131876"
+     },
+     {
+      "title": "\n\t\tCommenti su Pokerissimo Olimpia: dominio sul Bayern, ma si ferma Guduric di Dark Style\t",
+      "link": "https://realolimpiamilano.com/2026/12/10/olimpia-milano-bayern-10-dicembre-2026-risultato-cronaca/#comment-131875"
+     },
+     {
+      "title": "\n\t\tCommenti su Pokerissimo Olimpia: dominio sul Bayern, ma si ferma Guduric di Cap\t\t",
+      "link": "https://realolimpiamilano.com/2026/12/10/olimpia-milano-bayern-10-dicembre-2026-risultato-cronaca/#comment-131874"
+     },
+     {
+      "title": "\n\t\tCommenti su Pokerissimo Olimpia: dominio sul Bayern, ma si ferma Guduric di Jarpo\t\t",
+      "link": "https://realolimpiamilano.com/2026/12/10/olimpia-milano-bayern-10-dicembre-2026-risultato-cronaca/#comment-131873"
+     }
+    ]
+   },
+   {
+    "url": "https://realolimpiamilano.com/news-sitemap.xml",
+    "kind": "sitemap",
+    "urls": 28,
+    "children": [],
+    "sample": [
+     "https://realolimpiamilano.com/2026/12/12/simone-fontecchio-miami-heat-non-mollo-non-rinnego-scelta/",
+     "https://realolimpiamilano.com/2026/12/12/la-gazzetta-dello-sport-primeggiare-sul-doppio-fronte-costa-e-non-e-detto-che-i-soldi-bastino/",
+     "https://realolimpiamilano.com/2026/12/12/chicca-macchi-intervista-radio24-12-dicembre-2026/",
+     "https://realolimpiamilano.com/2026/12/12/olimpia-milano-giornata-chiave-12-dicembre-2026/"
+    ]
+   }
+  ]
+ },
+ {
+  "input": "https://basketballgeneration.it/",
+  "status": 200,
+  "final": "https://basketballgeneration.it/",
+  "bytes": 148323,
+  "article_links": 5,
+  "article_sample": [
+   "https://basketballgeneration.it/scommesse-basket-serie-a/",
+   "https://basketballgeneration.it/scommesse-serie-a2-basket/",
+   "https://basketballgeneration.it/scommesse-basket-serie-a",
+   "https://basketballgeneration.it/come-scommettere-sul-basket/",
+   "https://basketballgeneration.it/come-funzionano-le-scommesse-nba/"
+  ],
+  "robots_sitemaps": [
+   "https://basketballgeneration.it/sitemap.xml"
+  ],
+  "feeds": [
+   {
+    "url": "https://basketballgeneration.it/feed/",
+    "kind": "rss",
+    "items": 10,
+    "newest": [
+     "Wed, 09 Dec 2026 09:08:36 +0000"
+    ],
+    "sample": [
+     {
+      "title": "Triplete: pronostici, Fantacalcio e statistiche in una sola app",
+      "link": "https://basketballgeneration.it/triplete-pronostici-fantacalcio-e-statistiche-in-una-sola-app/"
+     },
+     {
+      "title": "Monte ingaggi virtus Bologna",
+      "link": "https://basketballgeneration.it/stipendi-giocatori-virtus-bologna/"
+     },
+     {
+      "title": "Stipendi giocatori Olimpia Milano",
+      "link": "https://basketballgeneration.it/stipendi-giocatori-basket-milano/"
+     },
+     {
+      "title": "Lega basket Serie A: le prime voci di mercato per la stagione 2026-2027",
+      "link": "https://basketballgeneration.it/lega-basket-serie-a-le-prime-voci-di-mercato-per-la-stagione-2026-2027/"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "input": "https://hotsport.rs/kosarka/",
+  "status": 200,
+  "final": "https://hotsport.rs/2015/12/03/kosarka-bez-granica-aranitovic-na-prestiznom-kampu/",
+  "bytes": 335910,
+  "article_links": 34,
+  "article_sample": [
+   "https://hotsport.rs/2026/12/12/partizan-barselona-vanja-marinkovic/",
+   "https://hotsport.rs/2026/12/12/nemanja-matic-baric-eksplozija/",
+   "https://hotsport.rs/2026/12/12/boston-osvojio-nba-kup/",
+   "https://hotsport.rs/2026/12/12/karlik-dzons-partizan-barselona/",
+   "https://hotsport.rs/2026/12/12/mirko-ivanic-zvezda-poruka-baric-nesreca/",
+   "https://hotsport.rs/2026/12/11/penjaroja-partizan-barselona-pobeda-evroliga/",
+   "https://hotsport.rs/2026/12/11/obradovic-panatinaikos-pobeda-olimpijakos-derbi/",
+   "https://hotsport.rs/2026/12/11/tvitovi-partizan-dusko-vujosevic/"
+  ],
+  "robots_sitemaps": [],
+  "feeds": [
+   {
+    "url": "https://hotsport.rs/feed/",
+    "kind": "rss",
+    "items": 40,
+    "newest": [
+     "Sat, 12 Dec 2026 08:43:57 +0000"
+    ],
+    "sample": [
+     {
+      "title": "OD TRIBINA DO PARKETA: Vanja Marinković otkrio zanimljiv detalj nakon velike pobede nad Ba",
+      "link": "https://hotsport.rs/2026/12/12/partizan-barselona-vanja-marinkovic/"
+     },
+     {
+      "title": "MATIĆ U NEVERICI: Bivši reprezentativac Srbije oglasio se nakon katastrofe u Bariču! (FOTO",
+      "link": "https://hotsport.rs/2026/12/12/nemanja-matic-baric-eksplozija/"
+     },
+     {
+      "title": "BOSTON ISPISAO ISTORIJU: Seltiksi srušili San Antonio i osvojili trofej koji im je do sada",
+      "link": "https://hotsport.rs/2026/12/12/boston-osvojio-nba-kup/"
+     },
+     {
+      "title": "KARLIK OTKLONIO SVE DILEME: Amerikanac govorio o interesovanju Olimpijakosa i poslao snažn",
+      "link": "https://hotsport.rs/2026/12/12/karlik-dzons-partizan-barselona/"
+     }
+    ]
+   },
+   {
+    "url": "https://hotsport.rs/comments/feed/",
+    "kind": "rss",
+    "items": 40,
+    "newest": [
+     "Mon, 18 Aug 2025 09:29:28 +0000"
+    ],
+    "sample": [
+     {
+      "title": "\n\t\tКоментар на NOVAK JE PRE TAČNO 19 GODINA OSVOJIO SVOJ PRVI ATP TROFEJ: „Pivo, vino? ‘Aj",
+      "link": "https://hotsport.rs/2025/07/23/novak-je-pre-tacno-19-godina-osvojio-svoj-prvi-atp-trofej-pivo-vino-ajde-molim-te-to-je-preslabo-uzecu-nesto-mnogo-jace-video/comment-page-1/#comment-621093"
+     },
+     {
+      "title": "\n\t\tКоментар на OTKAZ ZA BLAGOJEVIĆA? Mijatović se oglasio i sve otkrio! од стране Joca\t\t",
+      "link": "https://hotsport.rs/2025/08/16/otkaz-za-blagojevica-mijatovic-se-oglasio-i-sve-otkrio/comment-page-1/#comment-621091"
+     },
+     {
+      "title": "\n\t\tКоментар на OTKAZ ZA BLAGOJEVIĆA? Mijatović se oglasio i sve otkrio! од стране Partizan",
+      "link": "https://hotsport.rs/2025/08/16/otkaz-za-blagojevica-mijatovic-se-oglasio-i-sve-otkrio/comment-page-1/#comment-621088"
+     },
+     {
+      "title": "\n\t\tКоментар на POZNAT ISHOD KIPARSKE TRANSFER BOMBE: Oglasio se sportski direktor! од стра",
+      "link": "https://hotsport.rs/2025/08/17/poznat-ishod-kiparske-transfer-bombe-oglasio-se-sportski-direktor/comment-page-1/#comment-621082"
+     }
+    ]
+   },
+   {
+    "url": "https://hotsport.rs/2015/12/03/kosarka-bez-granica-aranitovic-na-prestiznom-kampu/feed/",
+    "kind": "rss",
+    "items": 2,
+    "newest": [
+     "Thu, 03 Dec 2015 21:37:05 +0000"
+    ],
+    "sample": [
+     {
+      "title": "\n\t\tОд: Rile\t\t",
+      "link": "https://hotsport.rs/2015/12/03/kosarka-bez-granica-aranitovic-na-prestiznom-kampu/comment-page-1/#comment-77477"
+     },
+     {
+      "title": "\n\t\tОд: Thanks\t\t",
+      "link": "https://hotsport.rs/2015/12/03/kosarka-bez-granica-aranitovic-na-prestiznom-kampu/comment-page-1/#comment-77472"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "input": "https://www.kurir.rs/sport/kosarka",
+  "status": 200,
+  "final": "https://www.kurir.rs/sport/kosarka",
+  "bytes": 841631,
+  "article_links": 94,
+  "article_sample": [
+   "https://www.kurir.rs/zabava/zena/10187397/ako-postite-bozicni-post-jednu-stvar-ne-smete-da-izbacite-iz-tanjira?utm_source=kurir&utm_medium=web_ticker&utm_campaign=adria_internal",
+   "https://www.kurir.rs/techvision/vesti/10188832/kako-je-fotografija-bliss-postala-simbol-windows-xp-a?utm_source=kurir&utm_medium=web_ticker&utm_campaign=adria_internal",
+   "https://www.kurir.rs/crna-hronika/10189449/jezivi-prizori-iz-urgentnog-centra-posle-horor-nesrece-u-baricu?utm_source=kurir&utm_medium=web_ticker&utm_campaign=adria_internal",
+   "https://www.kurir.rs/stars/10189448/saran-alegro-o-katastrofi-u-baricu-prijatelji-povredjeni?utm_source=kurir&utm_medium=web_ticker&utm_campaign=adria_internal",
+   "https://www.kurir.rs/vesti/drustvo/10189442/upozorenje-mup-a-izbegavajte-pravac-barica?utm_source=kurir&utm_medium=web_ticker&utm_campaign=adria_internal",
+   "https://www.kurir.rs/crna-hronika/10189440/novi-snimak-eksplozija-baric?utm_source=kurir&utm_medium=web_ticker&utm_campaign=adria_internal",
+   "https://www.kurir.rs/crna-hronika/10189437/mestanin-barica-opisao-sav-uzas-eksplozije?utm_source=kurir&utm_medium=web_ticker&utm_campaign=adria_internal",
+   "https://www.kurir.rs/sport/kosarka/10189365/ljubavna-prica-pola-dzordza-i-srpkinje-danijele-rajic"
+  ],
+  "robots_sitemaps": [
+   "https://www.kurir.rs/sitemaps-v2/index.xml",
+   "https://www.kurir.rs/sitemaps-v2/news.xml"
+  ],
+  "feeds": [
+   {
+    "url": "https://www.kurir.rs/rss",
+    "kind": "rss",
+    "items": 100,
+    "newest": [
+     "Sat, 12 Dec 2026 09:03:28 GMT"
+    ],
+    "sample": [
+     {
+      "title": "Nutricionistkinja upozorava na grešku: Ako postite božićni post, jednu stvar ne smete da i",
+      "link": "https://www.kurir.rs/zabava/zena/10187397/ako-postite-bozicni-post-jednu-stvar-ne-smete-da-izbacite-iz-tanjira"
+     },
+     {
+      "title": "Cela planeta gledala je ovu fotografiju: Zaustavio je automobil, izvadio fotoaparat i zabe",
+      "link": "https://www.kurir.rs/techvision/vesti/10188832/kako-je-fotografija-bliss-postala-simbol-windows-xp-a"
+     },
+     {
+      "title": "JEZIVI PRIZORI IZ URGENTNOG CENTRA POSLE HOROR NESREĆE U BARIČU! Krvavi ljudi, ogroman bro",
+      "link": "https://www.kurir.rs/crna-hronika/10189449/jezivi-prizori-iz-urgentnog-centra-posle-horor-nesrece-u-baricu"
+     },
+     {
+      "title": "\"PRIJATELJI SU MI POVREĐENI\" Oglasio se Šaran Alegro iz Bariča: Preživeli smo i poplave i ",
+      "link": "https://www.kurir.rs/stars/10189448/saran-alegro-o-katastrofi-u-baricu-prijatelji-povredjeni"
+     }
+    ]
+   },
+   {
+    "url": "https://www.kurir.rs/rss/najnovije-vesti",
+    "kind": "rss",
+    "items": 100,
+    "newest": [
+     "Sat, 12 Dec 2026 09:03:28 GMT"
+    ],
+    "sample": [
+     {
+      "title": "Nutricionistkinja upozorava na grešku: Ako postite božićni post, jednu stvar ne smete da i",
+      "link": "https://www.kurir.rs/zabava/zena/10187397/ako-postite-bozicni-post-jednu-stvar-ne-smete-da-izbacite-iz-tanjira"
+     },
+     {
+      "title": "Cela planeta gledala je ovu fotografiju: Zaustavio je automobil, izvadio fotoaparat i zabe",
+      "link": "https://www.kurir.rs/techvision/vesti/10188832/kako-je-fotografija-bliss-postala-simbol-windows-xp-a"
+     },
+     {
+      "title": "JEZIVI PRIZORI IZ URGENTNOG CENTRA POSLE HOROR NESREĆE U BARIČU! Krvavi ljudi, ogroman bro",
+      "link": "https://www.kurir.rs/crna-hronika/10189449/jezivi-prizori-iz-urgentnog-centra-posle-horor-nesrece-u-baricu"
+     },
+     {
+      "title": "\"PRIJATELJI SU MI POVREĐENI\" Oglasio se Šaran Alegro iz Bariča: Preživeli smo i poplave i ",
+      "link": "https://www.kurir.rs/stars/10189448/saran-alegro-o-katastrofi-u-baricu-prijatelji-povredjeni"
+     }
+    ]
+   },
+   {
+    "url": "https://www.kurir.rs/rss/vesti",
+    "kind": "rss",
+    "items": 100,
+    "newest": [
+     "Sat, 12 Dec 2026 09:02:31 GMT"
+    ],
+    "sample": [
+     {
+      "title": "Važno upozorenje sektora za vanredne situacije: Postupajte po uputstvima MUP i ne idite u ",
+      "link": "https://www.kurir.rs/vesti/drustvo/10189442/upozorenje-mup-a-izbegavajte-pravac-barica"
+     },
+     {
+      "title": "SKUPLJA SE POMOĆ ZA LJUDE IZ BARIČA, EVO GDE SU OTVORENI PUNKTOVI: Najpotrebniji dušeci, š",
+      "link": "https://www.kurir.rs/vesti/drustvo/10189436/prikuplja-se-pomoc-za-ugrozene-u-baricu-otvoreni-punktovi-u-obrenovcu"
+     },
+     {
+      "title": "SAZVANA HITNA SEDNICA VLADE U TEHNIČKOM MANDATU: Pozvani Aleksandar Čupić, Šapić i sve nad",
+      "link": "https://www.kurir.rs/vesti/politika/10189426/hitna-sednica-vlade-zbog-nesrece-u-baricu"
+     },
+     {
+      "title": "OGLASIO SE STUDENTSKI POKRET ZBOG EKSPLOZIJE: Otkazani svi predizborni skupovi Saičića",
+      "link": "https://www.kurir.rs/vesti/politika/10189420/otkazani-predizborni-skupovi-zbog-eksplozije"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "input": "https://www.fanatik.com.tr/basketbol",
+  "status": 200,
+  "final": "https://www.fanatik.com.tr/basketbol/",
+  "bytes": 125150,
+  "article_links": 31,
+  "article_sample": [
+   "https://www.fanatik.com.tr/futbol/uefa-ulke-puani-siralamasi/",
+   "https://www.fanatik.com.tr/bugun-hangi-mac-var-gunun-maclari/",
+   "https://www.fanatik.com.tr/basketbol/eurobasket-2029-takvimi-belli-oldu-2647860",
+   "https://www.fanatik.com.tr/boston-celtics/basketbol/nba-kupasinda-sampiyon-boston-celtics-2647859",
+   "https://www.fanatik.com.tr/basketbol/israilin-saldirisinda-milli-oyuncu-yasamini-yitirdi-filistinde-olen-1023-sporcu-2647823",
+   "https://www.fanatik.com.tr/basketbol/glint-cayirova-belediyespordan-evinde-4-maclik-galibiyet-serisi-2647821",
+   "https://www.fanatik.com.tr/basketbol/ozet-iki-sakatlik-birden-besiktastan-ust-uste-4-yenilgi-dubai-basketball-besiktas-fuzul-mac-sonucu-103-82-2647747",
+   "https://www.fanatik.com.tr/fenerbahce/120-yillik-sanli-yuruyus-fenerbahcenin-sanli-tarihi-podyuma-cikiyor-2647810"
+  ],
+  "robots_sitemaps": [],
+  "feeds": []
+ },
+ {
+  "input": "https://www.sportbuzzbusiness.fr/",
+  "status": 200,
+  "final": "https://www.sportbuzzbusiness.fr/",
+  "bytes": 586029,
+  "article_links": 107,
+  "article_sample": [
+   "https://www.sportbuzzbusiness.fr/publiez-vos-offres-de-stage-emploi-sport-business-marketing-sportif-sponsoring",
+   "https://www.sportbuzzbusiness.fr/annoncez-sur-sport-buzz-business",
+   "https://www.sportbuzzbusiness.fr/noel-2026-notre-selection-de-cadeaux-originaux-pour-les-fans-de-sport-et-pour-tous-les-budgets.html",
+   "https://www.sportbuzzbusiness.fr/maillots-collectors-encheres-et-appels-aux-dons-le-dispositif-solidaire-du-boxing-day-du-top-14.html",
+   "https://www.sportbuzzbusiness.fr/reprise-treve-hivernale-barrages-les-grandes-dates-de-la-saison-2027-2028-de-ligue-1-et-ligue-2.html",
+   "https://www.sportbuzzbusiness.fr/le-netflix-du-stade-le-dfco-lance-footix-un-abonnement-mensuel-sans-engagement-des-9-euros.html",
+   "https://www.sportbuzzbusiness.fr/salary-cap-cet-embarrassant-contrat-dimage-dantoine-dupont-qui-pourrait-couter-cher-au-stade-toulousain.html",
+   "https://www.sportbuzzbusiness.fr/sportech-2026-la-filiere-francaise-pese-13-milliard-deuros-et-entre-dans-lere-de-la-preuve.html"
+  ],
+  "robots_sitemaps": [],
+  "feeds": [
+   {
+    "url": "https://www.sportbuzzbusiness.fr/feed",
+    "kind": "rss",
+    "items": 10,
+    "newest": [
+     "Thu, 10 Dec 2026 13:15:59 +0000"
+    ],
+    "sample": [
+     {
+      "title": "Maillots collectors, enchères et appels aux dons : le dispositif solidaire du Boxing Day d",
+      "link": "https://www.sportbuzzbusiness.fr/maillots-collectors-encheres-et-appels-aux-dons-le-dispositif-solidaire-du-boxing-day-du-top-14.html"
+     },
+     {
+      "title": "Reprise, trêve hivernale, barrages : les grandes dates de la saison 2027-2028 de Ligue 1 e",
+      "link": "https://www.sportbuzzbusiness.fr/reprise-treve-hivernale-barrages-les-grandes-dates-de-la-saison-2027-2028-de-ligue-1-et-ligue-2.html"
+     },
+     {
+      "title": "« Le Netflix du stade » : le DFCO lance Footix+, un abonnement mensuel sans engagement dès",
+      "link": "https://www.sportbuzzbusiness.fr/le-netflix-du-stade-le-dfco-lance-footix-un-abonnement-mensuel-sans-engagement-des-9-euros.html"
+     },
+     {
+      "title": "Antoine Dupont, Fiducial et le Stade Toulousain au cœur d’une nouvelle affaire de salary c",
+      "link": "https://www.sportbuzzbusiness.fr/salary-cap-cet-embarrassant-contrat-dimage-dantoine-dupont-qui-pourrait-couter-cher-au-stade-toulousain.html"
+     }
+    ]
+   },
+   {
+    "url": "https://www.sportbuzzbusiness.fr/comments/feed",
+    "kind": "rss",
+    "items": 10,
+    "newest": [
+     "Tue, 22 Jul 2025 20:00:20 +0000"
+    ],
+    "sample": [
+     {
+      "title": "\n\t\tCommentaires sur Le Toulouse FC soutient l’école Tremplins du Sport par Le Toulouse FC ",
+      "link": "https://www.sportbuzzbusiness.fr/le-toulouse-fc-soutient-lecole-tremplins-du-sport.html#comment-36524"
+     },
+     {
+      "title": "\n\t\tCommentaires sur Présentation du Nouveau Logo de l’OGC Nice par belani\t\t",
+      "link": "https://www.sportbuzzbusiness.fr/presentation-du-nouveau-logo-de-logc-nice.html#comment-27815"
+     },
+     {
+      "title": "\n\t\tCommentaires sur Présentation du Nouveau Logo de l’OGC Nice par belani\t\t",
+      "link": "https://www.sportbuzzbusiness.fr/presentation-du-nouveau-logo-de-logc-nice.html#comment-27814"
+     },
+     {
+      "title": "\n\t\tCommentaires sur Présentation du Nouveau Logo de l’OGC Nice par belani\t\t",
+      "link": "https://www.sportbuzzbusiness.fr/presentation-du-nouveau-logo-de-logc-nice.html#comment-27813"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "input": "https://super-basket.pl/",
+  "status": 200,
+  "final": "https://super-basket.pl/",
+  "bytes": 466839,
+  "article_links": 57,
+  "article_sample": [
+   "https://super-basket.pl/10-kolejka-plk-intrygujace-derby-w-bydgoszczy-pasjonujace-derby-w-walbrzychu-a-szlagiery-w-szczecinie-i-zielonej-gorze/",
+   "https://super-basket.pl/wchodzac-na-europejskie-salony-dziki-chce-jeszcze-raz-pokonac-rywala-z-salonik-czas-przypieczetowac-awans/",
+   "https://super-basket.pl/fiba-europe-cup-king-gra-mecz-o-wszystko-jest-krok-od-awansu-ale-rywal-przyjezdza-do-szczecina-wzmocniony/",
+   "https://super-basket.pl/andrzej-pluta-w-zielonej-gorze-zastal-stoi-pod-sciana-bedzie-chcial-sprawic-sensacje/",
+   "https://super-basket.pl/wiecej-juz-sie-po-prostu-nie-da-przekonaj-sie-jak-polacy-zostali-mistrzami-swiata-w-koszykowce-3x3/",
+   "https://super-basket.pl/what-the-franco-totalna-degrengolada-slaska-we-wloclawku-tradycyjna-zmiana-trenera-wydaje-sie-byc-nieuchronna/",
+   "https://super-basket.pl/weekend-z-plk-swieta-wojna-we-wloclawku-na-mocny-poczatek-anwil-bedzie-chcial-tez-powstrzymac-lidera/",
+   "https://super-basket.pl/mistrzowie-swiata-i-europy-pokonani-olsniewajacy-harding-zimnokrwisty-pluta-cenne-zwyciestwo-polakow/"
+  ],
+  "robots_sitemaps": [
+   "https://super-basket.pl/sitemap_index.xml"
+  ],
+  "feeds": [
+   {
+    "url": "https://super-basket.pl/feed/",
+    "kind": "rss",
+    "items": 10,
+    "newest": [
+     "Fri, 11 Dec 2026 08:25:28 +0000"
+    ],
+    "sample": [
+     {
+      "title": "10. kolejka PLK: Intrygujące derby w Bydgoszczy, pasjonujące derby w Wałbrzychu, a szlagie",
+      "link": "https://super-basket.pl/10-kolejka-plk-intrygujace-derby-w-bydgoszczy-pasjonujace-derby-w-walbrzychu-a-szlagiery-w-szczecinie-i-zielonej-gorze/"
+     },
+     {
+      "title": "Wchodząc na europejskie salony, Dziki chcę jeszcze raz pokonać rywala z Salonik. Czas przy",
+      "link": "https://super-basket.pl/wchodzac-na-europejskie-salony-dziki-chce-jeszcze-raz-pokonac-rywala-z-salonik-czas-przypieczetowac-awans/"
+     },
+     {
+      "title": "FIBA Europe Cup: King gra mecz o wszystko! Jest krok od awansu, ale rywal przyjeżdża do Sz",
+      "link": "https://super-basket.pl/fiba-europe-cup-king-gra-mecz-o-wszystko-jest-krok-od-awansu-ale-rywal-przyjezdza-do-szczecina-wzmocniony/"
+     },
+     {
+      "title": "Andrzej Pluta w Zielonej Górze! Zastal stoi pod ścianą, będzie chciał sprawić sensację",
+      "link": "https://super-basket.pl/andrzej-pluta-w-zielonej-gorze-zastal-stoi-pod-sciana-bedzie-chcial-sprawic-sensacje/"
+     }
+    ]
+   },
+   {
+    "url": "https://super-basket.pl/feed/atom/",
+    "kind": "rss",
+    "items": 10,
+    "newest": [
+     "2026-12-11T08:25:28Z"
+    ],
+    "sample": [
+     {
+      "title": "10. kolejka PLK: Intrygujące derby w Bydgoszczy, pasjonujące derby w Wałbrzychu, a szlagie",
+      "link": "https://super-basket.pl/10-kolejka-plk-intrygujace-derby-w-bydgoszczy-pasjonujace-derby-w-walbrzychu-a-szlagiery-w-szczecinie-i-zielonej-gorze/"
+     },
+     {
+      "title": "Wchodząc na europejskie salony, Dziki chcę jeszcze raz pokonać rywala z Salonik. Czas przy",
+      "link": "https://super-basket.pl/wchodzac-na-europejskie-salony-dziki-chce-jeszcze-raz-pokonac-rywala-z-salonik-czas-przypieczetowac-awans/"
+     },
+     {
+      "title": "FIBA Europe Cup: King gra mecz o wszystko! Jest krok od awansu, ale rywal przyjeżdża do Sz",
+      "link": "https://super-basket.pl/fiba-europe-cup-king-gra-mecz-o-wszystko-jest-krok-od-awansu-ale-rywal-przyjezdza-do-szczecina-wzmocniony/"
+     },
+     {
+      "title": "Andrzej Pluta w Zielonej Górze! Zastal stoi pod ścianą, będzie chciał sprawić sensację",
+      "link": "https://super-basket.pl/andrzej-pluta-w-zielonej-gorze-zastal-stoi-pod-sciana-bedzie-chcial-sprawic-sensacje/"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "input": "https://www.matchmoney.com.gr/athlitika-nea/",
+  "status": 200,
+  "final": "https://www.matchmoney.com.gr/athlitika-nea/",
+  "bytes": 254125,
+  "article_links": 30,
+  "article_sample": [
+   "https://www.matchmoney.com.gr/ti-na-pexo-simera-oles-i-protasis/",
+   "https://www.matchmoney.com.gr/prognostika-podosfairou/triada-gia-stoixima-simera/",
+   "https://www.matchmoney.com.gr/leagues/prognostika-elladas-soyper-ligk/",
+   "https://www.matchmoney.com.gr/leagues/prognostika-agglias-premier-ligk/",
+   "https://www.matchmoney.com.gr/leagues/prognostika-italias-italia-a/",
+   "https://www.matchmoney.com.gr/leagues/prognostika-germanias-a-germanias/",
+   "https://www.matchmoney.com.gr/leagues/prognostika-gallias-a-gallias/",
+   "https://www.matchmoney.com.gr/leagues/prognostika-ollandias-a-ollandias/"
+  ],
+  "robots_sitemaps": [
+   "https://www.matchmoney.com.gr/sitemap.xml"
+  ],
+  "feeds": [
+   {
+    "url": "https://www.matchmoney.com.gr/feed/",
+    "kind": "rss",
+    "items": 189,
+    "newest": [
+     "Sat, 12 Dec 2026 10:11:54 +0200"
+    ],
+    "sample": [
+     {
+      "title": "SPECIAL BETS",
+      "link": "https://www.matchmoney.com.gr/pin/special/"
+     },
+     {
+      "title": "GOAL BETS",
+      "link": "https://www.matchmoney.com.gr/pin/goal/"
+     },
+     {
+      "title": "Τα πιο καυτά σημεία της ημέρας",
+      "link": "https://www.matchmoney.com.gr/pin/hot/"
+     },
+     {
+      "title": "Χριστουγεννιάτικα Promo Codes (2026): Σύγκριση στις 5+1 καλύτερες προσφορές* εγγραφής",
+      "link": "https://www.matchmoney.com.gr/stichima/christougenniatikes-prosfores-promo-codes-2026/"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "input": "https://www.lucentumblogging.com/",
+  "status": 200,
+  "final": "https://www.lucentumblogging.com/",
+  "bytes": 612708,
+  "article_links": 9,
+  "article_sample": [
+   "https://www.lucentumblogging.com/2026/12/franger-pirela-explosividad-y-talento.html",
+   "https://www.lucentumblogging.com/2026/12/remontada-agonica-del-iberolea-palencia.html",
+   "https://www.lucentumblogging.com/2026/12/lucentum-palencia-un-duelo-que-llega-su.html",
+   "https://www.lucentumblogging.com/2026/11/resultados-barometro-primera-feb.html",
+   "https://www.lucentumblogging.com/2026/11/barometro-primera-feb-noviembre-2026.html",
+   "https://www.lucentumblogging.com/2026/11/opinion-ver-en-alicante-un-duelo-entre.html",
+   "https://www.lucentumblogging.com/2026/11/el-alimerka-oviedo-baloncesto-frena-al.html",
+   "https://www.lucentumblogging.com/2026/11/el-hla-alicante-arrolla-fibwi-mallorca.html"
+  ],
+  "robots_sitemaps": [
+   "https://www.lucentumblogging.com/sitemap.xml"
+  ],
+  "feeds": [
+   {
+    "url": "http://feeds.feedburner.com/LucentumBlog",
+    "kind": "rss",
+    "items": 25,
+    "newest": [
+     "Sat, 12 Dec 2026 06:32:38 +0000"
+    ],
+    "sample": [
+     {
+      "title": "Franger Pirela: explosividad y talento para el perímetro del Lucentum",
+      "link": "http://www.lucentumblogging.com/2026/12/franger-pirela-explosividad-y-talento.html"
+     },
+     {
+      "title": "Remontada agónica del Iberolea Palencia ante HLA Alicante (82-83)",
+      "link": "http://www.lucentumblogging.com/2026/12/remontada-agonica-del-iberolea-palencia.html"
+     },
+     {
+      "title": "Lucentum - Palencia: un duelo que llega a su 20ª edición",
+      "link": "http://www.lucentumblogging.com/2026/12/lucentum-palencia-un-duelo-que-llega-su.html"
+     },
+     {
+      "title": "Resultados barómetro Primera FEB (noviembre 2026): ¿Ascenso directo? ¿Qué equipos entraría",
+      "link": "http://www.lucentumblogging.com/2026/11/resultados-barometro-primera-feb.html"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "input": "https://www.lavozdegalicia.es/deportes/baloncesto/",
+  "status": 404,
+  "final": "https://www.lavozdegalicia.es/deportes/baloncesto/",
+  "bytes": 21192,
+  "robots_sitemaps": [],
+  "feeds": []
+ },
+ {
+  "input": "https://as.com/baloncesto/",
+  "status": 200,
+  "final": "https://as.com/baloncesto/",
+  "bytes": 369222,
+  "article_links": 41,
+  "article_sample": [
+   "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-11/",
+   "https://as.com/actualidad/politica/ultima-hora-de-la-actualidad-politica-en-directo-negociaciones-pp-vox-posibles-ministros-de-feijoo-f202612-d/",
+   "https://as.com/futbol/primera/malaga-barcelona-tv-horario-y-como-ver-laliga-ea-sports-online-hoy-f202612-n/",
+   "https://as.com/baloncesto/acb/breogan-real-madrid-horario-tv-y-donde-ver-la-acb-2026-27-f202612-n/",
+   "https://as.com/futbol/femenino/grupazo-en-el-mundial-una-historica-una-cenicienta-y-argentina-f202612-n/",
+   "https://as.com/futbol/posible-alineacion-del-barca-ante-el-malaga-rotaciones-a-la-vista-f202612-n/",
+   "https://as.com/masdeporte/topuria-se-afila-al-mas-puro-estilo-miyagi-f202612-n/",
+   "https://as.com/futbol/champions/vinicius-vuelve-a-tener-foco-f202612-n/"
+  ],
+  "robots_sitemaps": [],
+  "feeds": [
+   {
+    "url": "https://feeds.as.com/mrss-s/pages/as/site/as.com/section/baloncesto/portada/",
+    "kind": "rss",
+    "items": 32,
+    "newest": [
+     "Sat, 12 Dec 2026 05:03:00 GMT"
+    ],
+    "sample": [
+     {
+      "title": "Los Celtics diversifican su palmarés",
+      "link": "https://as.com/baloncesto/nba/los-celtics-diversifican-su-palmares-f202612-n/"
+     },
+     {
+      "title": "Obradovic rompe una racha negra de más de un lustro",
+      "link": "https://as.com/baloncesto/obradovic-rompe-una-racha-negra-de-mas-de-un-lustro-f202612-n/"
+     },
+     {
+      "title": "Kutluay silencia el Palau",
+      "link": "https://as.com/baloncesto/mas_baloncesto/kutluay-silencia-el-palau-f202612-n/"
+     },
+     {
+      "title": "Bolton: “La bondad con los demás vale más que un récord”",
+      "link": "https://as.com/baloncesto/acb/bolton-la-bondad-con-los-demas-vale-mas-que-un-record-f202612-n/"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "input": "https://www.sportime.gr/basket/",
+  "status": 200,
+  "final": "https://sportime.gr/basket",
+  "bytes": 328778,
+  "article_links": 26,
+  "article_sample": [
+   "https://sportime.gr/basket/olimpiakos-pos-o-tzos-tsilntres-afise-to-nba-gia-20-ekat-dolaria-kathara",
+   "https://sportime.gr/basket/panathinaikos-olimpiakos-i-xechoristi-agkalia-tou-zeliko-omprantovits-me-ton-konti-miler-makintair",
+   "https://sportime.gr/basket/olimpiakos-i-magnitiki-tou-sasa-vezenkof-tha-krini-to-diastima-tis-apousias-tou",
+   "https://sportime.gr/basket/panathinaikos-o-kostas-sloukas-prosperase-ton-vasili-spanouli",
+   "https://sportime.gr/basket/panathinaikos-olimpiakos-i-agkalia-tou-kentrik-nan-me-ton-tairik-tzoouns",
+   "https://sportime.gr/basket/euroleague-vathmologia-elliniki-sigkatikisi-stin-korifi-meta-to-ntermpi",
+   "https://sportime.gr/basket/euroleague-panathinaikos-me-ton-erithro-astera-o-epomenos-agonas-gia-na-paramini-stin-korifi",
+   "https://sportime.gr/basket/euroleague-olimpiakos-sto-parisi-o-epomenos-agonas-gia-tin-epistrofi-stis-nikes"
+  ],
+  "robots_sitemaps": [
+   "https://sportime.gr/sitemap.xml"
+  ],
+  "feeds": [
+   {
+    "url": "https://sportime.gr/feed",
+    "kind": "rss",
+    "items": 50,
+    "newest": [
+     "Sat, 12 Dec 2026 10:51:02 +0200"
+    ],
+    "sample": [
+     {
+      "title": "Ολυμπιακός: Πώς ο Τζος Τσίλντρες άφησε το NBA για 20 εκατ. δολάρια καθαρά",
+      "link": "https://sportime.gr/basket/olimpiakos-pos-o-tzos-tsilntres-afise-to-nba-gia-20-ekat-dolaria-kathara?utm_source=rss&utm_medium=feed&utm_campaign=feed_all"
+     },
+     {
+      "title": "Παναθηναϊκός, ΑΕΚ, ΠΑΟΚ: Στα ραντάρ ο Ροντρίγκες της Καλαμάτας",
+      "link": "https://sportime.gr/podosfairo/panathinaikos-aek-paok-sta-rantar-o-rontrigkes-tis-kalamatas?utm_source=rss&utm_medium=feed&utm_campaign=feed_all"
+     },
+     {
+      "title": "Ολυμπιακός: Αποθέωση για τον Τάιλερ Ντόρσεϊ από τους οπαδούς του Παναθηναϊκού",
+      "link": "https://sportime.gr/podosfairo/olimpiakos-apotheosi-gia-ton-tailer-ntorsei-apo-tous-opadous-tou-panathinaikou?utm_source=rss&utm_medium=feed&utm_campaign=feed_all"
+     },
+     {
+      "title": "Τρένο η Μίλαν του Ρούμπεν Αμορίμ που… πάτησε και τον Ολυμπιακό κάπου στα μισά",
+      "link": "https://sportime.gr/podosfairo/treno-i-milan-tou-roumpen-amorim-pou-patise-ke-ton-olimpiako-kapou-sta-misa?utm_source=rss&utm_medium=feed&utm_campaign=feed_all"
+     }
+    ]
+   },
+   {
+    "url": "https://sportime.gr/feed/news",
+    "kind": "rss",
+    "items": 50,
+    "newest": [
+     "Sat, 12 Dec 2026 10:51:02 +0200"
+    ],
+    "sample": [
+     {
+      "title": "Ολυμπιακός: Πώς ο Τζος Τσίλντρες άφησε το NBA για 20 εκατ. δολάρια καθαρά",
+      "link": "https://sportime.gr/basket/olimpiakos-pos-o-tzos-tsilntres-afise-to-nba-gia-20-ekat-dolaria-kathara?utm_source=rss&utm_medium=feed&utm_campaign=feed_news"
+     },
+     {
+      "title": "Παναθηναϊκός, ΑΕΚ, ΠΑΟΚ: Στα ραντάρ ο Ροντρίγκες της Καλαμάτας",
+      "link": "https://sportime.gr/podosfairo/panathinaikos-aek-paok-sta-rantar-o-rontrigkes-tis-kalamatas?utm_source=rss&utm_medium=feed&utm_campaign=feed_news"
+     },
+     {
+      "title": "Ολυμπιακός: Αποθέωση για τον Τάιλερ Ντόρσεϊ από τους οπαδούς του Παναθηναϊκού",
+      "link": "https://sportime.gr/podosfairo/olimpiakos-apotheosi-gia-ton-tailer-ntorsei-apo-tous-opadous-tou-panathinaikou?utm_source=rss&utm_medium=feed&utm_campaign=feed_news"
+     },
+     {
+      "title": "Τρένο η Μίλαν του Ρούμπεν Αμορίμ που… πάτησε και τον Ολυμπιακό κάπου στα μισά",
+      "link": "https://sportime.gr/podosfairo/treno-i-milan-tou-roumpen-amorim-pou-patise-ke-ton-olimpiako-kapou-sta-misa?utm_source=rss&utm_medium=feed&utm_campaign=feed_news"
+     }
+    ]
+   },
+   {
+    "url": "https://sportime.gr/feed/interviews",
+    "kind": "rss",
+    "items": 50,
+    "newest": [
+     "Sun, 29 Nov 2026 19:37:50 +0200"
+    ],
+    "sample": [
+     {
+      "title": "Παναγιώτης Πετράκης: «Η Ορθοδοξία έδωσε νόημα στη ζωή μου»",
+      "link": "https://sportime.gr/interviews/panagiotis-petrakis-eftasa-sto-nadir-ke-i-orthodoxia-edose-noima-sti-zoi-mou?utm_source=rss&utm_medium=feed&utm_campaign=feed_interviews"
+     },
+     {
+      "title": "Ιορδάνης Απτόσογλου: «Η ομολογία είναι η αναπνοή της ψυχής»",
+      "link": "https://sportime.gr/interviews/iordanis-aptosoglou-sto-sportime-o-diethnis-dietitis-ierapostolos-i-omologia-ine-i-anapnoi-tis-psichis?utm_source=rss&utm_medium=feed&utm_campaign=feed_interviews"
+     },
+     {
+      "title": "Μαριάννα Παπαμακαρίου: «Επιζητώ γνησιότητα»",
+      "link": "https://sportime.gr/interviews/marianna-papamakariou-epizito-gnisiotita?utm_source=rss&utm_medium=feed&utm_campaign=feed_interviews"
+     },
+     {
+      "title": "Φεράντο: «Μόνο τα καλύτερα μπορώ να πω για τον Αχιλλέα Μπέο, θέλω να γυρίσω στην Ελλάδα»",
+      "link": "https://sportime.gr/interviews/feranto-mono-ta-kalitera-boro-na-po-gia-ton-achillea-beo-thelo-na-giriso-stin-ellada?utm_source=rss&utm_medium=feed&utm_campaign=feed_interviews"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "input": "https://www.lrytas.lt/sportas/krepsinis",
+  "status": 403,
+  "final": "https://www.lrytas.lt/sportas/krepsinis",
+  "bytes": 5481,
+  "robots_sitemaps": [
+   "https://www.lrytas.lt/sitemap_index.xml",
+   "https://www.lrytas.lt/sitemap-news.xml",
+   "https://www.lrytas.lt/rss.xml"
+  ],
+  "feeds": [
+   {
+    "url": "https://www.lrytas.lt/rss.xml",
+    "kind": "rss",
+    "items": 50,
+    "newest": [
+     "Sat, 12 Dec 2026 09:02:09 GMT"
+    ],
+    "sample": [
+     {
+      "title": "JAV Kongresas priėmė finansavimo įstatymą",
+      "link": "https://www.lrytas.lt/pasaulis/ivykiai/2026/12/12/news/jav-kongresas-prieme-finansavimo-istatyma-45322257"
+     },
+     {
+      "title": "Pavojingas radinys Kaune: aptikta 250 kg aviacinė bomba",
+      "link": "https://www.lrytas.lt/lietuvosdiena/aktualijos/2026/12/12/news/pavojingas-radinys-kaune-aptikta-250-kg-aviacine-bomba-45322241"
+     },
+     {
+      "title": "Klaipėdoje aptiktas nelegalus ginklas su šoviniais, policija pradėjo tyrimą",
+      "link": "https://www.lrytas.lt/lietuvosdiena/kriminalai/2026/12/12/news/klaipedoje-aptiktas-nelegalus-ginklas-su-soviniais-policija-pradejo-tyrima-45322226"
+     },
+     {
+      "title": "Lietuviai jau planuoja, kaip sutiks Naujuosius: kai kuriems nepakaks ir tūkstančio eurų",
+      "link": "https://www.lrytas.lt/verslas/mano-pinigai/2026/12/12/news/lietuviai-jau-planuoja-kaip-sutiks-naujuosius-kai-kuriems-nepakaks-ir-tukstancio-euru-45284477"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "input": "https://osportas.lt/",
+  "error": "HTTPSConnectionPool(host='osportas.lt', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='osportas.lt',"
+ },
+ {
+  "input": "https://www.nocutnews.co.kr/news/list?c1=203",
+  "status": 200,
+  "final": "https://www.nocutnews.co.kr/news/list?c1=203",
+  "bytes": 77537,
   "article_links": 15,
   "article_sample": [
-   "https://www.2playbook.com/clubes/real-madrid-basquet-perdidas-2025-2026_24206_102.html",
-   "https://www.2playbook.com/clubes/real-madrid-femenino-vuelve-perdidas-pese-rozar-15-millones-en-2025-2026_24205_102.html",
-   "https://www.2playbook.com/clubes/real-madrid-triplica-perdidas-en-baloncesto-con-175-millones-en-primer-semestre-25-26_21639_102.html",
-   "https://www.2playbook.com/patrocinio/barca-renueva-assistencia-sanitaria-como-patrocinador-principal-basquet-hasta-2031_24143_102.html",
-   "https://www.2playbook.com/competiciones/fuerza-recuperacion-prevencion-se-supera-inicio-temporada-en-baloncesto_24037_102.html",
-   "https://www.2playbook.com/clubes/dueno-zalgiris-kaunas-compra-joventut-badalona-scranton_24077_102.html",
-   "https://www.2playbook.com/media/liga-sigue-ganando-visibilidad-se-emitira-en-abierto-en-dazn-en-temporada-2026-2027_24053_102.html",
-   "https://www.2playbook.com/clubes/basquet-manresa-factura-45-millones-potencia-su-fundacion-en-busca-nuevos-ingresos_24019_102.html"
+   "https://www.nocutnews.co.kr/news/6620791",
+   "https://www.nocutnews.co.kr/news/6620659",
+   "https://www.nocutnews.co.kr/news/6620629",
+   "https://www.nocutnews.co.kr/news/6620628",
+   "https://www.nocutnews.co.kr/news/6620615",
+   "https://www.nocutnews.co.kr/news/6620613",
+   "https://www.nocutnews.co.kr/news/6620558",
+   "https://www.nocutnews.co.kr/news/6620559"
   ],
   "robots_sitemaps": [
-   "https://www.2playbook.com/uploads/feeds/google_sitemap_2playbook_es.xml"
+   "https://www.nocutnews.co.kr/sitemap.xml",
+   "https://en.nocutnews.co.kr/sitemap.xml",
+   "https://ja.nocutnews.co.kr/sitemap.xml"
   ],
-  "feeds": []
- },
- {
-  "input": "https://www.2playbook.com/tag/acb/2",
-  "status": 404,
-  "final": "https://www.2playbook.com/tag/acb/2",
-  "bytes": 222983,
-  "robots_sitemaps": [
-   "https://www.2playbook.com/uploads/feeds/google_sitemap_2playbook_es.xml"
-  ],
-  "feeds": []
+  "feeds": [
+   {
+    "url": "https://www.nocutnews.co.kr/sitemap.xml",
+    "kind": "sitemap",
+    "urls": 337,
+    "children": [],
+    "sample": [
+     "https://www.nocutnews.co.kr/news/6620793",
+     "https://www.nocutnews.co.kr/news/6620792",
+     "https://www.nocutnews.co.kr/news/6620791",
+     "https://www.nocutnews.co.kr/news/6620790"
+    ]
+   },
+   {
+    "url": "https://en.nocutnews.co.kr/sitemap.xml",
+    "kind": "sitemap",
+    "urls": 344,
+    "children": [],
+    "sample": [
+     "https://en.nocutnews.co.kr/news/6620793",
+     "https://en.nocutnews.co.kr/news/6620792",
+     "https://en.nocutnews.co.kr/news/6620791",
+     "https://en.nocutnews.co.kr/news/6620790"
+    ]
+   },
+   {
+    "url": "https://ja.nocutnews.co.kr/sitemap.xml",
+    "kind": "sitemap",
+    "urls": 344,
+    "children": [],
+    "sample": [
+     "https://ja.nocutnews.co.kr/news/6620793",
+     "https://ja.nocutnews.co.kr/news/6620792",
+     "https://ja.nocutnews.co.kr/news/6620791",
+     "https://ja.nocutnews.co.kr/news/6620790"
+    ]
+   }
+  ]
  }
 ]
