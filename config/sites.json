@@ -1,55 +1,568 @@
 {
-  "_help": "One entry per website. type: rss (a feed), sitemap (a news sitemap .xml) or listing (a news section page; article links are found on it). link_pattern: optional regular expression that article links must match (keeps only the basketball section). general: true for news sites that are not only about basketball; their articles must also mention basketball. section: the page you gave, for reference. enabled: false pauses a site. next_page: address of older pages with {n} = page number (regular runs follow it until they reach articles checked before). backfill_url: where the one-off history run reads instead (sitemaps with dates). backfill_since: this site's history run goes back to this date instead (2000-01-01 = everything).",
-  "max_articles_per_site": 150,
-  "max_pages": 10,
-  "max_age_days": 3,
-  "sites": [
-    {"name": "Sportando", "country": "", "type": "rss", "url": "https://sportando.basketball/feed/", "section": "https://sportando.basketball/", "next_page": "https://sportando.basketball/feed/?paged={n}"},
-    {"name": "BasketNews.lt", "country": "Lithuania", "type": "rss", "url": "https://www.basketnews.lt/naujienos/rss", "section": "https://www.basketnews.lt/", "backfill_url": "https://www.basketnews.lt/cache/sitemaps/sitemaps_news.xml"},
-    {"name": "BasketNews.com", "country": "", "type": "rss", "url": "https://basketnews.com/news/rss", "section": "https://basketnews.com/", "backfill_url": "https://basketnews.com/cache/sitemaps/sitemaps_com_news.xml"},
-    {"name": "Krepsinis.net", "country": "Lithuania", "type": "rss", "url": "https://www.krepsinis.net/rss", "section": "https://www.krepsinis.net/", "backfill_url": ["https://www.krepsinis.net/sitemap_krepsinis.net_archive-0.xml", "https://www.krepsinis.net/sitemap_krepsinis.net_archive-1.xml", "https://www.krepsinis.net/sitemap_krepsinis.net_archive-2.xml", "https://www.krepsinis.net/sitemap_krepsinis.net_archive-3.xml", "https://www.krepsinis.net/sitemap_krepsinis.net_archive-4.xml", "https://www.krepsinis.net/sitemap_krepsinis.net_archive-5.xml", "https://www.krepsinis.net/sitemap_krepsinis.net_archive-6.xml", "https://www.krepsinis.net/sitemap_krepsinis.net_archive-7.xml", "https://www.krepsinis.net/sitemap_krepsinis.net_archive-8.xml", "https://www.krepsinis.net/sitemap_krepsinis.net_archive-9.xml", "https://www.krepsinis.net/sitemap_krepsinis.net_archive-10.xml", "https://www.krepsinis.net/sitemap_krepsinis.net_archive-11.xml", "https://www.krepsinis.net/sitemap_krepsinis.net_archive-12.xml", "https://www.krepsinis.net/sitemap_krepsinis.net_archive-13.xml", "https://www.krepsinis.net/sitemap_krepsinis.net_archive-14.xml", "https://www.krepsinis.net/sitemap_krepsinis.net_archive-15.xml", "https://www.krepsinis.net/sitemap_krepsinis.net_archive-16.xml", "https://www.krepsinis.net/sitemap_krepsinis.net_archive-17.xml", "https://www.krepsinis.net/sitemap_krepsinis.net_archive-18.xml", "https://www.krepsinis.net/sitemap_krepsinis.net_archive-19.xml", "https://www.krepsinis.net/sitemap_krepsinis.net_archive-20.xml", "https://www.krepsinis.net/sitemap_krepsinis.net_archive-21.xml", "https://www.krepsinis.net/sitemap_krepsinis.net_archive-22.xml", "https://www.krepsinis.net/sitemap_krepsinis.net_archive-23.xml"]},
-    {"name": "15min 24sek", "country": "Lithuania", "type": "rss", "url": "https://www.15min.lt/24sek/rss", "section": "https://www.15min.lt/24sek", "backfill_url": ["https://www.15min.lt/static/sitemaps/main/articles/2026/sitemap_1.xml", "https://www.15min.lt/static/sitemaps/main/articles/2026/sitemap_2.xml", "https://www.15min.lt/static/sitemaps/main/articles/2026/sitemap_3.xml", "https://www.15min.lt/static/sitemaps/main/articles/2026/sitemap_4.xml", "https://www.15min.lt/static/sitemaps/main/articles/2026/sitemap_5.xml", "https://www.15min.lt/static/sitemaps/main/articles/2026/sitemap_6.xml", "https://www.15min.lt/static/sitemaps/main/articles/2026/sitemap_7.xml", "https://www.15min.lt/static/sitemaps/main/articles/2026/sitemap_8.xml"], "link_pattern": "/24sek/"},
-    {"name": "PianetaBasket", "country": "Italy", "type": "rss", "url": "https://www.pianetabasket.com/sitemap/news.xml", "section": "https://www.pianetabasket.com/"},
-    {"name": "Israel Hayom", "country": "Israel", "type": "sitemap", "url": "https://www.israelhayom.co.il/sitemaps/googlenews.xml", "link_pattern": "/sport/(israeli|world)-basketball", "section": "https://www.israelhayom.co.il/sport/israeli-basketball + /sport/world-basketball", "general": true},
-    {"name": "Sport5", "country": "Israel", "type": "listing", "url": "https://www.sport5.co.il/world.aspx?FolderId=4467", "link_pattern": "articles\\.aspx\\?FolderID=\\d+&docID=\\d+", "general": true},
-    {"name": "Basketfaul", "country": "Turkey", "type": "sitemap", "url": "https://basketfaul.com.tr/sitemap-news.xml", "section": "https://basketfaul.com.tr/"},
-    {"name": "Basket Dergisi", "country": "Turkey", "type": "rss", "url": "https://basketdergisi.com/feed", "section": "https://basketdergisi.com/", "next_page": "https://basketdergisi.com/feed?paged={n}"},
-    {"name": "TrendBasket", "country": "Turkey", "type": "rss", "url": "https://trendbasket.net/feed/", "section": "https://trendbasket.net/", "next_page": "https://trendbasket.net/feed/?paged={n}"},
-    {"name": "Eurohoops EN", "country": "", "type": "rss", "url": "https://www.eurohoops.net/en/feed/", "section": "https://www.eurohoops.net/en/", "next_page": "https://www.eurohoops.net/en/feed/?paged={n}"},
-    {"name": "Eurohoops GR", "country": "Greece", "type": "rss", "url": "https://www.eurohoops.net/el/feed/", "section": "https://www.eurohoops.net/el/", "next_page": "https://www.eurohoops.net/el/feed/?paged={n}"},
-    {"name": "Eurohoops TR", "country": "Turkey", "type": "rss", "url": "https://www.eurohoops.net/tr/feed/", "section": "https://www.eurohoops.net/tr/", "next_page": "https://www.eurohoops.net/tr/feed/?paged={n}"},
-    {"name": "Athletiko", "country": "Greece", "type": "rss", "url": "https://www.athletiko.gr/feed", "section": "https://www.athletiko.gr/mpasket", "general": true, "next_page": "https://www.athletiko.gr/mpasket?page={n}"},
-    {"name": "SDNA", "country": "Greece", "type": "sitemap", "url": "https://www.sdna.gr/googlenews.xml", "link_pattern": "/mpasket/", "section": "https://www.sdna.gr/mpasket", "next_page": "https://www.sdna.gr/mpasket?page={n}"},
-    {"name": "Sport24", "country": "Greece", "type": "listing", "url": "https://www.sport24.gr/basket/", "link_pattern": "sport24\\.gr/basket/"},
-    {"name": "Gazzetta.gr", "country": "Greece", "type": "rss", "url": "https://www.gazzetta.gr/basketball/rss", "section": "https://www.gazzetta.gr/basketball", "next_page": "https://www.gazzetta.gr/basketball?page={n}"},
-    {"name": "Telesport", "country": "Serbia", "type": "rss", "url": "https://telesport.rs/category/kosarka/feed/", "section": "https://telesport.rs/category/kosarka/", "next_page": "https://telesport.rs/category/kosarka/feed/?paged={n}"},
-    {"name": "Mozzart Sport", "country": "Serbia", "type": "listing", "url": "https://www.mozzartsport.com/sve-vesti?id=2", "link_pattern": "/kosarka/vesti/"},
-    {"name": "Meridian Sport", "country": "Serbia", "type": "rss", "url": "https://meridiansport.rs/kosarka/feed/", "section": "https://meridiansport.rs/kosarka/", "next_page": "https://meridiansport.rs/kosarka/feed/?paged={n}"},
-    {"name": "Encestando", "country": "Spain", "type": "rss", "url": "https://encestando.es/feed/", "section": "https://encestando.es/", "next_page": "https://encestando.es/page/{n}/", "delay": 4},
-    {"name": "Marca", "country": "Spain", "type": "rss", "url": "https://www.marca.com/rss/googlenews/baloncesto.xml", "section": "https://www.marca.com/baloncesto.html"},
-    {"name": "Mundo Deportivo", "country": "Spain", "type": "rss", "url": "https://www.mundodeportivo.com/feed/rss/baloncesto", "section": "https://www.mundodeportivo.com/baloncesto"},
-    {"name": "Sportacentrs", "country": "Latvia", "type": "rss", "url": "https://sportacentrs.com/static/non-publish/rss/sc/basketbols/rss.xml", "section": "https://sportacentrs.com/basketbols/", "next_page": "https://sportacentrs.com/basketbols/?page={n}"},
-    {"name": "Bild Basketball", "country": "Germany", "type": "rss", "url": "https://www.bild.de/feed/sport-mix.xml", "section": "https://www.bild.de/sport/mehr-sport/basketball/startseite-sport-sport-mix-basketball-26394584.bild.html", "general": true},
-    {"name": "Basketball Sphere", "country": "", "type": "rss", "url": "https://basketballsphere.com/en/feed/", "section": "https://basketballsphere.com/en/", "next_page": "https://basketballsphere.com/en/feed/?paged={n}"},
-    {"name": "Basket.zoznam.sk", "country": "Slovakia", "type": "rss", "url": "https://basket.zoznam.sk/feed/", "section": "https://basket.zoznam.sk/", "next_page": "https://basket.zoznam.sk/feed/?paged={n}"},
-    {"name": "Dnevnik.si", "country": "Slovenia", "type": "listing", "url": "https://www.dnevnik.si/sport/kosarka/", "link_pattern": "/sport/kosarka/.+", "note": "the site's RSS is the whole-site feed, so the basketball section page is read instead"},
-    {"name": "Ekipa Svet24", "country": "Slovenia", "type": "listing", "url": "https://ekipa.svet24.si/sport/kosarka", "link_pattern": "/sport/kosarka/"},
-    {"name": "Basketball.hr", "country": "Croatia", "type": "listing", "url": "https://basketball.hr/", "link_pattern": "/vijesti/", "next_page": "https://basketball.hr/?page={n}"},
-    {"name": "Z Krainy NBA", "country": "Poland", "type": "rss", "url": "https://zkrainynba.com/feed/", "section": "https://zkrainynba.com/", "next_page": "https://zkrainynba.com/feed/?paged={n}"},
-    {"name": "SportoweFakty", "country": "Poland", "type": "rss", "url": "https://sportowefakty.wp.pl/koszykowka/rss.xml", "section": "https://sportowefakty.wp.pl/koszykowka"},
-    {"name": "Sporx", "country": "Turkey", "type": "listing", "url": "https://www.sporx.com/basketbol/", "link_pattern": "SXHBQ\\d+SXQ", "general": true},
-    {"name": "Walla Sport", "country": "Israel", "type": "listing", "url": "https://sports.walla.co.il/category/151?r=1", "link_pattern": "/item/\\d+", "general": true},
-    {"name": "El Correo", "country": "Spain", "type": "rss", "url": "https://www.elcorreo.com/rss/2.0/?section=deportes/baloncesto", "section": "https://www.elcorreo.com/deportes/baloncesto/", "link_pattern": "/deportes/baloncesto/"},
-    {"name": "Gigantes", "country": "Spain", "type": "rss", "url": "https://www.gigantes.com/noticias/feed/", "section": "https://www.gigantes.com/noticias/", "next_page": "https://www.gigantes.com/noticias/feed/?paged={n}"},
-    {"name": "2Playbook ACB", "country": "", "type": "listing", "url": "https://www.2playbook.com/tag/acb", "link_pattern": "_\\d+_102\\.html", "next_page": "https://www.2playbook.com/tag/acb?_page={n}", "backfill_since": "2000-01-01"},
-    {"name": "2Playbook Euroliga", "country": "", "type": "listing", "url": "https://www.2playbook.com/tag/euroliga", "link_pattern": "_\\d+_102\\.html", "next_page": "https://www.2playbook.com/tag/euroliga?_page={n}", "backfill_since": "2000-01-01"},
-    {"name": "2Playbook FIBA", "country": "", "type": "listing", "url": "https://www.2playbook.com/tag/fiba", "link_pattern": "_\\d+_102\\.html", "next_page": "https://www.2playbook.com/tag/fiba?_page={n}", "backfill_since": "2000-01-01"},
-    {"name": "2Playbook BCL", "country": "", "type": "listing", "url": "https://www.2playbook.com/tag/basketball-champions-league", "link_pattern": "_\\d+_102\\.html", "next_page": "https://www.2playbook.com/tag/basketball-champions-league?_page={n}", "backfill_since": "2000-01-01"},
-    {"name": "2Playbook LEB Oro", "country": "", "type": "listing", "url": "https://www.2playbook.com/tag/leb-oro", "link_pattern": "_\\d+_102\\.html", "next_page": "https://www.2playbook.com/tag/leb-oro?_page={n}", "backfill_since": "2000-01-01"},
-    {"name": "BeBasket", "country": "France", "type": "listing", "url": "https://www.bebasket.fr/", "enabled": false, "note": "blocks automated readers (HTTP 403)"},
-    {"name": "Basketball-World", "country": "Germany", "type": "listing", "url": "https://www.basketball-world.news/", "enabled": false, "note": "blocks automated readers (HTTP 403)"},
-    {"name": "Leon Kersten Basketbal", "country": "Netherlands", "type": "listing", "url": "https://leonkerstenbasketbal.nl/", "enabled": false, "note": "closes the connection for automated readers"},
-    {"name": "Baschet.ro", "country": "Romania", "type": "listing", "url": "https://baschet.ro/", "enabled": false, "note": "page is built by JavaScript; no links or feed found"},
-    {"name": "iDNES basket", "country": "Czechia", "type": "listing", "url": "https://www.idnes.cz/sport/basket", "enabled": false, "note": "redirects to a cookie-consent page; articles can't be read"}
-  ]
+ "_help": "One entry per website. type: rss (a feed), sitemap (a news sitemap .xml) or listing (a news section page; article links are found on it). link_pattern: optional regular expression that article links must match (keeps only the basketball section). general: true for news sites that are not only about basketball; their articles must also mention basketball. section: the page you gave, for reference. enabled: false pauses a site. next_page: address of older pages with {n} = page number (regular runs follow it until they reach articles checked before). backfill_url: where the one-off history run reads instead (sitemaps with dates). backfill_since: this site's history run goes back to this date instead (2000-01-01 = everything). history_index: a sitemap index read in the one-off history run (history_children: regex choosing which child sitemaps; history_slug: regex the article address must match, so only budget/salary articles are opened). max_bytes: larger download limit for big sitemaps.",
+ "max_articles_per_site": 150,
+ "max_pages": 10,
+ "max_age_days": 3,
+ "sites": [
+  {
+   "name": "Sportando",
+   "country": "",
+   "type": "rss",
+   "url": "https://sportando.basketball/feed/",
+   "section": "https://sportando.basketball/",
+   "next_page": "https://sportando.basketball/feed/?paged={n}"
+  },
+  {
+   "name": "BasketNews.lt",
+   "country": "Lithuania",
+   "type": "rss",
+   "url": "https://www.basketnews.lt/naujienos/rss",
+   "section": "https://www.basketnews.lt/",
+   "backfill_url": "https://www.basketnews.lt/cache/sitemaps/sitemaps_news.xml"
+  },
+  {
+   "name": "BasketNews.com",
+   "country": "",
+   "type": "rss",
+   "url": "https://basketnews.com/news/rss",
+   "section": "https://basketnews.com/",
+   "backfill_url": "https://basketnews.com/cache/sitemaps/sitemaps_com_news.xml"
+  },
+  {
+   "name": "Krepsinis.net",
+   "country": "Lithuania",
+   "type": "rss",
+   "url": "https://www.krepsinis.net/rss",
+   "section": "https://www.krepsinis.net/",
+   "backfill_url": [
+    "https://www.krepsinis.net/sitemap_krepsinis.net_archive-0.xml",
+    "https://www.krepsinis.net/sitemap_krepsinis.net_archive-1.xml",
+    "https://www.krepsinis.net/sitemap_krepsinis.net_archive-2.xml",
+    "https://www.krepsinis.net/sitemap_krepsinis.net_archive-3.xml",
+    "https://www.krepsinis.net/sitemap_krepsinis.net_archive-4.xml",
+    "https://www.krepsinis.net/sitemap_krepsinis.net_archive-5.xml",
+    "https://www.krepsinis.net/sitemap_krepsinis.net_archive-6.xml",
+    "https://www.krepsinis.net/sitemap_krepsinis.net_archive-7.xml",
+    "https://www.krepsinis.net/sitemap_krepsinis.net_archive-8.xml",
+    "https://www.krepsinis.net/sitemap_krepsinis.net_archive-9.xml",
+    "https://www.krepsinis.net/sitemap_krepsinis.net_archive-10.xml",
+    "https://www.krepsinis.net/sitemap_krepsinis.net_archive-11.xml",
+    "https://www.krepsinis.net/sitemap_krepsinis.net_archive-12.xml",
+    "https://www.krepsinis.net/sitemap_krepsinis.net_archive-13.xml",
+    "https://www.krepsinis.net/sitemap_krepsinis.net_archive-14.xml",
+    "https://www.krepsinis.net/sitemap_krepsinis.net_archive-15.xml",
+    "https://www.krepsinis.net/sitemap_krepsinis.net_archive-16.xml",
+    "https://www.krepsinis.net/sitemap_krepsinis.net_archive-17.xml",
+    "https://www.krepsinis.net/sitemap_krepsinis.net_archive-18.xml",
+    "https://www.krepsinis.net/sitemap_krepsinis.net_archive-19.xml",
+    "https://www.krepsinis.net/sitemap_krepsinis.net_archive-20.xml",
+    "https://www.krepsinis.net/sitemap_krepsinis.net_archive-21.xml",
+    "https://www.krepsinis.net/sitemap_krepsinis.net_archive-22.xml",
+    "https://www.krepsinis.net/sitemap_krepsinis.net_archive-23.xml"
+   ]
+  },
+  {
+   "name": "15min 24sek",
+   "country": "Lithuania",
+   "type": "rss",
+   "url": "https://www.15min.lt/24sek/rss",
+   "section": "https://www.15min.lt/24sek",
+   "backfill_url": [
+    "https://www.15min.lt/static/sitemaps/main/articles/2026/sitemap_1.xml",
+    "https://www.15min.lt/static/sitemaps/main/articles/2026/sitemap_2.xml",
+    "https://www.15min.lt/static/sitemaps/main/articles/2026/sitemap_3.xml",
+    "https://www.15min.lt/static/sitemaps/main/articles/2026/sitemap_4.xml",
+    "https://www.15min.lt/static/sitemaps/main/articles/2026/sitemap_5.xml",
+    "https://www.15min.lt/static/sitemaps/main/articles/2026/sitemap_6.xml",
+    "https://www.15min.lt/static/sitemaps/main/articles/2026/sitemap_7.xml",
+    "https://www.15min.lt/static/sitemaps/main/articles/2026/sitemap_8.xml"
+   ],
+   "link_pattern": "/24sek/"
+  },
+  {
+   "name": "PianetaBasket",
+   "country": "Italy",
+   "type": "rss",
+   "url": "https://www.pianetabasket.com/sitemap/news.xml",
+   "section": "https://www.pianetabasket.com/"
+  },
+  {
+   "name": "Israel Hayom",
+   "country": "Israel",
+   "type": "sitemap",
+   "url": "https://www.israelhayom.co.il/sitemaps/googlenews.xml",
+   "link_pattern": "/sport/(israeli|world)-basketball",
+   "section": "https://www.israelhayom.co.il/sport/israeli-basketball + /sport/world-basketball",
+   "general": true
+  },
+  {
+   "name": "Sport5",
+   "country": "Israel",
+   "type": "listing",
+   "url": "https://www.sport5.co.il/world.aspx?FolderId=4467",
+   "link_pattern": "articles\\.aspx\\?FolderID=\\d+&docID=\\d+",
+   "general": true
+  },
+  {
+   "name": "Basketfaul",
+   "country": "Turkey",
+   "type": "sitemap",
+   "url": "https://basketfaul.com.tr/sitemap-news.xml",
+   "section": "https://basketfaul.com.tr/"
+  },
+  {
+   "name": "Basket Dergisi",
+   "country": "Turkey",
+   "type": "rss",
+   "url": "https://basketdergisi.com/feed",
+   "section": "https://basketdergisi.com/",
+   "next_page": "https://basketdergisi.com/feed?paged={n}"
+  },
+  {
+   "name": "TrendBasket",
+   "country": "Turkey",
+   "type": "rss",
+   "url": "https://trendbasket.net/feed/",
+   "section": "https://trendbasket.net/",
+   "next_page": "https://trendbasket.net/feed/?paged={n}"
+  },
+  {
+   "name": "Eurohoops EN",
+   "country": "",
+   "type": "rss",
+   "url": "https://www.eurohoops.net/en/feed/",
+   "section": "https://www.eurohoops.net/en/",
+   "next_page": "https://www.eurohoops.net/en/feed/?paged={n}"
+  },
+  {
+   "name": "Eurohoops GR",
+   "country": "Greece",
+   "type": "rss",
+   "url": "https://www.eurohoops.net/el/feed/",
+   "section": "https://www.eurohoops.net/el/",
+   "next_page": "https://www.eurohoops.net/el/feed/?paged={n}"
+  },
+  {
+   "name": "Eurohoops TR",
+   "country": "Turkey",
+   "type": "rss",
+   "url": "https://www.eurohoops.net/tr/feed/",
+   "section": "https://www.eurohoops.net/tr/",
+   "next_page": "https://www.eurohoops.net/tr/feed/?paged={n}"
+  },
+  {
+   "name": "Athletiko",
+   "country": "Greece",
+   "type": "rss",
+   "url": "https://www.athletiko.gr/feed",
+   "section": "https://www.athletiko.gr/mpasket",
+   "general": true,
+   "next_page": "https://www.athletiko.gr/mpasket?page={n}"
+  },
+  {
+   "name": "SDNA",
+   "country": "Greece",
+   "type": "sitemap",
+   "url": "https://www.sdna.gr/googlenews.xml",
+   "link_pattern": "/mpasket/",
+   "section": "https://www.sdna.gr/mpasket",
+   "next_page": "https://www.sdna.gr/mpasket?page={n}"
+  },
+  {
+   "name": "Sport24",
+   "country": "Greece",
+   "type": "listing",
+   "url": "https://www.sport24.gr/basket/",
+   "link_pattern": "sport24\\.gr/basket/"
+  },
+  {
+   "name": "Gazzetta.gr",
+   "country": "Greece",
+   "type": "rss",
+   "url": "https://www.gazzetta.gr/basketball/rss",
+   "section": "https://www.gazzetta.gr/basketball",
+   "next_page": "https://www.gazzetta.gr/basketball?page={n}"
+  },
+  {
+   "name": "Telesport",
+   "country": "Serbia",
+   "type": "rss",
+   "url": "https://telesport.rs/category/kosarka/feed/",
+   "section": "https://telesport.rs/category/kosarka/",
+   "next_page": "https://telesport.rs/category/kosarka/feed/?paged={n}"
+  },
+  {
+   "name": "Mozzart Sport",
+   "country": "Serbia",
+   "type": "listing",
+   "url": "https://www.mozzartsport.com/sve-vesti?id=2",
+   "link_pattern": "/kosarka/vesti/"
+  },
+  {
+   "name": "Meridian Sport",
+   "country": "Serbia",
+   "type": "rss",
+   "url": "https://meridiansport.rs/kosarka/feed/",
+   "section": "https://meridiansport.rs/kosarka/",
+   "next_page": "https://meridiansport.rs/kosarka/feed/?paged={n}"
+  },
+  {
+   "name": "Encestando",
+   "country": "Spain",
+   "type": "rss",
+   "url": "https://encestando.es/feed/",
+   "section": "https://encestando.es/",
+   "next_page": "https://encestando.es/page/{n}/",
+   "delay": 4
+  },
+  {
+   "name": "Marca",
+   "country": "Spain",
+   "type": "rss",
+   "url": "https://www.marca.com/rss/googlenews/baloncesto.xml",
+   "section": "https://www.marca.com/baloncesto.html"
+  },
+  {
+   "name": "Mundo Deportivo",
+   "country": "Spain",
+   "type": "rss",
+   "url": "https://www.mundodeportivo.com/feed/rss/baloncesto",
+   "section": "https://www.mundodeportivo.com/baloncesto"
+  },
+  {
+   "name": "Sportacentrs",
+   "country": "Latvia",
+   "type": "rss",
+   "url": "https://sportacentrs.com/static/non-publish/rss/sc/basketbols/rss.xml",
+   "section": "https://sportacentrs.com/basketbols/",
+   "next_page": "https://sportacentrs.com/basketbols/?page={n}"
+  },
+  {
+   "name": "Bild Basketball",
+   "country": "Germany",
+   "type": "rss",
+   "url": "https://www.bild.de/feed/sport-mix.xml",
+   "section": "https://www.bild.de/sport/mehr-sport/basketball/startseite-sport-sport-mix-basketball-26394584.bild.html",
+   "general": true
+  },
+  {
+   "name": "Basketball Sphere",
+   "country": "",
+   "type": "rss",
+   "url": "https://basketballsphere.com/en/feed/",
+   "section": "https://basketballsphere.com/en/",
+   "next_page": "https://basketballsphere.com/en/feed/?paged={n}"
+  },
+  {
+   "name": "Basket.zoznam.sk",
+   "country": "Slovakia",
+   "type": "rss",
+   "url": "https://basket.zoznam.sk/feed/",
+   "section": "https://basket.zoznam.sk/",
+   "next_page": "https://basket.zoznam.sk/feed/?paged={n}"
+  },
+  {
+   "name": "Dnevnik.si",
+   "country": "Slovenia",
+   "type": "listing",
+   "url": "https://www.dnevnik.si/sport/kosarka/",
+   "link_pattern": "/sport/kosarka/.+",
+   "note": "the site's RSS is the whole-site feed, so the basketball section page is read instead"
+  },
+  {
+   "name": "Ekipa Svet24",
+   "country": "Slovenia",
+   "type": "listing",
+   "url": "https://ekipa.svet24.si/sport/kosarka",
+   "link_pattern": "/sport/kosarka/"
+  },
+  {
+   "name": "Basketball.hr",
+   "country": "Croatia",
+   "type": "listing",
+   "url": "https://basketball.hr/",
+   "link_pattern": "/vijesti/",
+   "next_page": "https://basketball.hr/?page={n}"
+  },
+  {
+   "name": "Z Krainy NBA",
+   "country": "Poland",
+   "type": "rss",
+   "url": "https://zkrainynba.com/feed/",
+   "section": "https://zkrainynba.com/",
+   "next_page": "https://zkrainynba.com/feed/?paged={n}"
+  },
+  {
+   "name": "SportoweFakty",
+   "country": "Poland",
+   "type": "rss",
+   "url": "https://sportowefakty.wp.pl/koszykowka/rss.xml",
+   "section": "https://sportowefakty.wp.pl/koszykowka"
+  },
+  {
+   "name": "Sporx",
+   "country": "Turkey",
+   "type": "listing",
+   "url": "https://www.sporx.com/basketbol/",
+   "link_pattern": "SXHBQ\\d+SXQ",
+   "general": true
+  },
+  {
+   "name": "Walla Sport",
+   "country": "Israel",
+   "type": "listing",
+   "url": "https://sports.walla.co.il/category/151?r=1",
+   "link_pattern": "/item/\\d+",
+   "general": true
+  },
+  {
+   "name": "El Correo",
+   "country": "Spain",
+   "type": "rss",
+   "url": "https://www.elcorreo.com/rss/2.0/?section=deportes/baloncesto",
+   "section": "https://www.elcorreo.com/deportes/baloncesto/",
+   "link_pattern": "/deportes/baloncesto/"
+  },
+  {
+   "name": "Gigantes",
+   "country": "Spain",
+   "type": "rss",
+   "url": "https://www.gigantes.com/noticias/feed/",
+   "section": "https://www.gigantes.com/noticias/",
+   "next_page": "https://www.gigantes.com/noticias/feed/?paged={n}"
+  },
+  {
+   "name": "2Playbook ACB",
+   "country": "",
+   "type": "listing",
+   "url": "https://www.2playbook.com/tag/acb",
+   "link_pattern": "_\\d+_102\\.html",
+   "next_page": "https://www.2playbook.com/tag/acb?_page={n}",
+   "backfill_since": "2000-01-01"
+  },
+  {
+   "name": "2Playbook Euroliga",
+   "country": "",
+   "type": "listing",
+   "url": "https://www.2playbook.com/tag/euroliga",
+   "link_pattern": "_\\d+_102\\.html",
+   "next_page": "https://www.2playbook.com/tag/euroliga?_page={n}",
+   "backfill_since": "2000-01-01"
+  },
+  {
+   "name": "2Playbook FIBA",
+   "country": "",
+   "type": "listing",
+   "url": "https://www.2playbook.com/tag/fiba",
+   "link_pattern": "_\\d+_102\\.html",
+   "next_page": "https://www.2playbook.com/tag/fiba?_page={n}",
+   "backfill_since": "2000-01-01"
+  },
+  {
+   "name": "2Playbook BCL",
+   "country": "",
+   "type": "listing",
+   "url": "https://www.2playbook.com/tag/basketball-champions-league",
+   "link_pattern": "_\\d+_102\\.html",
+   "next_page": "https://www.2playbook.com/tag/basketball-champions-league?_page={n}",
+   "backfill_since": "2000-01-01"
+  },
+  {
+   "name": "2Playbook LEB Oro",
+   "country": "",
+   "type": "listing",
+   "url": "https://www.2playbook.com/tag/leb-oro",
+   "link_pattern": "_\\d+_102\\.html",
+   "next_page": "https://www.2playbook.com/tag/leb-oro?_page={n}",
+   "backfill_since": "2000-01-01"
+  },
+  {
+   "name": "BeBasket",
+   "country": "France",
+   "type": "listing",
+   "url": "https://www.bebasket.fr/",
+   "enabled": false,
+   "note": "blocks automated readers (HTTP 403)"
+  },
+  {
+   "name": "Basketball-World",
+   "country": "Germany",
+   "type": "listing",
+   "url": "https://www.basketball-world.news/",
+   "enabled": false,
+   "note": "blocks automated readers (HTTP 403)"
+  },
+  {
+   "name": "Leon Kersten Basketbal",
+   "country": "Netherlands",
+   "type": "listing",
+   "url": "https://leonkerstenbasketbal.nl/",
+   "enabled": false,
+   "note": "closes the connection for automated readers"
+  },
+  {
+   "name": "Baschet.ro",
+   "country": "Romania",
+   "type": "listing",
+   "url": "https://baschet.ro/",
+   "enabled": false,
+   "note": "page is built by JavaScript; no links or feed found"
+  },
+  {
+   "name": "iDNES basket",
+   "country": "Czechia",
+   "type": "listing",
+   "url": "https://www.idnes.cz/sport/basket",
+   "enabled": false,
+   "note": "redirects to a cookie-consent page; articles can't be read"
+  },
+  {
+   "name": "Basket Europe",
+   "country": "France",
+   "type": "rss",
+   "url": "https://www.basketeurope.com/latest/rss/",
+   "section": "https://www.basketeurope.com/",
+   "history_index": "https://www.basketeurope.com/sitemap.xml",
+   "history_children": "sitemap-posts",
+   "history_slug": "salair|budget|masse-salar",
+   "max_bytes": 20000000,
+   "backfill_since": "2026-10-01",
+   "note": "history before Oct 2026 was swept by hand on 4 Dec 2026 (basketeurope-search-sweep)"
+  },
+  {
+   "name": "Palco23",
+   "country": "Spain",
+   "type": "rss",
+   "url": "https://palco23.mundodeportivo.com/rss.xml",
+   "section": "https://palco23.mundodeportivo.com/",
+   "general": true,
+   "history_index": "https://palco23.mundodeportivo.com/sitemap.xml",
+   "history_children": "/20(1[6-9]|2\\d)\\.xml",
+   "history_slug": "acb|baloncesto|basket|basquet|euroliga|euroleague|leb-|liga-endesa|joventut|baskonia|unicaja|obradoiro|breogan|manresa|fuenlabrada|estudiantes|ucam|zaragoza|bilbao|tenerife|canarias|morabanc|andorra|girona|granada|gipuzkoa|lleida|real-madrid|barca|valencia-basket|gran-canaria|murcia|burgos|betis|coruna|palencia|oviedo|alicante|lucentum|cb-",
+   "backfill_since": "2016-07-01"
+  },
+  {
+   "name": "MaxiBasket",
+   "country": "France",
+   "type": "rss",
+   "url": "https://maxibasket.fr/feed/",
+   "section": "https://maxibasket.fr/",
+   "history_index": "https://maxibasket.fr/sitemap_index.xml",
+   "history_children": "post-sitemap",
+   "backfill_since": "2016-07-01"
+  },
+  {
+   "name": "Cronica Vasca",
+   "country": "Spain",
+   "type": "rss",
+   "url": "https://cronicavasca.elespanol.com/rss/deportes/",
+   "section": "https://cronicavasca.elespanol.com/deportes/",
+   "general": true
+  },
+  {
+   "name": "Cronica Global Palco",
+   "country": "Spain",
+   "type": "rss",
+   "url": "https://cronicaglobal.elespanol.com/rss/culemania/palco/",
+   "section": "https://cronicaglobal.elespanol.com/culemania/palco/",
+   "general": true
+  },
+  {
+   "name": "Real Olimpia Milano",
+   "country": "Italy",
+   "type": "rss",
+   "url": "https://realolimpiamilano.com/feed/",
+   "section": "https://realolimpiamilano.com/",
+   "history_index": "https://realolimpiamilano.com/sitemap_index.xml",
+   "history_children": "post-sitemap",
+   "history_slug": "budget|stipend|ingagg|bilanci|fatturat|ricav|costi|monte|soldi|milion|contratt|guadagn|spes[ae]",
+   "backfill_since": "2016-07-01"
+  },
+  {
+   "name": "LRT sportas",
+   "country": "Lithuania",
+   "type": "rss",
+   "url": "https://www.lrt.lt/naujienos/sportas?rss",
+   "section": "https://www.lrt.lt/naujienos/sportas",
+   "general": true
+  },
+  {
+   "name": "AS baloncesto",
+   "country": "Spain",
+   "type": "rss",
+   "url": "https://feeds.as.com/mrss-s/pages/as/site/as.com/section/baloncesto/portada/",
+   "section": "https://as.com/baloncesto/"
+  },
+  {
+   "name": "ONE",
+   "country": "Israel",
+   "type": "rss",
+   "url": "https://www.one.co.il/rss",
+   "section": "https://www.one.co.il/",
+   "general": true
+  },
+  {
+   "name": "Ynet sport",
+   "country": "Israel",
+   "type": "rss",
+   "url": "https://www.ynet.co.il/Integration/StoryRss3.xml",
+   "section": "https://www.ynet.co.il/sport",
+   "general": true
+  },
+  {
+   "name": "Sport1 Maariv",
+   "country": "Israel",
+   "type": "rss",
+   "url": "https://www.maariv.co.il/Rss/RssFeedsSport",
+   "section": "https://sport1.maariv.co.il/israeli-basketball/",
+   "general": true
+  },
+  {
+   "name": "Lucentum Blogging",
+   "country": "Spain",
+   "type": "rss",
+   "url": "http://feeds.feedburner.com/LucentumBlog",
+   "section": "https://www.lucentumblogging.com/",
+   "history_index": "https://www.lucentumblogging.com/sitemap.xml",
+   "history_slug": "presupuest|economic|dinero|euros|salari|millon|sueldo|finanz|deuda",
+   "backfill_since": "2016-07-01"
+  },
+  {
+   "name": "Super Basket",
+   "country": "Poland",
+   "type": "rss",
+   "url": "https://super-basket.pl/feed/",
+   "section": "https://super-basket.pl/",
+   "history_index": "https://super-basket.pl/sitemap_index.xml",
+   "history_children": "post-sitemap",
+   "history_slug": "budzet|pensj|zarob|wynagrodz|pieniad|pieniedz|milion|finans|kontrakt|wydal|tysiec|tysiecy|zl-|euro",
+   "backfill_since": "2016-07-01"
+  },
+  {
+   "name": "Hotsport",
+   "country": "Serbia",
+   "type": "rss",
+   "url": "https://hotsport.rs/feed/",
+   "section": "https://hotsport.rs/kosarka/",
+   "general": true,
+   "history_index": "https://hotsport.rs/sitemap_index.xml",
+   "history_children": "/post-sitemap\\d+\\.xml",
+   "history_slug": "plat[aeu]|zarad|zarađ|budzet|budžet|milion|evra|ugovor|novac|para-|pare-",
+   "backfill_since": "2016-07-01"
+  },
+  {
+   "name": "Sportime",
+   "country": "Greece",
+   "type": "rss",
+   "url": "https://sportime.gr/feed",
+   "section": "https://sportime.gr/basket",
+   "general": true,
+   "link_pattern": "sportime\\.gr/(basket|euroleague|[a-z-]+-bc)/",
+   "history_index": "https://sportime.gr/sitemap.xml",
+   "history_children": "sitemap-posts-\\d+",
+   "history_slug": "mpatzet|symvolai|simvolai|apolav|misth|ekat|kostiz|chrimat|plir|ekatommyri|ekatomiri|bonus|fpa|forolog",
+   "max_bytes": 15000000,
+   "backfill_since": "2016-07-01"
+  }
+ ]
 }
