@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-12T19:53+00:00",
+ "updated": "2026-12-12T20:53+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 4,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -13,8 +13,8 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 2,
-   "found": 2,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
@@ -24,14 +24,14 @@
    "site": "BasketNews.com",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-12",
-   "stop": "reached articles checked before"
+   "error": "HTTP 403 for https://basketnews.com/news/rss",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTP 403 for https://basketnews.com/news/rss"
   },
   {
    "site": "Krepsinis.net",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -40,16 +40,16 @@
   },
   {
    "site": "15min 24sek",
-   "checked": 2,
-   "found": 2,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-11",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "PianetaBasket",
-   "checked": 4,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -67,30 +67,30 @@
   },
   {
    "site": "Sport5",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-12",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketfaul",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-10",
-   "stop": "no older pages"
+   "error": "HTTP 403 for https://basketfaul.com.tr/sitemap-news.xml",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTP 403 for https://basketfaul.com.tr/sitemap-news.xml"
   },
   {
    "site": "Basket Dergisi",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-07",
-   "stop": "reached articles checked before"
+   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x71db9466ff20>, 'C",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
   },
   {
    "site": "TrendBasket",
@@ -121,7 +121,7 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -130,7 +130,7 @@
   },
   {
    "site": "Athletiko",
-   "checked": 24,
+   "checked": 8,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -139,8 +139,8 @@
   },
   {
    "site": "SDNA",
-   "checked": 4,
-   "found": 0,
+   "checked": 3,
+   "found": 2,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-11",
@@ -148,7 +148,7 @@
   },
   {
    "site": "Sport24",
-   "checked": 5,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -157,10 +157,10 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 4,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 3,
+   "pages": 2,
    "oldest": "2026-12-12",
    "stop": "reached articles checked before"
   },
@@ -175,7 +175,7 @@
   },
   {
    "site": "Mozzart Sport",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -184,7 +184,7 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -202,7 +202,7 @@
   },
   {
    "site": "Marca",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -211,30 +211,30 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-08",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Sportacentrs",
-   "checked": 6,
+   "checked": 4,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 3,
    "oldest": "2026-12-07",
-   "stop": "reached start date"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Bild Basketball",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-10",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball Sphere",
@@ -256,12 +256,12 @@
   },
   {
    "site": "Dnevnik.si",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-12",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Ekipa Svet24",
@@ -292,16 +292,16 @@
   },
   {
    "site": "SportoweFakty",
-   "checked": 1,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-08",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sporx",
-   "checked": 7,
+   "checked": 8,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -310,12 +310,12 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-12",
+   "stop": "no older pages"
   },
   {
    "site": "El Correo",
@@ -382,12 +382,12 @@
   },
   {
    "site": "Basket Europe",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-11",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Palco23",
@@ -436,16 +436,16 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-09",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "ONE",
-   "checked": 4,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -454,12 +454,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-11",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Lucentum Blogging",
@@ -474,22 +474,126 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-01",
-   "stop": "reached start date"
+   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x71db94127cb0>, 'Conn",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
   },
   {
    "site": "Sportime",
-   "checked": 2,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   }
  ],
  "items": [
+  {
+   "id": "40b99d65ff78",
+   "url": "https://www.basketnews.lt/news-261134-winstono-sezono-mace-rytas-pasieke-sunkia-pergale.html#utm_medium=rss&utm_content=news",
+   "title": "Winstono sezono mače „Rytas“ pasiekė sunkią pergalę",
+   "site": "BasketNews.lt",
+   "country": "Lithuania",
+   "published": "2026-12-12",
+   "found": "2026-12-12",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Kalėdiniai rinkiniai nuo 49 €!"
+   ],
+   "amounts": [
+    "49 €"
+   ],
+   "seasons": [
+    "10/11"
+   ],
+   "teams": [
+    {
+     "name": "Rytas Vilnius",
+     "country": "Lithuania",
+     "sheet": [
+      "26/27: budget 10,535,000 €, salary budget 5,320,000 €",
+      "25/26: budget 7,078,706 €, salary budget 3,601,701 €",
+      "24/25: budget 5,908,327 €, salary budget 2,952,200 €",
+      "player rows: 98/99 (1), 26/27 (8), 25/26 (13)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "16fccdd9d7e8",
+   "url": "https://www.sdna.gr/mpasket/1496104_anakoinonetai-o-skariolo-sti-hapoel-tel-abib-enanti-3-ekat-eyro",
+   "title": "«Ανακοινώνεται ο Σκαριόλο στη Χάποελ Τελ Αβίβ έναντι 3 εκατ. ευρώ»",
+   "site": "SDNA",
+   "country": "Greece",
+   "published": "2026-12-12",
+   "found": "2026-12-12",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "απολαβ",
+    "εκατομμυρ",
+    "ευρω",
+    "συμβολαι"
+   ],
+   "snippets": [
+    "Ο πρώην τεχνικός της εθνικής Ισπανίας και της Ρεάλ Μαδρίτης αναμένεται να υπογράψει διετές συμβόλαιο με τους «κόκκινους», έναντι ενός τεράστιου ποσού που εκτιμάται στα 3 εκατομμύρια ευρώ ετησίως, απολαβές υψηλότερες από εκείνες που λάμβανε ο Έλληνας προπονητής."
+   ],
+   "amounts": [
+    "3 εκατ",
+    "3 εκατομμύρια"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "949872cafafe",
+   "url": "https://www.sdna.gr/mpasket/1496094_ki-allo-skandalo-i-tamias-tis-eok-fasoyra-xehase-na-eispraxei-ta-20000eu-tis-wild",
+   "title": "Κι άλλο σκάνδαλο: Η ταμίας της ΕΟΚ, Φάσουρα… ξέχασε να εισπράξει τα 20.000€ της wild card από το σωματείο που είναι πρόεδρος η ίδια!",
+   "site": "SDNA",
+   "country": "Greece",
+   "published": "2026-12-12",
+   "found": "2026-12-12",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "ευρω"
+   ],
+   "snippets": [
+    "Το SDNA αποκαλύπτει πως η ταμίας της ΕΟΚ… ξέχασε να εισπράξει τα 20.000€ της wild card του Άρη Πετρούπολης για την άνοδο άνευ αγώνων.",
+    "Από αυτόν περνάει κάθε ευρώ που μπαίνει και κάθε ευρώ που βγαίνει.",
+    "Σύμφωνα με ασφαλείς πληροφορίες του SDNA, δεν έχει καταβάλει στην ΕΟΚ ούτε το ελάχιστο ποσό των 20.000 ευρώ."
+   ],
+   "amounts": [
+    "20.000€",
+    "20.000 ευρώ"
+   ],
+   "seasons": [
+    "26/27",
+    "25/26"
+   ],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "e5cce8c6e270",
    "url": "https://www.basketnews.lt/news-261134-winstono-blykstelejimo-patemptas-rytas-pasieke-pergale.html#utm_medium=rss&utm_content=news",
