@@ -1,63 +1,64 @@
 {
- "updated": "2026-12-11T21:40+00:00",
+ "updated": "2026-12-12T07:42+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 24,
+   "checked": 17,
    "found": 0,
    "error": "",
-   "pages": 4,
+   "pages": 3,
    "oldest": "2026-12-11",
-   "stop": "reached articles checked before",
-   "skipped_nba": 2
+   "stop": "reached articles checked before"
   },
   {
    "site": "BasketNews.lt",
    "checked": 3,
-   "found": 1,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-11",
-   "stop": "no older pages"
-  },
-  {
-   "site": "BasketNews.com",
-   "checked": 9,
-   "found": 3,
+   "found": 2,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-11",
    "stop": "no older pages",
-   "skipped_nba": 4
+   "skipped_nba": 1
+  },
+  {
+   "site": "BasketNews.com",
+   "checked": 5,
+   "found": 1,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-11",
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Krepsinis.net",
-   "checked": 2,
-   "found": 0,
+   "checked": 7,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-11",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "15min 24sek",
-   "checked": 2,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-11",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "PianetaBasket",
-   "checked": 31,
+   "checked": 14,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-27",
-   "stop": "reached start date",
-   "skipped_nba": 4
+   "stop": "reached start date"
   },
   {
    "site": "Israel Hayom",
@@ -70,11 +71,11 @@
   },
   {
    "site": "Sport5",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-11",
+   "oldest": "2026-12-12",
    "stop": "no older pages"
   },
   {
@@ -88,7 +89,7 @@
   },
   {
    "site": "Basket Dergisi",
-   "checked": 6,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -106,25 +107,7 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-10",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Eurohoops GR",
-   "checked": 16,
-   "found": 3,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-11",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Eurohoops TR",
-   "checked": 8,
+   "checked": 9,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -133,8 +116,8 @@
    "skipped_nba": 1
   },
   {
-   "site": "Athletiko",
-   "checked": 50,
+   "site": "Eurohoops GR",
+   "checked": 10,
    "found": 1,
    "error": "",
    "pages": 2,
@@ -142,17 +125,35 @@
    "stop": "reached articles checked before"
   },
   {
+   "site": "Eurohoops TR",
+   "checked": 6,
+   "found": 1,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-11",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Athletiko",
+   "checked": 55,
+   "found": 1,
+   "error": "",
+   "pages": 3,
+   "oldest": "2026-12-11",
+   "stop": "reached articles checked before"
+  },
+  {
    "site": "SDNA",
-   "checked": 43,
+   "checked": 35,
    "found": 2,
    "error": "",
    "pages": 2,
-   "oldest": "2026-12-10",
+   "oldest": "2026-12-11",
    "stop": "reached articles checked before"
   },
   {
    "site": "Sport24",
-   "checked": 38,
+   "checked": 21,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -161,11 +162,11 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 60,
-   "found": 4,
+   "checked": 22,
+   "found": 1,
    "error": "",
    "pages": 4,
-   "oldest": "2026-12-10",
+   "oldest": "2026-12-11",
    "stop": "reached articles checked before"
   },
   {
@@ -179,16 +180,17 @@
   },
   {
    "site": "Mozzart Sport",
-   "checked": 8,
-   "found": 3,
+   "checked": 12,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-11",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 2
   },
   {
    "site": "Meridian Sport",
-   "checked": 7,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -197,43 +199,46 @@
   },
   {
    "site": "Encestando",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-03",
+   "oldest": "2026-12-04",
    "stop": "reached start date"
   },
   {
    "site": "Marca",
-   "checked": 0,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 8,
+   "checked": 10,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-07",
-   "stop": "no older pages"
+   "oldest": "2026-12-08",
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Sportacentrs",
-   "checked": 12,
-   "found": 0,
+   "checked": 11,
+   "found": 1,
    "error": "",
-   "pages": 3,
+   "pages": 2,
    "oldest": "2026-12-06",
-   "stop": "reached articles checked before"
+   "stop": "reached start date",
+   "skipped_nba": 1
   },
   {
    "site": "Bild Basketball",
-   "checked": 7,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -242,13 +247,13 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 30,
-   "found": 1,
+   "checked": 3,
+   "found": 0,
    "error": "",
-   "pages": 4,
+   "pages": 2,
    "oldest": "2026-12-11",
    "stop": "reached articles checked before",
-   "skipped_gambling": 26
+   "skipped_gambling": 1
   },
   {
    "site": "Basket.zoznam.sk",
@@ -261,12 +266,12 @@
   },
   {
    "site": "Dnevnik.si",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-11",
+   "stop": "no older pages"
   },
   {
    "site": "Ekipa Svet24",
@@ -274,7 +279,7 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-11",
+   "oldest": "2026-12-12",
    "stop": "no older pages"
   },
   {
@@ -288,13 +293,12 @@
   },
   {
    "site": "Z Krainy NBA",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-09",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "SportoweFakty",
@@ -303,21 +307,23 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-12-07",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Sporx",
-   "checked": 16,
+   "checked": 14,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-11",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_gambling": 1
   },
   {
    "site": "Walla Sport",
-   "checked": 6,
-   "found": 0,
+   "checked": 7,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-11",
@@ -334,11 +340,11 @@
   },
   {
    "site": "Gigantes",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-12-10",
+   "pages": 2,
+   "oldest": "2026-12-11",
    "stop": "reached articles checked before"
   },
   {
@@ -388,6 +394,404 @@
   }
  ],
  "items": [
+  {
+   "id": "0c7fc274b072",
+   "url": "https://www.basketnews.lt/news-261105-virtus-nauja-arena-pasventino-triumfu-pries-artimiausia-zalgirio-varzova.html#utm_medium=rss&utm_content=news",
+   "title": "„Virtus“ naują areną pašventino triumfu prieš artimiausią „Žalgirio“ varžovą",
+   "site": "BasketNews.lt",
+   "country": "Lithuania",
+   "published": "2026-12-12",
+   "found": "2026-12-12",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Iki šiol „PalaDozza“ arenoje rungtyniavęs Italijos klubas persikėlė į 10,5 tūkst.",
+    "Kalėdiniai rinkiniai nuo 49 €!"
+   ],
+   "amounts": [
+    "10,5 tūkst",
+    "49 €"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [
+    {
+     "name": "Aliou Diarra",
+     "sheet": [
+      "26/27 Virtus Bologna: 400,000 €"
+     ]
+    }
+   ],
+   "nba": false
+  },
+  {
+   "id": "dd8867262678",
+   "url": "https://basketnews.com/news-261109-zeljko-obradovic-reveals-kendrick-nunns-health-struggles-before-greek-derby-win.html#utm_medium=rss&utm_content=news",
+   "title": "Zeljko Obradovic reveals Kendrick Nunn's health struggles before Greek derby win",
+   "site": "BasketNews.com",
+   "country": "",
+   "published": "2026-12-12",
+   "found": "2026-12-12",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Or a 50€ PS Store card or a jersey of your choice!",
+    "or a 50€ PS Store card or a jersey!"
+   ],
+   "amounts": [
+    "50€"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [
+    {
+     "name": "Kendrick Nunn",
+     "sheet": [
+      "26/27 Panathinaikos B.C.: 4,664,000 €",
+      "25/26 Panathinaikos B.C.: 4,500,000 €",
+      "24/25 Panathinaikos B.C.: 2,390,000 €",
+      "23/24 Panathinaikos B.C.: 1,500,000 €"
+     ]
+    },
+    {
+     "name": "Željko Obradovič",
+     "sheet": [
+      "26/27 Panathinaikos B.C.: 4,000,000 €",
+      "24/25 KK Partizan: 2,174,600 €",
+      "19/20 Fenerbahce Istanbul: 3,000,000 €",
+      "16/17 Fenerbahce Istanbul: 2,000,000 €"
+     ]
+    }
+   ],
+   "nba": false
+  },
+  {
+   "id": "8d89aa871156",
+   "url": "https://www.krepsinis.net/naujiena/aukstyn-ar-i-bedugne-kur-stringa-utenos-ir-klaipedos-klubai/355033",
+   "title": "Aukštyn ar į bedugnę: kur stringa Utenos ir Klaipėdos klubai? | Krepsinis.net",
+   "site": "Krepsinis.net",
+   "country": "Lithuania",
+   "published": "2026-12-12",
+   "found": "2026-12-12",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "biudzet"
+   ],
+   "snippets": [
+    "Visa tai skamba dar sunkiau tikėtinai, pasižiūrint į aplinkybes – „Juventus“ turi rekordinį klubui biudžetą, subūrė brangiausią sudėtį istorijoje, išsaugojo solidžius lietuvius ir pasipildė daug žadančiais legionieriais."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Utena Juventus",
+     "country": "Lithuania",
+     "sheet": [
+      "26/27: budget 2,200,000 €, salary budget 1,300,000 €",
+      "25/26: budget 1,600,000 €, salary budget 950,000 €",
+      "24/25: budget 1,500,000 €",
+      "player rows: 26/27 (1), 24/25 (1), 23/24 (2)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "80c3fc03ac37",
+   "url": "https://www.eurohoops.net/el/nba-news-el/2048401/seltiks-spers-94-84-me-souper-amina-ke-kathoristiko-pol-tzortz-i-prasini-katektisan-to-nba-cup/",
+   "title": "Σέλτικς – Σπερς 94-84: Με σούπερ άμυνα και καθοριστικό Πολ Τζορτζ, οι “πράσινοι” κατέκτησαν το NBA Cup",
+   "site": "Eurohoops GR",
+   "country": "Greece",
+   "published": "2026-12-12",
+   "found": "2026-12-12",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "δολαρι",
+    "συμβολαι"
+   ],
+   "snippets": [
+    "Ο καθένας από τους παίκτες των Σέλτικς του βασικού ρόστερ θα εισπράξει περίπου 600.000 δολάρια, ενώ από 300.000 αυτοί με τα “two way” συμβόλαια.",
+    "Για τους Σπερς αντιστοιχεί ένα ποσό των 242.000 δολαρίων και τα μισά στους παίκτες με τα “two way” συμβόλαια."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "9f5cfecad6da",
+   "url": "https://www.eurohoops.net/tr/nba-news-tr/2048397/nbaden-resmi-aciklama-iki-yeni-takim-ne-zaman-lige-girecek/",
+   "title": "NBA’den Resmi Açıklama: İki Yeni Takım Ne Zaman Lige Girecek?",
+   "site": "Eurohoops TR",
+   "country": "France",
+   "published": "2026-12-12",
+   "found": "2026-12-12",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "dolar"
+   ],
+   "snippets": [
+    "Kulislerdeki bilgilere göre Las Vegas takımının sahipliği için Nancy Walton Laurie ve Bill Laurie çiftinin, yeni salon ve katılım bedeli dahil 13 milyar dolarlık paketle onay alması bekleniyor."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "SLUC Nancy Basket",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 6,136,000 €, salary budget 1,816,000 €",
+      "25/26: budget 5,836,000 €, salary budget 1,733,000 €",
+      "24/25: budget 5,769,000 €, salary budget 1,721,000 €",
+      "player rows: 26/27 (11), 25/26 (13), 24/25 (12)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "a5703d336f71",
+   "url": "https://www.athletiko.gr/me-igeti-ton-mvp-teitoym-oi-seltiks-lygisan-toys-spers-kai-katektisan-to-nba-cup-121856",
+   "title": "Με ηγέτη τον MVP Τέιτουμ, οι Σέλτικς «λύγισαν» τους Σπερς και κατέκτησαν το NBA Cup | Athletiko",
+   "site": "Athletiko",
+   "country": "Greece",
+   "published": "2026-12-12",
+   "found": "2026-12-12",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "δολαρι",
+    "εκατομμυρ"
+   ],
+   "snippets": [
+    "Πολυτιμότερος παίκτης του τουρνουά, ωστόσο, αναδείχθηκε ο Τζέισον Τέιτουμ , ο οποίος ολοκλήρωσε τον τελικό με 14 πόντους, 18 ριμπάουντ και 7 ασίστ, οδηγώντας τη Βοστώνη στην κατάκτηση του τίτλου αλλά και στο έξτρα μπόνους των 5.6 εκατομμυρίων δολαρίων που θα μοιραστούν οι παίκτες."
+   ],
+   "amounts": [
+    "5.6 εκατομμυρίων"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "9ff946746db9",
+   "url": "https://www.sdna.gr/mpasket/1495853_kypelloyhoi-me-gemates-tsepes-oi-seltiks-ta-604985-dolaria-poy-kerdise-kathe",
+   "title": "Κυπελλούχοι με γεμάτες τσέπες οι Σέλτικς – Τα 604.985 δολάρια που κέρδισε κάθε παίκτης!",
+   "site": "SDNA",
+   "country": "Greece",
+   "published": "2026-12-12",
+   "found": "2026-12-12",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "δολαρι",
+    "συμβολαι"
+   ],
+   "snippets": [
+    "Συγκεκριμένα, κάθε παίκτης της ομάδας που βρίσκεται σε κανονικό συμβόλαιο θα λάβει το ποσό των 604.985 δολαρίων για την κατάκτηση του τίτλου, επιβραβεύοντας με αυτόν τον τρόπο την επιτυχία των «Κελτών».",
+    "Από την άλλη πλευρά, οι φιναλίστ, Σαν Αντόνιο Σπερς θα έχουν και αυτοί ένα μεγάλο οικονομικό όφελος που θα «γλυκάνει» την ήττα τους, αφού θα εισπράξουν από 241.994 δολάρια ανά παίκτη.",
+    "Όσον αφορά τις δύο ομάδες που αποκλείστηκαν στα ημιτελικά (Γκρίζλις-Χοκς), το έπαθλο ανέρχεται στα 120.997 δολάρια για κάθε αθλητή, ενώ όσοι αποκλείστηκαν στα προημιτελικά θα λάβουν από 60.499 δολάρια."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "741a8a176c55",
+   "url": "https://www.sdna.gr/mpasket/1495811_nba-hrysonei-toys-paiktes-gia-na-anebasei-epipedo-ston-diagonismo-karfomaton",
+   "title": "Το NBA «χρυσώνει» τους παίκτες για να ανεβάσει το επίπεδο στον διαγωνισμό καρφωμάτων",
+   "site": "SDNA",
+   "country": "Greece",
+   "published": "2026-12-12",
+   "found": "2026-12-12",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "million",
+    "sum of money"
+   ],
+   "snippets": [
+    "Fanatics Studios – the NBA’s new event producer – will be awarding a one-of-one Topps trading card estimated to be worth $1 million for the winner of the All-Star Slam Dunk Contest in Phoenix, sources tell ESPN."
+   ],
+   "amounts": [
+    "$1 million"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "020da4eb886c",
+   "url": "https://www.gazzetta.gr/basketball/nba/2594498/goyempaniama-thetiko-kai-arnitiko-rekor-toy-galloy-star",
+   "title": "Η ζωή έχει... αντιθέσεις: Το θετικό και το αρνητικό ρεκόρ του Γουεμπανιάμα",
+   "site": "Gazzetta.gr",
+   "country": "Italy",
+   "published": "2026-12-12",
+   "found": "2026-12-12",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Victor Wembanyama is now 0-7 in career finals games 😳 ❌ 2019 U16 EuroBasket ❌ 2021 U21 World Cup ❌ 2023 French League ❌ 2024 Olympics ❌ 2025 NBA Cup ❌ 2026 NBA Finals ❌ 2026 NBA Cup Dayum."
+   ],
+   "amounts": [
+    "16 EuroBasket"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Eurobasket Roma",
+     "country": "Italy",
+     "sheet": [
+      "19/20: budget 1,200,000 €",
+      "18/19: budget 1,428,000 €",
+      "17/18: budget 1,492,000 €"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Victor Wembanyama",
+     "sheet": [
+      "22/23 Metropolitans Basketball Club: 250,000 €",
+      "21/22 ASVEL Basket: 180,000 €"
+     ]
+    }
+   ],
+   "nba": true
+  },
+  {
+   "id": "bb00ac8574fb",
+   "url": "http://sportacentrs.com/basketbols/nba/12122026-golden_knights_un_bournemouth_ipasnieks_i",
+   "title": "\"Golden Knights\" un \"Bournemouth\" īpašnieks izstājas no cīņas par NBA komandu Lasvegasā",
+   "site": "Sportacentrs",
+   "country": "South Korea",
+   "published": "2026-12-12",
+   "found": "2026-12-12",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "dolar"
+   ],
+   "snippets": [
+    "Kā vēsta ziņu aģentūra AP, investoru grupa ir gatava kopumā ieguldīt vismaz 13 miljardus ASV dolāru, kas ietver gan dalības maksu par pievienošanos NBA, gan jaunas arēnas būvniecības izmaksas.",
+    "Tiek lēsts, ka veiksmīgais piedāvājums Sietlā varētu sasniegt aptuveni astoņus miljardus ASV dolāru."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Seoul SK Knights",
+     "country": "South Korea",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 26/27 (2), 25/26 (1), 24/25 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": true
+  },
+  {
+   "id": "d096148074fb",
+   "url": "https://sports.walla.co.il/item/3879232",
+   "title": "במכבי תל אביב מאוכזבים: \"התוצאות הן כישלון גדול\" - וואלה ספורט",
+   "site": "Walla Sport",
+   "country": "Israel",
+   "published": "2026-12-12",
+   "found": "2026-12-12",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "שקל"
+   ],
+   "snippets": [
+    "באמצע הרבע השלישי הסגנון של וירטוס, שקלעה טוב מאוד מחוץ לקשת ושלטה בריבאונד, נתן את אותותיו."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false
+  },
+  {
+   "id": "a62e24a8ea9c",
+   "url": "https://www.basketnews.lt/news-261103-partizan-po-beveik-17-metu-pertraukos-iveike-barcelona.html#utm_medium=rss&utm_content=news",
+   "title": "„Partizan“ po beveik 17 metų pertraukos įveikė „Barceloną“",
+   "site": "BasketNews.lt",
+   "country": "Spain",
+   "published": "2026-12-11",
+   "found": "2026-12-12",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Kalėdiniai rinkiniai nuo 49 €!"
+   ],
+   "amounts": [
+    "49 €"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "FC Barcelona Basquet",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 45,000,000 €, salary budget 36,000,000 €",
+      "25/26: budget 37,787,000 €, salary budget 28,862,000 €",
+      "24/25: budget 41,717,000 €, salary budget 31,602,000 €",
+      "player rows: 97/98 (2), 26/27 (5), 25/26 (2)"
+     ]
+    },
+    {
+     "name": "KK Partizan",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 28,000,000 €, salary budget 18,000,000 €",
+      "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
+      "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
+      "player rows: 97/98 (1), 27/28 (1), 26/27 (7)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false
+  },
   {
    "id": "4e9e4986d7b9",
    "url": "https://www.basketnews.lt/news-261089-puikiai-krepsi-atakavusi-dubai-iskovojo-didziausia-sezono-pergale.html#utm_medium=rss&utm_content=news",
@@ -2855,15 +3259,15 @@
       "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
       "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
       "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
-      "player rows: 26/27 (4), 25/26 (7), 24/25 (15)"
+      "player rows: 27/28 (1), 26/27 (5), 25/26 (7)"
      ]
     },
     {
      "name": "Valencia Basket",
      "country": "Spain",
      "sheet": [
-      "26/27: budget 38,000,000 €, salary budget 21,000,000 €",
-      "25/26: budget 35,000,000 €, salary budget 19,000,000 €",
+      "26/27: budget 48,000,000 €, salary budget 28,000,000 €",
+      "25/26: budget 44,300,000 €, salary budget 19,000,000 €",
       "24/25: budget 26,950,000 €, salary budget 17,000,000 €",
       "player rows: 26/27 (4), 25/26 (3), 24/25 (4)"
      ]
@@ -3311,8 +3715,8 @@
      "name": "Valencia Basket",
      "country": "Spain",
      "sheet": [
-      "26/27: budget 38,000,000 €, salary budget 21,000,000 €",
-      "25/26: budget 35,000,000 €, salary budget 19,000,000 €",
+      "26/27: budget 48,000,000 €, salary budget 28,000,000 €",
+      "25/26: budget 44,300,000 €, salary budget 19,000,000 €",
       "24/25: budget 26,950,000 €, salary budget 17,000,000 €",
       "player rows: 26/27 (4), 25/26 (3), 24/25 (4)"
      ]
@@ -3476,7 +3880,7 @@
       "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
       "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
       "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
-      "player rows: 26/27 (4), 25/26 (7), 24/25 (15)"
+      "player rows: 27/28 (1), 26/27 (5), 25/26 (7)"
      ]
     }
    ],
@@ -4118,7 +4522,7 @@
       "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
       "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
       "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
-      "player rows: 26/27 (4), 25/26 (7), 24/25 (15)"
+      "player rows: 27/28 (1), 26/27 (5), 25/26 (7)"
      ]
     },
     {
@@ -4294,7 +4698,7 @@
       "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
       "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
       "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
-      "player rows: 26/27 (4), 25/26 (7), 24/25 (15)"
+      "player rows: 27/28 (1), 26/27 (5), 25/26 (7)"
      ]
     }
    ],
@@ -4383,8 +4787,8 @@
      "name": "Valencia Basket",
      "country": "Spain",
      "sheet": [
-      "26/27: budget 38,000,000 €, salary budget 21,000,000 €",
-      "25/26: budget 35,000,000 €, salary budget 19,000,000 €",
+      "26/27: budget 48,000,000 €, salary budget 28,000,000 €",
+      "25/26: budget 44,300,000 €, salary budget 19,000,000 €",
       "24/25: budget 26,950,000 €, salary budget 17,000,000 €",
       "player rows: 26/27 (4), 25/26 (3), 24/25 (4)"
      ]
@@ -4486,8 +4890,8 @@
      "name": "Valencia Basket",
      "country": "Spain",
      "sheet": [
-      "26/27: budget 38,000,000 €, salary budget 21,000,000 €",
-      "25/26: budget 35,000,000 €, salary budget 19,000,000 €",
+      "26/27: budget 48,000,000 €, salary budget 28,000,000 €",
+      "25/26: budget 44,300,000 €, salary budget 19,000,000 €",
       "24/25: budget 26,950,000 €, salary budget 17,000,000 €",
       "player rows: 26/27 (4), 25/26 (3), 24/25 (4)"
      ]
@@ -4537,8 +4941,8 @@
      "name": "Valencia Basket",
      "country": "Spain",
      "sheet": [
-      "26/27: budget 38,000,000 €, salary budget 21,000,000 €",
-      "25/26: budget 35,000,000 €, salary budget 19,000,000 €",
+      "26/27: budget 48,000,000 €, salary budget 28,000,000 €",
+      "25/26: budget 44,300,000 €, salary budget 19,000,000 €",
       "24/25: budget 26,950,000 €, salary budget 17,000,000 €",
       "player rows: 26/27 (4), 25/26 (3), 24/25 (4)"
      ]
@@ -4589,8 +4993,8 @@
      "name": "Valencia Basket",
      "country": "Spain",
      "sheet": [
-      "26/27: budget 38,000,000 €, salary budget 21,000,000 €",
-      "25/26: budget 35,000,000 €, salary budget 19,000,000 €",
+      "26/27: budget 48,000,000 €, salary budget 28,000,000 €",
+      "25/26: budget 44,300,000 €, salary budget 19,000,000 €",
       "24/25: budget 26,950,000 €, salary budget 17,000,000 €",
       "player rows: 26/27 (4), 25/26 (3), 24/25 (4)"
      ]
@@ -5807,8 +6211,8 @@
      "name": "Valencia Basket",
      "country": "Spain",
      "sheet": [
-      "26/27: budget 38,000,000 €, salary budget 21,000,000 €",
-      "25/26: budget 35,000,000 €, salary budget 19,000,000 €",
+      "26/27: budget 48,000,000 €, salary budget 28,000,000 €",
+      "25/26: budget 44,300,000 €, salary budget 19,000,000 €",
       "24/25: budget 26,950,000 €, salary budget 17,000,000 €",
       "player rows: 26/27 (4), 25/26 (3), 24/25 (4)"
      ]
@@ -6173,8 +6577,8 @@
      "name": "Valencia Basket",
      "country": "Spain",
      "sheet": [
-      "26/27: budget 38,000,000 €, salary budget 21,000,000 €",
-      "25/26: budget 35,000,000 €, salary budget 19,000,000 €",
+      "26/27: budget 48,000,000 €, salary budget 28,000,000 €",
+      "25/26: budget 44,300,000 €, salary budget 19,000,000 €",
       "24/25: budget 26,950,000 €, salary budget 17,000,000 €",
       "player rows: 26/27 (4), 25/26 (3), 24/25 (4)"
      ]
@@ -6399,8 +6803,8 @@
      "name": "Valencia Basket",
      "country": "Spain",
      "sheet": [
-      "26/27: budget 38,000,000 €, salary budget 21,000,000 €",
-      "25/26: budget 35,000,000 €, salary budget 19,000,000 €",
+      "26/27: budget 48,000,000 €, salary budget 28,000,000 €",
+      "25/26: budget 44,300,000 €, salary budget 19,000,000 €",
       "24/25: budget 26,950,000 €, salary budget 17,000,000 €",
       "player rows: 26/27 (4), 25/26 (3), 24/25 (4)"
      ]
@@ -6577,8 +6981,8 @@
      "name": "Valencia Basket",
      "country": "Spain",
      "sheet": [
-      "26/27: budget 38,000,000 €, salary budget 21,000,000 €",
-      "25/26: budget 35,000,000 €, salary budget 19,000,000 €",
+      "26/27: budget 48,000,000 €, salary budget 28,000,000 €",
+      "25/26: budget 44,300,000 €, salary budget 19,000,000 €",
       "24/25: budget 26,950,000 €, salary budget 17,000,000 €",
       "player rows: 26/27 (4), 25/26 (3), 24/25 (4)"
      ]
