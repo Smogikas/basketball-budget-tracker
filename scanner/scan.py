@@ -24,7 +24,7 @@ import threading
 import time
 import unicodedata
 import urllib.robotparser
-from urllib.parse import urljoin, urlparse
+from urllib.parse import unquote, urljoin, urlparse
 
 import requests
 from bs4 import BeautifulSoup
@@ -247,13 +247,13 @@ class Fetcher:
             self.robots[host] = rp
         return self.robots[host].can_fetch(USER_AGENT, url)
 
-    def get(self, url):
+    def get(self, url, max_bytes=5_000_000, budget=20):
         host = urlparse(url).netloc
         wait = self.delay - (time.time() - self.last_hit.get(host, 0))
         if wait > 0:
             time.sleep(wait)
         self.last_hit[host] = time.time()
-        r = bounded_get(self.session, url)
+        r = bounded_get(self.session, url, budget=budget, max_bytes=max_bytes)
         r.raise_for_status()
         return r
 
@@ -470,7 +470,8 @@ def load_sheet(fetcher, warnings):
 def discover(fetcher, site, url=None):
     """Article links on one page: a feed, a sitemap or an HTML section page
     (detected from the content). Returns a list of (url, published or None)."""
-    r = fetcher.get(url or site["url"])
+    big = site.get("max_bytes", 5_000_000)
+    r = fetcher.get(url or site["url"], max_bytes=big, budget=20 if big <= 5_000_000 else 60)
     head = r.content[:800].lower()
     found = []
     if b"<rss" in head or b"<feed" in head or b"<rdf" in head:
@@ -772,6 +773,21 @@ def scan_site(site, rules, sheet, seen, settings, state=None):
         if backfill and state is not None:
             state.update(done=True, stop=stats["stop"])
         return items, stats, checked_urls
+    if backfill and state is not None and site.get("history_index"):
+        # history run over the site's full sitemap list (e.g. one sitemap per year)
+        if not state.get("children"):
+            try:
+                idx = fetcher.get(site["history_index"])
+                soup = BeautifulSoup(idx.content, "xml")
+                pat = site.get("history_children", "")
+                kids = [k.find("loc").text.strip() for k in soup.find_all("sitemap") if k.find("loc")]
+                state["children"] = [k for k in kids if not pat or re.search(pat, k)] or [site["history_index"]]
+            except Exception as e:
+                stats["error"] = stats["stop"] = f"history sitemap list failed: {str(e)[:120]}"
+                state.update(done=True, stop=stats["stop"])
+                return items, stats, checked_urls
+        site = dict(site, backfill_url=state["children"])
+    slug_re = re.compile(site["history_slug"], re.I) if (backfill and site.get("history_slug")) else None
     oldest = None
     for page_no, page_url in page_urls(site, first_page, backfill):
         if page_no - first_page >= settings["max_pages"]:
@@ -797,6 +813,8 @@ def scan_site(site, rules, sheet, seen, settings, state=None):
         if history_source:
             # sitemaps list the whole archive: only dated links in the period
             links = [(u, d) for u, d in links if d and d >= settings["since"]]
+            if slug_re:                        # only articles whose address names budgets/salaries
+                links = [(u, d) for u, d in links if slug_re.search(unquote(u))]
         stats["pages"] += 1
         fresh = [(u, d) for u, d in links if u not in seen and u not in done_here
                  and not (d and d < settings["since"])]
