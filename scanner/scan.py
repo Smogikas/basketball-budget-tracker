@@ -450,19 +450,44 @@ class SheetIndex:
         return rows[0]["name"], lines
 
 
+URL_IN_CELL = re.compile(r"https?://[^\s\"']+")
+
+
+def url_key(url):
+    """Comparable form of an article address: no scheme, no www/m/amp, no
+    #fragment, no utm_ tracking, no trailing slash, lower case."""
+    u = url.strip().split("#")[0]
+    u = re.sub(r"^https?://(www\.|m\.|amp\.)?", "", u, flags=re.I)
+    if "?" in u:
+        base, q = u.split("?", 1)
+        q = "&".join(x for x in q.split("&") if x and not x.lower().startswith("utm_"))
+        u = base + ("?" + q if q else "")
+    return u.rstrip("/").lower()
+
+
+def sheet_urls(rows):
+    return {url_key(m) for row in rows for c in row for m in URL_IN_CELL.findall(c)}
+
+
 def load_sheet(fetcher, warnings):
-    budgets, players = [], []
+    budgets, players, urls = [], [], set()
     for tab, gid, season in BUDGET_TABS:
         try:
-            budgets += parse_budgets(fetch_csv(fetcher, gid), tab, season)
+            rows = fetch_csv(fetcher, gid)
+            budgets += parse_budgets(rows, tab, season)
+            urls |= sheet_urls(rows)
         except Exception as e:  # keep scanning even if the sheet fails
             warnings.append(f"Could not read sheet tab {tab}: {e}")
     try:
-        players = parse_players(fetch_csv(fetcher, PLAYER_TAB))
+        rows = fetch_csv(fetcher, PLAYER_TAB)
+        players = parse_players(rows)
+        urls |= sheet_urls(rows)
     except Exception as e:
         warnings.append(f"Could not read sheet tab Player Salaries: {e}")
-    print(f"Sheet: {len(budgets)} budget rows, {len(players)} player rows")
-    return SheetIndex(budgets, players)
+    print(f"Sheet: {len(budgets)} budget rows, {len(players)} player rows, {len(urls)} source links")
+    index = SheetIndex(budgets, players)
+    index.source_urls = urls
+    return index
 
 
 # ---------------------------------------------------- finding new articles
@@ -674,10 +699,34 @@ class Rules:
         self.nba_team_words = compile_keywords([w if w.endswith("$") else w + "$"
                                                 for w in kw_cfg.get("nba_team_words", [])])
         self.flags = compile_keywords(kw_cfg.get("flag_if_in_text", []))
+        outlets = sorted(set(kw_cfg.get("relay_outlets", [])), key=len, reverse=True)
+        phrases = sorted(set(kw_cfg.get("relay_phrases", [])), key=len, reverse=True)
+        self.relay_rx = None
+        if outlets and phrases:
+            o = "|".join(re.escape(x) for x in outlets)
+            ph = "|".join(re.escape(x) for x in phrases)
+            art = r"(?:(?i:the|la|il|el|le|lo|los|die|der|del|di|de|des|du|l'|το|τη|την|του|της|η|ο)\s*)?"
+            verbs = r"(?i:reports?|reported|revealed?|writes|wrote|claims|scrive|riporta|rivela|informa|inform[oó]|publica|public[oó]|desvela|rapporte|r[ée]v[èe]le|berichtet|pi[šs]e|ra[šs]o|podaje|γράφει|αναφέρει|сообщает|פרסם|דיווח)"
+            # "according to Gazzetta" / "secondo la Prealpina" / "Gazzetta reports"
+            self.relay_rx = re.compile(
+                rf"(?i:(?<!\w)(?:{ph}))\s*[:,]?\s*[«\"“']?{art}(?P<a>{o})(?![\w-])(?! (?:Monaco|Roma|Villeurbanne))"
+                rf"|(?<![\w-])(?P<b>{o})(?![\w-])\s*(?:\([^)]{{0,40}}\)\s*)?{verbs}")
         self.basketball_words = compile_keywords(kw_cfg.get("basketball_words", []))
         self.skip_title = compile_keywords(kw_cfg.get("skip_if_in_title", []))
         self.gambling = compile_keywords(kw_cfg.get("skip_gambling", []))
         self.nba_names = compile_keywords(kw_cfg.get("nba_team_names", []))
+
+    def find_relay(self, text, own_site):
+        """Name of another outlet the money sentences quote, or None."""
+        if not self.relay_rx:
+            return None
+        own = norm(own_site).split()[0] if own_site else ""
+        for m in self.relay_rx.finditer(text):
+            name = m.group("a") or m.group("b")
+            if own and norm(name).split()[0] == own:
+                continue
+            return name
+        return None
 
     def is_nba_team(self, team):
         n = norm(team)
@@ -720,10 +769,15 @@ def process_article(site, url, listed_date, fetcher, rules, sheet, settings, sta
     teams, players = sheet.match(title + "\n" + context)
     # NBA salary story with no non-NBA club near the money words -> skip
     # (e.g. "Porzingis could lose $16M"); "Former NBA player joins Rytas" stays.
-    nba = bool(any_match(rules.flags, text_n)) or any(rules.is_nba_team(t) for t in teams)
+    # NBA label only when the NBA (word or team) is in the sentences around the
+    # money and no non-NBA club from the sheet is there ("former NBA player
+    # joins Rytas" or a French salary dossier that mentions the NBA stay unflagged).
+    non_nba = [t for t in teams if not rules.is_nba_team(t)]
+    nba = (bool(any_match(rules.flags, norm(title + " " + context)))
+           or any(rules.is_nba_team(t) for t in teams)) and not non_nba
     # Greek/Hebrew text can't match the Latin team names in the sheet,
     # so for those articles only the NBA label is set.
-    if nba and latin_share(title) > 0.5 and not [t for t in teams if not rules.is_nba_team(t)]:
+    if nba and latin_share(title) > 0.5:
         stats["skipped_nba"] = stats.get("skipped_nba", 0) + 1
         return None, date
     if not teams and not players:
@@ -743,7 +797,11 @@ def process_article(site, url, listed_date, fetcher, rules, sheet, settings, sta
         "found": settings["today"],
         **result,
         "teams": team_info, "players": player_info, "nba": nba,
+        "in_sheet": url_key(url) in getattr(sheet, "source_urls", set()),
     }
+    relay = rules.find_relay(title + "\n" + context, site["name"])
+    if relay:
+        item["relay"] = relay
     return item, date
 
 
@@ -937,6 +995,7 @@ def main():
     items = [i for i in items if i["id"] not in removed]
     if sheet.budgets or sheet.players:   # refresh "In your sheet" on older rows with today's sheet
         for i in items:
+            i["in_sheet"] = url_key(i.get("url", "")) in getattr(sheet, "source_urls", set())
             for t in i.get("teams", []):
                 if t.get("name") in sheet.team_rows or sheet.team_country.get(t.get("name")):
                     t["sheet"] = sheet.team_summary(t["name"])

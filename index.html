@@ -47,6 +47,8 @@
   .t-Salary { background: #241b3d; color: var(--salary); }
   .t-Amount { background: #2b2210; color: #ffcf8a; }
   .nba { background: #3b1414; color: #fca5a5; }
+  .cited { background: #14321f; color: #86efac; }
+  .relay { background: #2a2440; color: #c4b5fd; }
   .season { background: #10223f; color: #93c5fd; }
   .team { font-weight: 600; }
   .sheet { font-size: 12.5px; color: var(--muted); }
@@ -91,6 +93,7 @@
   <select id="country"><option value="">All countries</option></select>
   <select id="type"><option value="words" selected>Budget or Salary</option><option>Budget</option><option>Salary</option><option value="Amount">Only a sum of money</option><option value="">Everything</option></select>
   <label><input type="checkbox" id="hidenba"> Hide NBA-flagged</label>
+  <label><input type="checkbox" id="hidecited" checked> Hide articles already in my sheet</label>
   <label><input type="checkbox" id="showrej"> <span id="showrejlbl">Show hidden rows</span></label>
   <button class="btn btn-del" id="delbtn" hidden></button>
   <span class="count" id="count"></span>
@@ -140,7 +143,9 @@ function row(it) {
   const teams = (it.teams || []).map(t => `<div class="team">${esc(t.name)}</div>`).join("") || `<span class="sub">—</span>`;
   const chips = (it.type || []).map(t => `<span class="chip t-${esc(t)}">${esc(t)}</span>`).join(" ")
     + (it.seasons || []).map(s => ` <span class="chip season">${esc(s)}</span>`).join("")
-    + (it.nba ? ` <span class="chip nba">NBA mentioned</span>` : "");
+    + (it.nba ? ` <span class="chip nba">NBA mentioned</span>` : "")
+    + (it.in_sheet ? ` <span class="chip cited">Already a source in your sheet</span>` : "")
+    + (it.relay ? ` <span class="chip relay">Relay of ${esc(it.relay)}</span>` : "");
   const amounts = (it.amounts || []).length ? `<div class="amounts">${it.amounts.map(a => `<span class="chip amt">${esc(a)}</span>`).join("")}</div>` : "";
   const snips = (it.snippets || []).map(s => `<p class="snip">${esc(s)}</p>`).join("");
   return `<tr class="${isRej ? "rejected" : ""}">
@@ -162,15 +167,18 @@ function row(it) {
 
 function render() {
   const q = $("q").value.trim().toLowerCase(), c = $("country").value, t = $("type").value;
-  const showRej = $("showrej").checked, hideNba = $("hidenba").checked;
+  const showRej = $("showrej").checked, hideNba = $("hidenba").checked, hideCited = $("hidecited").checked;
+  const moneyOnly = it => (it.type || []).every(x => x === "Amount");
   const list = items.filter(it =>
+    (!hideCited || !it.in_sheet) &&
     (showRej || !rejected.has(it.id)) &&
     (!c || it.country === c) &&
     (!t || (t === "words" ? (it.type || []).some(x => x !== "Amount")
            : t === "Amount" ? (it.type || []).every(x => x === "Amount")
            : (it.type || []).includes(t))) &&
     (!hideNba || !it.nba) &&
-    (!q || JSON.stringify([it.title, it.site, it.snippets, it.teams, it.players]).toLowerCase().includes(q)));
+    (!q || JSON.stringify([it.title, it.site, it.snippets, it.teams, it.players]).toLowerCase().includes(q)))
+    .map((it, i) => [it, i]).sort((a, b) => (moneyOnly(a[0]) - moneyOnly(b[0])) || (a[1] - b[1])).map(x => x[0]);   // "only a sum of money" rows go last
   $("rows").innerHTML = list.map(row).join("") ||
     `<tr><td colspan="6" class="empty">${items.length ? "Nothing matches these filters." : "No articles found yet. They will appear after the next daily scan."}</td></tr>`;
   const open = items.filter(it => !rejected.has(it.id)).length;
@@ -205,7 +213,7 @@ $("delbtn").addEventListener("click", () => {
   try { navigator.clipboard.writeText(ids).catch(() => {}); } catch (e) {}
 });
 $("delclose").addEventListener("click", () => { $("delbox").hidden = true; });
-["q", "country", "type", "showrej", "hidenba"].forEach(id => $(id).addEventListener("input", render));
+["q", "country", "type", "showrej", "hidenba", "hidecited"].forEach(id => $(id).addEventListener("input", render));
 
 Promise.all([
   fetch("data/articles.json?" + Date.now()).then(r => r.json()),
