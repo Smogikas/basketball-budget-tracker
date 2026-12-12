@@ -263,7 +263,7 @@
    "oldest": "2016-09-29"
   },
   "Palco23": {
-   "page": 6,
+   "page": 12,
    "children": [
     "https://palco23.mundodeportivo.com/sitemap/2016.xml",
     "https://palco23.mundodeportivo.com/sitemap/2017.xml",
@@ -277,9 +277,9 @@
     "https://palco23.mundodeportivo.com/sitemap/2025.xml",
     "https://palco23.mundodeportivo.com/sitemap/2026.xml"
    ],
-   "done": false,
-   "stop": "time limit (continues next run)",
-   "oldest": "2016-07-01"
+   "done": true,
+   "stop": "all history sitemaps read",
+   "oldest": "2021-01-05"
   },
   "MaxiBasket": {
    "page": 2,
@@ -399,7 +399,5 @@
    "oldest": "2018-03-15"
   }
  },
- "remaining": [
-  "Palco23"
- ]
+ "remaining": []
 }
