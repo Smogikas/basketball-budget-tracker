@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:53+00:00",
+ "updated": "2026-12-12T21:53+00:00",
  "warnings": [],
  "run": [
   {
@@ -14,7 +14,7 @@
   {
    "site": "BasketNews.lt",
    "checked": 1,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
@@ -22,12 +22,13 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 0,
-   "found": 0,
-   "error": "HTTP 403 for https://basketnews.com/news/rss",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://basketnews.com/news/rss"
+   "checked": 3,
+   "found": 1,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-12",
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Krepsinis.net",
@@ -40,16 +41,16 @@
   },
   {
    "site": "15min 24sek",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-11",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "PianetaBasket",
-   "checked": 5,
+   "checked": 10,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -76,21 +77,21 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
-   "error": "HTTP 403 for https://basketfaul.com.tr/sitemap-news.xml",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://basketfaul.com.tr/sitemap-news.xml"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-11",
+   "stop": "no older pages"
   },
   {
    "site": "Basket Dergisi",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x71db9466ff20>, 'C",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-07",
+   "stop": "reached articles checked before"
   },
   {
    "site": "TrendBasket",
@@ -103,24 +104,15 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-11",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
-   "checked": 3,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-12",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Eurohoops TR",
    "checked": 1,
    "found": 0,
    "error": "",
@@ -129,8 +121,17 @@
    "stop": "reached articles checked before"
   },
   {
+   "site": "Eurohoops TR",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-12",
+   "stop": "reached articles checked before"
+  },
+  {
    "site": "Athletiko",
-   "checked": 8,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -139,8 +140,8 @@
   },
   {
    "site": "SDNA",
-   "checked": 3,
-   "found": 2,
+   "checked": 4,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-11",
@@ -148,8 +149,8 @@
   },
   {
    "site": "Sport24",
-   "checked": 3,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
@@ -157,8 +158,8 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 2,
-   "found": 0,
+   "checked": 4,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-12",
@@ -175,16 +176,16 @@
   },
   {
    "site": "Mozzart Sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-12",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Meridian Sport",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -211,20 +212,20 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-08",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sportacentrs",
-   "checked": 4,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 3,
-   "oldest": "2026-12-07",
+   "pages": 2,
+   "oldest": "2026-12-08",
    "stop": "reached articles checked before"
   },
   {
@@ -283,11 +284,11 @@
   },
   {
    "site": "Z Krainy NBA",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-12-10",
+   "pages": 2,
+   "oldest": "2026-12-11",
    "stop": "reached articles checked before"
   },
   {
@@ -301,16 +302,16 @@
   },
   {
    "site": "Sporx",
-   "checked": 8,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-12",
+   "oldest": "2026-12-13",
    "stop": "no older pages"
   },
   {
    "site": "Walla Sport",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -436,16 +437,16 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-09",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "ONE",
-   "checked": 5,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -454,12 +455,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-11",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Lucentum Blogging",
@@ -474,22 +475,130 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x71db94127cb0>, 'Conn",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-01",
+   "stop": "reached start date"
   },
   {
    "site": "Sportime",
-   "checked": 0,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   }
  ],
  "items": [
+  {
+   "id": "a560f1c503a3",
+   "url": "https://basketnews.com/news-261138-dwyane-wade-shares-a-short-message-in-light-of-sons-criminal-charges.html#utm_medium=rss&utm_content=news",
+   "title": "Miami Heat legend shares a short message in light of son's criminal charges",
+   "site": "BasketNews.com",
+   "country": "",
+   "published": "2026-12-12",
+   "found": "2026-12-12",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "The court set his bail at $500,000, issued a protective order requiring him to stay away from his girlfriend for at least 100 yards, and ordered him to surrender his two French Bulldogs to his mother."
+   ],
+   "amounts": [
+    "$500,000"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "d4b278685350",
+   "url": "https://www.sport24.gr/basket/euroleague-basketball/xapoel-tel-aviv-pro-ton-pilon-o-skariolo-to-megalo-simvolaio-tou-stin-omada-simfona-me-tous-israilinous/",
+   "title": "Χάποελ Τελ Αβίβ: Προ των πυλών ο Σκαριόλο, το μεγάλο συμβόλαιο του στην ομάδα, σύμφωνα με τους Ισραηλινούς",
+   "site": "Sport24",
+   "country": "Greece",
+   "published": "2026-12-12",
+   "found": "2026-12-12",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "εκατομμυρ",
+    "συμβολαι"
+   ],
+   "snippets": [
+    "Το δημοσίευμα υποστηρίζει πως ο Σέρτζιο Σκαριόλο έχει συμφωνήσει σε όλα με την ομάδα και ετοιμάζετια να υπογράψει συμβόλαιο διάρκειας δύο ετών και με τρία εκατομμύρια ανά σεζόν."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "e8ba3e4fd9ae",
+   "url": "https://www.gazzetta.gr/basketball/euroleague/2594714/hapoel-tel-abib-hryso-symbolaio-toy-skariolo-symfona-me-toys",
+   "title": "«Οριστική συμφωνία του Σκαριόλο με τη Χάποελ Τελ Αβίβ», το... χρυσό συμβόλαιό του, σύμφωνα με τους Ιραηλινούς",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-12-12",
+   "found": "2026-12-12",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "απολαβ",
+    "εκατομμυρ",
+    "ευρω",
+    "συμβολαι"
+   ],
+   "snippets": [
+    "Μάλιστα το « israelhayom » έκανε γνωστό και το «χρυσό» συμβόλαιο που φαίνεται να υπέγραψε ο Ιταλός τεχνικός, με τις απολαβές να ξεπερνάνε αυτές του Δημήτρη Ιτούδη .",
+    "Συγκεκριμένα σύμφωνα πάντα με όσα γράφει το άρθρο από το Ισραήλ , ο Σκαριόλο υπέγραψε συμβόλαιο δύο ετών, ύψους 3 εκατομμυρίων ευρώ τον χρόνο."
+   ],
+   "amounts": [
+    "3 εκατομμυρίων"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "4b8477a45462",
+   "url": "https://sportime.gr/basket/aris-o-tsous-boueno-epiveveose-tin-prosfora-gia-ti-euroleague?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+   "title": "Άρης: Ο Τσους Μπουένο επιβεβαίωσε την προσφορά για τη EuroLeague!",
+   "site": "Sportime",
+   "country": "Greece",
+   "published": "2026-12-12",
+   "found": "2026-12-12",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "ευρω"
+   ],
+   "snippets": [
+    "ευρώ, σε περίπτωση μετάβασης της EuroLeague σε μοντέλο franchise."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "40b99d65ff78",
    "url": "https://www.basketnews.lt/news-261134-winstono-sezono-mace-rytas-pasieke-sunkia-pergale.html#utm_medium=rss&utm_content=news",
