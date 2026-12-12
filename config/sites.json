@@ -491,7 +491,9 @@
    "country": "Spain",
    "type": "rss",
    "url": "https://feeds.as.com/mrss-s/pages/as/site/as.com/section/baloncesto/portada/",
-   "section": "https://as.com/baloncesto/"
+   "section": "https://as.com/baloncesto/",
+   "enabled": false,
+   "note": "articles answer HTTP 403 to automated readers (12 Dec 2026)"
   },
   {
    "name": "ONE",
@@ -515,7 +517,9 @@
    "type": "rss",
    "url": "https://www.maariv.co.il/Rss/RssFeedsSport",
    "section": "https://sport1.maariv.co.il/israeli-basketball/",
-   "general": true
+   "general": true,
+   "enabled": false,
+   "note": "Maariv sport feed is stale (newest item 2024); sport1 pages have no feed (12 Dec 2026)"
   },
   {
    "name": "Lucentum Blogging",
@@ -548,7 +552,9 @@
    "history_index": "https://hotsport.rs/sitemap_index.xml",
    "history_children": "/post-sitemap\\d+\\.xml",
    "history_slug": "plat[aeu]-|plate-|zarad|zarađ|budzet|budžet|budzeta",
-   "backfill_since": "2016-07-01"
+   "backfill_since": "2016-07-01",
+   "enabled": false,
+   "note": "robots.txt does not allow automated readers (12 Dec 2026)"
   },
   {
    "name": "Sportime",
