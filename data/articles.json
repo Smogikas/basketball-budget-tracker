@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-12T15:53+00:00",
+ "updated": "2026-12-12T16:53+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 4,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -27,30 +27,29 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "no older pages"
   },
   {
    "site": "Krepsinis.net",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-11",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "15min 24sek",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-11",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "PianetaBasket",
-   "checked": 5,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -86,29 +85,28 @@
   },
   {
    "site": "Basket Dergisi",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-12-07",
+   "pages": 1,
+   "oldest": "2026-12-11",
    "stop": "reached articles checked before"
   },
   {
    "site": "TrendBasket",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-25",
-   "stop": "reached start date",
-   "skipped_nba": 1
+   "stop": "reached start date"
   },
   {
    "site": "Eurohoops EN",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-11",
    "stop": "reached articles checked before"
   },
@@ -118,13 +116,13 @@
    "found": 0,
    "error": "",
    "pages": 2,
-   "oldest": "2026-12-11",
+   "oldest": "2026-12-12",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops TR",
-   "checked": 3,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-12",
@@ -132,7 +130,7 @@
   },
   {
    "site": "Athletiko",
-   "checked": 20,
+   "checked": 16,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -141,16 +139,16 @@
   },
   {
    "site": "SDNA",
-   "checked": 6,
+   "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-11",
-   "stop": "reached articles checked before"
+   "error": "HTTP 403 for https://www.sdna.gr/googlenews.xml",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTP 403 for https://www.sdna.gr/googlenews.xml"
   },
   {
    "site": "Sport24",
-   "checked": 1,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -159,7 +157,7 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 2,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -177,16 +175,16 @@
   },
   {
    "site": "Mozzart Sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-12",
+   "stop": "no older pages"
   },
   {
    "site": "Meridian Sport",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -204,34 +202,35 @@
   },
   {
    "site": "Marca",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-08",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Sportacentrs",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 3,
    "oldest": "2026-12-07",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
    "site": "Bild Basketball",
-   "checked": 2,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -240,12 +239,13 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 1,
+   "checked": 3,
    "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-12",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_gambling": 2
   },
   {
    "site": "Basket.zoznam.sk",
@@ -303,7 +303,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 27,
+   "checked": 9,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -312,12 +312,12 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-12",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "El Correo",
@@ -429,16 +429,16 @@
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-11",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "LRT sportas",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -447,12 +447,12 @@
   },
   {
    "site": "ONE",
-   "checked": 7,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-03",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Ynet sport",
@@ -483,15 +483,114 @@
   },
   {
    "site": "Sportime",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-11",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   }
  ],
  "items": [
+  {
+   "id": "370253f77bde",
+   "url": "https://www.eurohoops.net/tr/euroleague-tr/2048582/milanoya-istanbul-turu-oncesi-marko-guduricten-kotu-haber/",
+   "title": "Milano’ya İstanbul Turu Öncesi Marko Guduric’ten Kötü Haber!",
+   "site": "Eurohoops TR",
+   "country": "Turkey",
+   "published": "2026-12-12",
+   "found": "2026-12-12",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Bu sezon Milano formasıyla toplam 15 EuroLeague maçına çıkan Marko Guduric, maç başına 9.8 sayı, 1.9 ribaund ve 2.2 asist ortalamaları ile oynuyor."
+   ],
+   "amounts": [
+    "15 EuroLeague"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Fenerbahce Istanbul",
+     "country": "Turkey",
+     "sheet": [
+      "98/99: budget 9,080,000 €",
+      "26/27: budget 47,700,000 €, salary budget 30,000,000 €",
+      "25/26: budget 39,800,000 €, salary budget 27,000,000 €",
+      "player rows: 27/28 (1), 26/27 (10), 25/26 (16)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Marko Gudurič",
+     "sheet": [
+      "26/27 Olimpia Milano: 2,700,000 €",
+      "25/26 Olimpia Milano: 2,700,000 €",
+      "18/19 Fenerbahce Istanbul: 400,000 €",
+      "17/18 Fenerbahce Istanbul: 350,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "6a4a0b41656b",
+   "url": "https://basketballsphere.com/en/moses-wright-milano-breakout/",
+   "title": "Moses Wright is taking off at Milano: All the signs were there",
+   "site": "Basketball Sphere",
+   "country": "Lithuania",
+   "published": "2026-12-12",
+   "found": "2026-12-12",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "earn",
+    "sum of money"
+   ],
+   "snippets": [
+    "Moses Wright averaged 13.2 points and 6.5 rebounds in 38 EuroLeague appearances for Zalgiris last season, earning a reputation as an explosive interior presence who could do considerably more than finish around the rim.",
+    "He averaged 12.1 points and 14.6 PIR across Milano’s first 10 EuroLeague games, but his production dipped considerably in the final stretch of Giuseppe Poeta’s tenure."
+   ],
+   "amounts": [
+    "38 EuroLeague",
+    "10 EuroLeague"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "Žalgiris Kaunas",
+     "country": "Lithuania",
+     "sheet": [
+      "98/99: budget 910,747 €",
+      "26/27: budget 28,600,000 €, salary budget 19,700,000 €",
+      "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
+      "player rows: 26/27 (5), 25/26 (15), 24/25 (15)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Moses Wright",
+     "sheet": [
+      "26/27 Olimpia Milano: 2,200,000 €",
+      "25/26 Žalgiris Kaunas: 1,000,000 €",
+      "24/25 Olympiacos B.C.: 550,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "b94e4bf25609",
    "url": "https://basketballsphere.com/en/marko-guduric-injury-milano/",
