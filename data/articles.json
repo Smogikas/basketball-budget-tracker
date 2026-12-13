@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-13T17:52+00:00",
+ "updated": "2026-12-13T18:52+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-13",
    "stop": "reached articles checked before"
   },
   {
    "site": "BasketNews.lt",
    "checked": 1,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
@@ -23,7 +23,7 @@
   {
    "site": "BasketNews.com",
    "checked": 1,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
@@ -31,7 +31,7 @@
   },
   {
    "site": "Krepsinis.net",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -40,16 +40,16 @@
   },
   {
    "site": "15min 24sek",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "PianetaBasket",
-   "checked": 3,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -67,16 +67,16 @@
   },
   {
    "site": "Sport5",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-13",
+   "stop": "no older pages"
   },
   {
    "site": "Basketfaul",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -87,7 +87,7 @@
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7a8da169cc20>, 'C",
+   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x79b2855e1940>, 'C",
    "pages": 0,
    "oldest": "",
    "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
@@ -112,7 +112,7 @@
   },
   {
    "site": "Eurohoops GR",
-   "checked": 4,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -121,7 +121,7 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -130,7 +130,7 @@
   },
   {
    "site": "Athletiko",
-   "checked": 20,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -139,7 +139,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 6,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -148,8 +148,8 @@
   },
   {
    "site": "Sport24",
-   "checked": 8,
-   "found": 1,
+   "checked": 2,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
@@ -157,10 +157,10 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 14,
+   "checked": 3,
    "found": 0,
    "error": "",
-   "pages": 3,
+   "pages": 2,
    "oldest": "2026-12-13",
    "stop": "reached articles checked before"
   },
@@ -170,13 +170,13 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-13",
-   "stop": "reached articles checked before"
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Mozzart Sport",
-   "checked": 1,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
@@ -184,12 +184,12 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-12-11",
-   "stop": "reached articles checked before"
+   "pages": 1,
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Encestando",
@@ -202,7 +202,7 @@
   },
   {
    "site": "Marca",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -211,7 +211,7 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -220,16 +220,16 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 0,
+   "checked": 10,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 3,
    "oldest": "2026-12-08",
    "stop": "reached articles checked before"
   },
   {
    "site": "Bild Basketball",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -238,12 +238,12 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 1,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-12-13",
-   "stop": "reached articles checked before"
+   "pages": 1,
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Basket.zoznam.sk",
@@ -265,12 +265,12 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-13",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball.hr",
@@ -301,7 +301,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 10,
+   "checked": 11,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -310,11 +310,11 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-13",
+   "oldest": "2026-12-12",
    "stop": "no older pages"
   },
   {
@@ -346,11 +346,11 @@
   },
   {
    "site": "2Playbook Euroliga",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
-   "pages": 1,
-   "oldest": "",
+   "pages": 2,
+   "oldest": "2026-12-13",
    "stop": "reached articles checked before"
   },
   {
@@ -382,12 +382,12 @@
   },
   {
    "site": "Basket Europe",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Palco23",
@@ -436,16 +436,16 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-10",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "ONE",
-   "checked": 5,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -454,12 +454,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Lucentum Blogging",
@@ -474,14 +474,14 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7a8d9c846300>, 'Conn",
+   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x79b280a02300>, 'Conn",
    "pages": 0,
    "oldest": "",
    "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
   },
   {
    "site": "Sportime",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -490,6 +490,131 @@
   }
  ],
  "items": [
+  {
+   "id": "6616efc3bdb8",
+   "url": "https://basketnews.com/news-261178-shaquielle-mckissic-reportedly-nearing-return-to-olympiacos.html#utm_medium=rss&utm_content=news",
+   "title": "Former Olympiacos guard reportedly nearing return to the Greek powerhouse",
+   "site": "BasketNews.com",
+   "country": "Greece",
+   "published": "2026-12-13",
+   "found": "2026-12-13",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Or a 50€ PS Store card or a jersey of your choice!",
+    "or a 50€ PS Store card or a jersey!"
+   ],
+   "amounts": [
+    "50€"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Olympiacos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "26/27: budget 48,000,000 €, salary budget 35,060,000 €",
+      "25/26: budget 44,000,000 €, salary budget 32,600,000 €",
+      "24/25: budget 43,502,143 €, salary budget 29,000,000 €",
+      "player rows: 99/00 (4), 98/99 (4), 97/98 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "37ec82de8eca",
+   "url": "https://www.mozzartsport.com/kosarka/vesti/makabi-i-danijel-tajs-pregovaraju-o-raskidu-saradnje/561225",
+   "title": "Makabi i Danijel Tajs pregovaraju o raskidu saradnje | Mozzart Sport",
+   "site": "Mozzart Sport",
+   "country": "Serbia",
+   "published": "2026-12-13",
+   "found": "2026-12-13",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "dolar"
+   ],
+   "snippets": [
+    "Makabi je tokom leta \"preoteo\" iskusnog centra Asvelu i sa 2.200.000 dolara ga učinio najplaćenijim pojedincem u ekipi, a ujedno i jednim od najskupocenijih u Izraelu."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Partizan",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 28,000,000 €, salary budget 18,000,000 €",
+      "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
+      "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
+      "player rows: 97/98 (1), 27/28 (1), 26/27 (7)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "768de31800df",
+   "url": "https://www.2playbook.com/clubes/asvel-villeurbanne-ultima-su-venta-antiguos-copropietarios-lakers-por-50-millones_24597_102.html",
+   "title": "El Asvel Villeurbanne ultima su venta a los antiguos copropietarios de Los Lakers por 50 millones",
+   "site": "2Playbook Euroliga",
+   "country": "France",
+   "published": "2026-12-13",
+   "found": "2026-12-13",
+   "type": [
+    "Budget",
+    "Amount"
+   ],
+   "keywords": [
+    "euros",
+    "millon",
+    "presupuest",
+    "sum of money"
+   ],
+   "snippets": [
+    "La entidad ha proyectado inicialmente un plan financiero de mayor envergadura, pero las dudas sobre las garantías de los inversores han obligado a recortar drásticamente su presupuesto.",
+    "El club francés de la Euroliga negocia el traspaso de su participación mayoritaria a los inversores estadounidenses Jesse y Joey Buss en una operación valorada en aproximadamente 50 millones de euros , según ha informado L'Équipe .",
+    "El precio de venta planteado supone un ajuste significativo respecto a las expectativas previas de los accionistas del ASVEL, que habían aspirado a alcanzar una valoración de 100 millones de euros o más."
+   ],
+   "amounts": [
+    "50 millones",
+    "100 millones"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "ASVEL Basket",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 24,778,000 €, salary budget 7,884,000 €",
+      "25/26: budget 18,689,000 €, salary budget 4,546,000 €",
+      "24/25: budget 16,223,000 €, salary budget 5,584,000 €",
+      "player rows: 27/28 (1), 26/27 (17), 25/26 (15)"
+     ]
+    },
+    {
+     "name": "Coachella Valley Lakers",
+     "country": "USA",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 12/13 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "21b974071995",
    "url": "https://www.basketnews.lt/news-261174-griausmingai-issigelbeje-gargzdai-apsunkino-lkl-autsaideriu-padeti.html#utm_medium=rss&utm_content=news",
