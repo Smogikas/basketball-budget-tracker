@@ -1,0 +1,37 @@
+name: Hourly timer
+
+# GitHub often delays or skips runs started by its own clock (the cron in
+# scan.yml), but runs started on request are reliable. This timer is one
+# long job: it asks for a scan, waits ~59 minutes, and repeats; after five
+# scans (about 5 hours, below GitHub's 6-hour job limit) it starts a fresh
+# copy of itself. The cron below is only a backup that restarts the timer
+# if it ever stops; the concurrency group keeps a single timer running.
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "41 */3 * * *"
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: hourly-timer
+  cancel-in-progress: false
+
+jobs:
+  timer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - name: Start a scan every hour, then restart the timer
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          for i in 1 2 3 4 5; do
+            gh workflow run scan.yml -R "$REPO" --ref main && echo "scan $i started $(date -u '+%F %H:%M')" || echo "scan $i could not be started"
+            sleep 3540
+          done
+          gh workflow run timer.yml -R "$REPO" --ref main && echo "timer restarted"
