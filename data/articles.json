@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-13T10:59+00:00",
+ "updated": "2026-12-13T11:58+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 7,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-13",
    "stop": "reached articles checked before"
   },
   {
    "site": "BasketNews.lt",
-   "checked": 2,
-   "found": 2,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "BasketNews.com",
@@ -40,20 +40,20 @@
   },
   {
    "site": "15min 24sek",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-11",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "PianetaBasket",
-   "checked": 7,
-   "found": 1,
+   "checked": 4,
+   "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-11-28",
+   "oldest": "2026-11-29",
    "stop": "reached start date"
   },
   {
@@ -78,19 +78,19 @@
    "site": "Basketfaul",
    "checked": 0,
    "found": 0,
-   "error": "HTTP 403 for https://basketfaul.com.tr/sitemap-news.xml",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://basketfaul.com.tr/sitemap-news.xml"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-11",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7c50a0b93b00>, 'C",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-12",
+   "stop": "reached articles checked before"
   },
   {
    "site": "TrendBasket",
@@ -103,16 +103,16 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-12-11",
+   "pages": 2,
+   "oldest": "2026-12-12",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -121,17 +121,17 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-12",
    "stop": "reached articles checked before"
   },
   {
    "site": "Athletiko",
-   "checked": 8,
-   "found": 1,
+   "checked": 10,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-13",
@@ -139,16 +139,16 @@
   },
   {
    "site": "SDNA",
-   "checked": 5,
-   "found": 2,
+   "checked": 1,
+   "found": 0,
    "error": "",
-   "pages": 3,
+   "pages": 2,
    "oldest": "2026-12-12",
    "stop": "reached articles checked before"
   },
   {
    "site": "Sport24",
-   "checked": 3,
+   "checked": 8,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -157,7 +157,7 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 5,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 3,
@@ -167,7 +167,7 @@
   {
    "site": "Telesport",
    "checked": 1,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-12",
@@ -175,19 +175,19 @@
   },
   {
    "site": "Mozzart Sport",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-13",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Meridian Sport",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
+   "oldest": "",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Meridian Sport",
+   "checked": 2,
+   "found": 0,
+   "error": "",
+   "pages": 2,
    "oldest": "2026-12-11",
    "stop": "reached articles checked before"
   },
@@ -211,20 +211,19 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-08",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "no older pages"
   },
   {
    "site": "Sportacentrs",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 3,
+   "pages": 1,
    "oldest": "2026-12-08",
    "stop": "reached articles checked before"
   },
@@ -275,19 +274,19 @@
   },
   {
    "site": "Basketball.hr",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-13",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Z Krainy NBA",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
+   "oldest": "",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Z Krainy NBA",
+   "checked": 1,
+   "found": 1,
+   "error": "",
+   "pages": 2,
    "oldest": "2026-12-11",
    "stop": "reached articles checked before"
   },
@@ -302,7 +301,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 3,
+   "checked": 8,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -419,7 +418,7 @@
   },
   {
    "site": "Cronica Global Palco",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -437,7 +436,7 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -446,8 +445,8 @@
   },
   {
    "site": "ONE",
-   "checked": 4,
-   "found": 0,
+   "checked": 6,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-06",
@@ -455,7 +454,7 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -475,10 +474,10 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7c508cce60c0>, 'Conn",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-01",
+   "stop": "reached start date"
   },
   {
    "site": "Sportime",
@@ -491,6 +490,156 @@
   }
  ],
  "items": [
+  {
+   "id": "22307197285f",
+   "url": "https://www.eurohoops.net/tr/euroleague-tr/2048924/slyvain-francisco-transferden-sonra-obradovic-ile-15-saniye-konustum/",
+   "title": "Sylvain Francisco: “Transferden Sonra Obradovic ile 15 Saniye Konuştum”",
+   "site": "Eurohoops TR",
+   "country": "Greece",
+   "published": "2026-12-13",
+   "found": "2026-12-13",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Francisco bu sezon Panathinaikos formasıyla çıktığı 16 EuroLeague maçında 22:48 dakika ortalama süre alırken 13.1 sayı, 2.4 ribaund, 4.3 asist ve 13.2 verimlilik puanı (PIR) ortalamalarıyla mücadele ediyor."
+   ],
+   "amounts": [
+    "16 EuroLeague"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Panathinaikos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "99/00: salary budget 9,225,943 €",
+      "26/27: budget 64,000,000 €, salary budget 52,600,000 €",
+      "25/26: budget 50,000,000 €, salary budget 39,420,000 €",
+      "player rows: 99/00 (14), 98/99 (3), 97/98 (2)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Sylvain Francisco",
+     "sheet": [
+      "26/27 Panathinaikos B.C.: 3,520,000 €",
+      "25/26 Žalgiris Kaunas: 1,100,000 €",
+      "24/25 Žalgiris Kaunas: 530,000 €",
+      "22/23 Peristeri B.C.: 209,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "37c522842da8",
+   "url": "https://telesport.rs/2026/12/13/hapoel-daje-rekordnu-sumu-i-ceka-partizan-sa-novim-trenerom/",
+   "title": "Hapoel daje rekordnu sumu i čeka Partizan sa novim trenerom? - Telesport",
+   "site": "Telesport",
+   "country": "Serbia",
+   "published": "2026-12-13",
+   "found": "2026-12-13",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "evra",
+    "milion",
+    "platom"
+   ],
+   "snippets": [
+    "Sa platom od šest miliona evra za dve godine 65-godišnji stručnjak će postati najplaćeniji trener u istoriji izraelske košarke."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Partizan",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 28,000,000 €, salary budget 18,000,000 €",
+      "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
+      "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
+      "player rows: 97/98 (1), 27/28 (1), 26/27 (7)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "f096500b8e74",
+   "url": "https://zkrainynba.com/nba-probuje-wskrzesic-konkurs-wsadow-milion-dolarow-rozwiaze-problem/",
+   "title": "NBA próbuje wskrzesić konkurs wsadów. Milion dolarów rozwiąże problem? - Z Krainy NBA",
+   "site": "Z Krainy NBA",
+   "country": "Israel",
+   "published": "2026-12-13",
+   "found": "2026-12-13",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "dolar",
+    "milion",
+    "tysiec"
+   ],
+   "snippets": [
+    "Zwycięzca w 2027 roku otrzyma nagrodę wartą milion dolarów.",
+    "Milion dolarów za wygranie konkursu wsadów",
+    "Jak informuje Shams Charania z ESPN, zwycięzca lutowego konkursu wsadów w Phoenix otrzyma od Fanatics Studios, nowego partnera NBA odpowiedzialnego za produkcję wydarzeń, unikatową kartę kolekcjonerską firmy Topps o szacowanej wartości miliona dolarów."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Ironi Ness Ziona B.C.",
+     "country": "Israel",
+     "sheet": [
+      "26/27: budget 11,660,672 €, salary budget 6,996,403 €",
+      "25/26: budget 5,200,000 €, salary budget 2,800,000 €",
+      "24/25: row exists, no amounts",
+      "player rows: 26/27 (6), 25/26 (6), 13/14 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "e2fe7244146b",
+   "url": "https://www.one.co.il/Article/541575.html?ref=rss",
+   "title": "החשש: קיצוץ של כחצי מהמענקים לקבוצות ב-2027",
+   "site": "ONE",
+   "country": "Israel",
+   "published": "2026-12-13",
+   "found": "2026-12-13",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "תקציב"
+   ],
+   "snippets": [
+    "עקב חילופי השלטון וההערכה כי הממשלה החדשה תמתין עם העברת התקציב עד להסדרת חוק הגיוס, הכדורגל והכדורסל עלולים להיות תחת מגבלה תקציבית חריפות",
+    "על פי הערכות במערכת הפוליטית ובקרב גורמים בענף, חילופי הממשלה המסתמנים צפויים לעכב את אישור תקציב המדינה לשנה הבאה, מה שעלול להוביל לפגיעה ישירה ומידית בתזרים המזומנים של מועדוני הספורט המקצועניים בישראל.",
+    "הסיבה המרכזית לעיכוב הצפוי נעוצה בכך שאישור התקציב תלוי בהסדרת סוגיית חוק הגיוס לציבור החרדי."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "84c5af054a45",
    "url": "https://sportando.basketball/hapoel-tel-aviv-scariolo-si-avvicina-contratto-da-quasi-5-milioni-di-euro/",
