@@ -1,33 +1,34 @@
 {
- "updated": "2026-12-13T11:58+00:00",
+ "updated": "2026-12-13T12:57+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-13",
    "stop": "reached articles checked before"
   },
   {
    "site": "BasketNews.lt",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "BasketNews.com",
-   "checked": 0,
-   "found": 0,
-   "error": "HTTP 403 for https://basketnews.com/news/rss",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://basketnews.com/news/rss"
+   "checked": 3,
+   "found": 1,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-13",
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Krepsinis.net",
@@ -40,16 +41,16 @@
   },
   {
    "site": "15min 24sek",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-11",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "PianetaBasket",
-   "checked": 4,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -76,43 +77,43 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-11",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basket Dergisi",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-12-12",
+   "pages": 2,
+   "oldest": "2026-12-07",
    "stop": "reached articles checked before"
   },
   {
    "site": "TrendBasket",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-11-25",
-   "stop": "reached start date"
+   "error": "HTTPSConnectionPool(host='trendbasket.net', port=443): Read timed out. (read timeout=10)",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='trendbasket.net', port=443): Read timed out. (read tim"
   },
   {
    "site": "Eurohoops EN",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-12",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
-   "checked": 2,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -121,7 +122,7 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 1,
+   "checked": 2,
    "found": 1,
    "error": "",
    "pages": 2,
@@ -130,7 +131,7 @@
   },
   {
    "site": "Athletiko",
-   "checked": 10,
+   "checked": 11,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -139,7 +140,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 1,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -148,7 +149,7 @@
   },
   {
    "site": "Sport24",
-   "checked": 8,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -157,16 +158,16 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 6,
-   "found": 0,
+   "checked": 3,
+   "found": 1,
    "error": "",
-   "pages": 3,
+   "pages": 2,
    "oldest": "2026-12-12",
    "stop": "reached articles checked before"
   },
   {
    "site": "Telesport",
-   "checked": 1,
+   "checked": 2,
    "found": 1,
    "error": "",
    "pages": 2,
@@ -185,7 +186,7 @@
   {
    "site": "Meridian Sport",
    "checked": 2,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-11",
@@ -202,28 +203,28 @@
   },
   {
    "site": "Marca",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2020-12-18",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Mundo Deportivo",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-08",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Sportacentrs",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
+   "oldest": "2020-12-18",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Mundo Deportivo",
+   "checked": 1,
+   "found": 1,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-09",
+   "stop": "no older pages"
+  },
+  {
+   "site": "Sportacentrs",
+   "checked": 4,
+   "found": 0,
+   "error": "",
+   "pages": 3,
    "oldest": "2026-12-08",
    "stop": "reached articles checked before"
   },
@@ -238,10 +239,10 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-13",
    "stop": "reached articles checked before"
   },
@@ -265,12 +266,12 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-13",
+   "stop": "no older pages"
   },
   {
    "site": "Basketball.hr",
@@ -283,10 +284,10 @@
   },
   {
    "site": "Z Krainy NBA",
-   "checked": 1,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-11",
    "stop": "reached articles checked before"
   },
@@ -301,7 +302,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 8,
+   "checked": 11,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -310,7 +311,7 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -382,12 +383,12 @@
   },
   {
    "site": "Basket Europe",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Palco23",
@@ -436,30 +437,30 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-09",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "ONE",
-   "checked": 6,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-06",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Ynet sport",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Lucentum Blogging",
@@ -481,7 +482,7 @@
   },
   {
    "site": "Sportime",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -490,6 +491,300 @@
   }
  ],
  "items": [
+  {
+   "id": "adbfcd2d16f6",
+   "url": "https://www.basketnews.lt/news-261165-donciciaus-kaledine-tradicija-komandai-paruose-daugiau-nei-140-dovanu.html#utm_medium=rss&utm_content=news",
+   "title": "Dončičiaus kalėdinė tradicija: komandai paruošė daugiau nei 140 dovanų",
+   "site": "BasketNews.lt",
+   "country": "USA",
+   "published": "2026-12-13",
+   "found": "2026-12-13",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Kalėdiniai rinkiniai nuo 49 €!"
+   ],
+   "amounts": [
+    "49 €"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Coachella Valley Lakers",
+     "country": "USA",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 12/13 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "69fd4e6ba05b",
+   "url": "https://basketnews.com/news-261164-zalgiris-kaunas-center-had-a-minor-car-accident.html#utm_medium=rss&utm_content=news",
+   "title": "Zalgiris Kaunas center had a minor car accident",
+   "site": "BasketNews.com",
+   "country": "Spain",
+   "published": "2026-12-13",
+   "found": "2026-12-13",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Akobundu-Ehiogu arrived to Zalgiris this summer from Manresa, playing in 4 EuroLeague games so far with averages of 1.5 points and 1.5 rebounds in 6 minutes per game."
+   ],
+   "amounts": [
+    "4 EuroLeague"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Basquet Manresa",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 4,500,000 €, salary budget 3,000,000 €",
+      "25/26: budget 4,100,000 €, salary budget 2,800,000 €",
+      "24/25: budget 3,900,000 €, salary budget 2,700,000 €",
+      "player rows: 21/22 (1), 10/11 (1)"
+     ]
+    },
+    {
+     "name": "Žalgiris Kaunas",
+     "country": "Lithuania",
+     "sheet": [
+      "98/99: budget 910,747 €",
+      "26/27: budget 28,600,000 €, salary budget 19,700,000 €",
+      "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
+      "player rows: 26/27 (5), 25/26 (15), 24/25 (15)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "ba9119d94573",
+   "url": "https://www.eurohoops.net/tr/euroleague-tr/2048944/asvel-satiliyor-lakersin-eski-sahiplerinden-dev-teklif/",
+   "title": "ASVEL Satılıyor: Lakers’ın Eski Sahiplerinden Dev Teklif",
+   "site": "Eurohoops TR",
+   "country": "France",
+   "published": "2026-12-13",
+   "found": "2026-12-13",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euro",
+    "milyon",
+    "sum of money"
+   ],
+   "snippets": [
+    "Kesin rakamlar açıklanmamış olsa da L’Équipe, kulübün satış bedelinin yaklaşık 50 milyon euro civarında tahmin edildiğini belirtiyor."
+   ],
+   "amounts": [
+    "50 milyon"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "ASVEL Basket",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 24,778,000 €, salary budget 7,884,000 €",
+      "25/26: budget 18,689,000 €, salary budget 4,546,000 €",
+      "24/25: budget 16,223,000 €, salary budget 5,584,000 €",
+      "player rows: 27/28 (1), 26/27 (17), 25/26 (15)"
+     ]
+    },
+    {
+     "name": "Coachella Valley Lakers",
+     "country": "USA",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 12/13 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "8855f4333db3",
+   "url": "https://www.gazzetta.gr/basketball/euroleague/2594803/hapoel-tel-abib-olo-kai-pio-konta-stin-exodo-o-itoydis",
+   "title": "Κοντά σε οριστικό «διαζύγιο» Χάποελ Τελ Αβίβ και Ιτούδης - Η ημερομηνία που ντεμπουτάρει ο Σκαριόλο, σύμφωνα με διεθνείς πηγές",
+   "site": "Gazzetta.gr",
+   "country": "Israel",
+   "published": "2026-12-13",
+   "found": "2026-12-13",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "million",
+    "sum of money",
+    "απολαβ"
+   ],
+   "snippets": [
+    "Μάλιστα το «israelhayom» έκανε γνωστό και το «χρυσό» συμβόλαιο που φαίνεται να υπέγραψε ο Ιταλός τεχνικός, με τις απολαβές να ξεπερνάνε αυτές του Δημήτρη Ιτούδη.",
+    "Hapoel Tel Aviv, Scariolo closing in: €5 million deal on the table https://t.co/SdAqsKzP6m"
+   ],
+   "amounts": [
+    "€5 million"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Hapoel Tel Aviv",
+     "country": "Israel",
+     "sheet": [
+      "26/27: budget 70,000,000 €, salary budget 43,700,000 €",
+      "25/26: budget 49,400,000 €, salary budget 31,400,000 €",
+      "24/25: budget 25,000,000 €, salary budget 15,700,000 €",
+      "player rows: 26/27 (22), 25/26 (23), 24/25 (17)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "2039bb00a2b2",
+   "url": "https://telesport.rs/2026/12/13/partizan-priskocio-u-pomoc-sezoncima-iz-barica/",
+   "title": "Partizan priskočio u pomoć sezoncima iz Bariča! - Telesport",
+   "site": "Telesport",
+   "country": "Serbia",
+   "published": "2026-12-13",
+   "found": "2026-12-13",
+   "type": [
+    "Budget",
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "budzet",
+    "evra",
+    "sum of money",
+    "zarada"
+   ],
+   "snippets": [
+    "Na današnjoj sednici Upravnog odbora Fondacije “Dobro pamtim sve”, predsednik Dragan Kićanović i potpredsednici Ostoja Mijailović i Novica Veličković, doneli su odluku da kompletan budžet Fondacije ove sezone bude preusmeren na vlasnike sezonskih ulaznica za utakmice KK Partizan u sezoni 2026/27 …",
+    "Fondacija se primarno finansira od procenta koji od svojih zarada izdvajaju igrači i stručni štab KK Partizan.",
+    "Dodatna sredstva, obezbeđuje Upravni odbor KK Partizan na čelu sa predsednikom Ostojom Mijailovićem, pa će crno-beli ukupno pomoći svoje sezonce sa 200.000 evra."
+   ],
+   "amounts": [
+    "200.000 evra"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "KK Partizan",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 28,000,000 €, salary budget 18,000,000 €",
+      "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
+      "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
+      "player rows: 97/98 (1), 27/28 (1), 26/27 (7)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Novica Veličkovič",
+     "sheet": [
+      "15/16 KK Partizan: 21,000 €",
+      "15/16 Trabzonspor B.K.: 425,250 €",
+      "14/15 Trabzonspor B.K.: 588,800 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "3ed298e72d63",
+   "url": "https://meridiansport.rs/kosarka/najava-iz-tel-aviva-skariolo-debituje-protiv-partizana/",
+   "title": "Najava iz Tel Aviva: Skariolo debituje protiv Partizana",
+   "site": "Meridian Sport",
+   "country": "Serbia",
+   "published": "2026-12-13",
+   "found": "2026-12-13",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "evra",
+    "milion",
+    "ugovor",
+    "zaradit"
+   ],
+   "snippets": [
+    "Poznati izraelski portal donosi i detalje serenja, pa će tako italijanski stručnjak na ime ugovora, u trajanju od godinu i po dana, zaraditi gotovo pet miliona evra."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "5b052ac7e058",
+   "url": "https://www.mundodeportivo.com/baloncesto/euroliga/20261213/1004262483/hapoel-cerca-fichar-scariolo-irrechazable-oferta-economica.html",
+   "title": "El Hapoel, muy cerca de fichar a Scariolo: esta es su irrechazable oferta económica",
+   "site": "Mundo Deportivo",
+   "country": "Serbia",
+   "published": "2026-12-13",
+   "found": "2026-12-13",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "contrat",
+    "euros",
+    "millon",
+    "sum of money"
+   ],
+   "snippets": [
+    "Es más, según una información del periodista Or Shkedy de Walla Sport , se espera que Scariolo llegue a Israel la próxima semana para hacerse cargo del equipo tras aceptar la mareante oferta que le ha presentado el Hapoel: un contrato de 18 meses por un valor cercano a los 5 millones de euros."
+   ],
+   "amounts": [
+    "5 millones"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Partizan",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 28,000,000 €, salary budget 18,000,000 €",
+      "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
+      "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
+      "player rows: 97/98 (1), 27/28 (1), 26/27 (7)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "22307197285f",
    "url": "https://www.eurohoops.net/tr/euroleague-tr/2048924/slyvain-francisco-transferden-sonra-obradovic-ile-15-saniye-konustum/",
