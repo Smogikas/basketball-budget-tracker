@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-13T16:53+00:00",
+ "updated": "2026-12-13T17:52+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 5,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -13,29 +13,29 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "BasketNews.com",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-13",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Krepsinis.net",
    "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-12",
+   "oldest": "2026-12-13",
+   "stop": "no older pages"
+  },
+  {
+   "site": "Krepsinis.net",
+   "checked": 3,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-13",
    "stop": "no older pages"
   },
   {
@@ -49,7 +49,7 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -76,21 +76,21 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-11",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-12",
-   "stop": "reached articles checked before"
+   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7a8da169cc20>, 'C",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
   },
   {
    "site": "TrendBasket",
@@ -103,10 +103,10 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-12",
    "stop": "reached articles checked before"
   },
@@ -121,7 +121,7 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -130,8 +130,8 @@
   },
   {
    "site": "Athletiko",
-   "checked": 19,
-   "found": 1,
+   "checked": 20,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-13",
@@ -139,7 +139,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 4,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -148,8 +148,8 @@
   },
   {
    "site": "Sport24",
-   "checked": 7,
-   "found": 0,
+   "checked": 8,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
@@ -157,26 +157,26 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 11,
-   "found": 1,
+   "checked": 14,
+   "found": 0,
    "error": "",
    "pages": 3,
-   "oldest": "2026-12-12",
+   "oldest": "2026-12-13",
    "stop": "reached articles checked before"
   },
   {
    "site": "Telesport",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-13",
    "stop": "reached articles checked before"
   },
   {
    "site": "Mozzart Sport",
-   "checked": 2,
-   "found": 1,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
@@ -184,8 +184,8 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 4,
-   "found": 1,
+   "checked": 3,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-11",
@@ -193,7 +193,7 @@
   },
   {
    "site": "Encestando",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -202,7 +202,7 @@
   },
   {
    "site": "Marca",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -211,7 +211,7 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -220,16 +220,16 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 5,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
-   "pages": 3,
+   "pages": 1,
    "oldest": "2026-12-08",
    "stop": "reached articles checked before"
   },
   {
    "site": "Bild Basketball",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -265,12 +265,12 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-13",
+   "stop": "no older pages"
   },
   {
    "site": "Basketball.hr",
@@ -301,7 +301,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 6,
+   "checked": 10,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -310,7 +310,7 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -391,7 +391,7 @@
   },
   {
    "site": "Palco23",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -436,12 +436,12 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-10",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "ONE",
@@ -455,7 +455,7 @@
   {
    "site": "Ynet sport",
    "checked": 2,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
@@ -474,22 +474,147 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-01",
-   "stop": "reached start date"
+   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7a8d9c846300>, 'Conn",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
   },
   {
    "site": "Sportime",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-12",
+   "oldest": "2026-12-13",
    "stop": "no older pages"
   }
  ],
  "items": [
+  {
+   "id": "21b974071995",
+   "url": "https://www.basketnews.lt/news-261174-griausmingai-issigelbeje-gargzdai-apsunkino-lkl-autsaideriu-padeti.html#utm_medium=rss&utm_content=news",
+   "title": "Griausmingai išsigelbėję „Gargždai“ apsunkino LKL autsaiderių padėtį",
+   "site": "BasketNews.lt",
+   "country": "Lithuania",
+   "published": "2026-12-13",
+   "found": "2026-12-13",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Kalėdiniai rinkiniai nuo 49 €!"
+   ],
+   "amounts": [
+    "49 €"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "BC Gargždai",
+     "country": "Lithuania",
+     "sheet": [
+      "23/24: budget 600,000 €",
+      "22/23: budget 600,000 €",
+      "21/22: budget 200,000 €"
+     ]
+    },
+    {
+     "name": "Gargždai Basketball",
+     "country": "Lithuania",
+     "sheet": [
+      "26/27: budget 1,000,000 €, salary budget 650,000 €",
+      "25/26: budget 1,000,000 €, salary budget 700,000 €",
+      "player rows: 26/27 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "79fb0aaae96a",
+   "url": "https://www.sport24.gr/basket/euroleague-basketball/to-astronomiko-simvolaio-pou-dinei-i-xapoel-tel-aviv-ston-sertzio-skariolo/",
+   "title": "Το αστρονομικό συμβόλαιο που δίνει η Χάποελ Τελ Αβίβ στον Σέρτζιο Σκαριόλο",
+   "site": "Sport24",
+   "country": "Greece",
+   "published": "2026-12-13",
+   "found": "2026-12-13",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "εκατομμυρ",
+    "ευρω",
+    "συμβολαι"
+   ],
+   "snippets": [
+    "Τα πέντε εκατομμύρια ευρώ για 18 μήνες προσεγγίζει το συμβόλαιο που προσφέρει η Χάποελ Τελ Αβίβ στον Σέρτζιο Σκαριόλο για να αναλάβει τα ηνία της ομάδας, σύμφωνα με δημοσίευμα της Walla Sport ."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "d17e3a80e8f4",
+   "url": "https://basketballsphere.com/en/buss-family-asvel-takeover-tony-parker/",
+   "title": "Buss family close to taking over Asvel as Tony Parker confirms ongoing talks",
+   "site": "Basketball Sphere",
+   "country": "France",
+   "published": "2026-12-13",
+   "found": "2026-12-13",
+   "type": [
+    "Budget",
+    "Amount"
+   ],
+   "keywords": [
+    "budget",
+    "million",
+    "sum of money"
+   ],
+   "snippets": [
+    "The club initially planned to operate with a budget of approximately €59 million for the 2026–27 season, but the project was scaled back after France’s financial regulatory body, the DNCG, did not accept the guarantees presented.",
+    "Asvel eventually had to work with a budget of around €24 million, forcing a major change in its roster plans.",
+    "Asvel could be heading toward a major ownership change, with Jesse and Joey Buss reportedly close to acquiring a majority stake in the French club for around €50 million."
+   ],
+   "amounts": [
+    "€50 million",
+    "€59 million",
+    "€24 million"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "ASVEL Basket",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 24,778,000 €, salary budget 7,884,000 €",
+      "25/26: budget 18,689,000 €, salary budget 4,546,000 €",
+      "24/25: budget 16,223,000 €, salary budget 5,584,000 €",
+      "player rows: 27/28 (1), 26/27 (17), 25/26 (15)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Tony Parker",
+     "sheet": [
+      "26/27 ASVEL Basket: 250,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "b9de35a918a5",
    "url": "https://www.athletiko.gr/omprantovits-einai-tragika-ta-osa-symvainoyn-sti-servia-ta-syllipitiria-moy-se-oloys-122200",
