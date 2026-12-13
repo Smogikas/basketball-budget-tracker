@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-13T14:55+00:00",
+ "updated": "2026-12-13T15:54+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 5,
-   "found": 0,
+   "checked": 3,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-13",
@@ -13,39 +13,39 @@
   },
   {
    "site": "BasketNews.lt",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-13",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "BasketNews.com",
    "checked": 2,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
    "stop": "no older pages"
   },
   {
-   "site": "BasketNews.com",
+   "site": "Krepsinis.net",
    "checked": 0,
    "found": 0,
-   "error": "HTTP 403 for https://basketnews.com/news/rss",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://basketnews.com/news/rss"
-  },
-  {
-   "site": "Krepsinis.net",
-   "checked": 1,
-   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "15min 24sek",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "PianetaBasket",
@@ -67,16 +67,16 @@
   },
   {
    "site": "Sport5",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-13",
+   "stop": "no older pages"
   },
   {
    "site": "Basketfaul",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -85,12 +85,12 @@
   },
   {
    "site": "Basket Dergisi",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7c15d4bdee40>, 'C",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-07",
+   "stop": "reached articles checked before"
   },
   {
    "site": "TrendBasket",
@@ -103,16 +103,16 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-12",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
-   "checked": 4,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -121,17 +121,17 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 4,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-12",
    "stop": "reached articles checked before"
   },
   {
    "site": "Athletiko",
-   "checked": 7,
-   "found": 0,
+   "checked": 16,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-13",
@@ -139,7 +139,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 6,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -148,8 +148,8 @@
   },
   {
    "site": "Sport24",
-   "checked": 3,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
@@ -157,43 +157,43 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 7,
+   "checked": 3,
    "found": 0,
    "error": "",
-   "pages": 3,
+   "pages": 2,
    "oldest": "2026-12-12",
    "stop": "reached articles checked before"
   },
   {
    "site": "Telesport",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
-  },
-  {
-   "site": "Mozzart Sport",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "",
+   "pages": 2,
+   "oldest": "2026-12-12",
    "stop": "reached articles checked before"
   },
   {
-   "site": "Meridian Sport",
-   "checked": 0,
-   "found": 0,
+   "site": "Mozzart Sport",
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "oldest": "2026-12-13",
+   "stop": "no older pages"
+  },
+  {
+   "site": "Meridian Sport",
+   "checked": 4,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-11",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Encestando",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -202,16 +202,16 @@
   },
   {
    "site": "Marca",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 4,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -220,10 +220,10 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 0,
+   "checked": 4,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 3,
    "oldest": "2026-12-08",
    "stop": "reached articles checked before"
   },
@@ -238,12 +238,12 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "pages": 2,
+   "oldest": "2026-12-13",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket.zoznam.sk",
@@ -283,25 +283,25 @@
   },
   {
    "site": "Z Krainy NBA",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-11",
    "stop": "reached articles checked before"
   },
   {
    "site": "SportoweFakty",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-09",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sporx",
-   "checked": 18,
+   "checked": 14,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -310,7 +310,7 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -427,16 +427,16 @@
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "LRT sportas",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -445,7 +445,7 @@
   },
   {
    "site": "ONE",
-   "checked": 4,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -454,12 +454,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Lucentum Blogging",
@@ -474,10 +474,10 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7c15dfc1b5c0>, 'Conn",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-01",
+   "stop": "reached start date"
   },
   {
    "site": "Sportime",
@@ -490,6 +490,146 @@
   }
  ],
  "items": [
+  {
+   "id": "68ebe6765500",
+   "url": "https://sportando.basketball/maccabi-tel-aviv-si-intensificano-le-voci-sulla-separazione-da-daniel-theis/",
+   "title": "Maccabi Tel Aviv, si intensificano le voci sulla separazione da Daniel Theis - Sportando",
+   "site": "Sportando",
+   "country": "Israel",
+   "published": "2026-12-13",
+   "found": "2026-12-13",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "dollar",
+    "milion"
+   ],
+   "snippets": [
+    "Il big man tedesco in estate aveva firmato un biennale da oltre due milioni di dollari a stagione"
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Maccabi Tel Aviv",
+     "country": "Israel",
+     "sheet": [
+      "26/27: budget 44,602,070 €, salary budget 25,400,000 €",
+      "25/26: budget 26,000,000 €, salary budget 14,600,000 €",
+      "24/25: budget 19,000,000 €, salary budget 11,800,000 €",
+      "player rows: 97/98 (5), 26/27 (17), 25/26 (16)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Daniel Theis",
+     "sheet": [
+      "26/27 Maccabi Tel Aviv: 1,936,000 €",
+      "25/26 AS Monaco Basket: 1,750,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "34be903b84fb",
+   "url": "https://www.athletiko.gr/pros-apochorisi-o-ntaniel-tais-apo-ti-makampi-tel-aviv-122192",
+   "title": "Η Μακάμπι θα τελείωσει τη συνεργασία της με τον Τάις: Αρκετές ομάδες της EuroLeague ήδη ενδιαφέρονται | Athletiko",
+   "site": "Athletiko",
+   "country": "Greece",
+   "published": "2026-12-13",
+   "found": "2026-12-13",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "απολαβ",
+    "δολαρι",
+    "εκατομμυρ",
+    "συμβολαι"
+   ],
+   "snippets": [
+    "Υπενθυμίζεται πως ο Τάις υπέγραψε διετές συμβόλαιο με τους «κίτρινους» τον περασμένο Αύγουστο, με ετήσιες απολαβές ύψους 2,2 εκατομμυρίων δολαρίων."
+   ],
+   "amounts": [
+    "2,2 εκατομμυρίων"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "1c8a1a33e1b9",
+   "url": "https://www.sport24.gr/basket/euroleague-basketball/o-ntaniel-tais-tha-apoxorisei-apo-ti-makampi-tel-aviv-simfona-me-israilino-dimosievma/",
+   "title": "Ο Ντάνιελ Τάις θα αποχωρήσει από τη Μακάμπι Τελ Αβίβ, σύμφωνα με ισραηλινό δημοσίευμα",
+   "site": "Sport24",
+   "country": "Greece",
+   "published": "2026-12-13",
+   "found": "2026-12-13",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "εκατομμυρ",
+    "ευρω",
+    "συμβολαι"
+   ],
+   "snippets": [
+    "Όπως αναφέρει το ίδιο σημοσίευμα, η αποχώρηση θα είναι σύμφωνη και από τις δύο μεριές, ενώ το συμβόλαιο του ανέρχεται στα 2.2 εκατομμύρια ευρώ ετησίως."
+   ],
+   "amounts": [
+    "2.2 εκατομμύρια"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "c498e30d1021",
+   "url": "https://www.mozzartsport.com/kosarka/vesti/barcokas-najavio-povratak-vezenkova-pred-partizan-milutinov-pruzio-podrsku-sunarodnicima-iz-barica/561218",
+   "title": "Barcokas najavio povratak Vezenkova pred Partizan; Milutinov pružio podršku sunarodnicima iz Bariča | Mozzart Sport",
+   "site": "Mozzart Sport",
+   "country": "Serbia",
+   "published": "2026-12-13",
+   "found": "2026-12-13",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "placa"
+   ],
+   "snippets": [
+    "Sašu plaća Olimpijakos."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Partizan",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 28,000,000 €, salary budget 18,000,000 €",
+      "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
+      "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
+      "player rows: 97/98 (1), 27/28 (1), 26/27 (7)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "f274d1c157f0",
    "url": "https://www.basketnews.lt/news-261171-triskart-eurolygos-cempionas-pateike-prognoze-zalgirio-sezonui.html#utm_medium=rss&utm_content=news",
@@ -2073,7 +2213,8 @@
      "name": "Ettore Messina",
      "sheet": [
       "20/21 Olimpia Milano: 2,000,000 €",
-      "19/20 Olimpia Milano: 2,000,000 €"
+      "19/20 Olimpia Milano: 2,000,000 €",
+      "13/14 CSKA Moscow: 1,500,000 €"
      ]
     },
     {
@@ -3322,7 +3463,8 @@
      "name": "Ettore Messina",
      "sheet": [
       "20/21 Olimpia Milano: 2,000,000 €",
-      "19/20 Olimpia Milano: 2,000,000 €"
+      "19/20 Olimpia Milano: 2,000,000 €",
+      "13/14 CSKA Moscow: 1,500,000 €"
      ]
     },
     {
