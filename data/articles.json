@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-14T22:33+00:00",
+ "updated": "2026-12-14T23:24+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-14",
    "stop": "reached articles checked before"
   },
@@ -22,12 +22,13 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 0,
-   "found": 0,
-   "error": "HTTP 403 for https://basketnews.com/news/rss",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://basketnews.com/news/rss"
+   "checked": 3,
+   "found": 1,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-14",
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Krepsinis.net",
@@ -49,7 +50,7 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 0,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -87,10 +88,10 @@
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7a327836a270>, 'C",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-13",
+   "stop": "reached articles checked before"
   },
   {
    "site": "TrendBasket",
@@ -139,21 +140,21 @@
   },
   {
    "site": "SDNA",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-13",
    "stop": "reached articles checked before"
   },
   {
    "site": "Sport24",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-14",
+   "stop": "no older pages"
   },
   {
    "site": "Gazzetta.gr",
@@ -166,12 +167,12 @@
   },
   {
    "site": "Telesport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "pages": 2,
+   "oldest": "2026-12-14",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Mozzart Sport",
@@ -188,8 +189,8 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "oldest": "2026-12-13",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Encestando",
@@ -211,12 +212,12 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-10",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sportacentrs",
@@ -229,21 +230,22 @@
   },
   {
    "site": "Bild Basketball",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basketball Sphere",
-   "checked": 0,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
-   "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "pages": 2,
+   "oldest": "2026-12-14",
+   "stop": "reached articles checked before",
+   "skipped_gambling": 1
   },
   {
    "site": "Basket.zoznam.sk",
@@ -445,12 +447,12 @@
   },
   {
    "site": "ONE",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-07",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Ynet sport",
@@ -474,10 +476,10 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7a3278368860>, 'Conn",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-01",
+   "stop": "reached start date"
   },
   {
    "site": "Sportime",
@@ -490,6 +492,122 @@
   }
  ],
  "items": [
+  {
+   "id": "1c8b55ca9d7b",
+   "url": "https://basketnews.com/news-261252-cavs-earn-brutal-james-harden-trade-update-amid-reported-tensions.html#utm_medium=rss&utm_content=news",
+   "title": "Cavs earn brutal James Harden trade update amid reported tensions",
+   "site": "BasketNews.com",
+   "country": "",
+   "published": "2026-12-15",
+   "found": "2026-12-14",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "contract",
+    "million",
+    "sum of money"
+   ],
+   "snippets": [
+    "Harden is currently on a three-year, $96.5 million contract with Cleveland, which runs through the 2028-29 season.",
+    "He landed the deal last summer, where the final season holds a $33.7 million player option."
+   ],
+   "amounts": [
+    "$96.5 million",
+    "$33.7 million"
+   ],
+   "seasons": [
+    "28/29"
+   ],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "02a9d30cbea7",
+   "url": "https://www.sport24.gr/basket/euroleague-basketball/xamos-gia-ta-tileoptika-tis-euroleague-nea-protasi-sto-trapezi-155-ekatommirion-gia-pente-xronia/",
+   "title": "Χαμός για τα τηλεοπτικά της EuroLeague: Νέα πρόταση στο τραπέζι 155 εκατομμυρίων για πέντε χρόνια",
+   "site": "Sport24",
+   "country": "Greece",
+   "published": "2026-12-14",
+   "found": "2026-12-14",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "εκατομμυρ",
+    "ευρω"
+   ],
+   "snippets": [
+    "Σύμφωνα με πληροφορίες του SPORT24 , αυτή η πρόταση, που προέρχεται από σχήμα επιχειρηματιών, ανέρχεται στα 155 εκατ.",
+    "ευρώ για πέντε χρόνια και ξεπερνάει οικονομικά την έγγραφη πρόταση που έχει καταθέσει ο ΣΠΟΡ FM TV του Γιάννη Αλαφούζου και φτάνει στα 150 εκατ.",
+    "ευρώ προς τις ομάδες την επόμενη δεκαετία”."
+   ],
+   "amounts": [
+    "155 εκατομμυρίων",
+    "155 εκατ",
+    "150 εκατ"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "36487ab2694c",
+   "url": "https://basketballsphere.com/en/partizan-euroleague-carlik-jones-scoring-statistic/",
+   "title": "Partizan's surprising EuroLeague distinction - Carlik Jones stands alone",
+   "site": "Basketball Sphere",
+   "country": "Serbia",
+   "published": "2026-12-14",
+   "found": "2026-12-14",
+   "type": [
+    "Budget",
+    "Amount"
+   ],
+   "keywords": [
+    "budget",
+    "sum of money"
+   ],
+   "snippets": [
+    "This is a season in which most teams have, at least on paper, assembled the biggest budgets in their history.",
+    "With 16 rounds of the 2026–27 EuroLeague season now completed, Carlik Jones stands out in a comparison of how many players on each team have scored at least 20 points in a single game."
+   ],
+   "amounts": [
+    "27 EuroLeague"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "KK Partizan",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 28,000,000 €, salary budget 18,000,000 €",
+      "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
+      "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
+      "player rows: 97/98 (1), 27/28 (1), 26/27 (7)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Carlik Jones",
+     "sheet": [
+      "26/27 KK Partizan: 1,750,000 €",
+      "25/26 KK Partizan: 1,300,000 €",
+      "24/25 KK Partizan: 1,400,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "9e57b5fcb039",
    "url": "https://sportando.basketball/hapoel-tel-aviv-ofer-yannay-su-jones-e-butler-probabilmente-prenderemo-uno-dei-due/",
