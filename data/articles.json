@@ -1,39 +1,37 @@
 {
- "updated": "2026-12-14T06:40+00:00",
+ "updated": "2026-12-14T07:39+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 0,
+   "checked": 9,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-13",
    "stop": "reached articles checked before"
   },
   {
    "site": "BasketNews.lt",
-   "checked": 2,
+   "checked": 1,
    "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "no older pages"
   },
   {
    "site": "BasketNews.com",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-14",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "no older pages"
   },
   {
    "site": "Krepsinis.net",
-   "checked": 3,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -42,16 +40,16 @@
   },
   {
    "site": "15min 24sek",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "PianetaBasket",
-   "checked": 1,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -78,18 +76,18 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7a187cff5b80>, 'C",
+   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7f457e74b2f0>, 'C",
    "pages": 0,
    "oldest": "",
    "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
@@ -114,6 +112,15 @@
   },
   {
    "site": "Eurohoops GR",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-13",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Eurohoops TR",
    "checked": 0,
    "found": 0,
    "error": "",
@@ -122,17 +129,8 @@
    "stop": "reached articles checked before"
   },
   {
-   "site": "Eurohoops TR",
-   "checked": 3,
-   "found": 1,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-13",
-   "stop": "reached articles checked before"
-  },
-  {
    "site": "Athletiko",
-   "checked": 7,
+   "checked": 10,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -141,16 +139,16 @@
   },
   {
    "site": "SDNA",
-   "checked": 0,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-13",
    "stop": "reached articles checked before"
   },
   {
    "site": "Sport24",
-   "checked": 1,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -159,10 +157,10 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 2,
+   "checked": 4,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 3,
    "oldest": "2026-12-13",
    "stop": "reached articles checked before"
   },
@@ -186,7 +184,7 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -213,7 +211,7 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -222,11 +220,11 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-12-09",
+   "pages": 3,
+   "oldest": "2026-12-08",
    "stop": "reached articles checked before"
   },
   {
@@ -240,13 +238,13 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 7,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 2,
-   "oldest": "2026-12-13",
+   "oldest": "2026-12-14",
    "stop": "reached articles checked before",
-   "skipped_gambling": 6
+   "skipped_gambling": 3
   },
   {
    "site": "Basket.zoznam.sk",
@@ -259,12 +257,12 @@
   },
   {
    "site": "Dnevnik.si",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-14",
+   "stop": "no older pages"
   },
   {
    "site": "Ekipa Svet24",
@@ -286,12 +284,13 @@
   },
   {
    "site": "Z Krainy NBA",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-11",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
    "site": "SportoweFakty",
@@ -300,11 +299,11 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-12-09",
-   "stop": "reached articles checked before"
+   "stop": "reached start date"
   },
   {
    "site": "Sporx",
-   "checked": 5,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -313,7 +312,7 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 3,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -385,8 +384,8 @@
   },
   {
    "site": "Basket Europe",
-   "checked": 1,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
@@ -430,16 +429,16 @@
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "LRT sportas",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -448,7 +447,7 @@
   },
   {
    "site": "ONE",
-   "checked": 5,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -477,7 +476,7 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7a188c13d3a0>, 'Conn",
+   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7f457c1406b0>, 'Conn",
    "pages": 0,
    "oldest": "",
    "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
@@ -493,6 +492,150 @@
   }
  ],
  "items": [
+  {
+   "id": "0a6a4978b6d6",
+   "url": "https://www.basketnews.lt/news-261206-dviguba-zalgirio-isvyka-ir-kibirksties-startas-antrajame-etape.html#utm_medium=rss&utm_content=news",
+   "title": "Dviguba „Žalgirio“ išvyka ir „Kibirkšties“ startas antrajame etape",
+   "site": "BasketNews.lt",
+   "country": "Turkey",
+   "published": "2026-12-14",
+   "found": "2026-12-14",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Savaitės pradžioje mūsų bendruomenėje yra 10,6 tūkst."
+   ],
+   "amounts": [
+    "10,6 tūkst"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Galatasaray S.K.",
+     "country": "Turkey",
+     "sheet": [
+      "99/00: budget 1,913,800 €",
+      "97/98: budget 5,455,800 €",
+      "26/27: budget 12,099,291 €, salary budget 7,864,539 €",
+      "player rows: 26/27 (6), 25/26 (1), 24/25 (3)"
+     ]
+    },
+    {
+     "name": "Vilniaus Sakalai",
+     "country": "Lithuania",
+     "sheet": [
+      "12/13: budget 202,720 €",
+      "10/11: budget 217,215 €",
+      "09/10: budget 115,848 €",
+      "player rows: 12/13 (1)"
+     ]
+    },
+    {
+     "name": "Žalgiris Kaunas",
+     "country": "Lithuania",
+     "sheet": [
+      "98/99: budget 910,747 €",
+      "26/27: budget 28,600,000 €, salary budget 19,700,000 €",
+      "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
+      "player rows: 26/27 (5), 25/26 (15), 24/25 (15)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "3796d6106bee",
+   "url": "https://www.sdna.gr/mpasket/1496534_i-kardia-toy-paok-htypa-sti-barkeloni-i-megali-imera-tis-euroleague",
+   "title": "Η καρδιά του ΠΑΟΚ χτυπά στη Βαρκελώνη – Η μεγάλη ημέρα της EuroLeague",
+   "site": "SDNA",
+   "country": "Turkey",
+   "published": "2026-12-14",
+   "found": "2026-12-14",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "δολαρι",
+    "ευρω"
+   ],
+   "snippets": [
+    "ευρώ, ενώ βάσει του σχεδιασμού το 94% των εσόδων που θα προκύψουν από το νέο σύστημα θα κατευθυνθεί στις ομάδες.",
+    "Σύμφωνα με την ισπανική «AS», η μετάβαση στο μοντέλο των franchises και η διεύρυνση της διοργάνωσης εκτιμάται ότι μπορούν να αυξήσουν την αποτίμηση της EuroLeague κατά περίπου 30%, ξεπερνώντας τα δύο δισεκατομμύρια δολάρια."
+   ],
+   "amounts": [],
+   "seasons": [
+    "27/28"
+   ],
+   "teams": [
+    {
+     "name": "Anadolu Efes S.K.",
+     "country": "Turkey",
+     "sheet": [
+      "97/98: budget 9,100,000 €",
+      "26/27: row exists, no amounts",
+      "25/26: budget 46,000,000 €, salary budget 31,000,000 €",
+      "player rows: 99/00 (1), 98/99 (1), 97/98 (4)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "023ccd1817fb",
+   "url": "https://www.basketeurope.com/le-programme-tv-paris-dijon-et-basket-landes-charleville-en-clair/",
+   "title": "Programme TV basket : Paris-Olympiakos et Paris-Dijon",
+   "site": "Basket Europe",
+   "country": "France",
+   "published": "2026-12-14",
+   "found": "2026-12-14",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euro",
+    "euros"
+   ],
+   "snippets": [
+    "beIN Sports diffuse les compétitions internationales de basket jusqu'en 2029 avec deux Euros féminin, un Euro masculin et une Coupe du monde de chaque genre au programme, ainsi que les matches de qualification à la Coupe du monde 2027."
+   ],
+   "amounts": [],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "JDA Dijon Basket",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 5,778,000 €, salary budget 1,817,000 €",
+      "25/26: budget 6,370,000 €, salary budget 1,965,000 €",
+      "24/25: budget 6,396,000 €, salary budget 1,953,000 €",
+      "player rows: 26/27 (11), 25/26 (12), 24/25 (14)"
+     ]
+    },
+    {
+     "name": "Paris Basketball",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 30,858,000 €, salary budget 8,177,000 €",
+      "25/26: budget 28,883,000 €, salary budget 7,970,000 €",
+      "24/25: budget 18,885,000 €, salary budget 5,625,000 €",
+      "player rows: 26/27 (17), 25/26 (17), 24/25 (16)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "297a894bc5e3",
    "url": "https://www.basketnews.lt/news-261203-titas-sargiunas-buvo-per-zingsni-nuo-karjeros-rekordo.html#utm_medium=rss&utm_content=news",
