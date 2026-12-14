@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T15:32+00:00",
+ "updated": "2026-12-14T16:31+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
    "checked": 6,
-   "found": 0,
+   "found": 3,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-14",
@@ -13,26 +13,25 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-14",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "BasketNews.com",
-   "checked": 2,
-   "found": 1,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-14",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "checked": 0,
+   "found": 0,
+   "error": "HTTP 403 for https://basketnews.com/news/rss",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTP 403 for https://basketnews.com/news/rss"
   },
   {
    "site": "Krepsinis.net",
-   "checked": 3,
+   "checked": 1,
    "found": 1,
    "error": "",
    "pages": 1,
@@ -50,7 +49,7 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 4,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -68,7 +67,7 @@
   },
   {
    "site": "Sport5",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -88,10 +87,10 @@
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-12",
-   "stop": "reached articles checked before"
+   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x74df01b4a2d0>, 'C",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
   },
   {
    "site": "TrendBasket",
@@ -104,16 +103,16 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 1,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-13",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -122,16 +121,16 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-13",
    "stop": "reached articles checked before"
   },
   {
    "site": "Athletiko",
-   "checked": 6,
+   "checked": 12,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -140,7 +139,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 3,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -158,8 +157,8 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 2,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-13",
@@ -171,22 +170,22 @@
    "found": 0,
    "error": "",
    "pages": 2,
-   "oldest": "2026-12-13",
+   "oldest": "2026-12-14",
    "stop": "reached articles checked before"
   },
   {
    "site": "Mozzart Sport",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-14",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Meridian Sport",
    "checked": 1,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-13",
@@ -221,16 +220,16 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 6,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-12-08",
-   "stop": "reached start date"
+   "pages": 1,
+   "oldest": "2026-12-09",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Bild Basketball",
-   "checked": 8,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -239,12 +238,13 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 0,
+   "checked": 11,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 3,
    "oldest": "2026-12-14",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_gambling": 9
   },
   {
    "site": "Basket.zoznam.sk",
@@ -266,20 +266,20 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-14",
+   "stop": "no older pages"
   },
   {
    "site": "Basketball.hr",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "",
+   "pages": 2,
+   "oldest": "2026-12-14",
    "stop": "reached articles checked before"
   },
   {
@@ -302,7 +302,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 5,
+   "checked": 15,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -311,8 +311,8 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 3,
-   "found": 1,
+   "checked": 4,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-14",
@@ -392,12 +392,12 @@
   },
   {
    "site": "Palco23",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-10",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "MaxiBasket",
@@ -428,25 +428,25 @@
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "LRT sportas",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-10",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-11",
+   "stop": "no older pages"
   },
   {
    "site": "ONE",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -455,12 +455,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Lucentum Blogging",
@@ -475,10 +475,10 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-01",
-   "stop": "reached start date"
+   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x74df024bcd40>, 'Conn",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
   },
   {
    "site": "Sportime",
@@ -491,6 +491,273 @@
   }
  ],
  "items": [
+  {
+   "id": "c4869cd41f7a",
+   "url": "https://sportando.basketball/maccabi-idea-adama-sanogo-per-il-dopo-theis-serve-un-accordo-con-holon/",
+   "title": "Maccabi, idea Adama Sanogo per il dopo Theis: serve un accordo con Holon - Sportando",
+   "site": "Sportando",
+   "country": "Israel",
+   "published": "2026-12-14",
+   "found": "2026-12-14",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "contrat",
+    "dollar"
+   ],
+   "snippets": [
+    "È sotto contratto biennale da 450.000 dollari a stagione , con una clausola EuroLeague esercitabile soltanto in estate.",
+    "Per liberarlo ora servirà quindi un’intesa con Holon , che potrebbe chiedere un indennizzo nell’ordine delle centinaia di migliaia di dollari ."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Hapoel Holon",
+     "country": "Israel",
+     "sheet": [
+      "26/27: budget 6,121,853 €, salary budget 3,060,926 €",
+      "25/26: budget 5,700,000 €, salary budget 2,600,000 €",
+      "24/25: budget 4,320,000 €, salary budget 2,300,000 €",
+      "player rows: 26/27 (10), 25/26 (12), 24/25 (11)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Adama Sanogo",
+     "sheet": [
+      "26/27 Hapoel Holon: 352,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "8fa77e241113",
+   "url": "https://sportando.basketball/maxima-roma-daron-russell-squalificato-ora-la-commutazione-con-5-000-euro/",
+   "title": "Maxima Roma, Daron Russell squalificato: ora la commutazione con 5.000 euro - Sportando",
+   "site": "Sportando",
+   "country": "Italy",
+   "published": "2026-12-14",
+   "found": "2026-12-14",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euro",
+    "sum of money"
+   ],
+   "snippets": [],
+   "amounts": [
+    "5.000 euro"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Maxima Roma",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 10,000,000 €, salary budget 7,000,000 €",
+      "player rows: 26/27 (1)"
+     ]
+    },
+    {
+     "name": "Pallacanestro Varese",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 10,000,000 €, salary budget 4,500,000 €",
+      "25/26: budget 7,000,000 €, salary budget 2,800,000 €",
+      "24/25: budget 6,880,000 €, salary budget 2,750,000 €",
+      "player rows: 26/27 (7), 25/26 (7), 24/25 (7)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "3eef6282bc0b",
+   "url": "https://sportando.basketball/serie-a-le-sanzioni-dell11a-giornata-multe-a-scafati-varese-e-trento/",
+   "title": "Serie A, le sanzioni dell’11ª giornata: multe a Scafati, Varese e Trento - Sportando",
+   "site": "Sportando",
+   "country": "Italy",
+   "published": "2026-12-14",
+   "found": "2026-12-14",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euro",
+    "sum of money"
+   ],
+   "snippets": [
+    "Comminate ammende per 3.399 euro.",
+    "La sanzione più pesante riguarda Scafati: 1.466 euro per offese collettive e frequenti del pubblico agli arbitri e per il lancio di un accendino verso il secondo direttore di gara, senza colpirlo.",
+    "Varese è stata multata di 1.333 euro per offese collettive e frequenti agli arbitri."
+   ],
+   "amounts": [
+    "3.399 euro",
+    "1.466 euro",
+    "1.333 euro",
+    "600 euro"
+   ],
+   "seasons": [
+    "12/13"
+   ],
+   "teams": [
+    {
+     "name": "Aquila Trento",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 7,000,000 €, salary budget 3,000,000 €",
+      "25/26: budget 6,222,222 €, salary budget 2,900,000 €",
+      "24/25: budget 5,910,000 €, salary budget 2,870,000 €",
+      "player rows: 25/26 (1), 24/25 (2), 16/17 (1)"
+     ]
+    },
+    {
+     "name": "Maxima Roma",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 10,000,000 €, salary budget 7,000,000 €",
+      "player rows: 26/27 (1)"
+     ]
+    },
+    {
+     "name": "Pallacanestro Varese",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 10,000,000 €, salary budget 4,500,000 €",
+      "25/26: budget 7,000,000 €, salary budget 2,800,000 €",
+      "24/25: budget 6,880,000 €, salary budget 2,750,000 €",
+      "player rows: 26/27 (7), 25/26 (7), 24/25 (7)"
+     ]
+    },
+    {
+     "name": "Scafati Basket",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 3,700,000 €, salary budget 2,000,000 €",
+      "25/26: row exists, no amounts",
+      "24/25: budget 2,170,000 €, salary budget 1,240,000 €"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "926de5792cb8",
+   "url": "https://www.krepsinis.net/naujiena/i-j-butleri-nusitaike-dar-vienas-eurolygos-klubas/355092",
+   "title": "Į J.Butlerį nusitaikė dar vienas Eurolygos klubas | Krepsinis.net",
+   "site": "Krepsinis.net",
+   "country": "Italy",
+   "published": "2026-12-14",
+   "found": "2026-12-14",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Žurnalistas Andrea Calzoni skelbia, kad į kovą dėl J.Butlerio įsijungė Tel Avivo „Hapoel“, bet Serbijos klubas prašo 2 mln."
+   ],
+   "amounts": [
+    "2 mln"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Andrea Costa Imola",
+     "country": "Italy",
+     "sheet": [
+      "23/24: budget 616,000 €",
+      "22/23: budget 659,000 €",
+      "18/19: budget 1,184,000 €",
+      "player rows: 11/12 (1), 10/11 (1)"
+     ]
+    },
+    {
+     "name": "Olympiacos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "26/27: budget 48,000,000 €, salary budget 35,060,000 €",
+      "25/26: budget 44,000,000 €, salary budget 32,600,000 €",
+      "24/25: budget 43,502,143 €, salary budget 29,000,000 €",
+      "player rows: 99/00 (4), 98/99 (4), 97/98 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "4f54ad9ce27c",
+   "url": "https://www.gazzetta.gr/basketball/euroleague/2595155/fimes-gia-mpatler-se-syzitiseis-me-ti-hapoel-tel-abib",
+   "title": "«Σε συζητήσεις με τη Χάποελ Τελ Αβίβ ο Τζάρεντ Μπάτλερ»",
+   "site": "Gazzetta.gr",
+   "country": "Israel",
+   "published": "2026-12-14",
+   "found": "2026-12-14",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "εκατομμυρ",
+    "ευρω"
+   ],
+   "snippets": [
+    "Σύμφωνα με τον Αντρέα Καλτσόνι, ο Ερυθρός Αστέρας αναμένεται να ζητήσει buyout ύψους κοντά στα 2 εκατομμύρια περίπου ευρώ.",
+    "However, Crvena Zvezda asks for a buyout of $2M to let Butler leave."
+   ],
+   "amounts": [
+    "2 εκατομμύρια",
+    "$2M"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Hapoel Tel Aviv",
+     "country": "Israel",
+     "sheet": [
+      "26/27: budget 70,000,000 €, salary budget 43,700,000 €",
+      "25/26: budget 49,400,000 €, salary budget 31,400,000 €",
+      "24/25: budget 25,000,000 €, salary budget 15,700,000 €",
+      "player rows: 26/27 (22), 25/26 (23), 24/25 (17)"
+     ]
+    },
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 27/28 (1), 26/27 (5), 25/26 (7)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Jared Butler",
+     "sheet": [
+      "27/28 KK Crvena zvezda: 2,500,000 €",
+      "26/27 KK Crvena zvezda: 2,500,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "c228fb6f6657",
    "url": "https://basketnews.com/news-261230-bartzokas-confirms-olympiacos-are-eyeing-reunion-with-former-player.html#utm_medium=rss&utm_content=news",
