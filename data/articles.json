@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T05:32+00:00",
+ "updated": "2026-12-14T05:41+00:00",
  "warnings": [],
  "run": [
   {
@@ -13,39 +13,39 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-13",
-   "stop": "no older pages"
-  },
-  {
-   "site": "BasketNews.com",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-14",
+   "oldest": "2026-12-13",
    "stop": "reached articles checked before"
   },
   {
-   "site": "Krepsinis.net",
+   "site": "BasketNews.com",
    "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-14",
+   "stop": "no older pages"
+  },
+  {
+   "site": "Krepsinis.net",
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "15min 24sek",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "PianetaBasket",
@@ -67,12 +67,12 @@
   },
   {
    "site": "Sport5",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-14",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketfaul",
@@ -121,19 +121,19 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-13",
    "stop": "reached articles checked before"
   },
   {
    "site": "Athletiko",
-   "checked": 4,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-13",
    "stop": "reached articles checked before"
   },
@@ -202,21 +202,21 @@
   },
   {
    "site": "Marca",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-09",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sportacentrs",
@@ -229,12 +229,12 @@
   },
   {
    "site": "Bild Basketball",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball Sphere",
@@ -265,12 +265,12 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-14",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball.hr",
@@ -301,21 +301,21 @@
   },
   {
    "site": "Sporx",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-14",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Walla Sport",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-14",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "El Correo",
@@ -382,12 +382,12 @@
   },
   {
    "site": "Basket Europe",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Palco23",
@@ -445,12 +445,12 @@
   },
   {
    "site": "ONE",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-06",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Ynet sport",
@@ -490,6 +490,66 @@
   }
  ],
  "items": [
+  {
+   "id": "8d8b6f27dd2d",
+   "url": "https://www.basketeurope.com/hapoel-tel-aviv-sergio-scariolo-doit-succeder-a-dimitris-itoudis/",
+   "title": "Hapoël Tel-Aviv : Sergio Scariolo doit succéder à Dimitris Itoudis",
+   "site": "Basket Europe",
+   "country": "Israel",
+   "published": "2026-12-14",
+   "found": "2026-12-14",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "contrat",
+    "euros",
+    "million",
+    "sum of money"
+   ],
+   "snippets": [
+    "Il devrait signer un contrat de 18 mois d'une valeur proche de 5 millions d'euros.",
+    "Grâce au milliardaire Ofer Yannay qui dépense sans compter, Sergio Scariolo devrait donc percevoir près de 5 millions d'euros pour un contrat de 18 mois."
+   ],
+   "amounts": [
+    "5 millions"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Hapoel Tel Aviv",
+     "country": "Israel",
+     "sheet": [
+      "26/27: budget 70,000,000 €, salary budget 43,700,000 €",
+      "25/26: budget 49,400,000 €, salary budget 31,400,000 €",
+      "24/25: budget 25,000,000 €, salary budget 15,700,000 €",
+      "player rows: 26/27 (22), 25/26 (23), 24/25 (17)"
+     ]
+    },
+    {
+     "name": "KK Partizan",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 28,000,000 €, salary budget 18,000,000 €",
+      "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
+      "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
+      "player rows: 97/98 (1), 27/28 (1), 26/27 (7)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Sergio Scariolo",
+     "sheet": [
+      "25/26 Real Madrid Baloncesto: 1,500,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false,
+   "relay": "Walla"
+  },
   {
    "id": "94dd20632458",
    "url": "https://www.one.co.il/Article/541621.html?ref=rss",
