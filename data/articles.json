@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-14T07:39+00:00",
+ "updated": "2026-12-14T08:38+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 9,
-   "found": 0,
+   "checked": 6,
+   "found": 1,
    "error": "",
    "pages": 2,
-   "oldest": "2026-12-13",
+   "oldest": "2026-12-14",
    "stop": "reached articles checked before"
   },
   {
    "site": "BasketNews.lt",
-   "checked": 1,
-   "found": 1,
+   "checked": 2,
+   "found": 2,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
@@ -23,15 +23,16 @@
   {
    "site": "BasketNews.com",
    "checked": 2,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-14",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Krepsinis.net",
-   "checked": 4,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -49,7 +50,7 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 5,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -76,21 +77,21 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basket Dergisi",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7f457e74b2f0>, 'C",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-07",
+   "stop": "reached articles checked before"
   },
   {
    "site": "TrendBasket",
@@ -121,16 +122,16 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-13",
    "stop": "reached articles checked before"
   },
   {
    "site": "Athletiko",
-   "checked": 10,
+   "checked": 12,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -139,7 +140,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 2,
+   "checked": 3,
    "found": 1,
    "error": "",
    "pages": 2,
@@ -148,7 +149,7 @@
   },
   {
    "site": "Sport24",
-   "checked": 4,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -157,10 +158,10 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 4,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 3,
+   "pages": 2,
    "oldest": "2026-12-13",
    "stop": "reached articles checked before"
   },
@@ -175,17 +176,17 @@
   },
   {
    "site": "Mozzart Sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-14",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Meridian Sport",
-   "checked": 1,
-   "found": 0,
+   "checked": 4,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-12",
@@ -193,7 +194,7 @@
   },
   {
    "site": "Encestando",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -211,40 +212,39 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-10",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Sportacentrs",
-   "checked": 3,
-   "found": 0,
-   "error": "",
-   "pages": 3,
-   "oldest": "2026-12-08",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Bild Basketball",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-12",
+   "oldest": "2026-12-10",
    "stop": "reached articles checked before"
   },
   {
+   "site": "Sportacentrs",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-09",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Bild Basketball",
+   "checked": 3,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-13",
+   "stop": "no older pages"
+  },
+  {
    "site": "Basketball Sphere",
-   "checked": 5,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-14",
-   "stop": "reached articles checked before",
-   "skipped_gambling": 3
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket.zoznam.sk",
@@ -257,12 +257,12 @@
   },
   {
    "site": "Dnevnik.si",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-14",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Ekipa Svet24",
@@ -289,8 +289,7 @@
    "error": "",
    "pages": 2,
    "oldest": "2026-12-11",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "SportoweFakty",
@@ -303,7 +302,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 4,
+   "checked": 8,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -312,7 +311,7 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 4,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -330,10 +329,10 @@
   },
   {
    "site": "Gigantes",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-12",
    "stop": "reached articles checked before"
   },
@@ -385,15 +384,15 @@
   {
    "site": "Basket Europe",
    "checked": 2,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-12",
+   "oldest": "2026-12-13",
    "stop": "no older pages"
   },
   {
    "site": "Palco23",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -438,16 +437,16 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-10",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "ONE",
-   "checked": 4,
+   "checked": 8,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -456,12 +455,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Lucentum Blogging",
@@ -476,22 +475,264 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7f457c1406b0>, 'Conn",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-01",
+   "stop": "reached start date"
   },
   {
    "site": "Sportime",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   }
  ],
  "items": [
+  {
+   "id": "2d6f5d262c1b",
+   "url": "https://sportando.basketball/napoli-euroleague-repubblica-offerta-tra-60-e-80-milioni-per-entrare/",
+   "title": "Napoli-EuroLeague, Repubblica: offerta tra 60 e 80 milioni per entrare - Sportando",
+   "site": "Sportando",
+   "country": "Italy",
+   "published": "2026-12-14",
+   "found": "2026-12-14",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euro",
+    "milion",
+    "sum of money"
+   ],
+   "snippets": [
+    "Il quotidiano indica anche cinque milioni per adeguare il PalaBarbuto",
+    "Secondo Repubblica Napoli, Matt Rizzetta avrebbe presentato un’offerta tra 60 e 80 milioni di euro , cui si aggiungerebbero cinque milioni per rimodernare il PalaBarbuto in caso di ingresso."
+   ],
+   "amounts": [
+    "80 milioni"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Napoli Basket",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 10,000,000 €, salary budget 5,000,000 €",
+      "25/26: budget 8,390,000 €, salary budget 3,580,000 €",
+      "24/25: budget 9,080,000 €, salary budget 3,420,000 €",
+      "player rows: 24/25 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false,
+   "relay": "Repubblica"
+  },
+  {
+   "id": "fc9b133758cc",
+   "url": "https://www.basketnews.lt/news-261213-pries-zalgirio-vizita-zinios-apie-galimas-permainas-maccabi-stovykloje.html#utm_medium=rss&utm_content=news",
+   "title": "Prieš „Žalgirio“ vizitą – žinios apie galimas permainas „Maccabi“ stovykloje",
+   "site": "BasketNews.lt",
+   "country": "Israel",
+   "published": "2026-12-14",
+   "found": "2026-12-14",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Kalėdiniai rinkiniai nuo 49 €!"
+   ],
+   "amounts": [
+    "49 €"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Maccabi Ironi Ramat Gan",
+     "country": "Israel",
+     "sheet": [
+      "26/27: budget 2,915,168 €, salary budget 1,603,342 €",
+      "25/26: budget 2,810,301 €, salary budget 1,500,000 €",
+      "24/25: row exists, no amounts",
+      "player rows: 20/21 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "e08f8ebeb467",
+   "url": "https://www.basketnews.lt/news-261204-etapa-vilniuje-prisimines-baronas-vienas-zemiausiu-tasku-mano-karjeroje.html#utm_medium=rss&utm_content=news",
+   "title": "Etapą Vilniuje prisiminęs Baronas: „Vienas žemiausių taškų mano karjeroje“",
+   "site": "BasketNews.lt",
+   "country": "Russia",
+   "published": "2026-12-14",
+   "found": "2026-12-14",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Kalėdiniai rinkiniai nuo 49 €!"
+   ],
+   "amounts": [
+    "49 €"
+   ],
+   "seasons": [
+    "19/20"
+   ],
+   "teams": [
+    {
+     "name": "BC Zenit Saint Petersburg",
+     "country": "Russia",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 23,559,000 €, salary budget 17,465,933 €",
+      "24/25: budget 19,026,000 €, salary budget 14,981,367 €",
+      "player rows: 26/27 (4), 25/26 (2), 23/24 (1)"
+     ]
+    },
+    {
+     "name": "Eskisehir Basket",
+     "country": "Turkey",
+     "sheet": [
+      "12/13: budget 1,800,000 €",
+      "player rows: 15/16 (1)"
+     ]
+    },
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 27/28 (1), 26/27 (5), 25/26 (7)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "491e230dba92",
+   "url": "https://basketnews.com/news-261209-maccabi-tel-aviv-expected-to-part-ways-with-daniel-theis.html#utm_medium=rss&utm_content=news",
+   "title": "Maccabi Tel Aviv expected to part ways with marquee offseason signing",
+   "site": "BasketNews.com",
+   "country": "Israel",
+   "published": "2026-12-14",
+   "found": "2026-12-14",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Theis has appeared in 13 EuroLeague games this season, averaging 7.2 points, 3.0 rebounds, and 1.5 assists.",
+    "Or a 50€ PS Store card or a jersey of your choice!",
+    "or a 50€ PS Store card or a jersey!"
+   ],
+   "amounts": [
+    "13 EuroLeague",
+    "50€"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Maccabi Tel Aviv",
+     "country": "Israel",
+     "sheet": [
+      "26/27: budget 44,602,070 €, salary budget 25,400,000 €",
+      "25/26: budget 26,000,000 €, salary budget 14,600,000 €",
+      "24/25: budget 19,000,000 €, salary budget 11,800,000 €",
+      "player rows: 97/98 (5), 26/27 (17), 25/26 (16)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "828c3fbc769c",
+   "url": "https://www.sdna.gr/mpasket/1496530_o-hronos-einai-i-monadiki-metagrafi-poy-den-mporei-na-kanei-o-paok",
+   "title": "Ο χρόνος είναι η μοναδική μεταγραφή που δεν μπορεί να κάνει ο ΠΑΟΚ",
+   "site": "SDNA",
+   "country": "Greece",
+   "published": "2026-12-14",
+   "found": "2026-12-14",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "μπατζετ"
+   ],
+   "snippets": [
+    "Υπάρχει, όμως, κάτι που δεν μπορεί να εξασφαλίσει κανένα μπάτζετ: ο χρόνος."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "664cf618a3dd",
+   "url": "https://meridiansport.rs/kosarka/zoran-lukic-pao-zvezda-2026/",
+   "title": "Zoran Lukić: Zvezda neukrotiva, Navara protiv Željka čeka drugačija vrsta šaha",
+   "site": "Meridian Sport",
+   "country": "Serbia",
+   "published": "2026-12-14",
+   "found": "2026-12-14",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "milion"
+   ],
+   "snippets": [
+    "Lukić je još jednom pokazao da košarku ne igraju samo milioni, već da je nešto ostalo za srce i petlju."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 27/28 (1), 26/27 (5), 25/26 (7)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Zoran Lukič",
+     "sheet": [
+      "15/16 Banvit B.K: 340,000 €",
+      "14/15 Banvit B.K: 315,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "0a6a4978b6d6",
    "url": "https://www.basketnews.lt/news-261206-dviguba-zalgirio-isvyka-ir-kibirksties-startas-antrajame-etape.html#utm_medium=rss&utm_content=news",
