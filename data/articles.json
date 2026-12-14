@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-14T16:31+00:00",
+ "updated": "2026-12-14T17:30+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 6,
-   "found": 3,
+   "checked": 0,
+   "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-14",
    "stop": "reached articles checked before"
   },
@@ -22,17 +22,18 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
-   "error": "HTTP 403 for https://basketnews.com/news/rss",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://basketnews.com/news/rss"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-14",
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Krepsinis.net",
    "checked": 1,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-14",
@@ -40,16 +41,16 @@
   },
   {
    "site": "15min 24sek",
-   "checked": 0,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "PianetaBasket",
-   "checked": 5,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -67,12 +68,12 @@
   },
   {
    "site": "Sport5",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-14",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketfaul",
@@ -87,10 +88,10 @@
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x74df01b4a2d0>, 'C",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-12",
+   "stop": "reached articles checked before"
   },
   {
    "site": "TrendBasket",
@@ -112,7 +113,16 @@
   },
   {
    "site": "Eurohoops GR",
-   "checked": 1,
+   "checked": 2,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-14",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Eurohoops TR",
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -120,17 +130,8 @@
    "stop": "reached articles checked before"
   },
   {
-   "site": "Eurohoops TR",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-13",
-   "stop": "reached articles checked before"
-  },
-  {
    "site": "Athletiko",
-   "checked": 12,
+   "checked": 8,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -139,7 +140,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 4,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -149,7 +150,7 @@
   {
    "site": "Sport24",
    "checked": 2,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-14",
@@ -157,7 +158,7 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 1,
+   "checked": 2,
    "found": 1,
    "error": "",
    "pages": 2,
@@ -167,7 +168,7 @@
   {
    "site": "Telesport",
    "checked": 1,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-14",
@@ -175,17 +176,17 @@
   },
   {
    "site": "Mozzart Sport",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-14",
+   "stop": "no older pages"
   },
   {
    "site": "Meridian Sport",
    "checked": 1,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-13",
@@ -229,22 +230,22 @@
   },
   {
    "site": "Bild Basketball",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball Sphere",
-   "checked": 11,
+   "checked": 3,
    "found": 0,
    "error": "",
-   "pages": 3,
+   "pages": 2,
    "oldest": "2026-12-14",
    "stop": "reached articles checked before",
-   "skipped_gambling": 9
+   "skipped_gambling": 1
   },
   {
    "site": "Basket.zoznam.sk",
@@ -266,20 +267,20 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-14",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball.hr",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-12-14",
+   "pages": 1,
+   "oldest": "",
    "stop": "reached articles checked before"
   },
   {
@@ -302,7 +303,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 15,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -329,10 +330,10 @@
   },
   {
    "site": "Gigantes",
-   "checked": 0,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-13",
    "stop": "reached articles checked before"
   },
@@ -392,12 +393,12 @@
   },
   {
    "site": "Palco23",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-10",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "MaxiBasket",
@@ -428,16 +429,16 @@
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "LRT sportas",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -446,7 +447,7 @@
   },
   {
    "site": "ONE",
-   "checked": 3,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -455,12 +456,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Lucentum Blogging",
@@ -475,10 +476,10 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x74df024bcd40>, 'Conn",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-01",
+   "stop": "reached start date"
   },
   {
    "site": "Sportime",
@@ -491,6 +492,243 @@
   }
  ],
  "items": [
+  {
+   "id": "1ef8d9eca83d",
+   "url": "https://www.15min.lt/24sek/naujiena/europa/zalgiris-atsidure-nba-europe-akiratyje-aisku-kuo-suzavejo-kaunieciai-874-2828744?utm_source=rssfeed_24sek&utm_medium=rss&utm_campaign=rssfeed",
+   "title": "„Žalgiris“ atsidūrė „NBA Europe“ akiratyje: aišku, kuo sužavėjo kauniečiai",
+   "site": "15min 24sek",
+   "country": "Lithuania",
+   "published": "2026-12-14",
+   "found": "2026-12-14",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "milijon"
+   ],
+   "snippets": [
+    "Lietuvoje gyvena keli milijonai žmonių, o Kaunas nėra didelis miestas."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Žalgiris Kaunas",
+     "country": "Lithuania",
+     "sheet": [
+      "98/99: budget 910,747 €",
+      "26/27: budget 28,600,000 €, salary budget 19,700,000 €",
+      "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
+      "player rows: 26/27 (5), 25/26 (15), 24/25 (15)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "1f9e6841f627",
+   "url": "https://www.sport24.gr/basket/euroleague-basketball/stin-porta-tis-exodou-apo-ton-erithro-astera-o-tzarent-batler-plisiazei-sti-xapoel-tel-aviv-simfona-me-serviko-dimosievma/",
+   "title": "Στην πόρτα της εξόδου από τον Ερυθρό Αστέρα ο Τζάρεντ Μπάτλερ – Πλησιάζει στη Χάποελ Τελ Αβίβ, σύμφωνα με σέρβικο δημοσίευμα",
+   "site": "Sport24",
+   "country": "Greece",
+   "published": "2026-12-14",
+   "found": "2026-12-14",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "δολαρι",
+    "εκατομμυρ",
+    "ευρω"
+   ],
+   "snippets": [
+    "Το δημοσίευμα κάνει εξίσου λόγο για buyout ύψους ενός εκατομμυρίου δολαρίων (σ.σ.",
+    "930.000 ευρώ), προκειμένου ο Αμερικανός γκαρντ να μείνει ελεύθερος."
+   ],
+   "amounts": [
+    "930.000 ευρώ"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "1fc9d8c7c62c",
+   "url": "https://www.gazzetta.gr/basketball/basketball-champions-league/2595157/aek-talaiporia-stoys-17-kai-ta-hionia-tis-finlandias",
+   "title": "Ταλαιπωρία στους -17 και τα χιόνια της Φινλανδίας για την ΑΕΚ",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-12-14",
+   "found": "2026-12-14",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Οι άνθρωποι των Φινλανδων ζήτησαν από την αποστολή της ΑΕΚ να πάει με τα πόδια απο το ξενοδοχείο στο γήπεδο (στους -17 βαθμούς και με χιόνια στους δρόμους) και ενώ η απόσταση ήταν περίπου 1 χιλιόμετρο."
+   ],
+   "amounts": [
+    "1 χιλιόμετρο"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "f19e8dbf6e95",
+   "url": "https://telesport.rs/2026/12/14/batler-odlazi-poznato-i-gde-i-za-koliko/",
+   "title": "Batler odlazi, poznato i gde i za koliko?! - Telesport",
+   "site": "Telesport",
+   "country": "Serbia",
+   "published": "2026-12-14",
+   "found": "2026-12-14",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "dolar",
+    "milion"
+   ],
+   "snippets": [
+    "Dodaje se da je u pitanju obeštećenje od milion dolara."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 27/28 (1), 26/27 (5), 25/26 (7)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "aaf05df5811d",
+   "url": "https://www.mozzartsport.com/kosarka/vesti/hapoel-zeli-dzonsa-ili-batlera-zvezda-ceni-obojicu-po-2000000/561319",
+   "title": "Hapoel želi Džonsa ili Batlera, Zvezda ceni obojicu po 2.000.000 | Mozzart Sport",
+   "site": "Mozzart Sport",
+   "country": "Serbia",
+   "published": "2026-12-14",
+   "found": "2026-12-14",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "dolar"
+   ],
+   "snippets": [
+    "Prema nezvaničnim informacijama, Crvena zvezda trenutno traži 2.000.000 dolara za slobodu bilo kog od ove dvojice igrača, informaciju koju je objavio i Sport Klub."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 27/28 (1), 26/27 (5), 25/26 (7)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "c471eef718ed",
+   "url": "https://meridiansport.rs/kosarka/hapoel-batler-dzons-janaj-zvezda/",
+   "title": "Vlasnik Hapoela: Volim Batlera, neverovatan igrač",
+   "site": "Meridian Sport",
+   "country": "Serbia",
+   "published": "2026-12-14",
+   "found": "2026-12-14",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "milion",
+    "ugovor"
+   ],
+   "snippets": [
+    "Ali ima opciju da na leto izađe iz ugovora, a Crvena zvezda trenutno traži dva miliona na ime obeštećenja “, rekao je Janaj za naš portal."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 27/28 (1), 26/27 (5), 25/26 (7)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "1f253dff9f95",
+   "url": "https://www.gigantes.com/liga-endesa/cuentas-copa-del-rey-zona-gigantes/",
+   "title": "Especial cuentas de la Copa del Rey: Nuevo episodio de Zona de Gigantes",
+   "site": "Gigantes",
+   "country": "Spain",
+   "published": "2026-12-14",
+   "found": "2026-12-14",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euros",
+    "sum of money"
+   ],
+   "snippets": [
+    "Suscríbete al Plan Baloncesto por tan solo 5,99 euros al mes."
+   ],
+   "amounts": [
+    "5,99 euros"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Valencia Basket",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 48,000,000 €, salary budget 28,000,000 €",
+      "25/26: budget 44,300,000 €, salary budget 19,000,000 €",
+      "24/25: budget 26,950,000 €, salary budget 17,000,000 €",
+      "player rows: 26/27 (4), 25/26 (3), 24/25 (4)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "c4869cd41f7a",
    "url": "https://sportando.basketball/maccabi-idea-adama-sanogo-per-il-dopo-theis-serve-un-accordo-con-holon/",
