@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-14T13:34+00:00",
+ "updated": "2026-12-14T14:33+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -13,44 +13,44 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-14",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "BasketNews.com",
    "checked": 3,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-14",
    "stop": "no older pages",
-   "skipped_nba": 1
+   "skipped_nba": 2
   },
   {
    "site": "Krepsinis.net",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "15min 24sek",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "PianetaBasket",
-   "checked": 4,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -68,7 +68,7 @@
   },
   {
    "site": "Sport5",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -77,12 +77,12 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basket Dergisi",
@@ -97,14 +97,14 @@
    "site": "TrendBasket",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-11-25",
-   "stop": "reached start date"
+   "error": "HTTPSConnectionPool(host='trendbasket.net', port=443): Read timed out. (read timeout=10)",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='trendbasket.net', port=443): Read timed out. (read tim"
   },
   {
    "site": "Eurohoops EN",
-   "checked": 1,
+   "checked": 2,
    "found": 1,
    "error": "",
    "pages": 2,
@@ -113,7 +113,7 @@
   },
   {
    "site": "Eurohoops GR",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -122,17 +122,17 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-13",
    "stop": "reached articles checked before"
   },
   {
    "site": "Athletiko",
-   "checked": 7,
-   "found": 0,
+   "checked": 19,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-14",
@@ -149,7 +149,7 @@
   },
   {
    "site": "Sport24",
-   "checked": 3,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -158,7 +158,7 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 3,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -167,7 +167,7 @@
   },
   {
    "site": "Telesport",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -176,8 +176,8 @@
   },
   {
    "site": "Mozzart Sport",
-   "checked": 2,
-   "found": 0,
+   "checked": 3,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-14",
@@ -189,7 +189,7 @@
    "found": 0,
    "error": "",
    "pages": 2,
-   "oldest": "2026-12-12",
+   "oldest": "2026-12-13",
    "stop": "reached articles checked before"
   },
   {
@@ -221,26 +221,26 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 1,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-09",
-   "stop": "reached articles checked before"
+   "stop": "reached start date"
   },
   {
    "site": "Bild Basketball",
-   "checked": 4,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball Sphere",
-   "checked": 1,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-14",
@@ -284,25 +284,25 @@
   },
   {
    "site": "Z Krainy NBA",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-12",
    "stop": "reached articles checked before"
   },
   {
    "site": "SportoweFakty",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-09",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sporx",
-   "checked": 7,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -311,7 +311,7 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -383,12 +383,12 @@
   },
   {
    "site": "Basket Europe",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Palco23",
@@ -428,17 +428,17 @@
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "LRT sportas",
-   "checked": 3,
-   "found": 1,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-11",
@@ -446,8 +446,8 @@
   },
   {
    "site": "ONE",
-   "checked": 9,
-   "found": 1,
+   "checked": 2,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-07",
@@ -486,11 +486,195 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-13",
+   "oldest": "2026-12-14",
    "stop": "reached articles checked before"
   }
  ],
  "items": [
+  {
+   "id": "acf00cfbb4df",
+   "url": "https://www.eurohoops.net/en/euroleague/2049564/arnas-butkevicius-injury-update-zalgiris-euroleague/",
+   "title": "Arnas Butkevicius faces four weeks on the sidelines after practice injury",
+   "site": "Eurohoops EN",
+   "country": "Lithuania",
+   "published": "2026-12-14",
+   "found": "2026-12-14",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "A right foot injury to 34-year-old Arnas Butkevicius limits Zalgiris options in the 2026–27 EuroLeague Regular Season",
+    "Prior to the setback, the 34-year-old combo forward had been a reliable contributor in the rotation throughout the 2026–27 EuroLeague Regular Season."
+   ],
+   "amounts": [
+    "27 EuroLeague"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "Žalgiris Kaunas",
+     "country": "Lithuania",
+     "sheet": [
+      "98/99: budget 910,747 €",
+      "26/27: budget 28,600,000 €, salary budget 19,700,000 €",
+      "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
+      "player rows: 26/27 (5), 25/26 (15), 24/25 (15)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Arnas Butkevičius",
+     "sheet": [
+      "25/26 Žalgiris Kaunas: 350,000 €",
+      "24/25 Žalgiris Kaunas: 300,000 €",
+      "23/24 Žalgiris Kaunas: 350,000 €",
+      "22/23 Žalgiris Kaunas: 230,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "f238acd213c7",
+   "url": "https://www.athletiko.gr/o-makintair-den-xechna-ti-servia-se-dimoprasia-fanela-toy-gia-ti-foniki-ekrixi-sti-servia-122509",
+   "title": "Ο ΜακΙντάιρ δεν ξεχνά τη Σερβία: Σε δημοπρασία φανέλα του για τη φονική έκρηξη | Athletiko",
+   "site": "Athletiko",
+   "country": "Greece",
+   "published": "2026-12-14",
+   "found": "2026-12-14",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Τα ξημερώματα του Σαββάτου (12/12), στη Σερβία, σημειώθηκε μία ισχυρή και φονική έκρηξη σε εργοστάσιο με εκρηκτικές ύλες, περίπου 30 χιλιόμετρα μακριά από το Βελιγράδι."
+   ],
+   "amounts": [
+    "30 χιλιόμετρα"
+   ],
+   "seasons": [
+    "25/26"
+   ],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "b81d1b8d8344",
+   "url": "https://www.mozzartsport.com/kosarka/vesti/vreme-velikih-izazova-evroligasi-oblecu-oko-malog-kalemegdana-sve-zavisi-od-zvezde/561296",
+   "title": "Vreme velikih izazova: Evroligaši obleću oko Malog Kalemegdana, sve zavisi od Zvezde | Mozzart Sport",
+   "site": "Mozzart Sport",
+   "country": "Serbia",
+   "published": "2026-12-14",
+   "found": "2026-12-14",
+   "type": [
+    "Budget",
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "budzet",
+    "dolar",
+    "ugovor",
+    "zarada"
+   ],
+   "snippets": [
+    "Opet, nedavno je Sport klub objavio dokumentaciju prema kojoj su Crvena zvezda i Partizan početkom novembra zatražili dodatnih 259.600.000 dinara iz budžeta Grada Beograda za realizaciju takmičarske sezone 2026/27.",
+    "U prethodnom periodu moglo je da se čuje i da je na Malom Kalemegdanu bilo određenih kašnjenja u isplati zarada, što je, prema nezvaničnim informacijama, u međuvremenu regulisano.",
+    "Priče o tome da u ugovoru ima izlaznu klauzulu od 450.000 dolara, prema nezvaničnim informacijama, nisu tačne."
+   ],
+   "amounts": [],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 27/28 (1), 26/27 (5), 25/26 (7)"
+     ]
+    },
+    {
+     "name": "KK Partizan",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 28,000,000 €, salary budget 18,000,000 €",
+      "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
+      "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
+      "player rows: 97/98 (1), 27/28 (1), 26/27 (7)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "da156e183e08",
+   "url": "https://basketballsphere.com/en/did-zalgiris-build-this-team-for-tomas-masiulis/",
+   "title": "Did Zalgiris build this team for Tomas Masiulis?",
+   "site": "Basketball Sphere",
+   "country": "Lithuania",
+   "published": "2026-12-14",
+   "found": "2026-12-14",
+   "type": [
+    "Budget",
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "budget",
+    "deal worth",
+    "million",
+    "sum of money"
+   ],
+   "snippets": [
+    "What should have concerned the club was how often its coach might have to make the same call on a player who had signed a two-year deal worth a reported €5 million.",
+    "By September, Zalgiris had brought Valanciunas back from the NBA , signed Edwards and announced a record budget of €28.8 million ."
+   ],
+   "amounts": [
+    "€5 million",
+    "€28.8 million"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Žalgiris Kaunas",
+     "country": "Lithuania",
+     "sheet": [
+      "98/99: budget 910,747 €",
+      "26/27: budget 28,600,000 €, salary budget 19,700,000 €",
+      "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
+      "player rows: 26/27 (5), 25/26 (15), 24/25 (15)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Tomas Masiulis",
+     "sheet": [
+      "25/26 Žalgiris Kaunas: 300,000 €",
+      "07/08 Arka Gdynia: 300,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "826af7a931a6",
    "url": "https://basketnews.com/news-261227-zalgiris-lose-key-forward-indefinitely-due-to-injury.html#utm_medium=rss&utm_content=news",
