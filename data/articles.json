@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T20:27+00:00",
+ "updated": "2026-12-14T21:26+00:00",
  "warnings": [],
  "run": [
   {
@@ -13,21 +13,22 @@
   },
   {
    "site": "BasketNews.lt",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-14",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "BasketNews.com",
    "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-14",
-   "stop": "no older pages"
-  },
-  {
-   "site": "BasketNews.com",
-   "checked": 2,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-14",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Krepsinis.net",
@@ -40,12 +41,12 @@
   },
   {
    "site": "15min 24sek",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "PianetaBasket",
@@ -67,42 +68,15 @@
   },
   {
    "site": "Sport5",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-14",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketfaul",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-12",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Basket Dergisi",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-12",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "TrendBasket",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-11-25",
-   "stop": "reached start date"
-  },
-  {
-   "site": "Eurohoops EN",
    "checked": 0,
    "found": 0,
    "error": "",
@@ -111,9 +85,36 @@
    "stop": "reached articles checked before"
   },
   {
+   "site": "Basket Dergisi",
+   "checked": 0,
+   "found": 0,
+   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7cf2483d3920>, 'C",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
+  },
+  {
+   "site": "TrendBasket",
+   "checked": 0,
+   "found": 0,
+   "error": "HTTPSConnectionPool(host='trendbasket.net', port=443): Read timed out. (read timeout=10)",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='trendbasket.net', port=443): Read timed out. (read tim"
+  },
+  {
+   "site": "Eurohoops EN",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-13",
+   "stop": "reached articles checked before"
+  },
+  {
    "site": "Eurohoops GR",
    "checked": 2,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-14",
@@ -130,7 +131,7 @@
   },
   {
    "site": "Athletiko",
-   "checked": 13,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -139,7 +140,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 9,
+   "checked": 5,
    "found": 1,
    "error": "",
    "pages": 2,
@@ -148,7 +149,7 @@
   },
   {
    "site": "Sport24",
-   "checked": 3,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -157,19 +158,19 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 6,
-   "found": 1,
+   "checked": 2,
+   "found": 0,
    "error": "",
-   "pages": 3,
+   "pages": 2,
    "oldest": "2026-12-13",
    "stop": "reached articles checked before"
   },
   {
    "site": "Telesport",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-14",
    "stop": "reached articles checked before"
   },
@@ -184,16 +185,16 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-13",
    "stop": "reached articles checked before"
   },
   {
    "site": "Encestando",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -202,46 +203,46 @@
   },
   {
    "site": "Marca",
-   "checked": 2,
-   "found": 2,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-10",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sportacentrs",
-   "checked": 1,
-   "found": 1,
+   "checked": 4,
+   "found": 2,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-09",
    "stop": "reached start date"
   },
   {
    "site": "Bild Basketball",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-13",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Basketball Sphere",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
+   "oldest": "2026-12-13",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Basketball Sphere",
+   "checked": 1,
+   "found": 1,
+   "error": "",
+   "pages": 2,
    "oldest": "2026-12-14",
    "stop": "reached articles checked before"
   },
@@ -292,16 +293,16 @@
   },
   {
    "site": "SportoweFakty",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-09",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-10",
+   "stop": "no older pages"
   },
   {
    "site": "Sporx",
-   "checked": 8,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -310,7 +311,7 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -436,17 +437,17 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-11",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "ONE",
-   "checked": 4,
-   "found": 1,
+   "checked": 5,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-07",
@@ -454,12 +455,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Lucentum Blogging",
@@ -474,15 +475,15 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-01",
-   "stop": "reached start date"
+   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7cf2443c83e0>, 'Conn",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
   },
   {
    "site": "Sportime",
-   "checked": 4,
-   "found": 2,
+   "checked": 3,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-14",
@@ -490,6 +491,210 @@
   }
  ],
  "items": [
+  {
+   "id": "693eac69f4a7",
+   "url": "https://www.sdna.gr/mpasket/1496763_erythros-asteras-oikonomiko-metopo-poy-mporei-na-ferei-allages-me-tzooyns-kai",
+   "title": "Ερυθρός Αστέρας: Το οικονομικό μέτωπο που μπορεί να φέρει αλλαγές με Τζόουνς και Μπάτλερ",
+   "site": "SDNA",
+   "country": "Greece",
+   "published": "2026-12-14",
+   "found": "2026-12-14",
+   "type": [
+    "Budget",
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "αποδοχ",
+    "δολαρι",
+    "εκατομμυρ",
+    "ευρω",
+    "μισθ",
+    "προυπολογισμ",
+    "συμβολαι"
+   ],
+   "snippets": [
+    "Το σερβικό Sport Klub δημοσίευσε πρόσφατα έγγραφα, σύμφωνα με τα οποία ο Ερυθρός Αστέρας και η Παρτίζαν ζήτησαν στις αρχές Νοεμβρίου επιπλέον 259,6 εκατομμύρια σερβικά δηνάρια από τον προϋπολογισμό του Δήμου Βελιγραδίου, προκειμένου να χρηματοδοτήσουν τις αγωνιστικές τους υποχρεώσεις για τη σεζόν…",
+    "Παράλληλα, τις τελευταίες εβδομάδες υπήρξαν αναφορές για καθυστερήσεις στην καταβολή μισθών στον Ερυθρό Αστέρα, ένα ζήτημα που, σύμφωνα με τις πληροφορίες, έχει πλέον διευθετηθεί.",
+    "Ωστόσο, σύμφωνα με τις πληροφορίες μας, τα δημοσιεύματα που κάνουν λόγο για ρήτρα αποδέσμευσης ύψους 450.000 δολαρίων στο συμβόλαιο του Τζόουνς δεν ανταποκρίνονται στην πραγματικότητα."
+   ],
+   "amounts": [
+    "259,6 εκατομμύρια",
+    "141,6 εκατομμύρια",
+    "118 εκατομμύρια"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false,
+   "relay": "Mozzart Sport"
+  },
+  {
+   "id": "e0bec2a3ded3",
+   "url": "https://telesport.rs/2026/12/14/janaj-potvrdio-da-se-pregovara-sa-zvezdom-oko-dvojice/",
+   "title": "Janaj potvrdio da se pregovara sa Zvezdom oko dvojice! - Telesport",
+   "site": "Telesport",
+   "country": "Serbia",
+   "published": "2026-12-14",
+   "found": "2026-12-14",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "dolar",
+    "milion"
+   ],
+   "snippets": [
+    "Na Malom Kalemegdanu se nadaju da će za Batlera ili Džonsa dobiti dva miliona dolara i time stabilizovati finansijsku situaciju."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 27/28 (1), 26/27 (5), 25/26 (7)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "85878632a769",
+   "url": "http://sportacentrs.com/basketbols/damas/14122026-pazudusas_perles_labdaribas_spele_iekraj_",
+   "title": "\"Pazudušās pērles\" labdarības spēlē iekrāj 3150 eiro",
+   "site": "Sportacentrs",
+   "country": "Latvia",
+   "published": "2026-12-14",
+   "found": "2026-12-14",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "eiro"
+   ],
+   "snippets": [
+    "&quot;Pazudušās pērles&quot; savāc 3150 eiro labdarības maratonam &quot;Dod pieci&quot;",
+    "“Pazudušo pērļu” atbalstītāji – Siguldas būvfirma “Ecsoen” un IT uzņēmums “Adaptive” – par katru mājinieču gūto punktu apņēmās ziedot 50 eiro labdarības maratonam “Dod pieci”.",
+    "Uzvarētājas guva 63 punktus, sakrājot 3150 eiro."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "b3c4b218b041",
+   "url": "http://sportacentrs.com/basketbols/eirokausi/14122026-eiroliga_apstiprina_jaunu_formatu_speles_",
+   "title": "Eirolīga apstiprina jaunu formātu, spēles drīzumā atgriezīsies Izraēlā",
+   "site": "Sportacentrs",
+   "country": "Latvia",
+   "published": "2026-12-14",
+   "found": "2026-12-14",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "eiro"
+   ],
+   "snippets": [
+    "Eirolīga paredz, ka desmit gadu laikā klubiem tiks sadalīti 3.4 miljardi eiro."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "6ecabaec59f3",
+   "url": "https://basketballsphere.com/en/euroleague-stars-plus-minus-on-off-rankings/",
+   "title": "EuroLeague stars who make the biggest difference: Two stats tell the story",
+   "site": "Basketball Sphere",
+   "country": "Greece",
+   "published": "2026-12-14",
+   "found": "2026-12-14",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Only players who have appeared in at least 10 EuroLeague games this season are included in the ranking.",
+    "Only players who have appeared in at least 10 EuroLeague games this season are included in the ranking."
+   ],
+   "amounts": [
+    "10 EuroLeague"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "Olympiacos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "26/27: budget 48,000,000 €, salary budget 35,060,000 €",
+      "25/26: budget 44,000,000 €, salary budget 32,600,000 €",
+      "24/25: budget 43,502,143 €, salary budget 29,000,000 €",
+      "player rows: 99/00 (4), 98/99 (4), 97/98 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "ac8d3fc07b70",
+   "url": "https://sportime.gr/basket/euroleague-o-alafouzos-dini-203-ekat-ke-i-marinakis-vardinogiannis-kiriakou-210?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+   "title": "EuroLeague: Ο Αλαφούζος δίνει 203 εκατ. και οι Μαρινάκης, Βαρδινογιάννης, Κυριακού 210!",
+   "site": "Sportime",
+   "country": "Greece",
+   "published": "2026-12-14",
+   "found": "2026-12-14",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "εισπραττ",
+    "ευρω",
+    "συμβολαι"
+   ],
+   "snippets": [
+    "ευρώ του προηγούμενου συμβολαίου.",
+    "Με το 65% των τηλεοπτικών εσόδων να κατευθύνεται στην εγχώρια αγορά, οι δύο «αιώνιοι» θα μπορούσαν να εισπράττουν περισσότερα από 10 εκατ.",
+    "Ο Γιάννης Αλαφούζος προσφέρει 203 εκατ."
+   ],
+   "amounts": [
+    "203 εκατ",
+    "210 εκατ",
+    "10 εκατ",
+    "42 εκατ",
+    "14 εκατ"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "cdabedc30758",
    "url": "https://www.eurohoops.net/el/euroleague-el-2/2049752/evroligka-egkrithike-to-neo-format-me-24-omades-se-2-periferies-sintoma-i-teliki-apofasi-gia-ta-franchises/",
