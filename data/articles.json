@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T03:43+00:00",
+ "updated": "2026-12-14T04:42+00:00",
  "warnings": [],
  "run": [
   {
@@ -13,12 +13,12 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "BasketNews.com",
@@ -27,8 +27,7 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "no older pages"
   },
   {
    "site": "Krepsinis.net",
@@ -77,15 +76,6 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-12",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
    "error": "",
@@ -94,18 +84,27 @@
    "stop": "reached articles checked before"
   },
   {
+   "site": "Basket Dergisi",
+   "checked": 0,
+   "found": 0,
+   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7285db610410>, 'C",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
+  },
+  {
    "site": "TrendBasket",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-11-25",
-   "stop": "reached start date"
+   "error": "HTTPSConnectionPool(host='trendbasket.net', port=443): Read timed out. (read timeout=10)",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='trendbasket.net', port=443): Read timed out. (read tim"
   },
   {
    "site": "Eurohoops EN",
-   "checked": 2,
-   "found": 1,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-12",
@@ -171,8 +170,8 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-13",
-   "stop": "reached articles checked before"
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Mozzart Sport",
@@ -189,8 +188,8 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-12",
-   "stop": "reached articles checked before"
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Encestando",
@@ -203,12 +202,12 @@
   },
   {
    "site": "Marca",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Mundo Deportivo",
@@ -221,21 +220,21 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-08",
-   "stop": "reached articles checked before"
+   "stop": "reached start date"
   },
   {
    "site": "Bild Basketball",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basketball Sphere",
@@ -243,8 +242,8 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-13",
-   "stop": "reached articles checked before"
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Basket.zoznam.sk",
@@ -392,12 +391,12 @@
   },
   {
    "site": "Palco23",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-09",
-   "stop": "reached start date"
+   "stop": "no older pages"
   },
   {
    "site": "MaxiBasket",
@@ -446,21 +445,21 @@
   },
   {
    "site": "ONE",
-   "checked": 0,
-   "found": 0,
+   "checked": 7,
+   "found": 2,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-06",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Ynet sport",
-   "checked": 0,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-12",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-13",
+   "stop": "no older pages"
   },
   {
    "site": "Lucentum Blogging",
@@ -477,8 +476,8 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-01",
-   "stop": "reached start date"
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Sportime",
@@ -491,6 +490,54 @@
   }
  ],
  "items": [
+  {
+   "id": "94dd20632458",
+   "url": "https://www.one.co.il/Article/541621.html?ref=rss",
+   "title": "\"קשה למצוא את האנרגיות אחרי האכזבה של שישי\"",
+   "site": "ONE",
+   "country": "Israel",
+   "published": "2026-12-14",
+   "found": "2026-12-14",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "שקל"
+   ],
+   "snippets": [
+    "במועדון היו מרוצים מהיכולת שהציגו ג'ון דיברתולומאו, אושיי בריסט וג'יילן הורד שקלעו “סלים חשובים”, כפי שציינו אנשי הקבוצה."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "d175ae4bb103",
+   "url": "https://www.one.co.il/Article/541614.html?ref=rss",
+   "title": "הפועל ירושלים לא עוצרת: כל הניצחונות גדולים",
+   "site": "ONE",
+   "country": "Israel",
+   "published": "2026-12-14",
+   "found": "2026-12-14",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "שקל"
+   ],
+   "snippets": [
+    "הוא שחקן שקל לאמן אותו, ובעמדה מספר 2, בזכות הוורסטיליות שלו, הוא יהיה אפילו טוב יותר בעתיד."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "5e3c72aedfeb",
    "url": "https://www.eurohoops.net/en/euroleague/2049331/dain-dainja-to-barcelona-euroleague/",
