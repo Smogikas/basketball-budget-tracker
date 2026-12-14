@@ -1,42 +1,43 @@
 {
- "updated": "2026-12-14T09:37+00:00",
+ "updated": "2026-12-14T10:36+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
    "checked": 5,
-   "found": 0,
+   "found": 1,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-14",
-   "stop": "page 2 failed: HTTPSConnectionPool(host='sportando.basketball', port=443): Read timed out. (rea"
+   "stop": "reached articles checked before"
   },
   {
    "site": "BasketNews.lt",
-   "checked": 1,
+   "checked": 2,
    "found": 1,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-13",
+   "oldest": "2026-12-14",
    "stop": "no older pages"
   },
   {
    "site": "BasketNews.com",
-   "checked": 1,
-   "found": 1,
+   "checked": 2,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-14",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Krepsinis.net",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "15min 24sek",
@@ -49,8 +50,8 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 7,
-   "found": 1,
+   "checked": 6,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-11-30",
@@ -67,21 +68,21 @@
   },
   {
    "site": "Sport5",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-14",
+   "stop": "no older pages"
+  },
+  {
+   "site": "Basketfaul",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Basketfaul",
-   "checked": 2,
-   "found": 0,
-   "error": "",
-   "pages": 1,
    "oldest": "2026-12-12",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket Dergisi",
@@ -112,7 +113,7 @@
   },
   {
    "site": "Eurohoops GR",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -130,8 +131,8 @@
   },
   {
    "site": "Athletiko",
-   "checked": 8,
-   "found": 0,
+   "checked": 12,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-14",
@@ -139,7 +140,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 2,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -148,17 +149,17 @@
   },
   {
    "site": "Sport24",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-14",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 1,
-   "found": 0,
+   "checked": 4,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-13",
@@ -166,16 +167,16 @@
   },
   {
    "site": "Telesport",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-12-13",
-   "stop": "reached articles checked before"
+   "pages": 1,
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Mozzart Sport",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -184,12 +185,12 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-12-12",
-   "stop": "reached articles checked before"
+   "pages": 1,
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Encestando",
@@ -202,12 +203,12 @@
   },
   {
    "site": "Marca",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Mundo Deportivo",
@@ -229,22 +230,21 @@
   },
   {
    "site": "Bild Basketball",
-   "checked": 5,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
-   "stop": "no older pages",
-   "skipped_gambling": 1
+   "stop": "no older pages"
   },
   {
    "site": "Basketball Sphere",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-12-14",
-   "stop": "reached articles checked before"
+   "pages": 1,
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Basket.zoznam.sk",
@@ -293,12 +293,12 @@
   },
   {
    "site": "SportoweFakty",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-09",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sporx",
@@ -315,7 +315,7 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-13",
+   "oldest": "2026-12-14",
    "stop": "no older pages"
   },
   {
@@ -329,8 +329,8 @@
   },
   {
    "site": "Gigantes",
-   "checked": 2,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-13",
@@ -397,7 +397,8 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-12-10",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "MaxiBasket",
@@ -419,7 +420,7 @@
   },
   {
    "site": "Cronica Global Palco",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -437,16 +438,16 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-10",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-11",
+   "stop": "no older pages"
   },
   {
    "site": "ONE",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -455,7 +456,7 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -477,8 +478,8 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-01",
-   "stop": "reached start date"
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Sportime",
@@ -491,6 +492,157 @@
   }
  ],
  "items": [
+  {
+   "id": "85df7a45c2bc",
+   "url": "https://sportando.basketball/scaligera-verona-mike-tobey-verso-lunicaja-secondo-diario-sur-loperazione-e-sbloccata/",
+   "title": "Scaligera Verona, Mike Tobey verso l’Unicaja: secondo Diario Sur l’operazione è sbloccata - Sportando",
+   "site": "Sportando",
+   "country": "Italy",
+   "published": "2026-12-14",
+   "found": "2026-12-14",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "dollar"
+   ],
+   "snippets": [
+    "L’ostacolo era rappresentato dalla clausola d’uscita da 100.000 dollari , che Malaga ha cercato di ridurre: non è noto se il club spagnolo abbia pagato l’intera somma oppure ottenuto uno sconto."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Scaligera Basket Verona",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 6,500,000 €, salary budget 3,500,000 €",
+      "25/26: budget 5,064,000 €",
+      "24/25: budget 3,270,000 €",
+      "player rows: 26/27 (1)"
+     ]
+    },
+    {
+     "name": "Unicaja Malaga",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 19,000,000 €, salary budget 13,000,000 €",
+      "25/26: budget 17,000,000 €, salary budget 11,500,000 €",
+      "24/25: budget 15,200,000 €, salary budget 10,600,000 €",
+      "player rows: 25/26 (1), 19/20 (1), 17/18 (1)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Mike Tobey",
+     "sheet": [
+      "26/27 Scaligera Basket Verona: 220,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false,
+   "relay": "Diario Sur"
+  },
+  {
+   "id": "d26dfd3ec2f4",
+   "url": "https://www.basketnews.lt/news-261219-sernius-pagarsino-pokalbi-su-zalgirio-lyderiais.html#utm_medium=rss&utm_content=news",
+   "title": "Šernius pagarsino pokalbį su „Žalgirio“ lyderiais",
+   "site": "BasketNews.lt",
+   "country": "Lithuania",
+   "published": "2026-12-14",
+   "found": "2026-12-14",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Kalėdiniai rinkiniai nuo 49 €!"
+   ],
+   "amounts": [
+    "49 €"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "1ef903a21e49",
+   "url": "https://www.athletiko.gr/to-plano-toy-manoy-papadopoyloy-gia-tin-epomeni-mera-stin-eok-122448",
+   "title": "Το πλάνο του Μάνου Παπαδόπουλου για την επόμενη μέρα στην ΕΟΚ | Athletiko",
+   "site": "Athletiko",
+   "country": "Greece",
+   "published": "2026-12-14",
+   "found": "2026-12-14",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "ευρω"
+   ],
+   "snippets": [
+    "Ανεξάρτητος οικονομικός και διαχειριστικός έλεγχος για την περίοδο 2021–2026, ώστε να αποτυπωθεί κάθε ευρώ στα έσοδα, τα έξοδα και τις υποχρεώσεις."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "742851bb9545",
+   "url": "https://www.gazzetta.gr/basketball/basket-league/2595057/plano-toy-manoy-papadopoyloy-gia-tin-epomeni-mera-toy-ellinikoy",
+   "title": "Το πλάνο του Μάνου Παπαδόπουλου για την επόμενη μέρα του ελληνικού μπάσκετ: «Το μπάσκετ επιστρέφει στο παρκέ και τους ανθρώπους του»",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-12-14",
+   "found": "2026-12-14",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "ευρω"
+   ],
+   "snippets": [
+    "Ανεξάρτητος οικονομικός και διαχειριστικός έλεγχος για την περίοδο 2021–2026, ώστε να αποτυπωθεί κάθε ευρώ στα έσοδα, τα έξοδα και τις υποχρεώσεις."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "f88227762da1",
+   "url": "https://www.gigantes.com/mas-basket/mejores-libros-baloncesto-regalar-navidad-2026/",
+   "title": "Los mejores libros de baloncesto para regalar en Navidad",
+   "site": "Gigantes",
+   "country": "Spain",
+   "published": "2026-12-14",
+   "found": "2026-12-14",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "presupuest"
+   ],
+   "snippets": [
+    "En la tienda de Gigantes del Basket encontrarás propuestas para diferentes gustos, edades y presupuestos."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "f1fddb9891fc",
    "url": "https://www.basketnews.lt/news-261215-lfkl-blykstelejes-leksas-tikisi-didziausio-dalyviu-pazeminimo-istorijoje.html#utm_medium=rss&utm_content=news",
