@@ -53,5 +53,8 @@ one entry covers every ending (`biudzet` → biudžetas, biudžetą, biudžeto, 
 - The sheet must stay shared as "Anyone with the link can view", or the "In your sheet"
   column will be empty (the page will show a warning).
 - Sites that block automated readers show an error at the top of the page.
-- GitHub pauses scheduled workflows in repositories with no activity for 60 days. The daily
+- Scans run every hour, started by the "Hourly timer" workflow (one long job that starts a
+  scan, waits ~59 minutes, repeats, and restarts itself after five scans). GitHub's own
+  schedule (cron) often skips runs, so it is only a backup.
+- GitHub pauses scheduled workflows in repositories with no activity for 60 days. The hourly
   commits normally count as activity; if it ever stops, re-enable it in the Actions tab.

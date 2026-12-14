@@ -180,7 +180,7 @@ function render() {
     (!q || JSON.stringify([it.title, it.site, it.snippets, it.teams, it.players]).toLowerCase().includes(q)))
     .map((it, i) => [it, i]).sort((a, b) => (moneyOnly(a[0]) - moneyOnly(b[0])) || (a[1] - b[1])).map(x => x[0]);   // "only a sum of money" rows go last
   $("rows").innerHTML = list.map(row).join("") ||
-    `<tr><td colspan="6" class="empty">${items.length ? "Nothing matches these filters." : "No articles found yet. They will appear after the next daily scan."}</td></tr>`;
+    `<tr><td colspan="6" class="empty">${items.length ? "Nothing matches these filters." : "No articles found yet. They will appear after the next scan."}</td></tr>`;
   const open = items.filter(it => !rejected.has(it.id)).length;
   $("count").textContent = `${list.length} shown · ${open} to review`;
   const rej = items.filter(it => rejected.has(it.id)).length;

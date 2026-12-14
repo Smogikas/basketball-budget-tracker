@@ -698,6 +698,7 @@ class Rules:
                                      for p in kw_cfg.get("salary_ignore_phrases", []) if norm(p)]}
         self.nba_team_words = compile_keywords([w if w.endswith("$") else w + "$"
                                                 for w in kw_cfg.get("nba_team_words", [])])
+        self.kw_cfg = kw_cfg
         self.flags = compile_keywords(kw_cfg.get("flag_if_in_text", []))
         outlets = sorted(set(kw_cfg.get("relay_outlets", [])), key=len, reverse=True)
         phrases = sorted(set(kw_cfg.get("relay_phrases", [])), key=len, reverse=True)
@@ -709,7 +710,7 @@ class Rules:
             verbs = r"(?i:reports?|reported|revealed?|writes|wrote|claims|scrive|riporta|rivela|informa|inform[oó]|publica|public[oó]|desvela|rapporte|r[ée]v[èe]le|berichtet|pi[šs]e|ra[šs]o|podaje|γράφει|αναφέρει|сообщает|פרסם|דיווח)"
             # "according to Gazzetta" / "secondo la Prealpina" / "Gazzetta reports"
             self.relay_rx = re.compile(
-                rf"(?i:(?<!\w)(?:{ph}))\s*[:,]?\s*[«\"“']?{art}(?P<a>{o})(?![\w-])(?! (?:Monaco|Roma|Villeurbanne))"
+                rf"(?i:(?<!\w)(?:{ph}))\s*[:,]?(?:\s+[^\s.!?]+){{0,3}}?\s*[«\"“']?{art}(?P<a>{o})(?![\w-])(?! (?:Monaco|Roma|Villeurbanne))"
                 rf"|(?<![\w-])(?P<b>{o})(?![\w-])\s*(?:\([^)]{{0,40}}\)\s*)?{verbs}")
         self.basketball_words = compile_keywords(kw_cfg.get("basketball_words", []))
         self.skip_title = compile_keywords(kw_cfg.get("skip_if_in_title", []))
@@ -965,6 +966,12 @@ def main():
     warnings = []
     sites = [s for s in sites_cfg.get("sites", []) if s.get("enabled", True)]
     sheet = load_sheet(Fetcher(), warnings) if sites else SheetIndex([], [])
+    # one-word aliases that are NBA nicknames ("Lakers" -> Coachella Valley Lakers,
+    # "Bulls") would tag NBA stories with a small club from the sheet
+    nba_words = {norm(w.rstrip("$")) for w in rules.kw_cfg.get("nba_team_words", [])} if hasattr(rules, "kw_cfg") else set()
+    for w in nba_words & sheet.weak_aliases:
+        sheet.team_alias.pop(w, None)
+        sheet.weak_aliases.discard(w)
 
     # Different websites are read at the same time; each one slowly, one page at a time.
     pool = ThreadPoolExecutor(max_workers=8)
