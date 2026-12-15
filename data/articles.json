@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-15T13:11+00:00",
+ "updated": "2026-12-15T14:10+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 5,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -13,6 +13,15 @@
   },
   {
    "site": "BasketNews.lt",
+   "checked": 2,
+   "found": 2,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-15",
+   "stop": "no older pages"
+  },
+  {
+   "site": "BasketNews.com",
    "checked": 1,
    "found": 0,
    "error": "",
@@ -21,17 +30,8 @@
    "stop": "no older pages"
   },
   {
-   "site": "BasketNews.com",
-   "checked": 3,
-   "found": 1,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-15",
-   "stop": "no older pages"
-  },
-  {
    "site": "Krepsinis.net",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -40,17 +40,17 @@
   },
   {
    "site": "15min 24sek",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-13",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-14",
+   "stop": "no older pages"
   },
   {
    "site": "PianetaBasket",
-   "checked": 2,
-   "found": 0,
+   "checked": 5,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-01",
@@ -76,43 +76,43 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-13",
-   "stop": "reached articles checked before"
+   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7a8d0e007110>, 'C",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
   },
   {
    "site": "TrendBasket",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-11-25",
-   "stop": "reached start date"
+   "error": "HTTPSConnectionPool(host='trendbasket.net', port=443): Read timed out. (read timeout=10)",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='trendbasket.net', port=443): Read timed out. (read tim"
   },
   {
    "site": "Eurohoops EN",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-14",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -130,16 +130,17 @@
   },
   {
    "site": "Athletiko",
-   "checked": 15,
+   "checked": 8,
    "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_gambling": 1
   },
   {
    "site": "SDNA",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -148,7 +149,7 @@
   },
   {
    "site": "Sport24",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -157,7 +158,7 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 2,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -166,26 +167,26 @@
   },
   {
    "site": "Telesport",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-14",
    "stop": "reached articles checked before"
   },
   {
    "site": "Mozzart Sport",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-15",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Meridian Sport",
    "checked": 2,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-13",
@@ -202,35 +203,34 @@
   },
   {
    "site": "Marca",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-10",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sportacentrs",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 3,
+   "pages": 1,
    "oldest": "2026-12-09",
    "stop": "reached articles checked before"
   },
   {
    "site": "Bild Basketball",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -240,7 +240,7 @@
   {
    "site": "Basketball Sphere",
    "checked": 1,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-15",
@@ -284,10 +284,10 @@
   },
   {
    "site": "Z Krainy NBA",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-13",
    "stop": "reached articles checked before"
   },
@@ -302,12 +302,12 @@
   },
   {
    "site": "Sporx",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-15",
+   "stop": "no older pages"
   },
   {
    "site": "Walla Sport",
@@ -315,7 +315,7 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2025-09-26",
+   "oldest": "2026-12-15",
    "stop": "no older pages"
   },
   {
@@ -437,17 +437,17 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-11",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "ONE",
-   "checked": 7,
-   "found": 2,
+   "checked": 4,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-07",
@@ -475,10 +475,10 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-09",
-   "stop": "reached articles checked before"
+   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7a8d0edb98e0>, 'Conn",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
   },
   {
    "site": "Sportime",
@@ -486,11 +486,267 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-14",
+   "oldest": "2026-12-15",
    "stop": "reached articles checked before"
   }
  ],
  "items": [
+  {
+   "id": "40634d63dd1f",
+   "url": "https://www.basketnews.lt/news-261287-pareigu-neteko-dar-vienas-balciuno-bendrazygis.html#utm_medium=rss&utm_content=news",
+   "title": "Pareigų neteko dar vienas Balčiūno bendražygis",
+   "site": "BasketNews.lt",
+   "country": "Lithuania",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "tukstan"
+   ],
+   "snippets": [
+    "Jau 25 metus gyvuojanti Lietuvos moksleivių krepšinio lyga yra didžiausia šalies krepšinio lyga, kurios čempionatuose dalyvauja apie pusę tūkstančio komandų iš beveik penkiasdešimties Lietuvos miestų bei miestelių.",
+    "Amžiaus grupių nuo jauniausiųjų U12 iki vyriausiųjų U19 pirmenybėse rungtyniauja beveik 7 tūkst."
+   ],
+   "amounts": [
+    "7 tūkst"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "1922d55ef271",
+   "url": "https://www.basketnews.lt/news-261288-zalgirio-rungtynes-eurolygoje-per-kita-kanala.html#utm_medium=rss&utm_content=news",
+   "title": "„Žalgirio“ rungtynės Eurolygoje – per kitą kanalą",
+   "site": "BasketNews.lt",
+   "country": "Lithuania",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Kalėdiniai rinkiniai nuo 49 €!"
+   ],
+   "amounts": [
+    "49 €"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "d6794daa4563",
+   "url": "https://www.pianetabasket.com/mercato/scariolo-lascia-la-bc-roma-e-va-allhapoel-tel-aviv-venerdi-in-israele-per-definire-laccordo-milionario",
+   "title": "Scariolo lascia la BC Roma e va all'Hapoel Tel Aviv: venerdì in Israele per definire l'accordo milionario",
+   "site": "PianetaBasket",
+   "country": "Israel",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "milion"
+   ],
+   "snippets": [],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Hapoel Tel Aviv",
+     "country": "Israel",
+     "sheet": [
+      "26/27: budget 70,000,000 €, salary budget 43,700,000 €",
+      "25/26: budget 49,400,000 €, salary budget 31,400,000 €",
+      "24/25: budget 25,000,000 €, salary budget 15,700,000 €",
+      "player rows: 26/27 (22), 25/26 (23), 24/25 (17)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Sergio Scariolo",
+     "sheet": [
+      "25/26 Real Madrid Baloncesto: 1,500,000 €",
+      "10/11 BC Khimki Moscow: 800,000 €",
+      "09/10 BC Khimki Moscow: 700,000 €",
+      "08/09 BC Khimki Moscow: 422,500 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "5fd7f63d7709",
+   "url": "https://basketfaul.com.tr/gundem/darussafaka-dostlari-tek-yurek-cem-yilmaza-tesekkur-plaketi/",
+   "title": "Darüşşafaka Dostları Tek Yürek (Cem Yılmaz'a Teşekkür Plaketi) - Basketfaul",
+   "site": "Basketfaul",
+   "country": "Turkey",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Dört ilde, dokuz şubede 2 bin genç sporcuya ulaşan Darüşşafaka Spor Kulübü, 2027 yılında da devam edecek bağış kampanyasıyla daha fazla çocuğun sporla buluşmasına olanak sağlamayı ve Türk basketboluna yeni yetenekler kazandırmayı hedefliyor."
+   ],
+   "amounts": [
+    "2 bin"
+   ],
+   "seasons": [
+    "25/26"
+   ],
+   "teams": [
+    {
+     "name": "Darussafaka Basketbol",
+     "country": "Turkey",
+     "sheet": [
+      "24/25: budget 4,500,000 €, salary budget 3,200,000 €",
+      "23/24: budget 5,000,000 €, salary budget 3,300,000 €",
+      "20/21: salary budget 1,087,500 €",
+      "player rows: 23/24 (1), 22/23 (1), 18/19 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "8eae43d55cc1",
+   "url": "https://www.eurohoops.net/en/euroleague/2050065/sasha-vezenkov-out-olympiacos-at-paris-euroleague/",
+   "title": "Olympiacos takes cautious approach with Sasha Vezenkov for Paris game",
+   "site": "Eurohoops EN",
+   "country": "Greece",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Playing it safe to open a two-game week in the 2026–27 EuroLeague Regular Season, Olympiacos is leaning toward resting Sasha Vezenkov",
+    "Olympiacos head coach Giorgos Bartzokas is likely to keep Sasha Vezenkov out for Tuesday’s game against Paris in Round 17 of the 2026–27 EuroLeague Regular Season, taking a cautious approach to open a double-game week."
+   ],
+   "amounts": [
+    "27 EuroLeague"
+   ],
+   "seasons": [
+    "26/27",
+    "23/24"
+   ],
+   "teams": [
+    {
+     "name": "Olympiacos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "26/27: budget 48,000,000 €, salary budget 35,060,000 €",
+      "25/26: budget 44,000,000 €, salary budget 32,600,000 €",
+      "24/25: budget 43,502,143 €, salary budget 29,000,000 €",
+      "player rows: 99/00 (4), 98/99 (4), 97/98 (1)"
+     ]
+    },
+    {
+     "name": "Paris Basketball",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 30,858,000 €, salary budget 8,177,000 €",
+      "25/26: budget 28,883,000 €, salary budget 7,970,000 €",
+      "24/25: budget 18,885,000 €, salary budget 5,625,000 €",
+      "player rows: 26/27 (17), 25/26 (17), 24/25 (16)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Sasha Vezenkov",
+     "sheet": [
+      "26/27 Olympiacos B.C.: 3,696,000 €",
+      "25/26 Olympiacos B.C.: 3,700,000 €",
+      "24/25 Olympiacos B.C.: 3,800,000 €",
+      "22/23 Olympiacos B.C.: 1,200,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "4f7cf50b1c18",
+   "url": "https://meridiansport.rs/kosarka/marko-marinovic-intervju-australija/",
+   "title": "Marinović: U Australiji pobodena zastava Srbije, a iz mog Čačka su me oterali",
+   "site": "Meridian Sport",
+   "country": "Montenegro",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "budzet"
+   ],
+   "snippets": [
+    "Bogata zemlja, samo su mali budžeti."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Buducnost",
+     "country": "Montenegro",
+     "sheet": [
+      "26/27: budget 7,000,000 €, salary budget 5,400,000 €",
+      "25/26: budget 5,670,000 €, salary budget 4,200,000 €",
+      "24/25: budget 5,200,000 €, salary budget 3,800,000 €",
+      "player rows: 25/26 (1), 24/25 (1), 18/19 (10)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "9a7274803504",
+   "url": "https://www.one.co.il/Article/541776.html?ref=rss",
+   "title": "\"אני יו\"ר הפועל ת\"א ואני לא הולך לשום מקום\"",
+   "site": "ONE",
+   "country": "Israel",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "תקציב"
+   ],
+   "snippets": [
+    "״אני מטפל בהכל, אבל בפן המקצועי, תקציב והכנסות, ההחלטה הסופית היא בידיים של עופר״."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "b23b50ce0356",
    "url": "https://basketnews.com/news-261278-top-5-potential-euroleague-destinations-for-daniel-theis.html#utm_medium=rss&utm_content=news",
@@ -821,9 +1077,9 @@
      "country": "Lithuania",
      "sheet": [
       "98/99: budget 910,747 €",
-      "26/27: budget 28,600,000 €, salary budget 19,700,000 €",
+      "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 26/27 (5), 25/26 (15), 24/25 (15)"
+      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
      ]
     }
    ],
@@ -1911,9 +2167,9 @@
      "country": "Lithuania",
      "sheet": [
       "98/99: budget 910,747 €",
-      "26/27: budget 28,600,000 €, salary budget 19,700,000 €",
+      "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 26/27 (5), 25/26 (15), 24/25 (15)"
+      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
      ]
     }
    ],
@@ -4103,9 +4359,9 @@
      "country": "Lithuania",
      "sheet": [
       "98/99: budget 910,747 €",
-      "26/27: budget 28,600,000 €, salary budget 19,700,000 €",
+      "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 26/27 (5), 25/26 (15), 24/25 (15)"
+      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
      ]
     }
    ],
@@ -4832,9 +5088,9 @@
      "country": "Lithuania",
      "sheet": [
       "98/99: budget 910,747 €",
-      "26/27: budget 28,600,000 €, salary budget 19,700,000 €",
+      "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 26/27 (5), 25/26 (15), 24/25 (15)"
+      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
      ]
     }
    ],
@@ -4842,10 +5098,10 @@
     {
      "name": "Arnas Butkevičius",
      "sheet": [
+      "26/27 Žalgiris Kaunas: 400,000 €",
       "25/26 Žalgiris Kaunas: 350,000 €",
       "24/25 Žalgiris Kaunas: 300,000 €",
-      "23/24 Žalgiris Kaunas: 350,000 €",
-      "22/23 Žalgiris Kaunas: 230,000 €"
+      "23/24 Žalgiris Kaunas: 350,000 €"
      ]
     }
    ],
@@ -4968,9 +5224,9 @@
      "country": "Lithuania",
      "sheet": [
       "98/99: budget 910,747 €",
-      "26/27: budget 28,600,000 €, salary budget 19,700,000 €",
+      "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 26/27 (5), 25/26 (15), 24/25 (15)"
+      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
      ]
     }
    ],
@@ -5016,9 +5272,9 @@
      "country": "Lithuania",
      "sheet": [
       "98/99: budget 910,747 €",
-      "26/27: budget 28,600,000 €, salary budget 19,700,000 €",
+      "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 26/27 (5), 25/26 (15), 24/25 (15)"
+      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
      ]
     }
    ],
@@ -5198,9 +5454,9 @@
      "country": "Lithuania",
      "sheet": [
       "98/99: budget 910,747 €",
-      "26/27: budget 28,600,000 €, salary budget 19,700,000 €",
+      "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 26/27 (5), 25/26 (15), 24/25 (15)"
+      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
      ]
     }
    ],
@@ -5452,9 +5708,9 @@
      "country": "Lithuania",
      "sheet": [
       "98/99: budget 910,747 €",
-      "26/27: budget 28,600,000 €, salary budget 19,700,000 €",
+      "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 26/27 (5), 25/26 (15), 24/25 (15)"
+      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
      ]
     }
    ],
@@ -6305,9 +6561,9 @@
      "country": "Lithuania",
      "sheet": [
       "98/99: budget 910,747 €",
-      "26/27: budget 28,600,000 €, salary budget 19,700,000 €",
+      "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 26/27 (5), 25/26 (15), 24/25 (15)"
+      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
      ]
     }
    ],
@@ -6647,9 +6903,9 @@
      "country": "Lithuania",
      "sheet": [
       "98/99: budget 910,747 €",
-      "26/27: budget 28,600,000 €, salary budget 19,700,000 €",
+      "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 26/27 (5), 25/26 (15), 24/25 (15)"
+      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
      ]
     }
    ],
@@ -7212,9 +7468,9 @@
      "country": "Lithuania",
      "sheet": [
       "98/99: budget 910,747 €",
-      "26/27: budget 28,600,000 €, salary budget 19,700,000 €",
+      "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 26/27 (5), 25/26 (15), 24/25 (15)"
+      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
      ]
     }
    ],
@@ -7318,9 +7574,9 @@
      "country": "Lithuania",
      "sheet": [
       "98/99: budget 910,747 €",
-      "26/27: budget 28,600,000 €, salary budget 19,700,000 €",
+      "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 26/27 (5), 25/26 (15), 24/25 (15)"
+      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
      ]
     }
    ],
@@ -7554,9 +7810,9 @@
      "country": "Lithuania",
      "sheet": [
       "98/99: budget 910,747 €",
-      "26/27: budget 28,600,000 €, salary budget 19,700,000 €",
+      "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 26/27 (5), 25/26 (15), 24/25 (15)"
+      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
      ]
     }
    ],
@@ -7739,9 +7995,9 @@
      "country": "Lithuania",
      "sheet": [
       "98/99: budget 910,747 €",
-      "26/27: budget 28,600,000 €, salary budget 19,700,000 €",
+      "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 26/27 (5), 25/26 (15), 24/25 (15)"
+      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
      ]
     }
    ],
@@ -7867,9 +8123,9 @@
      "country": "Lithuania",
      "sheet": [
       "98/99: budget 910,747 €",
-      "26/27: budget 28,600,000 €, salary budget 19,700,000 €",
+      "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 26/27 (5), 25/26 (15), 24/25 (15)"
+      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
      ]
     }
    ],
@@ -8316,6 +8572,7 @@
     {
      "name": "Kaodirichi Akobundu - Ehiogu",
      "sheet": [
+      "26/27 Žalgiris Kaunas: 350,000 €",
       "24/25 Pallacanestro Varese: 73,600 €"
      ]
     }
@@ -8578,9 +8835,9 @@
      "country": "Lithuania",
      "sheet": [
       "98/99: budget 910,747 €",
-      "26/27: budget 28,600,000 €, salary budget 19,700,000 €",
+      "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 26/27 (5), 25/26 (15), 24/25 (15)"
+      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
      ]
     }
    ],
@@ -9440,9 +9697,9 @@
      "country": "Lithuania",
      "sheet": [
       "98/99: budget 910,747 €",
-      "26/27: budget 28,600,000 €, salary budget 19,700,000 €",
+      "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 26/27 (5), 25/26 (15), 24/25 (15)"
+      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
      ]
     }
    ],
@@ -9795,9 +10052,9 @@
      "country": "Lithuania",
      "sheet": [
       "98/99: budget 910,747 €",
-      "26/27: budget 28,600,000 €, salary budget 19,700,000 €",
+      "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 26/27 (5), 25/26 (15), 24/25 (15)"
+      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
      ]
     }
    ],
@@ -9805,10 +10062,10 @@
     {
      "name": "Arnas Butkevičius",
      "sheet": [
+      "26/27 Žalgiris Kaunas: 400,000 €",
       "25/26 Žalgiris Kaunas: 350,000 €",
       "24/25 Žalgiris Kaunas: 300,000 €",
-      "23/24 Žalgiris Kaunas: 350,000 €",
-      "22/23 Žalgiris Kaunas: 230,000 €"
+      "23/24 Žalgiris Kaunas: 350,000 €"
      ]
     },
     {
@@ -9989,9 +10246,9 @@
      "country": "Lithuania",
      "sheet": [
       "98/99: budget 910,747 €",
-      "26/27: budget 28,600,000 €, salary budget 19,700,000 €",
+      "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 26/27 (5), 25/26 (15), 24/25 (15)"
+      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
      ]
     }
    ],
