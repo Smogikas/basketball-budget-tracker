@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T17:07+00:00",
+ "updated": "2026-12-15T18:06+00:00",
  "warnings": [],
  "run": [
   {
@@ -24,19 +24,19 @@
    "site": "BasketNews.com",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
+   "error": "HTTP 403 for https://basketnews.com/news/rss",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTP 403 for https://basketnews.com/news/rss"
   },
   {
    "site": "Krepsinis.net",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-14",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "15min 24sek",
@@ -49,7 +49,7 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 0,
+   "checked": 9,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -67,30 +67,30 @@
   },
   {
    "site": "Sport5",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-15",
+   "stop": "no older pages"
   },
   {
    "site": "Basketfaul",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-13",
-   "stop": "reached articles checked before"
+   "error": "HTTP 403 for https://basketfaul.com.tr/sitemap-news.xml",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTP 403 for https://basketfaul.com.tr/sitemap-news.xml"
   },
   {
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-13",
-   "stop": "reached articles checked before"
+   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x752038e6a2a0>, 'C",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
   },
   {
    "site": "TrendBasket",
@@ -103,69 +103,6 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-14",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Eurohoops GR",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Eurohoops TR",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-14",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Athletiko",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "SDNA",
-   "checked": 4,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-14",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Sport24",
-   "checked": 2,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-15",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Gazzetta.gr",
-   "checked": 9,
-   "found": 0,
-   "error": "",
-   "pages": 3,
-   "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Telesport",
    "checked": 1,
    "found": 1,
    "error": "",
@@ -174,13 +111,76 @@
    "stop": "reached articles checked before"
   },
   {
-   "site": "Mozzart Sport",
+   "site": "Eurohoops GR",
+   "checked": 5,
+   "found": 1,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-15",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Eurohoops TR",
+   "checked": 1,
+   "found": 1,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-14",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Athletiko",
+   "checked": 17,
+   "found": 1,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-15",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "SDNA",
+   "checked": 8,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-14",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Sport24",
+   "checked": 5,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-15",
+   "stop": "no older pages"
+  },
+  {
+   "site": "Gazzetta.gr",
+   "checked": 13,
+   "found": 0,
+   "error": "",
+   "pages": 3,
+   "oldest": "2026-12-15",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Telesport",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "",
-   "stop": "reached articles checked before"
+   "stop": "no more pages"
+  },
+  {
+   "site": "Mozzart Sport",
+   "checked": 3,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-15",
+   "stop": "no older pages"
   },
   {
    "site": "Meridian Sport",
@@ -188,8 +188,8 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-14",
-   "stop": "reached articles checked before"
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Encestando",
@@ -202,12 +202,12 @@
   },
   {
    "site": "Marca",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Mundo Deportivo",
@@ -220,10 +220,10 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 0,
-   "found": 0,
+   "checked": 4,
+   "found": 1,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-09",
    "stop": "reached start date"
   },
@@ -238,12 +238,12 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 1,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
+   "pages": 1,
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Basket.zoznam.sk",
@@ -274,11 +274,11 @@
   },
   {
    "site": "Basketball.hr",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-12-15",
+   "pages": 1,
+   "oldest": "",
    "stop": "reached articles checked before"
   },
   {
@@ -301,7 +301,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 2,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -310,7 +310,7 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -391,21 +391,21 @@
   },
   {
    "site": "Palco23",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-14",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "MaxiBasket",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-11-30",
-   "stop": "reached start date"
+   "error": "HTTP 503 for https://maxibasket.fr/feed/",
+   "pages": 0,
+   "oldest": "",
+   "stop": "site asked to slow down on page 1 (continues next run)"
   },
   {
    "site": "Cronica Vasca",
@@ -427,12 +427,12 @@
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "LRT sportas",
@@ -445,7 +445,7 @@
   },
   {
    "site": "ONE",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -454,12 +454,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-14",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Lucentum Blogging",
@@ -474,22 +474,224 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-09",
-   "stop": "reached articles checked before"
+   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x75203b7187d0>, 'Conn",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
   },
   {
    "site": "Sportime",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   }
  ],
  "items": [
+  {
+   "id": "4689dca05f4d",
+   "url": "https://www.eurohoops.net/en/euroleague/2050215/olympiacos-finalizing-deal-for-iraklis-wing-john-syllas/",
+   "title": "Olympiacos finalizing deal for Iraklis wing John Syllas",
+   "site": "Eurohoops EN",
+   "country": "Greece",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "The deal would cost Olympiacos €300,000 in buyout compensation."
+   ],
+   "amounts": [
+    "€300,000"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Iraklis B.C.",
+     "country": "Greece",
+     "sheet": [
+      "99/00: budget 3,075,314 €",
+      "26/27: budget 3,300,000 €, salary budget 2,200,000 €",
+      "25/26: budget 2,100,000 €, salary budget 1,400,000 €",
+      "player rows: 99/00 (5), 92/93 (1), 26/27 (1)"
+     ]
+    },
+    {
+     "name": "Olympiacos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "26/27: budget 48,000,000 €, salary budget 35,060,000 €",
+      "25/26: budget 44,000,000 €, salary budget 32,600,000 €",
+      "24/25: budget 43,502,143 €, salary budget 29,000,000 €",
+      "player rows: 99/00 (4), 98/99 (4), 97/98 (1)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Tyler Dorsey",
+     "sheet": [
+      "26/27 Olympiacos B.C.: 1,800,000 €",
+      "25/26 Olympiacos B.C.: 1,400,000 €",
+      "24/25 Olympiacos B.C.: 1,450,000 €",
+      "23/24 Fenerbahce Istanbul: 1,485,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "db2a6c3b3531",
+   "url": "https://www.eurohoops.net/el/euroleague-el-2/2050202/olimpiakos-perni-silas-apo-irakli/",
+   "title": "Ολυμπιακός: Παίρνει Σίλας από Ηρακλή!",
+   "site": "Eurohoops GR",
+   "country": "Greece",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "συμβολαι"
+   ],
+   "snippets": [
+    "Το “σπάσιμο” του συμβολαίου θα κοστίσει €300.000 ."
+   ],
+   "amounts": [
+    "€300.000"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Olympiacos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "26/27: budget 48,000,000 €, salary budget 35,060,000 €",
+      "25/26: budget 44,000,000 €, salary budget 32,600,000 €",
+      "24/25: budget 43,502,143 €, salary budget 29,000,000 €",
+      "player rows: 99/00 (4), 98/99 (4), 97/98 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "5213153e669b",
+   "url": "https://www.eurohoops.net/tr/euroleague-tr/2050216/olympiakos-forvet-rotasyonunu-yunanistan-liginden-guclendirdi/",
+   "title": "Olympiakos, Forvet Rotasyonunu Yunanistan Ligi’nden Güçlendirdi",
+   "site": "Eurohoops TR",
+   "country": "Greece",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "euro",
+    "sozlesme",
+    "sum of money"
+   ],
+   "snippets": [
+    "Oyuncunun sözleşme fesih bedelinin (buyout) 300.000 Euro olacağı belirtiliyor."
+   ],
+   "amounts": [
+    "300.000 Euro"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Iraklis B.C.",
+     "country": "Greece",
+     "sheet": [
+      "99/00: budget 3,075,314 €",
+      "26/27: budget 3,300,000 €, salary budget 2,200,000 €",
+      "25/26: budget 2,100,000 €, salary budget 1,400,000 €",
+      "player rows: 99/00 (5), 92/93 (1), 26/27 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "df150d80e3c1",
+   "url": "https://www.athletiko.gr/ayto-einai-to-symvolaio-meta-tin-epistrofi-toy-makkisik-ston-olympiako-122762",
+   "title": "Αυτό είναι το συμβόλαιο μετά την επιστροφή του ΜακΚίσικ στον Ολυμπιακό | Athletiko",
+   "site": "Athletiko",
+   "country": "Greece",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "αποδοχ",
+    "ευρω",
+    "συμβολαι",
+    "χιλιαδ"
+   ],
+   "snippets": [
+    "Ποιες θα είναι οι αποδοχές του έως το τέλος της φετινής σεζόν.",
+    "Οι Πειραιώτες πλήρωσαν το buy-out για να «σπάσουν» το συμβόλαιό του με την Τουρκ Τέλεκομ, δηλαδή λίγο πάνω από 120 χιλιάδες ευρώ , ενώ παράλληλα, τα βρήκαν σε όλα με τον Αμερικανό γκαρντ ως προς το συμβόλαιό του.",
+    "Συγκεκριμένα, για φέτος ο Σακίλ ΜακΚίσικ θα λάβει το υπόλοιπο του συμβολαίου του με την Τουρκ Τέλεκομ, δηλαδή 450 χιλιάδες ευρώ."
+   ],
+   "amounts": [
+    "120 χιλιάδες",
+    "450 χιλιάδες"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "a569bfe78258",
+   "url": "http://sportacentrs.com/hokejs/15122026-dalibai_sporta_pasakumos_planots_pieskirt",
+   "title": "Nozīmīgu sporta pasākumu atbalstam plānots piešķirt vairāk nekā divus miljonus eiro",
+   "site": "Sportacentrs",
+   "country": "Latvia",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Budget",
+    "Amount"
+   ],
+   "keywords": [
+    "budzet",
+    "eiro",
+    "miljon",
+    "sum of money"
+   ],
+   "snippets": [
+    "Kā skaidrots rīkojuma projektā, nākamā gada valsts budžeta likumprojekts tiks izskatīts Saeimā 2027.",
+    "gada sākumā, un kam;ēr tas nav stājies spēkā IZM un sporta organizācijām pieejami tikai pagaidu budžetā noteiktie ikmēneša līdzekļi.",
+    "gada pirmajos mēnešos jāveic dalības maksas, licences maksas, izmitināšanas avansu, aviopārvadājumu maksājumi, kuru apmērs un termiņi nav nodrošināmi pagaidu budžetā, savukārt daļa pasākumu rīkošanas tiesību un dalības tiesību iegūta pēc 2027."
+   ],
+   "amounts": [
+    "10 miljonus"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "edc999995f85",
    "url": "https://telesport.rs/2026/12/15/nedovic-tuzio-zvezdu-ovo-je-razlog/",
