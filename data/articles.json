@@ -1,20 +1,19 @@
 {
- "updated": "2026-12-15T19:05+00:00",
+ "updated": "2026-12-15T20:04+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 4,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-15",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "BasketNews.lt",
-   "checked": 1,
+   "checked": 2,
    "found": 1,
    "error": "",
    "pages": 1,
@@ -23,17 +22,18 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 0,
-   "found": 0,
-   "error": "HTTP 403 for https://basketnews.com/news/rss",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://basketnews.com/news/rss"
+   "checked": 9,
+   "found": 4,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-15",
+   "stop": "no older pages",
+   "skipped_nba": 3
   },
   {
    "site": "Krepsinis.net",
    "checked": 3,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
@@ -50,13 +50,12 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 10,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-02",
-   "stop": "reached start date",
-   "skipped_nba": 1
+   "stop": "reached start date"
   },
   {
    "site": "Israel Hayom",
@@ -69,7 +68,7 @@
   },
   {
    "site": "Sport5",
-   "checked": 1,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -78,7 +77,7 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -87,12 +86,12 @@
   },
   {
    "site": "Basket Dergisi",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7eb6c6bbf500>, 'C",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-07",
+   "stop": "reached articles checked before"
   },
   {
    "site": "TrendBasket",
@@ -105,25 +104,7 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 1,
-   "found": 1,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-14",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Eurohoops GR",
-   "checked": 3,
-   "found": 1,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Eurohoops TR",
-   "checked": 1,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -131,8 +112,26 @@
    "stop": "reached articles checked before"
   },
   {
+   "site": "Eurohoops GR",
+   "checked": 5,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-15",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Eurohoops TR",
+   "checked": 2,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-15",
+   "stop": "reached articles checked before"
+  },
+  {
    "site": "Athletiko",
-   "checked": 7,
+   "checked": 14,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -141,7 +140,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 7,
+   "checked": 10,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -150,8 +149,8 @@
   },
   {
    "site": "Sport24",
-   "checked": 1,
-   "found": 0,
+   "checked": 9,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
@@ -159,25 +158,25 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 4,
-   "found": 0,
+   "checked": 8,
+   "found": 1,
+   "error": "",
+   "pages": 3,
+   "oldest": "2026-12-15",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Telesport",
+   "checked": 3,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-15",
    "stop": "reached articles checked before"
   },
   {
-   "site": "Telesport",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
-  },
-  {
    "site": "Mozzart Sport",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -186,12 +185,12 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 0,
-   "found": 0,
+   "checked": 7,
+   "found": 1,
    "error": "",
-   "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "pages": 2,
+   "oldest": "2026-12-14",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Encestando",
@@ -209,10 +208,19 @@
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Mundo Deportivo",
+   "checked": 2,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-10",
+   "stop": "no older pages"
+  },
+  {
+   "site": "Sportacentrs",
    "checked": 0,
    "found": 0,
    "error": "",
@@ -221,32 +229,23 @@
    "stop": "reached start date"
   },
   {
-   "site": "Sportacentrs",
-   "checked": 12,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-09",
-   "stop": "reached start date",
-   "skipped_nba": 2
-  },
-  {
    "site": "Bild Basketball",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-14",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Basketball Sphere",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "oldest": "2026-12-14",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Basketball Sphere",
+   "checked": 4,
+   "found": 1,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-15",
+   "stop": "reached articles checked before",
+   "skipped_gambling": 2
   },
   {
    "site": "Basket.zoznam.sk",
@@ -414,19 +413,19 @@
    "site": "Cronica Vasca",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='cronicavasca.elespanol.com', port=443): Max retries exceeded with url: /rss/deportes/ (Caused by NewConnectionError(\"HTTPSConnection(host='cronicavasca.elespanol.com', port=4",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='cronicavasca.elespanol.com', port=443): Max retries ex"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-08-16",
+   "stop": "reached start date"
   },
   {
    "site": "Cronica Global Palco",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='cronicaglobal.elespanol.com', port=443): Max retries exceeded with url: /rss/culemania/palco/ (Caused by NewConnectionError(\"HTTPSConnection(host='cronicaglobal.elespanol.com",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='cronicaglobal.elespanol.com', port=443): Max retries e"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-04",
+   "stop": "reached start date"
   },
   {
    "site": "Real Olimpia Milano",
@@ -439,16 +438,16 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 0,
+   "checked": 5,
    "found": 0,
-   "error": "HTTP 403 for https://www.lrt.lt/naujienos/sportas?rss",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://www.lrt.lt/naujienos/sportas?rss"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-12",
+   "stop": "no older pages"
   },
   {
    "site": "ONE",
-   "checked": 1,
+   "checked": 8,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -457,12 +456,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-14",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Lucentum Blogging",
@@ -477,22 +476,495 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7eb6c4596db0>, 'Conn",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-09",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sportime",
-   "checked": 0,
-   "found": 0,
+   "checked": 4,
+   "found": 2,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   }
  ],
  "items": [
+  {
+   "id": "1fa1291f2aa7",
+   "url": "https://www.basketnews.lt/news-261292-serniaus-debiutas-pergalingas-zalgiris-nesekmiu-ruoza-nutrauke-kipre.html#utm_medium=rss&utm_content=news",
+   "title": "Šerniaus debiutas – pergalingas: „Žalgiris“ nesėkmių ruožą nutraukė Kipre",
+   "site": "BasketNews.lt",
+   "country": "Lithuania",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Kalėdiniai rinkiniai nuo 49 €!"
+   ],
+   "amounts": [
+    "49 €"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Žalgiris Kaunas",
+     "country": "Lithuania",
+     "sheet": [
+      "98/99: budget 910,747 €",
+      "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
+      "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
+      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "7d7b6fffa4f8",
+   "url": "https://basketnews.com/news-261311-aleksandar-djordjevic-misses-bahcesehirs-eurocup-game-due-to-illness.html#utm_medium=rss&utm_content=news",
+   "title": "Aleksandar Djordjevic misses Bahcesehir's EuroCup game due to illness",
+   "site": "BasketNews.com",
+   "country": "Turkey",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Or a 50€ PS Store card or a jersey of your choice!",
+    "or a 50€ PS Store card or a jersey!"
+   ],
+   "amounts": [
+    "50€"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Bahcesehir Koleji",
+     "country": "Turkey",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 13,000,000 €, salary budget 8,600,000 €",
+      "24/25: budget 9,000,000 €, salary budget 5,900,000 €",
+      "player rows: 26/27 (3), 25/26 (1), 24/25 (1)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Aleksandar Djordjevič",
+     "sheet": [
+      "97/98 FC Barcelona Basquet: 1,092,000 €",
+      "15/16 Panathinaikos B.C.: 500,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "835d06597c66",
+   "url": "https://basketnews.com/news-261307-jj-redick-puts-luka-doncic-alongside-victor-wembanyama-in-bold-defensive-claim.html#utm_medium=rss&utm_content=news",
+   "title": "JJ Redick puts Luka Doncic alongside Victor Wembanyama in bold defensive claim",
+   "site": "BasketNews.com",
+   "country": "",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Or a 50€ PS Store card or a jersey of your choice!",
+    "or a 50€ PS Store card or a jersey!"
+   ],
+   "amounts": [
+    "50€"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [
+    {
+     "name": "Victor Wembanyama",
+     "sheet": [
+      "22/23 Metropolitans Basketball Club: 250,000 €",
+      "21/22 ASVEL Basket: 180,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "11f223173d3c",
+   "url": "https://basketnews.com/news-261308-power-outage-anadolu-efes-partizan-mozzart-bet.html#utm_medium=rss&utm_content=news",
+   "title": "Bizarre scenes unfold as blackout halts EuroLeague clash",
+   "site": "BasketNews.com",
+   "country": "Turkey",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Or a 50€ PS Store card or a jersey of your choice!",
+    "or a 50€ PS Store card or a jersey!"
+   ],
+   "amounts": [
+    "50€"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Anadolu Efes S.K.",
+     "country": "Turkey",
+     "sheet": [
+      "97/98: budget 9,100,000 €",
+      "26/27: row exists, no amounts",
+      "25/26: budget 46,000,000 €, salary budget 31,000,000 €",
+      "player rows: 99/00 (1), 98/99 (1), 97/98 (4)"
+     ]
+    },
+    {
+     "name": "KK Partizan",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 28,000,000 €, salary budget 18,000,000 €",
+      "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
+      "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
+      "player rows: 97/98 (1), 27/28 (1), 26/27 (7)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Kevarrius Hayes",
+     "sheet": [
+      "27/28 KK Partizan: 1,300,000 €",
+      "26/27 KK Partizan: 1,300,000 €",
+      "25/26 AS Monaco Basket: 600,000 €",
+      "24/25 Paris Basketball: 450,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "e70a5cff3906",
+   "url": "https://basketnews.com/news-261304-jazz-star-rookie-darryn-peterson-sidelined-return-timeline-revealed.html#utm_medium=rss&utm_content=news",
+   "title": "Jazz star rookie Darryn Peterson sidelined, return timeline revealed",
+   "site": "BasketNews.com",
+   "country": "",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Or a 50€ PS Store card or a jersey of your choice!",
+    "or a 50€ PS Store card or a jersey!"
+   ],
+   "amounts": [
+    "50€"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "8c2916060ea9",
+   "url": "https://www.sport24.gr/basket/euroleague-basketball/olimpiakos-pari-entiposiaki-atmosfaira-apo-tous-filous-ton-erithrolefkon-sto-parisi-me-xiliades-erithrolefka-xartakia/",
+   "title": "Ολυμπιακός - Παρί: Εντυπωσιακή ατμόσφαιρα από τους φίλους των ερυθρολεύκων στο Παρίσι με χιλιάδες ερυθρόλευκα χαρτάκια",
+   "site": "Sport24",
+   "country": "Greece",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "χιλιαδ"
+   ],
+   "snippets": [
+    "Εντυπωσιακή ατμόσφαιρα δημιούργησαν οι φίλοι του Ολυμπιακού στο Παρίσι, με χιλιάδες ερυθρόλευκα χαρτάκια να γεμίζουν τις εξέδρες την ώρα του τζάμπολ.",
+    "Χιλιάδες ερυθρόλευκα χαρτάκια γέμισαν τον αέρα την ώρα του τζάμπολ, με τους οπαδούς των Πειραιωτών να δίνουν ξεχωριστό χρώμα στην αναμέτρηση."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "17df9c00f3a4",
+   "url": "https://www.gazzetta.gr/basketball/euroleague/2595522/olympiakos-syllas-gia-toy-hronoy-i-symfonia-kai-endiaferon-toy-paok",
+   "title": "Σύλλας για του... χρόνου: Η συμφωνία του Ολυμπιακού για τη μεταγραφή του και το ενδιαφέρον του ΠΑΟΚ που έτρεξε τις εξελίξεις",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "ευρω",
+    "χιλιαδ"
+   ],
+   "snippets": [
+    "Οι «ερυθρόλευκοι» θα δώσουν 300 χιλιάδες ευρώ για τον Σύλλας , ένα ποσό, πολύ μεγαλύτερο από το buy out που έχει ο παίκτης."
+   ],
+   "amounts": [
+    "300 χιλιάδες"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "d7775e742146",
+   "url": "https://telesport.rs/2026/12/15/nedovic-demantovao-je-tuzio-zvezdu/",
+   "title": "Nedović demantovao je tužio Zvezdu! - Telesport",
+   "site": "Telesport",
+   "country": "Serbia",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "zarade"
+   ],
+   "snippets": [
+    "Ekspresno je objavljen demant, ispostavilo se da Nemanja Nedović zapravo nije tužio Zvezdu za neisplaćene zarade.",
+    "Ekspresno je objavljen demant na Instagramu, ispostavilo se da Nemanja Nedović zapravo nije tužio Zvezdu za neisplaćene zarade."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [
+    {
+     "name": "Nemanja Nedovič",
+     "sheet": [
+      "25/26 AS Monaco Basket: 800,000 €",
+      "24/25 KK Crvena zvezda: 1,050,000 €",
+      "23/24 KK Crvena zvezda: 1,050,000 €",
+      "22/23 KK Crvena zvezda: 1,050,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "c701e4397aa4",
+   "url": "https://meridiansport.rs/kosarka/lukic-iraklis-olimpijakos-silas/",
+   "title": "Lukićev Iraklis blizu dogovora sa Olimpijakosom",
+   "site": "Meridian Sport",
+   "country": "Greece",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "evra",
+    "sum of money"
+   ],
+   "snippets": [
+    "Za prelazak 26-godišnjeg krila iz ekipe koju vodi Zoran Lukić, atinski crveno-beli platiće 300.000 evra na ime obeštećenja, ukoliko pregovori budu uspešno",
+    "Za prelazak 26-godišnjeg krila iz ekipe koju vodi Zoran Lukić , atinski crveno-beli platiće 300.000 evra na ime obeštećenja, ukoliko pregovori budu uspešno završeni."
+   ],
+   "amounts": [
+    "300.000 evra"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Iraklis B.C.",
+     "country": "Greece",
+     "sheet": [
+      "99/00: budget 3,075,314 €",
+      "26/27: budget 3,300,000 €, salary budget 2,200,000 €",
+      "25/26: budget 2,100,000 €, salary budget 1,400,000 €",
+      "player rows: 99/00 (5), 92/93 (1), 26/27 (1)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Zoran Lukič",
+     "sheet": [
+      "15/16 Banvit B.K: 340,000 €",
+      "14/15 Banvit B.K: 315,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "33df73da2ea6",
+   "url": "https://basketballsphere.com/en/errick-mccollum-partizan-euroleague-contenders/",
+   "title": "Partizan's path to EuroLeague success, according to McCollum",
+   "site": "Basketball Sphere",
+   "country": "Serbia",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euro"
+   ],
+   "snippets": [
+    "The American guard discussed Partizan’s recent performances on the Euro Insiders podcast , highlighting the importance of having Carlik Jones available while also receiving consistent production from Kyle Allman , Ethan Thompson and Alessandro Pajola .",
+    "Watch the full episode on Euro McCollum Show 🎙️"
+   ],
+   "amounts": [],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "KK Partizan",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 28,000,000 €, salary budget 18,000,000 €",
+      "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
+      "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
+      "player rows: 97/98 (1), 27/28 (1), 26/27 (7)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Alessandro Pajola",
+     "sheet": [
+      "26/27 KK Partizan: 900,000 €",
+      "25/26 Virtus Bologna: 1,600,000 €"
+     ]
+    },
+    {
+     "name": "Carlik Jones",
+     "sheet": [
+      "26/27 KK Partizan: 1,750,000 €",
+      "25/26 KK Partizan: 1,300,000 €",
+      "24/25 KK Partizan: 1,400,000 €"
+     ]
+    },
+    {
+     "name": "Ethan Thompson",
+     "sheet": [
+      "26/27 KK Partizan: 800,000 €"
+     ]
+    },
+    {
+     "name": "Kyle Allman",
+     "sheet": [
+      "22/23 Paris Basketball: 200,000 €",
+      "21/22 Paris Basketball: 140,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "999523e2f1d2",
+   "url": "https://sportime.gr/basket/panathinaikos-o-ergkin-ataman-ipe-ochi-se-7-ekat-evro?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+   "title": "Παναθηναϊκός: Ο Εργκίν Αταμάν είπε «όχι» σε 7 εκατ. ευρώ",
+   "site": "Sportime",
+   "country": "Greece",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "αποδοχ",
+    "εκατομμυρ",
+    "ευρω",
+    "συμβολαι"
+   ],
+   "snippets": [
+    "Η ισραηλινή ομάδα επιχείρησε να δελεάσει τον Τούρκο προπονητή με ένα ιδιαίτερα υψηλό συμβόλαιο διετούς διάρκειας, το οποίο προέβλεπε ετήσιες αποδοχές 3,5 εκατομμυρίων ευρώ.",
+    "Η Χάποελ Τελ Αβίβ προχώρησε σε συμφωνία με τον Ιταλό προπονητή, με τις συνολικές αποδοχές του να υπολογίζονται στα πέντε εκατομμύρια ευρώ για δύο χρόνια.",
+    "Πρόκειται για ένα συμβόλαιο κατά δύο εκατομμύρια ευρώ χαμηλότερο από εκείνο που προσφέρθηκε στον Εργκίν Αταμάν."
+   ],
+   "amounts": [
+    "7 εκατ",
+    "3,5 εκατομμυρίων"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "55e47b35b03f",
+   "url": "https://sportime.gr/basket/olimpiakos-to-deal-ton-630000-evro-gia-ton-sakil-makkisik?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+   "title": "Ολυμπιακός: Το deal των 630.000 ευρώ για τον Σακίλ ΜακΚίσικ",
+   "site": "Sportime",
+   "country": "Greece",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "αποδοχ",
+    "ευρω",
+    "συμβολαι"
+   ],
+   "snippets": [
+    "Ο Ολυμπιακός φέρνει πίσω τον Σακίλ ΜακΚίσικ με συμβόλαιο 1+1 ετών, αποδοχές 500.000 ευρώ και επιπλέον 130.000 ευρώ για την αποδέσμευσή του.",
+    "Ο ΜακΚίσικ συμφώνησε για συμβόλαιο διάρκειας 1+1 ετών με τους «ερυθρόλευκους», με τις αποδοχές του μέχρι το τέλος της αγωνιστικής περιόδου να ανέρχονται στις 500.000 ευρώ.",
+    "Η συμφωνία προβλέπει και δεύτερο χρόνο συνεργασίας, με τις 500.000 ευρώ να αφορούν αποκλειστικά τις αποδοχές του ΜακΚίσικ μέχρι το τέλος της φετινής σεζόν."
+   ],
+   "amounts": [
+    "630.000 ευρώ",
+    "500.000 ευρώ",
+    "130.000 ευρώ"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "4c9bc487e806",
    "url": "https://www.basketnews.lt/news-261305-taurage-kmt-batalijas-baige-uztikrinta-pergale-pries-nkl-kluba.html#utm_medium=rss&utm_content=news",
