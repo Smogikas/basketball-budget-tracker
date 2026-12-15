@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T04:19+00:00",
+ "updated": "2026-12-15T05:18+00:00",
  "warnings": [],
  "run": [
   {
@@ -13,12 +13,12 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-14",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "BasketNews.com",
@@ -32,7 +32,7 @@
   {
    "site": "Krepsinis.net",
    "checked": 1,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-14",
@@ -67,16 +67,16 @@
   },
   {
    "site": "Sport5",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-15",
+   "stop": "no older pages"
   },
   {
    "site": "Basketfaul",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -87,26 +87,26 @@
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7532491f0770>, 'C",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-13",
+   "stop": "reached articles checked before"
   },
   {
    "site": "TrendBasket",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-11-25",
-   "stop": "reached start date"
+   "error": "HTTPSConnectionPool(host='trendbasket.net', port=443): Read timed out. (read timeout=10)",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='trendbasket.net', port=443): Read timed out. (read tim"
   },
   {
    "site": "Eurohoops EN",
-   "checked": 2,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-13",
    "stop": "reached articles checked before"
   },
@@ -130,10 +130,10 @@
   },
   {
    "site": "Athletiko",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-14",
    "stop": "reached articles checked before"
   },
@@ -148,12 +148,12 @@
   },
   {
    "site": "Sport24",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-15",
+   "stop": "no older pages"
   },
   {
    "site": "Gazzetta.gr",
@@ -202,12 +202,12 @@
   },
   {
    "site": "Marca",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Mundo Deportivo",
@@ -220,21 +220,21 @@
   },
   {
    "site": "Sportacentrs",
+   "checked": 2,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-09",
+   "stop": "reached start date"
+  },
+  {
+   "site": "Bild Basketball",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-09",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Bild Basketball",
-   "checked": 2,
-   "found": 0,
-   "error": "",
-   "pages": 1,
    "oldest": "2026-12-13",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball Sphere",
@@ -265,12 +265,12 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-15",
+   "stop": "no older pages"
   },
   {
    "site": "Basketball.hr",
@@ -301,21 +301,21 @@
   },
   {
    "site": "Sporx",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-15",
+   "stop": "no older pages"
   },
   {
    "site": "Walla Sport",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-15",
+   "stop": "no older pages"
   },
   {
    "site": "El Correo",
@@ -391,12 +391,12 @@
   },
   {
    "site": "Palco23",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-10",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "MaxiBasket",
@@ -454,12 +454,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Lucentum Blogging",
@@ -474,10 +474,10 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x75324a295490>, 'Conn",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-01",
+   "stop": "reached start date"
   },
   {
    "site": "Sportime",
@@ -490,6 +490,58 @@
   }
  ],
  "items": [
+  {
+   "id": "48b124d99b3e",
+   "url": "https://www.basketnews.lt/news-261263-cikagoje-buzelio-dejimu-sou-ir-bloku-rekordas.html#utm_medium=rss&utm_content=news",
+   "title": "Čikagoje – Buzelio dėjimų šou ir blokų rekordas",
+   "site": "BasketNews.lt",
+   "country": "Lithuania",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Kalėdiniai rinkiniai nuo 49 €!"
+   ],
+   "amounts": [
+    "49 €"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "d272ed451ed0",
+   "url": "https://www.sport24.gr/basket/bouls-xit-120-125-triple-double-o-antetokounmpo-angizei-tin-proti-thesi-to-maiami/",
+   "title": "Μπουλς - Χιτ 120-125: Triple-double ο Αντετοκούνμπο, αγγίζει την πρώτη θέση το Μαϊάμι",
+   "site": "Sport24",
+   "country": "Greece",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "ΣΙΚΑΓΟ ΜΠΟΥΛΣ (Τιάγκο Σπλίτερ): Μπουζέλις 12 (5 ριμπάουντ), Οκόρο 12 (4 ριμπάουντ, 2 ασίστ), Σμιθ 4 (1/8 τρίποντα, 7 ριμπάουντ, 3 ασίστ, 2 κλεψίματα), Πάουελ 34 (8/13 δίποντα, 5/11 τρίποντα, 3/4 βολές, 3 ριμπάουντ, 2 ασίστ), Γκίντι 14 (2 τρίποντα, 8 ριμπάουντ, 7 ασίστ), Κλάξτον 6 (6 ριμπάουντ, 3 …"
+   ],
+   "amounts": [
+    "9, Χιλντ"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "ab76e5d5a22a",
    "url": "https://www.krepsinis.net/naujiena/korekcijos-sudetyje-zalgiriui-praverstu-nebe-vienas-o-du-naujokai/355160",
