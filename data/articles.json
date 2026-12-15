@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-14T23:24+00:00",
+ "updated": "2026-12-15T00:23+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-14",
    "stop": "reached articles checked before"
   },
@@ -22,7 +22,7 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 3,
+   "checked": 4,
    "found": 1,
    "error": "",
    "pages": 1,
@@ -50,7 +50,7 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 5,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -68,12 +68,12 @@
   },
   {
    "site": "Sport5",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-15",
+   "stop": "no older pages"
   },
   {
    "site": "Basketfaul",
@@ -88,10 +88,10 @@
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-13",
-   "stop": "reached articles checked before"
+   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x70de765beb70>, 'C",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
   },
   {
    "site": "TrendBasket",
@@ -140,7 +140,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 1,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -150,7 +150,7 @@
   {
    "site": "Sport24",
    "checked": 1,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-14",
@@ -158,19 +158,19 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-12-14",
+   "pages": 3,
+   "oldest": "2026-12-13",
    "stop": "reached articles checked before"
   },
   {
    "site": "Telesport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-14",
    "stop": "reached articles checked before"
   },
@@ -230,22 +230,22 @@
   },
   {
    "site": "Bild Basketball",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball Sphere",
-   "checked": 2,
-   "found": 1,
+   "checked": 3,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-14",
    "stop": "reached articles checked before",
-   "skipped_gambling": 1
+   "skipped_gambling": 2
   },
   {
    "site": "Basket.zoznam.sk",
@@ -420,11 +420,11 @@
   },
   {
    "site": "Cronica Global Palco",
-   "checked": 0,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-02",
+   "oldest": "2026-12-03",
    "stop": "reached start date"
   },
   {
@@ -456,12 +456,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Lucentum Blogging",
@@ -476,10 +476,10 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-01",
-   "stop": "reached start date"
+   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x70de75c6b560>, 'Conn",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
   },
   {
    "site": "Sportime",
@@ -492,6 +492,92 @@
   }
  ],
  "items": [
+  {
+   "id": "59b99175f182",
+   "url": "https://basketnews.com/news-261253-jalen-johnson-injury-hawks-gain-unfortunate-news-of-absence.html#utm_medium=rss&utm_content=news",
+   "title": "Jalen Johnson Injury: Hawks gain unfortunate news of absence",
+   "site": "BasketNews.com",
+   "country": "Australia",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Or a 50€ PS Store card or a jersey of your choice!",
+    "or a 50€ PS Store card or a jersey!"
+   ],
+   "amounts": [
+    "50€"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Illawarra Hawks",
+     "country": "Australia",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 3,700,000 €, salary budget 1,732,994 €",
+      "24/25: budget 3,600,000 €, salary budget 1,695,651 €"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "283ee4e014dd",
+   "url": "https://cronicaglobal.elespanol.com/culemania/palco/20261215/barca-laporta-multiplica-ultimos-partidos-amistosos-negocio/1003742820496_0.html",
+   "title": "El Barça de Laporta multiplica por tres su caché en los últimos cinco años: los partidos amistosos, nueva vía de negocio",
+   "site": "Cronica Global Palco",
+   "country": "Spain",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Budget",
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "euros",
+    "masa salarial",
+    "millon",
+    "salar",
+    "sum of money"
+   ],
+   "snippets": [
+    "El Barça, muy castigado por la crisis del coronavirus y una masa salarial disparada, tenía un caché de apenas dos millones de euros por partido amistoso en verano de 2021.",
+    "En la primera pretemporada del técnico alemán, el club cobró 11 millones de euros por tres amistosos, con el Real Madrid (5), el Manchester City (3) y el Milan (3), en Estados Unidos.",
+    "Este verano, el club espera ingresar unos seis millones de euros por cada amistoso que dispute el próximo verano."
+   ],
+   "amounts": [
+    "11 millones",
+    "450 millones"
+   ],
+   "seasons": [
+    "23/24",
+    "25/26"
+   ],
+   "teams": [
+    {
+     "name": "Real Madrid Baloncesto",
+     "country": "Spain",
+     "sheet": [
+      "97/98: budget 6,825,000 €",
+      "26/27: budget 67,200,000 €, salary budget 44,400,000 €",
+      "25/26: budget 61,600,000 €, salary budget 40,500,000 €",
+      "player rows: 97/98 (2), 96/97 (1), 94/95 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "1c8b55ca9d7b",
    "url": "https://basketnews.com/news-261252-cavs-earn-brutal-james-harden-trade-update-amid-reported-tensions.html#utm_medium=rss&utm_content=news",
