@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T16:08+00:00",
+ "updated": "2026-12-15T16:47+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 9,
-   "found": 0,
+   "checked": 5,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-15",
@@ -13,7 +13,7 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 2,
+   "checked": 1,
    "found": 1,
    "error": "",
    "pages": 1,
@@ -22,34 +22,35 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 0,
-   "found": 0,
-   "error": "HTTP 403 for https://basketnews.com/news/rss",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://basketnews.com/news/rss"
+   "checked": 2,
+   "found": 1,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-15",
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Krepsinis.net",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-14",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "15min 24sek",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-14",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "PianetaBasket",
-   "checked": 11,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -76,18 +77,18 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7a54767966f0>, 'C",
+   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x792153319d90>, 'C",
    "pages": 0,
    "oldest": "",
    "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
@@ -96,17 +97,17 @@
    "site": "TrendBasket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='trendbasket.net', port=443): Read timed out. (read timeout=10)",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='trendbasket.net', port=443): Read timed out. (read tim"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-11-25",
+   "stop": "reached start date"
   },
   {
    "site": "Eurohoops EN",
-   "checked": 1,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-14",
    "stop": "reached articles checked before"
   },
@@ -122,7 +123,7 @@
   {
    "site": "Eurohoops TR",
    "checked": 2,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-14",
@@ -130,7 +131,7 @@
   },
   {
    "site": "Athletiko",
-   "checked": 3,
+   "checked": 19,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -139,7 +140,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 4,
+   "checked": 8,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -149,7 +150,7 @@
   {
    "site": "Sport24",
    "checked": 6,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
@@ -157,25 +158,25 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 4,
+   "checked": 9,
    "found": 1,
+   "error": "",
+   "pages": 3,
+   "oldest": "2026-12-14",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Telesport",
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-14",
    "stop": "reached articles checked before"
   },
   {
-   "site": "Telesport",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-14",
-   "stop": "reached articles checked before"
-  },
-  {
    "site": "Mozzart Sport",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -184,7 +185,7 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -202,12 +203,12 @@
   },
   {
    "site": "Marca",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Mundo Deportivo",
@@ -220,8 +221,8 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-09",
@@ -229,8 +230,8 @@
   },
   {
    "site": "Bild Basketball",
-   "checked": 3,
-   "found": 1,
+   "checked": 4,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-14",
@@ -238,12 +239,13 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 2,
-   "found": 2,
+   "checked": 15,
+   "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 3,
    "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_gambling": 15
   },
   {
    "site": "Basket.zoznam.sk",
@@ -283,10 +285,10 @@
   },
   {
    "site": "Z Krainy NBA",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-14",
    "stop": "reached articles checked before"
   },
@@ -301,7 +303,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 4,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -310,8 +312,8 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 2,
-   "found": 0,
+   "checked": 4,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
@@ -328,10 +330,10 @@
   },
   {
    "site": "Gigantes",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-15",
    "stop": "reached articles checked before"
   },
@@ -391,12 +393,12 @@
   },
   {
    "site": "Palco23",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-14",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "MaxiBasket",
@@ -427,25 +429,25 @@
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-15",
-   "stop": "no older pages"
-  },
-  {
-   "site": "LRT sportas",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-11",
+   "oldest": "2026-12-15",
    "stop": "reached articles checked before"
   },
   {
-   "site": "ONE",
+   "site": "LRT sportas",
    "checked": 4,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-11",
+   "stop": "no older pages"
+  },
+  {
+   "site": "ONE",
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -454,12 +456,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-14",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Lucentum Blogging",
@@ -474,22 +476,398 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7a547613cc20>, 'Conn",
+   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7921508050a0>, 'Conn",
    "pages": 0,
    "oldest": "",
    "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
   },
   {
    "site": "Sportime",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "oldest": "2026-12-15",
+   "stop": "no older pages"
   }
  ],
  "items": [
+  {
+   "id": "a90e6d31468f",
+   "url": "https://sportando.basketball/nemanja-nedovic-fa-causa-alla-stella-rossa-ecco-cosa-rischia-il-club-serbo/",
+   "title": "Nemanja Nedovic fa causa alla Stella Rossa: ecco cosa rischia il club serbo - Sportando",
+   "site": "Sportando",
+   "country": "",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "stipendi"
+   ],
+   "snippets": [
+    "Nemanja Nedovic avrebbe avviato un'azione legale per recuperare gli stipendi arretrati."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [
+    {
+     "name": "Nemanja Nedovič",
+     "sheet": [
+      "25/26 AS Monaco Basket: 800,000 €",
+      "24/25 KK Crvena zvezda: 1,050,000 €",
+      "23/24 KK Crvena zvezda: 1,050,000 €",
+      "22/23 KK Crvena zvezda: 1,050,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "fb0b55f3985f",
+   "url": "https://www.basketnews.lt/news-261179-olympiakos-is-siauliu-varzoves-susigrazino-amerikieti.html#utm_medium=rss&utm_content=news",
+   "title": "„Olympiakos“ susigrąžino kitą savaitę Šiauliuose žaisti turėjusį amerikietį",
+   "site": "BasketNews.lt",
+   "country": "Lithuania",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Kalėdiniai rinkiniai nuo 49 €!"
+   ],
+   "amounts": [
+    "49 €"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "3704cedc70b9",
+   "url": "https://basketnews.com/news-261299-former-nba-all-star-verdict-joel-embiid-anthony-davis-trade-rumors.html#utm_medium=rss&utm_content=news",
+   "title": "Former All-Star delivers bold verdict on potential Joel Embiid-Anthony Davis trade",
+   "site": "BasketNews.com",
+   "country": "USA",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "earn",
+    "million",
+    "sum of money"
+   ],
+   "snippets": [
+    "He is earning $58.4 million this season, with a $62.8 million player option for the 2027-28 season."
+   ],
+   "amounts": [
+    "$58.4 million",
+    "$62.8 million"
+   ],
+   "seasons": [
+    "27/28",
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "Dallas Mavericks",
+     "country": "USA",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 26/27 (1)"
+     ]
+    },
+    {
+     "name": "Orlando Magic",
+     "country": "USA",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 21/22 (1)"
+     ]
+    },
+    {
+     "name": "Washington Wizards",
+     "country": "USA",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 08/09 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "07299c8cb695",
+   "url": "https://www.15min.lt/24sek/naujiena/europa/eurolygos-cempionas-apie-masiulio-sprendima-manau-vadovybe-turejo-itakos-874-2829742?utm_source=rssfeed_24sek&utm_medium=rss&utm_campaign=rssfeed",
+   "title": "Eurolygos čempionas – apie Masiulio sprendimą: „Manau, vadovybė turėjo įtakos“",
+   "site": "15min 24sek",
+   "country": "Turkey",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euro"
+   ],
+   "snippets": [
+    "Eurolygos čempionas tinklalaidėje „Euro Insiders“."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Fenerbahce Istanbul",
+     "country": "Turkey",
+     "sheet": [
+      "98/99: budget 9,080,000 €",
+      "26/27: budget 47,700,000 €, salary budget 30,000,000 €",
+      "25/26: budget 39,800,000 €, salary budget 27,000,000 €",
+      "player rows: 27/28 (1), 26/27 (10), 25/26 (16)"
+     ]
+    },
+    {
+     "name": "Saski Baskonia",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 23,000,000 €, salary budget 13,000,000 €",
+      "25/26: budget 17,000,000 €, salary budget 12,000,000 €",
+      "24/25: budget 16,000,000 €, salary budget 11,300,000 €",
+      "player rows: 25/26 (2), 24/25 (3), 23/24 (4)"
+     ]
+    },
+    {
+     "name": "Žalgiris Kaunas",
+     "country": "Lithuania",
+     "sheet": [
+      "98/99: budget 910,747 €",
+      "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
+      "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
+      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "a6e8d0372f1e",
+   "url": "https://www.eurohoops.net/tr/nba-news-tr/2050150/dominique-wilkins-bugunun-euroleagueinde-mac-basina-30-sayidan-fazla-atardim/",
+   "title": "Dominique Wilkins: “Bugünün EuroLeague’inde Maç Başına 30 Sayıdan Fazla Atardım!”",
+   "site": "Eurohoops TR",
+   "country": "Greece",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "1995-96 sezonunda Panathinaikos formasıyla 17 EuroLeague maçına çıkan Dominique Wilkins, maç başına 20.1 sayı, 7.4 ribaund ve 1.8 asist ortalamaları ile oynamıştı.",
+    "Aynı zamanda Wilkins, 1996 EuroLeague Final Four’unun MVP’si seçilmişti."
+   ],
+   "amounts": [
+    "17 EuroLeague",
+    "1996 EuroLeague"
+   ],
+   "seasons": [
+    "24/25"
+   ],
+   "teams": [
+    {
+     "name": "Panathinaikos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "99/00: salary budget 9,225,943 €",
+      "26/27: budget 64,000,000 €, salary budget 52,600,000 €",
+      "25/26: budget 50,000,000 €, salary budget 39,420,000 €",
+      "player rows: 99/00 (14), 98/99 (3), 97/98 (2)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Dominique Wilkins",
+     "sheet": [
+      "97/98 Fortitudo Bologna: 1,365,000 €",
+      "95/96 Panathinaikos B.C.: 2,660,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "a64a8834368f",
+   "url": "https://www.sport24.gr/basket/euroleague-basketball/afto-einai-to-poso-pou-edose-o-olimpiakos-stin-tourk-telekom-gia-na-ferei-ton-makkisik-xana-ston-peiraia/",
+   "title": "Αυτό είναι το ποσό που έδωσε ο Ολυμπιακός στην Τουρκ Τέλεκομ για να φέρει τον ΜακΚίσικ ξανά στον Πειραιά",
+   "site": "Sport24",
+   "country": "Greece",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "ευρω"
+   ],
+   "snippets": [
+    "Ο Ολυμπιακός εκτός από τη συμφωνία που έκανε με τον ΜακΚίσικ πλήρωσε και buy-out στην Τουρκ Τέλεκομ στην οποία έδωσε 130.000 ευρώ προκειμένου να δώσει τη συγκατάθεσή της για να ολοκληρωθεί η μεταγραφή."
+   ],
+   "amounts": [
+    "130.000 ευρώ"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "176e7b8a68e8",
+   "url": "https://www.gazzetta.gr/basketball/euroleague/2595446/hapoel-tel-abib-pote-pianei-doyleia-o-skariolo-sti-thesi-toy-itoydi",
+   "title": "Ο Ιτούδης στη Σόφια κόντρα στη Ζάλγκιρις κοουτσάρει για τελευταία φορά και παραδίδει στον Σκαριόλο",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "αποδοχ",
+    "ευρω",
+    "συμβολαι"
+   ],
+   "snippets": [
+    "Ο Έλληνας τεχνικός είχε ανακοινωθεί στις 15 Νοεμβρίου του 2024 με τριετές συμβόλαιο, αλλά η χρονική διάρκεια και οι αποδοχές της συμφωνίας του αναπροσαρμόστηκαν αυτόματα τον Απρίλιο του 2025 μετά την κατάκτηση του EuroCup.",
+    "Το αρχικό συμβόλαιο περιλάμβανε ειδική οψιόν αυτόματης επέκτασης για έναν επιπλέον χρόνο (έως το καλοκαίρι του 2028) με αυξημένες αποδοχές (πάνω από 6 εκατ.",
+    "ευρώ συνολικά), η οποία τέθηκε σε ισχύ μόλις οδήγησε την ομάδα στην κατάκτηση του EuroCup και την είσοδο στην Euroleague."
+   ],
+   "amounts": [
+    "6 εκατ"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "191e4ee3aa58",
+   "url": "http://sportacentrs.com/hokejs/15122026-valdiba_naudas_sportistu_naudas_balvam_pi",
+   "title": "Valdība naudas sportistu naudas balvām piešķir nepilnus 1,4 miljonus eiro",
+   "site": "Sportacentrs",
+   "country": "Latvia",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "eiro",
+    "miljon",
+    "sum of money"
+   ],
+   "snippets": [
+    "• Sporta federācijām sporta veidu attīstībai - 576 274 eiro (8 piešķīrumi); • Sportistiem - 510 310 eiro (97 piešķīrumi); • Treneriem - 128 148 eiro (68 piešķīrumi); • Komandām un izlasēm - 124 645 eiro (3 piešķīrumi); • Sportistus atbalsta personālam - 50 554 eiro (42 piešķīrumi).",
+    "Kopumā 16 šādu sporta veidu organizācijām paredzēti 425 792 eiro jeb 31% no kopējās summas - 101 piešķīrums sportistiem, treneriem un atbalsta personālam, kā arī sporta veidu attīstībai.",
+    "• Latvijas Basketbola savienībai - 278 750 eiro; • Latvijas Volejbola federācijai - 230 582 eiro; • Latvijas Florbola savienībai - 138 874 eiro; • Latvijas Slēpošanas federācijai - 65 099 eiro; • Latvijas Šaušanas federācijai – 58 400 eiro; • Latvijas Hokeja federācijai - 56 916 eiro;"
+   ],
+   "amounts": [
+    "1,4 miljonus"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "c789464e95bd",
+   "url": "https://sports.walla.co.il/item/3879496",
+   "title": "אבא אגדה, אמא דוגמנית: היהלום החדש של הכדורסל האירופי - וואלה ספורט",
+   "site": "Walla Sport",
+   "country": "Israel",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "שקל"
+   ],
+   "snippets": [
+    "גם נבחרת ישראל כבר טעמה מנחת זרועו, כשקלע מולה 25 נקודות באליפות אירופה עד גיל 16 בקיץ 2025."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "72a183358f41",
+   "url": "https://palco23.mundodeportivo.com/competiciones/la-euroliga-amplia-a-24-equipos-y-divide-la-competicion-en-dos-conferencias-desde-2027",
+   "title": "La Euroliga amplía a 24 equipos y divide la competición en dos conferencias desde 2027",
+   "site": "Palco23",
+   "country": "Spain",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euros",
+    "millon",
+    "sum of money"
+   ],
+   "snippets": [
+    "El plan de negocio a diez años contempla repartir un total de 3.400 millones de euros entre los equipos durante la próxima década, una cifra que las nuevas previsiones podrían superar."
+   ],
+   "amounts": [
+    "3.400 millones"
+   ],
+   "seasons": [
+    "27/28"
+   ],
+   "teams": [
+    {
+     "name": "Valencia Basket",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 48,000,000 €, salary budget 28,000,000 €",
+      "25/26: budget 44,300,000 €, salary budget 19,000,000 €",
+      "24/25: budget 26,950,000 €, salary budget 17,000,000 €",
+      "player rows: 26/27 (4), 25/26 (3), 24/25 (4)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "08b4aa108387",
    "url": "https://www.basketnews.lt/news-261297-eurolygos-cempionas-apie-masiulio-pasitraukima-galvoju-kad-tai-atejo-is-organizacijos-virsaus.html#utm_medium=rss&utm_content=news",
