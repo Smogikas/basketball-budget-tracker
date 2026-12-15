@@ -1,39 +1,38 @@
 {
- "updated": "2026-12-15T06:17+00:00",
+ "updated": "2026-12-15T07:16+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 0,
+   "checked": 12,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 3,
    "oldest": "2026-12-14",
    "stop": "reached articles checked before"
   },
   {
    "site": "BasketNews.lt",
-   "checked": 2,
+   "checked": 1,
    "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-14",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "no older pages"
   },
   {
    "site": "BasketNews.com",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
    "stop": "no older pages",
-   "skipped_nba": 1
+   "skipped_nba": 2
   },
   {
    "site": "Krepsinis.net",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -42,20 +41,20 @@
   },
   {
    "site": "15min 24sek",
-   "checked": 2,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-13",
-   "stop": "no older pages"
-  },
-  {
-   "site": "PianetaBasket",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-11-30",
+   "oldest": "2026-12-13",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "PianetaBasket",
+   "checked": 9,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-01",
    "stop": "reached start date"
   },
   {
@@ -69,12 +68,12 @@
   },
   {
    "site": "Sport5",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-15",
+   "stop": "no older pages"
   },
   {
    "site": "Basketfaul",
@@ -105,15 +104,24 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-13",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
+   "checked": 4,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-14",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Eurohoops TR",
    "checked": 0,
    "found": 0,
    "error": "",
@@ -122,18 +130,9 @@
    "stop": "reached articles checked before"
   },
   {
-   "site": "Eurohoops TR",
-   "checked": 4,
-   "found": 1,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-14",
-   "stop": "reached articles checked before"
-  },
-  {
    "site": "Athletiko",
-   "checked": 5,
-   "found": 1,
+   "checked": 9,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-14",
@@ -159,10 +158,10 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 0,
+   "checked": 9,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 3,
    "oldest": "2026-12-14",
    "stop": "reached articles checked before"
   },
@@ -177,7 +176,7 @@
   },
   {
    "site": "Mozzart Sport",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -186,8 +185,8 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 1,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-13",
@@ -213,16 +212,17 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-10",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Sportacentrs",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -231,12 +231,12 @@
   },
   {
    "site": "Bild Basketball",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basketball Sphere",
@@ -259,21 +259,21 @@
   },
   {
    "site": "Dnevnik.si",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Ekipa Svet24",
    "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
    "stop": "no older pages"
+  },
+  {
+   "site": "Ekipa Svet24",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball.hr",
@@ -304,7 +304,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 10,
+   "checked": 9,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -313,7 +313,7 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -430,12 +430,12 @@
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-14",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "LRT sportas",
@@ -448,8 +448,8 @@
   },
   {
    "site": "ONE",
-   "checked": 5,
-   "found": 0,
+   "checked": 6,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-07",
@@ -457,7 +457,7 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -493,6 +493,134 @@
   }
  ],
  "items": [
+  {
+   "id": "d7753bfd2e58",
+   "url": "https://www.basketnews.lt/news-261269-ncaa-rezultatyvus-murausko-sou-ir-bubnio-sezono-rekordas.html#utm_medium=rss&utm_content=news",
+   "title": "NCAA – rezultatyvus Murausko šou ir Bubnio sezono rekordas",
+   "site": "BasketNews.lt",
+   "country": "Lithuania",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Kalėdiniai rinkiniai nuo 49 €!"
+   ],
+   "amounts": [
+    "49 €"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "581def226afd",
+   "url": "https://meridiansport.rs/kosarka/penjaroja-pejn-partizan-efes/",
+   "title": "Stigli u Partizan istog dana, u Istanbulu na suprotnim stranama",
+   "site": "Meridian Sport",
+   "country": "Serbia",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "dolar",
+    "milion",
+    "sum of money"
+   ],
+   "snippets": [
+    "Karlik Džons je u februaru već bio blizu povratka na teren, kako je Partizan tada saopštio, pa je klub prihvatio ponudu od 1,75 miliona dolara."
+   ],
+   "amounts": [
+    "1,75 miliona"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Partizan",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 28,000,000 €, salary budget 18,000,000 €",
+      "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
+      "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
+      "player rows: 97/98 (1), 27/28 (1), 26/27 (7)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "f97a0d9b2749",
+   "url": "https://realolimpiamilano.com/2026/12/15/armani-loreal-essilorluxottica-accordo-olimpia-milano/",
+   "title": "Armani, L'Oréal ed EssilorLuxottica vicine all'ingresso: operazione da 5 miliardi. E l'Olimpia Milano? - RealOlimpiaMilano",
+   "site": "Real Olimpia Milano",
+   "country": "Italy",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euro",
+    "sum of money"
+   ],
+   "snippets": [
+    "Il gruppo vale circa 5 miliardi: cosa potrebbe cambiare per l'Olimpia Milano?",
+    "La valutazione complessiva del gruppo sarebbe di circa 5 miliardi di euro ."
+   ],
+   "amounts": [
+    "5 miliardi"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Olimpia Milano",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 40,000,000 €, salary budget 25,000,000 €",
+      "25/26: budget 40,511,000 €, salary budget 26,000,000 €",
+      "24/25: budget 41,507,000 €, salary budget 25,230,000 €",
+      "player rows: 91/92 (1), 26/27 (7), 25/26 (11)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "1b4aae49d60a",
+   "url": "https://www.one.co.il/Article/541737.html?ref=rss",
+   "title": "\"עכשיו סטף קרי הוא זה שנמצא על הפרקט איתי\"",
+   "site": "ONE",
+   "country": "Israel",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "שקל"
+   ],
+   "snippets": [
+    "מי שעשה לא מעט צרות לחבורה של אריק ספולסטרה היה דווקא שחקנה לשעבר, נורמן פאוול, שקלע 34 נקודות מול האקסית וסייע לבולס לצמק את ההפרש לשתי נקודות בדקות הסיום."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "6a4d895ce08b",
    "url": "https://www.basketnews.lt/news-260900-atiduota-skola-gyvenimui-canako-mokykla-ir-tvirti-isitikinimai-kaip-slezas-regi-gera-asistenta.html#utm_medium=rss&utm_content=news",
