@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T12:12+00:00",
+ "updated": "2026-12-15T13:11+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 7,
-   "found": 4,
+   "checked": 5,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-15",
@@ -13,8 +13,8 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 4,
-   "found": 2,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
@@ -22,16 +22,16 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 0,
-   "found": 0,
-   "error": "HTTP 403 for https://basketnews.com/news/rss",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://basketnews.com/news/rss"
+   "checked": 3,
+   "found": 1,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-15",
+   "stop": "no older pages"
   },
   {
    "site": "Krepsinis.net",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -40,16 +40,16 @@
   },
   {
    "site": "15min 24sek",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "PianetaBasket",
-   "checked": 6,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -87,10 +87,10 @@
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x72114495d550>, 'C",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-13",
+   "stop": "reached articles checked before"
   },
   {
    "site": "TrendBasket",
@@ -103,16 +103,16 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-14",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -121,27 +121,25 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-14",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "Athletiko",
-   "checked": 4,
-   "found": 1,
+   "checked": 15,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-15",
-   "stop": "reached articles checked before",
-   "skipped_gambling": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "SDNA",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -177,7 +175,7 @@
   },
   {
    "site": "Mozzart Sport",
-   "checked": 5,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -186,10 +184,10 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-13",
    "stop": "reached articles checked before"
   },
@@ -204,12 +202,13 @@
   },
   {
    "site": "Marca",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "reached articles checked before"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Mundo Deportivo",
@@ -222,16 +221,16 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 3,
    "oldest": "2026-12-09",
    "stop": "reached articles checked before"
   },
   {
    "site": "Bild Basketball",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -240,8 +239,8 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 2,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-15",
@@ -272,8 +271,7 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "no older pages"
   },
   {
    "site": "Basketball.hr",
@@ -286,10 +284,10 @@
   },
   {
    "site": "Z Krainy NBA",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-13",
    "stop": "reached articles checked before"
   },
@@ -304,12 +302,12 @@
   },
   {
    "site": "Sporx",
-   "checked": 4,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-15",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Walla Sport",
@@ -317,7 +315,7 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-15",
+   "oldest": "2025-09-26",
    "stop": "no older pages"
   },
   {
@@ -331,10 +329,10 @@
   },
   {
    "site": "Gigantes",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-14",
    "stop": "reached articles checked before"
   },
@@ -385,22 +383,21 @@
   },
   {
    "site": "Basket Europe",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-14",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Palco23",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-14",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "MaxiBasket",
@@ -431,7 +428,7 @@
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -440,17 +437,17 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-11",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "ONE",
-   "checked": 4,
-   "found": 0,
+   "checked": 7,
+   "found": 2,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-07",
@@ -458,12 +455,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-14",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Lucentum Blogging",
@@ -478,10 +475,10 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x72114ef53d70>, 'Conn",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-09",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sportime",
@@ -494,6 +491,163 @@
   }
  ],
  "items": [
+  {
+   "id": "b23b50ce0356",
+   "url": "https://basketnews.com/news-261278-top-5-potential-euroleague-destinations-for-daniel-theis.html#utm_medium=rss&utm_content=news",
+   "title": "Top 5 potential EuroLeague destinations for Daniel Theis",
+   "site": "BasketNews.com",
+   "country": "Germany",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "pay cut",
+    "salar",
+    "sum of money"
+   ],
+   "snippets": [
+    "The biggest question for the Munich team may be Theis' salary, as they aren't known for spending a lot of money, and the German big man likely wouldn't be willing to take a significant pay cut.",
+    "Like Bayern and Paris, Besiktas do not boast major financial capabilities; however, it is yet to be revealed what a release from Maccabi will look like; if the Israeli club covers at least part of Theis' salary, the less financially capable clubs could have a chance to grab the German big man.",
+    "Or a 50€ PS Store card or a jersey of your choice!"
+   ],
+   "amounts": [
+    "50€",
+    "$10,000"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Bayern Munich",
+     "country": "Germany",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 48,420,000 €, salary budget 18,030,000 €",
+      "24/25: budget 46,266,939 €, salary budget 22,915,705 €",
+      "player rows: 26/27 (1), 25/26 (5), 24/25 (2)"
+     ]
+    },
+    {
+     "name": "Besiktas J.K.",
+     "country": "Turkey",
+     "sheet": [
+      "99/00: budget 1,913,800 €",
+      "26/27: budget 20,000,000 €, salary budget 13,000,000 €",
+      "25/26: budget 10,260,000 €, salary budget 6,410,000 €",
+      "player rows: 26/27 (1), 25/26 (3), 24/25 (1)"
+     ]
+    },
+    {
+     "name": "Paris Basketball",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 30,858,000 €, salary budget 8,177,000 €",
+      "25/26: budget 28,883,000 €, salary budget 7,970,000 €",
+      "24/25: budget 18,885,000 €, salary budget 5,625,000 €",
+      "player rows: 26/27 (17), 25/26 (17), 24/25 (16)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Daniel Theis",
+     "sheet": [
+      "26/27 Maccabi Tel Aviv: 1,936,000 €",
+      "25/26 AS Monaco Basket: 1,750,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "fc52c7fadaf0",
+   "url": "https://basketballsphere.com/en/alec-peters-milano-injury-update/",
+   "title": "Milano receive Alec Peters boost ahead of EuroLeague double-week",
+   "site": "Basketball Sphere",
+   "country": "",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "In 12 EuroLeague games, Alec Peters averaged 8.1 points, 3.9 rebounds, and 0.8 assists in 22.5 minutes, while shooting 40% from three-point range."
+   ],
+   "amounts": [
+    "12 EuroLeague"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [
+    {
+     "name": "Alec Peters",
+     "sheet": [
+      "26/27 Olimpia Milano: 1,500,000 €",
+      "25/26 Olympiacos B.C.: 1,100,000 €",
+      "24/25 Olympiacos B.C.: 1,200,000 €",
+      "23/24 Olympiacos B.C.: 900,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "f4ff381be46f",
+   "url": "https://www.one.co.il/Article/541765.html?ref=rss",
+   "title": "\"מקווה שהחזרה לארץ תעזור ותחבר את הקבוצה יותר\"",
+   "site": "ONE",
+   "country": "Israel",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "שקל"
+   ],
+   "snippets": [
+    "צריך לזכור שיש לנו משחקים נגד קבוצות טורקיות שלא יתקיימו בארץ, נשקלל את כל זה, בתוספת כמובן של מה שציינת."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "fe456187f875",
+   "url": "https://www.one.co.il/Article/541766.html?ref=rss",
+   "title": "\"אם המגמה תימשך, נגיע למצב של אובדן חיי אדם\"",
+   "site": "ONE",
+   "country": "Israel",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "אני ראיתי אירועים של הפרת סדר ציבורי, מוציאים דו\"ח של 1,500 ש\"ח שלא צריך חודשים בבתי משפט."
+   ],
+   "amounts": [
+    "1,500 ש\"ח"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "402cd7d0dd69",
    "url": "https://sportando.basketball/barcellona-ufficiale-laccordo-con-dain-dainja-fino-a-giugno-2027/",
