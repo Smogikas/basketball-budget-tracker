@@ -1,19 +1,20 @@
 {
- "updated": "2026-12-15T21:03+00:00",
+ "updated": "2026-12-15T22:02+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 3,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
    "site": "BasketNews.lt",
-   "checked": 3,
+   "checked": 4,
    "found": 1,
    "error": "",
    "pages": 1,
@@ -22,17 +23,16 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 3,
+   "checked": 2,
    "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "no older pages"
   },
   {
    "site": "Krepsinis.net",
-   "checked": 2,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -41,7 +41,7 @@
   },
   {
    "site": "15min 24sek",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -50,8 +50,8 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 5,
-   "found": 1,
+   "checked": 3,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-02",
@@ -68,7 +68,7 @@
   },
   {
    "site": "Sport5",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -77,7 +77,7 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -86,7 +86,7 @@
   },
   {
    "site": "Basket Dergisi",
-   "checked": 1,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -104,17 +104,17 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-14",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
-   "checked": 1,
-   "found": 0,
+   "checked": 6,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-15",
@@ -122,16 +122,16 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 0,
+   "checked": 6,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-15",
    "stop": "reached articles checked before"
   },
   {
    "site": "Athletiko",
-   "checked": 11,
+   "checked": 12,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -140,8 +140,8 @@
   },
   {
    "site": "SDNA",
-   "checked": 5,
-   "found": 0,
+   "checked": 10,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-14",
@@ -149,8 +149,8 @@
   },
   {
    "site": "Sport24",
-   "checked": 9,
-   "found": 0,
+   "checked": 10,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
@@ -158,26 +158,26 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 8,
-   "found": 0,
+   "checked": 10,
+   "found": 2,
    "error": "",
-   "pages": 3,
+   "pages": 2,
    "oldest": "2026-12-15",
    "stop": "reached articles checked before"
   },
   {
    "site": "Telesport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-15",
    "stop": "reached articles checked before"
   },
   {
    "site": "Mozzart Sport",
-   "checked": 2,
-   "found": 0,
+   "checked": 6,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
@@ -185,10 +185,10 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-14",
    "stop": "reached articles checked before"
   },
@@ -212,15 +212,6 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-10",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Sportacentrs",
    "checked": 0,
    "found": 0,
    "error": "",
@@ -229,20 +220,30 @@
    "stop": "reached start date"
   },
   {
-   "site": "Bild Basketball",
-   "checked": 2,
+   "site": "Sportacentrs",
+   "checked": 11,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-12-14",
-   "stop": "no older pages"
+   "pages": 3,
+   "oldest": "2026-12-09",
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
-   "site": "Basketball Sphere",
+   "site": "Bild Basketball",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
+   "oldest": "2026-12-14",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Basketball Sphere",
+   "checked": 2,
+   "found": 0,
+   "error": "",
+   "pages": 2,
    "oldest": "2026-12-15",
    "stop": "reached articles checked before"
   },
@@ -293,26 +294,26 @@
   },
   {
    "site": "SportoweFakty",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-11",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Sporx",
-   "checked": 2,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-15",
+   "oldest": "2026-12-16",
    "stop": "no older pages"
   },
   {
    "site": "Walla Sport",
    "checked": 3,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
@@ -383,8 +384,8 @@
   },
   {
    "site": "Basket Europe",
-   "checked": 2,
-   "found": 1,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-14",
@@ -437,17 +438,17 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "ONE",
-   "checked": 3,
-   "found": 2,
+   "checked": 7,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-07",
@@ -455,7 +456,7 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -483,7 +484,7 @@
   {
    "site": "Sportime",
    "checked": 4,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
@@ -491,6 +492,293 @@
   }
  ],
  "items": [
+  {
+   "id": "5282a6c8b916",
+   "url": "https://www.basketnews.lt/news-261323-43-eju-huertasas-nestabdo-brazilas-valensijoje-buvo-naudingiausias-dubai-zaidejas.html#utm_medium=rss&utm_content=news",
+   "title": "43-ejų Huertasas nestabdo: brazilas Valensijoje buvo naudingiausias „Dubai“ žaidėjas",
+   "site": "BasketNews.lt",
+   "country": "United Arab Emirates",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Kalėdiniai rinkiniai nuo 49 €!"
+   ],
+   "amounts": [
+    "49 €"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Dubai Basketball",
+     "country": "United Arab Emirates",
+     "sheet": [
+      "26/27: budget 32,000,000 €, salary budget 21,000,000 €",
+      "25/26: budget 27,000,000 €, salary budget 18,500,000 €",
+      "24/25: budget 9,000,000 €, salary budget 4,500,000 €",
+      "player rows: 26/27 (7), 25/26 (2), 24/25 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "d68052a82c21",
+   "url": "https://basketnews.com/news-261326-olympiacos-end-paris-nine-game-winning-streak-hold-them-to-historic-scoring-low.html#utm_medium=rss&utm_content=news",
+   "title": "Olympiacos end Paris' nine-game winning streak, hold them to historic scoring low",
+   "site": "BasketNews.com",
+   "country": "Greece",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Or a 50€ PS Store card or a jersey of your choice!",
+    "or a 50€ PS Store card or a jersey!"
+   ],
+   "amounts": [
+    "50€"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Olympiacos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "26/27: budget 48,000,000 €, salary budget 35,060,000 €",
+      "25/26: budget 44,000,000 €, salary budget 32,600,000 €",
+      "24/25: budget 43,502,143 €, salary budget 29,000,000 €",
+      "player rows: 99/00 (4), 98/99 (4), 97/98 (1)"
+     ]
+    },
+    {
+     "name": "Paris Basketball",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 30,858,000 €, salary budget 8,177,000 €",
+      "25/26: budget 28,883,000 €, salary budget 7,970,000 €",
+      "24/25: budget 18,885,000 €, salary budget 5,625,000 €",
+      "player rows: 26/27 (17), 25/26 (17), 24/25 (16)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "f72d6e45b0a1",
+   "url": "https://www.eurohoops.net/el/eurocup-el/2050455/spanoulis-idame-ton-kanoniko-ari/",
+   "title": "Σπανούλης: “Είδαμε τον κανονικό Άρη”",
+   "site": "Eurohoops GR",
+   "country": "Greece",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "αποδοχ"
+   ],
+   "snippets": [
+    "Αποδοχή αυτοκριτικής και αντίδραση."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "da7962802e9b",
+   "url": "https://www.sdna.gr/mpasket/1497102_spanoylis-mono-etsi-antidras-meta-apo-kakes-emfaniseis",
+   "title": "Σπανούλης: « Μόνο έτσι αντιδράς μετά από κακές εμφανίσεις»",
+   "site": "SDNA",
+   "country": "Greece",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "αποδοχ"
+   ],
+   "snippets": [
+    "Αποδοχή αυτοκριτικής και αντίδραση."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "efd97f6f6850",
+   "url": "https://www.sport24.gr/basket/eurocup-basketball/spanoulis-deixame-antidrasi-kai-oti-ola-einai-sto-mialo-mas-eidame-polla-vinteo/",
+   "title": "Σπανούλης: \"Δείξαμε αντίδραση και ότι όλα είναι στο μυαλό μας, είδαμε πολλά βίντεο\"",
+   "site": "Sport24",
+   "country": "Greece",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "αποδοχ"
+   ],
+   "snippets": [
+    "Αποδοχή αυτοκριτικής και αντίδραση."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "b51d48e390c8",
+   "url": "https://www.gazzetta.gr/basketball/eurocup/2595559/spanoylis-eidame-ton-kanoniko-ari",
+   "title": "Σπανούλης: «Είδαμε τον κανονικό Άρη»",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "αποδοχ"
+   ],
+   "snippets": [
+    "Αποδοχή αυτοκριτικής και αντίδραση."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "9f0677e8f8aa",
+   "url": "https://www.gazzetta.gr/basketball/eurocup/2595550/aris-konta-se-symfonia-me-ton-ntaniel-tais",
+   "title": "Ο Άρης πιέζει και είναι κοντά σε συμφωνία με τον Ντάνιελ Τάις!",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "συμβολαι"
+   ],
+   "snippets": [
+    "Κατά τους Ισραηλινούς, το διετές συμβόλαιο του Γερμανού προβλέπει το ποσό των 2.2 εκατ."
+   ],
+   "amounts": [
+    "2.2 εκατ"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "19f851f18470",
+   "url": "https://www.mozzartsport.com/kosarka/vesti/kraj-jedne-ere-u-denveru-marej-bi-mogao-da-bude-trejdovan-samo-jokic-nedodirljiv/561414",
+   "title": "Kraj jedne ere u Denveru? Marej bi mogao da bude trejdovan, samo Jokić nedodirljiv | Mozzart Sport",
+   "site": "Mozzart Sport",
+   "country": "USA",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "dolar",
+    "ugovor",
+    "zaraduje"
+   ],
+   "snippets": [
+    "Gordon ove sezone zarađuje gotovo 32.000.000 dolara, a na početku je trogodišnjeg produžetka ugovora ukupne vrednosti 103.600.000 dolara.",
+    "Marej ove sezone zarađuje oko 50.100.000 dolara, a u naredne dve pripada mu još više od 111.000.000 dolara."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Denver Nuggets",
+     "country": "USA",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 26/27 (1), 08/09 (1)"
+     ]
+    },
+    {
+     "name": "KK Buducnost",
+     "country": "Montenegro",
+     "sheet": [
+      "26/27: budget 7,000,000 €, salary budget 5,400,000 €",
+      "25/26: budget 5,670,000 €, salary budget 4,200,000 €",
+      "24/25: budget 5,200,000 €, salary budget 3,800,000 €",
+      "player rows: 25/26 (1), 24/25 (1), 18/19 (10)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "7c44de36b964",
+   "url": "https://sportime.gr/basket/aris-plisiazi-sto-megalo-deal-me-ton-ntaniel-tais?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+   "title": "Άρης: Πλησιάζει στο μεγάλο deal με τον Ντάνιελ Τάις",
+   "site": "Sportime",
+   "country": "Greece",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "αποδοχ",
+    "ευρω",
+    "συμβολαι"
+   ],
+   "snippets": [
+    "Το διετές συμβόλαιό του με την ισραηλινή ομάδα προβλέπει ετήσιες αποδοχές ύψους 2,2 εκατ.",
+    "ευρώ, με τη Μακάμπι να επιθυμεί την αποδέσμευσή του."
+   ],
+   "amounts": [
+    "2,2 εκατ"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": true,
+   "in_sheet": false
+  },
   {
    "id": "319f2281c289",
    "url": "https://www.basketnews.lt/news-261310-linkejimus-masiuliui-siuntes-sernius-apie-zaideju-reakcija-dziaugiuosi-kad-neisvare-is-rubines.html#utm_medium=rss&utm_content=news",
