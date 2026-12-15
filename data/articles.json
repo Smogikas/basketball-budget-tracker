@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T14:10+00:00",
+ "updated": "2026-12-15T15:09+00:00",
  "warnings": [],
  "run": [
   {
@@ -13,17 +13,17 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 2,
-   "found": 2,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "BasketNews.com",
-   "checked": 1,
-   "found": 0,
+   "checked": 3,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
@@ -40,7 +40,7 @@
   },
   {
    "site": "15min 24sek",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -50,7 +50,7 @@
   {
    "site": "PianetaBasket",
    "checked": 5,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-01",
@@ -67,7 +67,7 @@
   },
   {
    "site": "Sport5",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -76,18 +76,18 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 1,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7a8d0e007110>, 'C",
+   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x78a9d06fa000>, 'C",
    "pages": 0,
    "oldest": "",
    "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
@@ -96,15 +96,15 @@
    "site": "TrendBasket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='trendbasket.net', port=443): Read timed out. (read timeout=10)",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='trendbasket.net', port=443): Read timed out. (read tim"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-11-25",
+   "stop": "reached start date"
   },
   {
    "site": "Eurohoops EN",
-   "checked": 1,
-   "found": 1,
+   "checked": 2,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-14",
@@ -112,36 +112,35 @@
   },
   {
    "site": "Eurohoops GR",
-   "checked": 3,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 2,
-   "oldest": "2026-12-14",
+   "oldest": "2026-12-15",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops TR",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-14",
    "stop": "reached articles checked before"
   },
   {
    "site": "Athletiko",
-   "checked": 8,
-   "found": 0,
+   "checked": 11,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-15",
-   "stop": "reached articles checked before",
-   "skipped_gambling": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "SDNA",
-   "checked": 3,
-   "found": 0,
+   "checked": 4,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-14",
@@ -149,8 +148,8 @@
   },
   {
    "site": "Sport24",
-   "checked": 1,
-   "found": 0,
+   "checked": 5,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
@@ -158,19 +157,19 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 5,
-   "found": 0,
+   "checked": 6,
+   "found": 1,
    "error": "",
-   "pages": 2,
+   "pages": 3,
    "oldest": "2026-12-14",
    "stop": "reached articles checked before"
   },
   {
    "site": "Telesport",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-14",
    "stop": "reached articles checked before"
   },
@@ -185,8 +184,8 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 2,
-   "found": 1,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-13",
@@ -194,7 +193,7 @@
   },
   {
    "site": "Encestando",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -226,11 +225,11 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-12-09",
-   "stop": "reached articles checked before"
+   "stop": "reached start date"
   },
   {
    "site": "Bild Basketball",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -266,15 +265,6 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-15",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Basketball.hr",
    "checked": 0,
    "found": 0,
    "error": "",
@@ -283,13 +273,23 @@
    "stop": "reached articles checked before"
   },
   {
-   "site": "Z Krainy NBA",
-   "checked": 0,
+   "site": "Basketball.hr",
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-12-13",
+   "pages": 2,
+   "oldest": "2026-12-15",
    "stop": "reached articles checked before"
+  },
+  {
+   "site": "Z Krainy NBA",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-14",
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
    "site": "SportoweFakty",
@@ -302,7 +302,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 2,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -432,22 +432,22 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-14",
+   "oldest": "2026-12-15",
    "stop": "no older pages"
   },
   {
    "site": "LRT sportas",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-11",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "ONE",
-   "checked": 4,
-   "found": 1,
+   "checked": 10,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-07",
@@ -455,12 +455,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-14",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Lucentum Blogging",
@@ -475,7 +475,7 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7a8d0edb98e0>, 'Conn",
+   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x78a9d06658e0>, 'Conn",
    "pages": 0,
    "oldest": "",
    "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
@@ -486,11 +486,315 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
+   "oldest": "",
+   "stop": "no more pages"
   }
  ],
  "items": [
+  {
+   "id": "35aaa7c2f4fc",
+   "url": "https://basketnews.com/news-261293-dominique-wilkins-claims-he-would-easily-average-30-points-in-todays-euroleague.html#utm_medium=rss&utm_content=news",
+   "title": "Dominique Wilkins claims he would easily average 30 points in today's EuroLeague",
+   "site": "BasketNews.com",
+   "country": "Greece",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "thousand"
+   ],
+   "snippets": [
+    "Among his most unforgettable memories from his time in Athens, Wilkins recalled the incredible reception he received upon arriving in Greece and his surprise at seeing thousands of supporters attend his very first practice with Panathinaikos.",
+    "When I get off the plane, first of all, it's, I don't know, thousands of people at the airport."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Panathinaikos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "99/00: salary budget 9,225,943 €",
+      "26/27: budget 64,000,000 €, salary budget 52,600,000 €",
+      "25/26: budget 50,000,000 €, salary budget 39,420,000 €",
+      "player rows: 99/00 (14), 98/99 (3), 97/98 (2)"
+     ]
+    },
+    {
+     "name": "Sporting Athens B.C.",
+     "country": "Greece",
+     "sheet": [
+      "99/00: budget 1,230,126 €"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Dominique Wilkins",
+     "sheet": [
+      "97/98 Fortitudo Bologna: 1,365,000 €",
+      "95/96 Panathinaikos B.C.: 2,660,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "b609011df26d",
+   "url": "https://www.eurohoops.net/el/euroleague-el-2/2050101/ouilkins-i-ikogenia-giannakopoulou-mou-ferthike-iperocha-ti-ipe-gia-tous-filathlous-tou-panathinaikou/",
+   "title": "Ντομινίκ Ουίλκινς: “Η οικογένεια Γιαννακόπουλου μου φέρθηκε υπέροχα” – Τι είπε για τους φιλάθλους του Παναθηναϊκού (video)",
+   "site": "Eurohoops GR",
+   "country": "Greece",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "χιλιαδ"
+   ],
+   "snippets": [
+    "Όταν κατέβηκα από το αεροπλάνο, πρώτα απ’ όλα, ήταν χιλιάδες κόσμος στο αεροδρόμιο."
+   ],
+   "amounts": [],
+   "seasons": [
+    "24/25"
+   ],
+   "teams": [
+    {
+     "name": "Panathinaikos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "99/00: salary budget 9,225,943 €",
+      "26/27: budget 64,000,000 €, salary budget 52,600,000 €",
+      "25/26: budget 50,000,000 €, salary budget 39,420,000 €",
+      "player rows: 99/00 (14), 98/99 (3), 97/98 (2)"
+     ]
+    },
+    {
+     "name": "Paris Basketball",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 30,858,000 €, salary budget 8,177,000 €",
+      "25/26: budget 28,883,000 €, salary budget 7,970,000 €",
+      "24/25: budget 18,885,000 €, salary budget 5,625,000 €",
+      "player rows: 26/27 (17), 25/26 (17), 24/25 (16)"
+     ]
+    },
+    {
+     "name": "Sporting Athens B.C.",
+     "country": "Greece",
+     "sheet": [
+      "99/00: budget 1,230,126 €"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Dominique Wilkins",
+     "sheet": [
+      "97/98 Fortitudo Bologna: 1,365,000 €",
+      "95/96 Panathinaikos B.C.: 2,660,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "bcffb14373f8",
+   "url": "https://www.athletiko.gr/goyilkins-i-oikogeneia-giannakopoyloy-me-agkaliase-o-paylos-panigyrise-sa-mikro-paidi-to-eyropaiko-sto-parisi-122712",
+   "title": "Γουίλκινς: «Η οικογένεια Γιαννακόπουλου με αγκάλιασε, ο Παύλος πανηγύρισε σα μικρό παιδί το ευρωπαϊκό στο Παρίσι» | Athletiko",
+   "site": "Athletiko",
+   "country": "Greece",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "χιλιαδ"
+   ],
+   "snippets": [
+    "Ο Ντομινίκ Γουίλκινς αποκάλυψε μια από τις πρώτες εμπειρίες του στην Ελλάδα, όπου στην πρώτη του προπόνηση βρέθηκαν χιλιάδες φίλοι του Παναθηναϊκού για να τον παρακολουθήσουν δια ζώσης και να τον δουν από κοντά.",
+    "Όταν κατέβηκα από το αεροπλάνο, πρώτα απ’ όλα, ήταν χιλιάδες κόσμος στο αεροδρόμιο."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "621772e54416",
+   "url": "https://www.sdna.gr/mpasket/1496989_oyilkins-i-oikogeneia-giannakopoyloy-moy-ferthike-yperoha-oikogeneiako-reunion-me",
+   "title": "Ουίλκινς: «Η οικογένεια Γιαννακόπουλου μου φέρθηκε υπέροχα - Οικογενειακό το reunion με την ομάδα του 1996» (vid)",
+   "site": "SDNA",
+   "country": "France",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "χιλιαδ"
+   ],
+   "snippets": [
+    "Όταν κατέβηκα από το αεροπλάνο, πρώτα απ’ όλα, ήταν χιλιάδες κόσμος στο αεροδρόμιο."
+   ],
+   "amounts": [],
+   "seasons": [
+    "24/25"
+   ],
+   "teams": [
+    {
+     "name": "Paris Basketball",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 30,858,000 €, salary budget 8,177,000 €",
+      "25/26: budget 28,883,000 €, salary budget 7,970,000 €",
+      "24/25: budget 18,885,000 €, salary budget 5,625,000 €",
+      "player rows: 26/27 (17), 25/26 (17), 24/25 (16)"
+     ]
+    },
+    {
+     "name": "Sporting Athens B.C.",
+     "country": "Greece",
+     "sheet": [
+      "99/00: budget 1,230,126 €"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Dominique Wilkins",
+     "sheet": [
+      "97/98 Fortitudo Bologna: 1,365,000 €",
+      "95/96 Panathinaikos B.C.: 2,660,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "2ee59880f7f4",
+   "url": "https://www.sport24.gr/basket/gouilkins-i-oikogeneia-giannakopoulou-mou-ferthike-pragmatika-iperoxa-i-agapi-pou-dexomai-stin-ellada-einai-terastia/",
+   "title": "Γουίλκινς: \"Η οικογένεια Γιαννακόπουλου μου φέρθηκε πραγματικά υπέροχα - Η αγάπη που δέχομαι στην Ελλάδα είναι τεράστια\"",
+   "site": "Sport24",
+   "country": "Greece",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "χιλιαδ"
+   ],
+   "snippets": [
+    "Όταν κατέβηκα από το αεροπλάνο, πρώτα απ’ όλα, ήταν χιλιάδες κόσμος στο αεροδρόμιο."
+   ],
+   "amounts": [],
+   "seasons": [
+    "24/25"
+   ],
+   "teams": [
+    {
+     "name": "Panathinaikos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "99/00: salary budget 9,225,943 €",
+      "26/27: budget 64,000,000 €, salary budget 52,600,000 €",
+      "25/26: budget 50,000,000 €, salary budget 39,420,000 €",
+      "player rows: 99/00 (14), 98/99 (3), 97/98 (2)"
+     ]
+    },
+    {
+     "name": "Paris Basketball",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 30,858,000 €, salary budget 8,177,000 €",
+      "25/26: budget 28,883,000 €, salary budget 7,970,000 €",
+      "24/25: budget 18,885,000 €, salary budget 5,625,000 €",
+      "player rows: 26/27 (17), 25/26 (17), 24/25 (16)"
+     ]
+    },
+    {
+     "name": "Sporting Athens B.C.",
+     "country": "Greece",
+     "sheet": [
+      "99/00: budget 1,230,126 €"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Dominique Wilkins",
+     "sheet": [
+      "97/98 Fortitudo Bologna: 1,365,000 €",
+      "95/96 Panathinaikos B.C.: 2,660,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "16b5be488445",
+   "url": "https://www.gazzetta.gr/basketball/euroleague/2595406/goyilkins-i-oikogeneia-giannakopoyloy-moy-ferthike-yperoha-ti-eipe",
+   "title": "Γουίλκινς: «Η οικογένεια Γιαννακόπουλου μου φέρθηκε υπέροχα» - Τι είπε για τον Ναν",
+   "site": "Gazzetta.gr",
+   "country": "France",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "χιλιαδ"
+   ],
+   "snippets": [
+    "Όταν κατέβηκα από το αεροπλάνο, πρώτα απ’ όλα, ήταν χιλιάδες κόσμος στο αεροδρόμιο."
+   ],
+   "amounts": [],
+   "seasons": [
+    "24/25"
+   ],
+   "teams": [
+    {
+     "name": "Paris Basketball",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 30,858,000 €, salary budget 8,177,000 €",
+      "25/26: budget 28,883,000 €, salary budget 7,970,000 €",
+      "24/25: budget 18,885,000 €, salary budget 5,625,000 €",
+      "player rows: 26/27 (17), 25/26 (17), 24/25 (16)"
+     ]
+    },
+    {
+     "name": "Sporting Athens B.C.",
+     "country": "Greece",
+     "sheet": [
+      "99/00: budget 1,230,126 €"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Dominique Wilkins",
+     "sheet": [
+      "97/98 Fortitudo Bologna: 1,365,000 €",
+      "95/96 Panathinaikos B.C.: 2,660,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "40634d63dd1f",
    "url": "https://www.basketnews.lt/news-261287-pareigu-neteko-dar-vienas-balciuno-bendrazygis.html#utm_medium=rss&utm_content=news",
