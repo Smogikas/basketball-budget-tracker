@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-15T15:09+00:00",
+ "updated": "2026-12-15T16:08+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 4,
+   "checked": 9,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -13,16 +13,7 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "BasketNews.com",
-   "checked": 3,
+   "checked": 2,
    "found": 1,
    "error": "",
    "pages": 1,
@@ -30,30 +21,39 @@
    "stop": "no older pages"
   },
   {
+   "site": "BasketNews.com",
+   "checked": 0,
+   "found": 0,
+   "error": "HTTP 403 for https://basketnews.com/news/rss",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTP 403 for https://basketnews.com/news/rss"
+  },
+  {
    "site": "Krepsinis.net",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-14",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "15min 24sek",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-14",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "PianetaBasket",
-   "checked": 5,
+   "checked": 11,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-01",
+   "oldest": "2026-12-02",
    "stop": "reached start date"
   },
   {
@@ -67,27 +67,27 @@
   },
   {
    "site": "Sport5",
-   "checked": 3,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-15",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Basketfaul",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-13",
+   "oldest": "",
    "stop": "reached articles checked before"
+  },
+  {
+   "site": "Basketfaul",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-13",
+   "stop": "no older pages"
   },
   {
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x78a9d06fa000>, 'C",
+   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7a54767966f0>, 'C",
    "pages": 0,
    "oldest": "",
    "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
@@ -96,15 +96,15 @@
    "site": "TrendBasket",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-11-25",
-   "stop": "reached start date"
+   "error": "HTTPSConnectionPool(host='trendbasket.net', port=443): Read timed out. (read timeout=10)",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='trendbasket.net', port=443): Read timed out. (read tim"
   },
   {
    "site": "Eurohoops EN",
-   "checked": 2,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-14",
@@ -113,7 +113,7 @@
   {
    "site": "Eurohoops GR",
    "checked": 2,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-15",
@@ -121,7 +121,7 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -130,8 +130,8 @@
   },
   {
    "site": "Athletiko",
-   "checked": 11,
-   "found": 1,
+   "checked": 3,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-15",
@@ -140,7 +140,7 @@
   {
    "site": "SDNA",
    "checked": 4,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-14",
@@ -148,8 +148,8 @@
   },
   {
    "site": "Sport24",
-   "checked": 5,
-   "found": 1,
+   "checked": 6,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
@@ -157,10 +157,10 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 6,
+   "checked": 4,
    "found": 1,
    "error": "",
-   "pages": 3,
+   "pages": 2,
    "oldest": "2026-12-14",
    "stop": "reached articles checked before"
   },
@@ -175,25 +175,25 @@
   },
   {
    "site": "Mozzart Sport",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-15",
+   "stop": "no older pages"
   },
   {
    "site": "Meridian Sport",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
-   "oldest": "2026-12-13",
+   "oldest": "2026-12-14",
    "stop": "reached articles checked before"
   },
   {
    "site": "Encestando",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -202,12 +202,12 @@
   },
   {
    "site": "Marca",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Mundo Deportivo",
@@ -216,7 +216,7 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-12-10",
-   "stop": "reached articles checked before"
+   "stop": "reached start date"
   },
   {
    "site": "Sportacentrs",
@@ -230,7 +230,7 @@
   {
    "site": "Bild Basketball",
    "checked": 3,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-14",
@@ -238,8 +238,8 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 1,
-   "found": 0,
+   "checked": 2,
+   "found": 2,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-15",
@@ -274,11 +274,11 @@
   },
   {
    "site": "Basketball.hr",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-12-15",
+   "pages": 1,
+   "oldest": "",
    "stop": "reached articles checked before"
   },
   {
@@ -288,8 +288,7 @@
    "error": "",
    "pages": 2,
    "oldest": "2026-12-14",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "SportoweFakty",
@@ -302,7 +301,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 5,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -311,7 +310,7 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -329,11 +328,11 @@
   },
   {
    "site": "Gigantes",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-12-14",
+   "pages": 2,
+   "oldest": "2026-12-15",
    "stop": "reached articles checked before"
   },
   {
@@ -446,7 +445,7 @@
   },
   {
    "site": "ONE",
-   "checked": 10,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -455,7 +454,7 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -475,7 +474,7 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x78a9d06658e0>, 'Conn",
+   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7a547613cc20>, 'Conn",
    "pages": 0,
    "oldest": "",
    "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
@@ -491,6 +490,303 @@
   }
  ],
  "items": [
+  {
+   "id": "08b4aa108387",
+   "url": "https://www.basketnews.lt/news-261297-eurolygos-cempionas-apie-masiulio-pasitraukima-galvoju-kad-tai-atejo-is-organizacijos-virsaus.html#utm_medium=rss&utm_content=news",
+   "title": "Eurolygos čempionas apie Masiulio pasitraukimą: „Galvoju, kad tai atėjo iš organizacijos viršaus“",
+   "site": "BasketNews.lt",
+   "country": "Turkey",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euro",
+    "sum of money"
+   ],
+   "snippets": [
+    "„Euro Insiders“ pasidalijo tinklalaidės iškarpa, kurioje 38-erių gynėjas pasidalijo mintimis apie Masiulio atliktą ėjimą.",
+    "Kalėdiniai rinkiniai nuo 49 €!"
+   ],
+   "amounts": [
+    "49 €"
+   ],
+   "seasons": [
+    "24/25"
+   ],
+   "teams": [
+    {
+     "name": "Fenerbahce Istanbul",
+     "country": "Turkey",
+     "sheet": [
+      "98/99: budget 9,080,000 €",
+      "26/27: budget 47,700,000 €, salary budget 30,000,000 €",
+      "25/26: budget 39,800,000 €, salary budget 27,000,000 €",
+      "player rows: 27/28 (1), 26/27 (10), 25/26 (16)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "05bcfb21268f",
+   "url": "https://www.eurohoops.net/en/euroleague/2049401/olympiacos-officially-brings-back-fan-favorite-shaquielle-mckissic/",
+   "title": "Olympiacos officially brings back fan favorite Shaquielle McKissic",
+   "site": "Eurohoops EN",
+   "country": "Greece",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "In addition to the EuroLeague, he has played 14 EuroCup games, 24 Basketball Champions League games, and four FIBA Europe Cup games.",
+    "The Reds currently share first place in the 2026–27 EuroLeague Regular Season with rival Panathinaikos Aktor at 12–4, while sitting third in the Stoiximan GBL Regular Season at 9–1."
+   ],
+   "amounts": [
+    "14 EuroCup",
+    "27 EuroLeague"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "Olympiacos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "26/27: budget 48,000,000 €, salary budget 35,060,000 €",
+      "25/26: budget 44,000,000 €, salary budget 32,600,000 €",
+      "24/25: budget 43,502,143 €, salary budget 29,000,000 €",
+      "player rows: 99/00 (4), 98/99 (4), 97/98 (1)"
+     ]
+    },
+    {
+     "name": "Panathinaikos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "99/00: salary budget 9,225,943 €",
+      "26/27: budget 64,000,000 €, salary budget 52,600,000 €",
+      "25/26: budget 50,000,000 €, salary budget 39,420,000 €",
+      "player rows: 99/00 (14), 98/99 (3), 97/98 (2)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Shaquielle McKissic",
+     "sheet": [
+      "25/26 Olympiacos B.C.: 700,000 €",
+      "24/25 Olympiacos B.C.: 650,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "ee42f97bc868",
+   "url": "https://www.gazzetta.gr/basketball/euroleague/2595428/makkisik-ayto-einai-deal-me-ton-olympiako-symbolaio-kai-buy-out-me",
+   "title": "Αυτό είναι το deal του Ολυμπιακού για τον ΜακΚίσικ: Το συμβόλαιο του παίκτη και το buy - out που συμφωνήθηκε με την Τουρκ Τέλεκομ",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "απολαβ",
+    "ευρω",
+    "συμβολαι"
+   ],
+   "snippets": [
+    "Το οικονομικό deal, οι απολαβές του Αμερικανού και το buy-out που χρειάστηκε να καταβληθεί.",
+    "Συγκεκριμένα, ο 36χρονος φόργουορντ υπέγραψε συμβόλαιο 1+1 ετών με τον Ολυμπιακό , ενώ οι συνολικές απολαβές του για το διάστημα που απομένει μέχρι το τέλος της φετινής αγωνιστικής περιόδου θα φτάσουν τις 500.000 ευρώ.",
+    "Το buy-out που συμφωνήθηκε ανάμεσα στις δύο ομάδες κυμαίνεται στις 130.000 ευρώ."
+   ],
+   "amounts": [
+    "500.000 ευρώ",
+    "130.000 ευρώ"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "304c1322c37a",
+   "url": "https://www.bild.de/sport/mehr-sport/peinliches-high-five-schiri-missverstaendnis-sorgt-fuer-lacher-im-netz-6b2139a821942aee3d5351fb",
+   "title": "Peinliches High Five!: Schiri-Missverständnis sorgt für Lacher im Netz",
+   "site": "Bild Basketball",
+   "country": "Germany",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "million",
+    "sum of money"
+   ],
+   "snippets": [
+    "2,5 Millionen Aufrufe hat das Video auf TikTok und in Kommentaren gesteht der ein...",
+    "2,5 Millionen Aufrufe hat das Video auf TikTok und in Kommentaren gesteht der ein oder andere, dass ihm das auch schon passiert ist."
+   ],
+   "amounts": [
+    "2,5 Millionen"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "f0b18edd5a88",
+   "url": "https://basketballsphere.com/en/olympiacos-bring-back-shaquielle-mckissic/",
+   "title": "Olympiacos bring Shaquielle McKissic back on 1+1-year deal",
+   "site": "Basketball Sphere",
+   "country": "Serbia",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "wages"
+   ],
+   "snippets": [
+    "Basketball Sphere source: Nemanja Nedovic files BAT claim against Crvena zvezda over unpaid wages"
+   ],
+   "amounts": [],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 27/28 (1), 26/27 (5), 25/26 (7)"
+     ]
+    },
+    {
+     "name": "Olympiacos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "26/27: budget 48,000,000 €, salary budget 35,060,000 €",
+      "25/26: budget 44,000,000 €, salary budget 32,600,000 €",
+      "24/25: budget 43,502,143 €, salary budget 29,000,000 €",
+      "player rows: 99/00 (4), 98/99 (4), 97/98 (1)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Nemanja Nedovič",
+     "sheet": [
+      "25/26 AS Monaco Basket: 800,000 €",
+      "24/25 KK Crvena zvezda: 1,050,000 €",
+      "23/24 KK Crvena zvezda: 1,050,000 €",
+      "22/23 KK Crvena zvezda: 1,050,000 €"
+     ]
+    },
+    {
+     "name": "Shaquielle McKissic",
+     "sheet": [
+      "25/26 Olympiacos B.C.: 700,000 €",
+      "24/25 Olympiacos B.C.: 650,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "b135ce82f0f6",
+   "url": "https://basketballsphere.com/en/nemanja-nedovic-bat-crvena-zvezda/",
+   "title": "Basketball Sphere source: Nemanja Nedovic files BAT claim against Crvena zvezda over unpaid wages",
+   "site": "Basketball Sphere",
+   "country": "France",
+   "published": "2026-12-15",
+   "found": "2026-12-15",
+   "type": [
+    "Budget",
+    "Salary"
+   ],
+   "keywords": [
+    "payroll",
+    "salar",
+    "wages"
+   ],
+   "snippets": [
+    "Nemanja Nedovic files a BAT claim against Crvena zvezda over unpaid salaries amid talk of a return to Malaga, Basketball Sphere learns.",
+    "Nemanja Nedovic has filed a claim against Crvena zvezda with the Basketball Arbitral Tribunal (BAT) over unpaid salaries, according to Basketball Sphere source.",
+    "Reliable sources have confirmed to our site that due to overdue payments, the now-former Monaco player – currently a free agent, though still on Crvena zvezda’s payroll under an active contract – was forced to take this step."
+   ],
+   "amounts": [],
+   "seasons": [
+    "16/17"
+   ],
+   "teams": [
+    {
+     "name": "AS Monaco Basket",
+     "country": "France",
+     "sheet": [
+      "25/26: budget 38,715,000 €, salary budget 20,134,000 €",
+      "24/25: budget 29,375,000 €, salary budget 14,747,000 €",
+      "23/24: budget 27,511,000 €, salary budget 13,099,500 €",
+      "player rows: 25/26 (16), 24/25 (16), 23/24 (14)"
+     ]
+    },
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 27/28 (1), 26/27 (5), 25/26 (7)"
+     ]
+    },
+    {
+     "name": "Unicaja Malaga",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 19,000,000 €, salary budget 13,000,000 €",
+      "25/26: budget 17,000,000 €, salary budget 11,500,000 €",
+      "24/25: budget 15,200,000 €, salary budget 10,600,000 €",
+      "player rows: 25/26 (1), 19/20 (1), 17/18 (1)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Nemanja Nedovič",
+     "sheet": [
+      "25/26 AS Monaco Basket: 800,000 €",
+      "24/25 KK Crvena zvezda: 1,050,000 €",
+      "23/24 KK Crvena zvezda: 1,050,000 €",
+      "22/23 KK Crvena zvezda: 1,050,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "35aaa7c2f4fc",
    "url": "https://basketnews.com/news-261293-dominique-wilkins-claims-he-would-easily-average-30-points-in-todays-euroleague.html#utm_medium=rss&utm_content=news",
