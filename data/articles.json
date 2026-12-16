@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T08:52+00:00",
+ "updated": "2026-12-16T09:51+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 4,
-   "found": 1,
+   "checked": 6,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-16",
@@ -13,18 +13,17 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 3,
+   "checked": 1,
    "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "no older pages"
   },
   {
    "site": "BasketNews.com",
    "checked": 1,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
@@ -41,20 +40,20 @@
   },
   {
    "site": "15min 24sek",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-14",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-15",
+   "stop": "no older pages"
   },
   {
    "site": "PianetaBasket",
-   "checked": 5,
+   "checked": 9,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-02",
+   "oldest": "2026-12-03",
    "stop": "reached start date"
   },
   {
@@ -68,21 +67,21 @@
   },
   {
    "site": "Sport5",
-   "checked": 2,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-16",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Basketfaul",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-14",
+   "oldest": "",
    "stop": "reached articles checked before"
+  },
+  {
+   "site": "Basketfaul",
+   "checked": 2,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-14",
+   "stop": "no older pages"
   },
   {
    "site": "Basket Dergisi",
@@ -104,8 +103,8 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 1,
-   "found": 0,
+   "checked": 2,
+   "found": 2,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-15",
@@ -122,25 +121,26 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 0,
-   "found": 0,
+   "checked": 5,
+   "found": 1,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-15",
    "stop": "reached articles checked before"
   },
   {
    "site": "Athletiko",
-   "checked": 5,
-   "found": 1,
+   "checked": 14,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-16",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_gambling": 1
   },
   {
    "site": "SDNA",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -158,25 +158,25 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 2,
+   "checked": 4,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 3,
    "oldest": "2026-12-15",
    "stop": "reached articles checked before"
   },
   {
    "site": "Telesport",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-15",
    "stop": "reached articles checked before"
   },
   {
    "site": "Mozzart Sport",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -185,8 +185,8 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 3,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-14",
@@ -204,11 +204,12 @@
   {
    "site": "Marca",
    "checked": 2,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_gambling": 1
   },
   {
    "site": "Mundo Deportivo",
@@ -221,16 +222,16 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 4,
-   "found": 1,
+   "checked": 2,
+   "found": 0,
    "error": "",
-   "pages": 3,
+   "pages": 2,
    "oldest": "2026-12-10",
    "stop": "reached articles checked before"
   },
   {
    "site": "Bild Basketball",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -239,13 +240,13 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 6,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-16",
    "stop": "reached articles checked before",
-   "skipped_gambling": 5
+   "skipped_gambling": 6
   },
   {
    "site": "Basket.zoznam.sk",
@@ -303,7 +304,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 5,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -312,7 +313,7 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -384,21 +385,21 @@
   },
   {
    "site": "Basket Europe",
-   "checked": 1,
-   "found": 1,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-15",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Palco23",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-14",
+   "oldest": "2026-12-15",
    "stop": "reached articles checked before"
+  },
+  {
+   "site": "Palco23",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-14",
+   "stop": "no older pages"
   },
   {
    "site": "MaxiBasket",
@@ -430,7 +431,7 @@
   {
    "site": "Real Olimpia Milano",
    "checked": 1,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
@@ -438,7 +439,7 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -447,8 +448,8 @@
   },
   {
    "site": "ONE",
-   "checked": 7,
-   "found": 0,
+   "checked": 6,
+   "found": 2,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-07",
@@ -456,12 +457,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Lucentum Blogging",
@@ -492,6 +493,332 @@
   }
  ],
  "items": [
+  {
+   "id": "619188bc8682",
+   "url": "https://www.basketnews.lt/news-261337-sivakar-gargzduose-kertine-kova-del-kmt-ketvirtfinalio-poru.html#utm_medium=rss&utm_content=news",
+   "title": "Šįvakar Gargžduose – kertinė kova dėl KMT ketvirtfinalio porų",
+   "site": "BasketNews.lt",
+   "country": "Lithuania",
+   "published": "2026-12-16",
+   "found": "2026-12-16",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Kalėdiniai rinkiniai nuo 49 €!"
+   ],
+   "amounts": [
+    "49 €"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "BC Gargždai",
+     "country": "Lithuania",
+     "sheet": [
+      "23/24: budget 600,000 €",
+      "22/23: budget 600,000 €",
+      "21/22: budget 200,000 €"
+     ]
+    },
+    {
+     "name": "BC Šiauliai",
+     "country": "Lithuania",
+     "sheet": [
+      "26/27: budget 2,300,000 €, salary budget 1,200,000 €",
+      "25/26: budget 2,000,000 €, salary budget 1,100,000 €",
+      "24/25: budget 1,500,000 €, salary budget 808,539 €",
+      "player rows: 26/27 (1), 25/26 (2), 22/23 (3)"
+     ]
+    },
+    {
+     "name": "Gargždai Basketball",
+     "country": "Lithuania",
+     "sheet": [
+      "26/27: budget 1,000,000 €, salary budget 650,000 €",
+      "25/26: budget 1,000,000 €, salary budget 700,000 €",
+      "player rows: 26/27 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "5c89c0c38bf1",
+   "url": "https://basketnews.com/news-261341-anthony-davis-agent-opens-up-on-trade-interest-makes-strong-claim.html#utm_medium=rss&utm_content=news",
+   "title": "Anthony Davis' agent opens up on trade interest, makes strong claim",
+   "site": "BasketNews.com",
+   "country": "Australia",
+   "published": "2026-12-16",
+   "found": "2026-12-16",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "contract",
+    "contract worth",
+    "million",
+    "sum of money"
+   ],
+   "snippets": [
+    "Davis is in the final guaranteed year of a contract worth $58.4 million.",
+    "He also has a player option worth $62.8 million that he can activate in the summer of 2027."
+   ],
+   "amounts": [
+    "$58.4 million",
+    "$62.8 million"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Illawarra Hawks",
+     "country": "Australia",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 3,700,000 €, salary budget 1,732,994 €",
+      "24/25: budget 3,600,000 €, salary budget 1,695,651 €"
+     ]
+    },
+    {
+     "name": "Washington Wizards",
+     "country": "USA",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 08/09 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "cb231186a0d8",
+   "url": "https://www.eurohoops.net/en/euroleague/2050699/maccabi-versus-efes-from-cyprus-to-serbia-euroleague/",
+   "title": "Euroleague moves Maccabi versus Efes game from Cyprus to Serbia",
+   "site": "Eurohoops EN",
+   "country": "Turkey",
+   "published": "2026-12-16",
+   "found": "2026-12-16",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Euroleague Basketball has officially updated the venue for the Maccabi Rapyd Tel Aviv and Anadolu Efes matchup in Round 19 of the 2026–27 EuroLeague Regular Season."
+   ],
+   "amounts": [
+    "27 EuroLeague"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "Anadolu Efes S.K.",
+     "country": "Turkey",
+     "sheet": [
+      "97/98: budget 9,100,000 €",
+      "26/27: row exists, no amounts",
+      "25/26: budget 46,000,000 €, salary budget 31,000,000 €",
+      "player rows: 99/00 (1), 98/99 (1), 97/98 (4)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "912ab8c918c8",
+   "url": "https://www.eurohoops.net/en/euroleague/2050692/injury-report-round-17-peters-questionable-walker-zizic-out-brizuela-returns-euroleague/",
+   "title": "EuroLeague injury report updates ahead of Round 17 finale",
+   "site": "Eurohoops EN",
+   "country": "Greece",
+   "published": "2026-12-16",
+   "found": "2026-12-16",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Key lineup adjustments confirmed before three games to complete Round 17 of the 2026–27 EuroLeague Regular Season",
+    "With three games remaining on Wednesday to wrap up Round 17 of the 2026–27 EuroLeague Regular Season, the official injury report has been updated."
+   ],
+   "amounts": [
+    "27 EuroLeague"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "Sporting Athens B.C.",
+     "country": "Greece",
+     "sheet": [
+      "99/00: budget 1,230,126 €"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "6b7225831761",
+   "url": "https://www.eurohoops.net/tr/euroleague-tr/2050714/omer-onan-gazzeden-oturu-israil-maclari-daha-hassas-oluyor/",
+   "title": "Ömer Onan: “Gazze’den Ötürü İsrail Maçları Daha Hassas Oluyor”",
+   "site": "Eurohoops TR",
+   "country": "Turkey",
+   "published": "2026-12-16",
+   "found": "2026-12-16",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "butce"
+   ],
+   "snippets": [
+    "Bütçe olarak da çok yüksek bir bütçe söz konusu."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [
+    {
+     "name": "Omer Onan",
+     "sheet": [
+      "13/14 Fenerbahce Istanbul: 1,000,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "c0fe423c32bb",
+   "url": "https://meridiansport.rs/kosarka/lesor-zvezda-panatinaikos-intervju/",
+   "title": "Lesor opet na Zvezdu: Promašaj protiv Budućnosti me oblikovao! Uvrede ostavljaju trag",
+   "site": "Meridian Sport",
+   "country": "Serbia",
+   "published": "2026-12-16",
+   "found": "2026-12-16",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "budzet"
+   ],
+   "snippets": [
+    "Više su u pitanju očekivanja nego pritisak, jer budžet nije isti, sastav nije isti."
+   ],
+   "amounts": [],
+   "seasons": [
+    "22/23"
+   ],
+   "teams": [
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 27/28 (1), 26/27 (5), 25/26 (7)"
+     ]
+    },
+    {
+     "name": "KK Partizan",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 28,000,000 €, salary budget 18,000,000 €",
+      "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
+      "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
+      "player rows: 97/98 (1), 27/28 (1), 26/27 (7)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Željko Obradovič",
+     "sheet": [
+      "26/27 Panathinaikos B.C.: 4,000,000 €",
+      "24/25 KK Partizan: 2,174,600 €",
+      "19/20 Fenerbahce Istanbul: 3,000,000 €",
+      "18/19 Fenerbahce Istanbul: 2,200,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "07dcf25bfe36",
+   "url": "https://www.one.co.il/Article/541874.html?ref=rss",
+   "title": "פגע בכמות שלשות מדויקת ב-3 משחקים: הטופס החריג",
+   "site": "ONE",
+   "country": "Israel",
+   "published": "2026-12-16",
+   "found": "2026-12-16",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "שקל"
+   ],
+   "snippets": [
+    "הטופס המדהים ביותר ב-Winner ל-2026 העניק לזוכה 25,751 ש\"ח מהשקעה של 30 ש\"ח לאחר שניבא את מספר השלשות המדויק במשחקים בליגה הלאומית וביורוליג",
+    "טופס של 30 שקלים שנשלח בתחנה בחיפה הניב למשתתף סכום מטורף של 25,751 שקלים."
+   ],
+   "amounts": [
+    "25,751 ש\"ח",
+    "30 ש\"ח"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "845fa27970dc",
+   "url": "https://www.one.co.il/Article/541864.html?ref=rss",
+   "title": "הפועל חיפה בדרך לפירוק, דרוקר סיכם בהפועל ת\"א",
+   "site": "ONE",
+   "country": "Israel",
+   "published": "2026-12-16",
+   "found": "2026-12-16",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "שכר",
+    "שקל"
+   ],
+   "snippets": [
+    "כפי שפרסמנו אתמול (שלישי), השחקנים ואנשי הצוות לא קיבלו את משכורות חודש נובמבר, בנוסף ליתרת שכר אוקטובר, ועל פי המסתמן הם צפויים לעזוב את הקבוצה.",
+    "על פי סעיפים בחוזיהם, השחקנים רשאים לעבור לקבוצות אחרות בעקבות אי-תשלום השכר.",
+    "גם בגזרת השחקנים מסתמן גל עזיבות: רוברט אלן צפוי להצטרף לעירוני קריית אתא, תומר לוינסון לרחובות, נטע סגל מבוקש בעירוני אשקלון ובמכבי קריית גת, ואלכס טיוס נמצא בשיחות עם מספר קבוצות בליגת העל."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "66ab6021087d",
    "url": "https://sportando.basketball/scaligera-verona-mike-tobey-attesa-per-il-buyout-poi-sara-semaforo-verde-per-malaga/",
