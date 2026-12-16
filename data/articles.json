@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T12:48+00:00",
+ "updated": "2026-12-16T13:47+00:00",
  "warnings": [],
  "run": [
   {
@@ -13,21 +13,22 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "BasketNews.com",
-   "checked": 0,
-   "found": 0,
+   "checked": 4,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-16",
-   "stop": "reached articles checked before"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Krepsinis.net",
@@ -49,7 +50,7 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 3,
+   "checked": 1,
    "found": 1,
    "error": "",
    "pages": 1,
@@ -85,11 +86,11 @@
   },
   {
    "site": "Basket Dergisi",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-12-15",
+   "pages": 2,
+   "oldest": "2026-12-07",
    "stop": "reached articles checked before"
   },
   {
@@ -103,10 +104,10 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 2,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-15",
    "stop": "reached articles checked before"
   },
@@ -121,17 +122,16 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-15",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "Athletiko",
-   "checked": 10,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -140,7 +140,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 1,
+   "checked": 2,
    "found": 1,
    "error": "",
    "pages": 2,
@@ -149,7 +149,7 @@
   },
   {
    "site": "Sport24",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -158,8 +158,8 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 2,
-   "found": 0,
+   "checked": 5,
+   "found": 1,
    "error": "",
    "pages": 3,
    "oldest": "2026-12-15",
@@ -167,10 +167,10 @@
   },
   {
    "site": "Telesport",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-15",
    "stop": "reached articles checked before"
   },
@@ -185,10 +185,10 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-15",
    "stop": "reached articles checked before"
   },
@@ -203,12 +203,13 @@
   },
   {
    "site": "Marca",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "reached articles checked before"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Mundo Deportivo",
@@ -224,18 +225,18 @@
    "checked": 4,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 3,
    "oldest": "2026-12-10",
-   "stop": "reached start date"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Bild Basketball",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-14",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basketball Sphere",
@@ -293,16 +294,16 @@
   },
   {
    "site": "SportoweFakty",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Sporx",
-   "checked": 4,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -312,7 +313,7 @@
   {
    "site": "Walla Sport",
    "checked": 3,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-16",
@@ -392,13 +393,12 @@
   },
   {
    "site": "Palco23",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-14",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "MaxiBasket",
@@ -420,25 +420,25 @@
   },
   {
    "site": "Cronica Global Palco",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-04",
-   "stop": "reached start date"
-  },
-  {
-   "site": "Real Olimpia Milano",
    "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
+   "oldest": "2026-12-05",
+   "stop": "reached start date"
+  },
+  {
+   "site": "Real Olimpia Milano",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
    "oldest": "2026-12-15",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "LRT sportas",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -447,8 +447,8 @@
   },
   {
    "site": "ONE",
-   "checked": 8,
-   "found": 1,
+   "checked": 4,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-07",
@@ -456,12 +456,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Lucentum Blogging",
@@ -492,6 +492,246 @@
   }
  ],
  "items": [
+  {
+   "id": "edaf785a0411",
+   "url": "https://www.basketnews.lt/news-261347-busima-ryto-varzove-papildys-ilgametis-eurolygos-gynejas.html#utm_medium=rss&utm_content=news",
+   "title": "Būsimą „Ryto“ varžovę papildys ilgametis Eurolygos gynėjas",
+   "site": "BasketNews.lt",
+   "country": "France",
+   "published": "2026-12-16",
+   "found": "2026-12-16",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Kalėdiniai rinkiniai nuo 49 €!"
+   ],
+   "amounts": [
+    "49 €"
+   ],
+   "seasons": [
+    "12/13"
+   ],
+   "teams": [
+    {
+     "name": "AS Monaco Basket",
+     "country": "France",
+     "sheet": [
+      "25/26: budget 38,715,000 €, salary budget 20,134,000 €",
+      "24/25: budget 29,375,000 €, salary budget 14,747,000 €",
+      "23/24: budget 27,511,000 €, salary budget 13,099,500 €",
+      "player rows: 25/26 (16), 24/25 (16), 23/24 (14)"
+     ]
+    },
+    {
+     "name": "Unicaja Malaga",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 19,000,000 €, salary budget 13,000,000 €",
+      "25/26: budget 17,000,000 €, salary budget 11,500,000 €",
+      "24/25: budget 15,200,000 €, salary budget 10,600,000 €",
+      "player rows: 25/26 (1), 19/20 (1), 17/18 (1)"
+     ]
+    },
+    {
+     "name": "Vilniaus Sakalai",
+     "country": "Lithuania",
+     "sheet": [
+      "12/13: budget 202,720 €",
+      "10/11: budget 217,215 €",
+      "09/10: budget 115,848 €",
+      "player rows: 12/13 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "48feb22cead8",
+   "url": "https://basketnews.com/news-261349-nba-trade-deadline-tracker-2027.html#utm_medium=rss&utm_content=news",
+   "title": "NBA Trade Deadline 2026-27: Tracker and rumors",
+   "site": "BasketNews.com",
+   "country": "USA",
+   "published": "2026-12-16",
+   "found": "2026-12-16",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "contract",
+    "million",
+    "salar",
+    "sum of money"
+   ],
+   "snippets": [
+    "His expiring ~$48.9M contract makes him an attractive short-term scoring rental.",
+    "At 34 with two years ($82M) left on his contract, Irving has drawn outside interest.",
+    "Golden State needs his salary to match money in a star swing to maximize Stephen Curry's window."
+   ],
+   "amounts": [
+    "$48.9M",
+    "$223M",
+    "$82M",
+    "$3 million"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "Dallas Mavericks",
+     "country": "USA",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 26/27 (1)"
+     ]
+    },
+    {
+     "name": "Illawarra Hawks",
+     "country": "Australia",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 3,700,000 €, salary budget 1,732,994 €",
+      "24/25: budget 3,600,000 €, salary budget 1,695,651 €"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "83e1355539bc",
+   "url": "https://www.pianetabasket.com/mercato/mercato-olimpia-milano-possibile-intervento-sugli-esterni-ma-banchi-aveva-escluso-nuovi-innesti",
+   "title": "Mercato Olimpia Milano: possibile intervento sugli esterni? Ma Banchi aveva escluso nuovi innesti",
+   "site": "PianetaBasket",
+   "country": "Italy",
+   "published": "2026-12-16",
+   "found": "2026-12-16",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "stipendi",
+    "stipendio"
+   ],
+   "snippets": [
+    "Soltanto cinque mesi fa la Stella Rossa aveva rinnovato il contratto di Jared Butler fino all'estate del 2028, riconoscendogli un aumento di stipendio dopo l'ottima stagione d'esordio nella pallacanes..."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Olimpia Milano",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 40,000,000 €, salary budget 25,000,000 €",
+      "25/26: budget 40,511,000 €, salary budget 26,000,000 €",
+      "24/25: budget 41,507,000 €, salary budget 25,230,000 €",
+      "player rows: 91/92 (1), 26/27 (7), 25/26 (11)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Jared Butler",
+     "sheet": [
+      "27/28 KK Crvena zvezda: 2,500,000 €",
+      "26/27 KK Crvena zvezda: 2,500,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "db3f801dc089",
+   "url": "https://www.sdna.gr/mpasket/1497210_ena-bradi-sto-kaoynas-i-proti-emfanisi-toy-ntominik-me-ton-panathinaiko-vid",
+   "title": "Ένα βράδι στο Κάουνας: Η πρώτη εμφάνιση του Ντομινίκ με τον Παναθηναϊκό! (vid)",
+   "site": "SDNA",
+   "country": "Greece",
+   "published": "2026-12-16",
+   "found": "2026-12-16",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "δολαρι"
+   ],
+   "snippets": [
+    "Πάμε να βγάλουμε άκρη, δεν δέχονται δολάρια.",
+    "Τέσσερα λίτας στο δολάριο.",
+    "Για μια σελίδα φαξ 25 λίτας, πέντε δολάρια και κάτι."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "c27bc71c8363",
+   "url": "https://www.gazzetta.gr/basketball/2595692/protoboylia-erasitehnikon-somateion-mpasket-anikei-stis-geitonies-kai-ta-paidia",
+   "title": "Πρωτοβουλία Ερασιτεχνικών Σωματείων: «Το μπάσκετ ανήκει στις γειτονιές και τα παιδιά μας, όχι στα συμφέροντα και την εγκατάλειψη»",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-12-16",
+   "found": "2026-12-16",
+   "type": [
+    "Budget",
+    "Amount"
+   ],
+   "keywords": [
+    "προυπολογισμ",
+    "χιλιαδ"
+   ],
+   "snippets": [
+    "Καλούμε όλα τα ερασιτεχνικά σωματεία σε συσπείρωση και κοινή δράση για να διεκδικήσουμε: Ουσιαστική οικονομική ενίσχυση από τον κρατικό προϋπολογισμό και την ΓΓΑ αποκλειστικά για τα ερασιτεχνικά σωματεία.",
+    "Παλεύουμε για μια Ελληνική Ομοσπονδία Καλαθοσφαίρισης που θα στηρίζει και θα ανήκει στη μεγάλη πλειοψηφία των ερασιτεχνικών σωματείων και στους χιλιάδες αθλητές, στην πλειοψηφία τους παιδιά και εφήβους."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "ae7c07c269ac",
+   "url": "https://sports.walla.co.il/item/3879710",
+   "title": "שרון דרוקר עזב: הפועל חיפה נאבקת כדי למנוע הפסקת פעילות - וואלה ספורט",
+   "site": "Walla Sport",
+   "country": "Israel",
+   "published": "2026-12-16",
+   "found": "2026-12-16",
+   "type": [
+    "Budget",
+    "Salary"
+   ],
+   "keywords": [
+    "משכורת",
+    "שכר",
+    "תקציב"
+   ],
+   "snippets": [
+    "במועדון, שלא שילם משכורת וחצי, מנסים לגייס כספים",
+    "לחיפה יש עד יום שני הקרוב לעמוד בדרישות הבקרה התקציבית.",
+    "למועדון יש בור תקציבי גדול, שנוצר בעקבות כספים שלא הועברו, בין היתר מחברת VisionWave, שהייתה אמורה להזרים לקבוצה סכומים משמעותיים, וכן מספונסר נוסף שלטענת ראשי המועדון לא העביר את הכספים שהתחייב להם."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "874cdf138570",
    "url": "https://www.pianetabasket.com/euroleague/bryant-vs-micic-vs-itoudis-cosa-attende-scariolo-nello-spogliatoi-dellhapoel-tel-aviv",
