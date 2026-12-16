@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T10:50+00:00",
+ "updated": "2026-12-16T11:49+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 7,
-   "found": 1,
+   "checked": 3,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-16",
@@ -13,16 +13,7 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 1,
-   "found": 1,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-15",
-   "stop": "no older pages"
-  },
-  {
-   "site": "BasketNews.com",
-   "checked": 3,
+   "checked": 2,
    "found": 2,
    "error": "",
    "pages": 1,
@@ -30,13 +21,22 @@
    "stop": "no older pages"
   },
   {
+   "site": "BasketNews.com",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-16",
+   "stop": "no older pages"
+  },
+  {
    "site": "Krepsinis.net",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "15min 24sek",
@@ -49,12 +49,13 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 4,
-   "found": 0,
+   "checked": 8,
+   "found": 2,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-03",
-   "stop": "reached start date"
+   "stop": "reached start date",
+   "skipped_nba": 2
   },
   {
    "site": "Israel Hayom",
@@ -67,7 +68,7 @@
   },
   {
    "site": "Sport5",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -85,12 +86,12 @@
   },
   {
    "site": "Basket Dergisi",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x78ff505c3c80>, 'C",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-07",
+   "stop": "reached articles checked before"
   },
   {
    "site": "TrendBasket",
@@ -112,7 +113,7 @@
   },
   {
    "site": "Eurohoops GR",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -121,32 +122,31 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
    "site": "Athletiko",
-   "checked": 9,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-16",
-   "stop": "reached articles checked before",
-   "skipped_gambling": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "SDNA",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-15",
-   "stop": "reached articles checked before",
-   "skipped_gambling": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sport24",
@@ -159,7 +159,7 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 3,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 3,
@@ -168,17 +168,17 @@
   },
   {
    "site": "Telesport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-15",
    "stop": "reached articles checked before"
   },
   {
    "site": "Mozzart Sport",
    "checked": 2,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-16",
@@ -186,11 +186,11 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 0,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-12-14",
+   "pages": 2,
+   "oldest": "2026-12-15",
    "stop": "reached articles checked before"
   },
   {
@@ -204,12 +204,12 @@
   },
   {
    "site": "Marca",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Mundo Deportivo",
@@ -218,20 +218,20 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-12-11",
-   "stop": "reached articles checked before"
+   "stop": "reached start date"
   },
   {
    "site": "Sportacentrs",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-10",
    "stop": "reached articles checked before"
   },
   {
    "site": "Bild Basketball",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -240,13 +240,12 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 3,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-16",
-   "stop": "reached articles checked before",
-   "skipped_gambling": 3
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket.zoznam.sk",
@@ -259,21 +258,21 @@
   },
   {
    "site": "Dnevnik.si",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-16",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-16",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball.hr",
@@ -290,7 +289,7 @@
    "found": 0,
    "error": "",
    "pages": 2,
-   "oldest": "2026-12-14",
+   "oldest": "2026-12-15",
    "stop": "reached articles checked before"
   },
   {
@@ -304,7 +303,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 15,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -313,7 +312,7 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -331,10 +330,10 @@
   },
   {
    "site": "Gigantes",
-   "checked": 1,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-15",
    "stop": "reached articles checked before"
   },
@@ -385,17 +384,17 @@
   },
   {
    "site": "Basket Europe",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Palco23",
-   "checked": 1,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-14",
@@ -431,7 +430,7 @@
   {
    "site": "Real Olimpia Milano",
    "checked": 1,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
@@ -439,17 +438,17 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "ONE",
-   "checked": 4,
-   "found": 1,
+   "checked": 5,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-07",
@@ -477,22 +476,463 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x78ff4ca52a20>, 'Conn",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-09",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sportime",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   }
  ],
  "items": [
+  {
+   "id": "04ebf1b6bfc0",
+   "url": "https://www.basketnews.lt/news-261347-ryto-varzove-papildys-ilgametis-eurolygos-gynejas.html#utm_medium=rss&utm_content=news",
+   "title": "„Ryto“ varžovę papildys ilgametis Eurolygos gynėjas",
+   "site": "BasketNews.lt",
+   "country": "France",
+   "published": "2026-12-16",
+   "found": "2026-12-16",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Kalėdiniai rinkiniai nuo 49 €!"
+   ],
+   "amounts": [
+    "49 €"
+   ],
+   "seasons": [
+    "12/13"
+   ],
+   "teams": [
+    {
+     "name": "AS Monaco Basket",
+     "country": "France",
+     "sheet": [
+      "25/26: budget 38,715,000 €, salary budget 20,134,000 €",
+      "24/25: budget 29,375,000 €, salary budget 14,747,000 €",
+      "23/24: budget 27,511,000 €, salary budget 13,099,500 €",
+      "player rows: 25/26 (16), 24/25 (16), 23/24 (14)"
+     ]
+    },
+    {
+     "name": "Unicaja Malaga",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 19,000,000 €, salary budget 13,000,000 €",
+      "25/26: budget 17,000,000 €, salary budget 11,500,000 €",
+      "24/25: budget 15,200,000 €, salary budget 10,600,000 €",
+      "player rows: 25/26 (1), 19/20 (1), 17/18 (1)"
+     ]
+    },
+    {
+     "name": "Vilniaus Sakalai",
+     "country": "Lithuania",
+     "sheet": [
+      "12/13: budget 202,720 €",
+      "10/11: budget 217,215 €",
+      "09/10: budget 115,848 €",
+      "player rows: 12/13 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "e504b117e24a",
+   "url": "https://www.basketnews.lt/news-261345-istorinis-vakaras-kipre-zalgirio-visu-laiku-rekordas-ir-10-metu-nematytas-pasiekimas.html#utm_medium=rss&utm_content=news",
+   "title": "Istorinis vakaras Kipre: „Žalgirio“ visų laikų rekordas ir 10 metų nematytas pasiekimas",
+   "site": "BasketNews.lt",
+   "country": "Lithuania",
+   "published": "2026-12-16",
+   "found": "2026-12-16",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Kalėdiniai rinkiniai nuo 49 €!"
+   ],
+   "amounts": [
+    "49 €"
+   ],
+   "seasons": [
+    "21/22"
+   ],
+   "teams": [
+    {
+     "name": "Žalgiris Kaunas",
+     "country": "Lithuania",
+     "sheet": [
+      "98/99: budget 910,747 €",
+      "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
+      "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
+      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Antanas Kavaliauskas",
+     "sheet": [
+      "18/19 Žalgiris Kaunas: 190,000 €",
+      "17/18 Žalgiris Kaunas: 300,000 €",
+      "16/17 Žalgiris Kaunas: 285,000 €",
+      "15/16 Rytas Vilnius: 350,000 €"
+     ]
+    },
+    {
+     "name": "Artūras Milaknis",
+     "sheet": [
+      "21/22 Žalgiris Kaunas: 200,000 €",
+      "20/21 Žalgiris Kaunas: 250,000 €",
+      "19/20 Žalgiris Kaunas: 280,000 €",
+      "18/19 Žalgiris Kaunas: 330,000 €"
+     ]
+    },
+    {
+     "name": "Ąžuolas Tubelis",
+     "sheet": [
+      "26/27 Žalgiris Kaunas: 2,000,000 €",
+      "25/26 Žalgiris Kaunas: 430,000 €",
+      "24/25 Rytas Vilnius: 280,000 €",
+      "23/24 Neptūnas Klaipėda: 98,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "4ee3f156d8a1",
+   "url": "https://www.pianetabasket.com/serie-c/ritardo-nel-versamento-tasse-fip-per-8000-euro-club-imbattuto-escluso-dalla-serie-c",
+   "title": "Ritardo nel versamento tasse FIP: per 8.000 euro club imbattuto escluso dalla serie C",
+   "site": "PianetaBasket",
+   "country": "Italy",
+   "published": "2026-12-16",
+   "found": "2026-12-16",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euro",
+    "sum of money"
+   ],
+   "snippets": [],
+   "amounts": [
+    "8.000 euro"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "e23033cc3ef9",
+   "url": "https://www.pianetabasket.com/mercato/la-realta-finanziaria-della-stella-rossa-belgrado-dietro-le-trattative-di-mercato-con-lhapoel",
+   "title": "La realtà finanziaria della Stella Rossa Belgrado dietro le trattative di mercato con l'Hapoel",
+   "site": "PianetaBasket",
+   "country": "Italy",
+   "published": "2026-12-16",
+   "found": "2026-12-16",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "stipendi",
+    "stipendio"
+   ],
+   "snippets": [
+    "Soltanto cinque mesi fa la Stella Rossa aveva rinnovato il contratto di Jared Butler fino all'estate del 2028, riconoscendogli un aumento di stipendio dopo l'ottima stagione d'esordio nella pallacanes..."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [
+    {
+     "name": "Jared Butler",
+     "sheet": [
+      "27/28 KK Crvena zvezda: 2,500,000 €",
+      "26/27 KK Crvena zvezda: 2,500,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "9ebdc048eabd",
+   "url": "https://meridiansport.rs/kosarka/real-fransize-evroliga-nba-evropa/",
+   "title": "Real dovodi u pitanje franšize u Evroligi - signal prelaska u NBA Evropu?",
+   "site": "Meridian Sport",
+   "country": "Spain",
+   "published": "2026-12-16",
+   "found": "2026-12-16",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "dolar",
+    "evra",
+    "milion",
+    "sum of money"
+   ],
+   "snippets": [
+    "Glavno pitanje je da li će Real Madrid platiti 500 miliona dolara (oko 440 miliona evra), koliko NBA zahteva za ulazak u novo takmičenje, kako je otkrila novinska agencija EFE, postavlja pitanje „Marka“."
+   ],
+   "amounts": [
+    "500 miliona",
+    "440 miliona"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Real Madrid Baloncesto",
+     "country": "Spain",
+     "sheet": [
+      "97/98: budget 6,825,000 €",
+      "26/27: budget 67,200,000 €, salary budget 44,400,000 €",
+      "25/26: budget 61,600,000 €, salary budget 40,500,000 €",
+      "player rows: 97/98 (2), 96/97 (1), 94/95 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "eb6b7c5b450e",
+   "url": "https://basketballsphere.com/en/lnb-elite-coaching-salaries-tony-parker-maxime-lefevre/",
+   "title": "Tony Parker and Maxime Lefevre lead LNB Elite coaching salary rankings",
+   "site": "Basketball Sphere",
+   "country": "France",
+   "published": "2026-12-16",
+   "found": "2026-12-16",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "earn",
+    "salar",
+    "sum of money"
+   ],
+   "snippets": [
+    "Tony Parker and Maxime Lefevre top the LNB Elite coaching salary rankings for 2026-27, with annual earnings of €250,000 and €300,000.",
+    "The Asvel president, who has also taken over as the team’s head coach, earns a reported €250,000 net per year, while Paris coach Lefevre tops the list with an annual salary of €300,000.",
+    "BeBasket’s latest salary report provides an insight into the financial differences between the 16 clubs in France’s top division, with the two EuroLeague representatives setting themselves apart from the rest of the competition."
+   ],
+   "amounts": [
+    "€250,000",
+    "€300,000",
+    "€50,000",
+    "€160,000",
+    "€130,000",
+    "€200,000",
+    "€150,000",
+    "€125,000"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "ASVEL Basket",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 24,778,000 €, salary budget 7,884,000 €",
+      "25/26: budget 18,689,000 €, salary budget 4,546,000 €",
+      "24/25: budget 16,223,000 €, salary budget 5,584,000 €",
+      "player rows: 27/28 (1), 26/27 (17), 25/26 (15)"
+     ]
+    },
+    {
+     "name": "JDA Dijon Basket",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 5,778,000 €, salary budget 1,817,000 €",
+      "25/26: budget 6,370,000 €, salary budget 1,965,000 €",
+      "24/25: budget 6,396,000 €, salary budget 1,953,000 €",
+      "player rows: 26/27 (11), 25/26 (12), 24/25 (14)"
+     ]
+    },
+    {
+     "name": "JL Bourg Basket",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 8,160,000 €, salary budget 2,334,000 €",
+      "25/26: budget 8,122,000 €, salary budget 2,300,000 €",
+      "24/25: budget 7,806,000 €, salary budget 2,359,000 €",
+      "player rows: 26/27 (13), 25/26 (13), 24/25 (12)"
+     ]
+    },
+    {
+     "name": "Limoges CSP",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 7,177,000 €, salary budget 2,100,000 €",
+      "25/26: budget 6,180,000 €, salary budget 1,850,000 €",
+      "24/25: budget 5,417,000 €, salary budget 1,406,000 €",
+      "player rows: 26/27 (15), 25/26 (13), 24/25 (12)"
+     ]
+    },
+    {
+     "name": "Nanterre 92",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 6,455,000 €, salary budget 1,933,000 €",
+      "25/26: budget 5,627,000 €, salary budget 1,598,000 €",
+      "24/25: budget 5,586,000 €, salary budget 1,662,000 €",
+      "player rows: 26/27 (11), 25/26 (12), 24/25 (12)"
+     ]
+    },
+    {
+     "name": "Paris Basketball",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 30,858,000 €, salary budget 8,177,000 €",
+      "25/26: budget 28,883,000 €, salary budget 7,970,000 €",
+      "24/25: budget 18,885,000 €, salary budget 5,625,000 €",
+      "player rows: 26/27 (17), 25/26 (17), 24/25 (16)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Arnaud Tessier",
+     "sheet": [
+      "26/27 Limoges CSP: 67,500 €"
+     ]
+    },
+    {
+     "name": "Frederic Fauthoux",
+     "sheet": [
+      "26/27 JL Bourg Basket: 160,000 €",
+      "25/26 JL Bourg Basket: 155,000 €",
+      "20/21 ASVEL Basket: 100,000 €",
+      "19/20 Metropolitans Basketball Club: 150,000 €"
+     ]
+    },
+    {
+     "name": "Guillaume Vizade",
+     "sheet": [
+      "26/27 Le Mans Sarthe Basket: 130,000 €",
+      "25/26 Le Mans Sarthe Basket: 110,000 €",
+      "21/22 JA Vichy Basket: 48,000 €",
+      "20/21 JA Vichy Basket: 45,000 €"
+     ]
+    },
+    {
+     "name": "Julien Mahe",
+     "sheet": [
+      "26/27 Nanterre 92: 130,000 €",
+      "25/26 Nanterre 92: 120,000 €",
+      "21/22 Saint - Quentin BB: 60,000 €",
+      "20/21 Saint - Quentin BB: 45,000 €"
+     ]
+    },
+    {
+     "name": "Maxime Lefevre",
+     "sheet": [
+      "26/27 Paris Basketball: 300,000 €"
+     ]
+    },
+    {
+     "name": "Raphael Pascual",
+     "sheet": [
+      "26/27 Saint - Quentin BB: 60,000 €"
+     ]
+    },
+    {
+     "name": "Tony Parker",
+     "sheet": [
+      "26/27 ASVEL Basket: 250,000 €"
+     ]
+    },
+    {
+     "name": "Vincent Dumestre",
+     "sheet": [
+      "26/27 JDA Dijon Basket: 75,000 €",
+      "25/26 Champagne Basket: 45,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "5c36a2d90e15",
+   "url": "https://palco23.mundodeportivo.com/competiciones/el-exjugador-de-la-nba-magic-johnson-busca-inversores-para-hacerse-con-la-futura-franquicia-de-seattle",
+   "title": "El exjugador de la NBA Magic Johnson busca inversores para la futura franquicia de Seattle",
+   "site": "Palco23",
+   "country": "USA",
+   "published": "2026-12-16",
+   "found": "2026-12-16",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "dolar",
+    "millon",
+    "sum of money"
+   ],
+   "snippets": [
+    "La empresa Magic Johnson Enterprises (MJE), propiedad de Johnson, también estudió la posibilidad de presentar una oferta por el equipo de expansión de la NBA en Las Vegas, pero parece probable que este se decida por un grupo liderado por la heredera de Walmart, Nancy Walton Laurie, y su esposo Bi…",
+    "Johnson tiene una fortuna de aproximadamente 1.600 millones de dólares, según Forbes",
+    "Según Forbes, Johnson tiene una fortuna de aproximadamente 1.600 millones de dólares, y una franquicia de expansión en Seattle probablemente costaría más de 7.000 millones de dólares solo en tarifas de expansión ."
+   ],
+   "amounts": [
+    "10.500 millones",
+    "1.600 millones",
+    "7.000 millones",
+    "14.200 millones",
+    "11.300 millones",
+    "1.416 millones",
+    "1.302 millones",
+    "1.085 millones"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "New York Knicks",
+     "country": "USA",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 17/18 (1), 16/17 (1)"
+     ]
+    },
+    {
+     "name": "SLUC Nancy Basket",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 6,136,000 €, salary budget 1,816,000 €",
+      "25/26: budget 5,836,000 €, salary budget 1,733,000 €",
+      "24/25: budget 5,769,000 €, salary budget 1,721,000 €",
+      "player rows: 26/27 (11), 25/26 (13), 24/25 (12)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "c009dab1295c",
    "url": "https://sportando.basketball/real-madrid-euroleague-franchigie-nba-europe-florentino-perez/",
