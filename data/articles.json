@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-16T19:42+00:00",
+ "updated": "2026-12-16T20:40+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 2,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -14,7 +14,7 @@
   {
    "site": "BasketNews.lt",
    "checked": 3,
-   "found": 1,
+   "found": 3,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-16",
@@ -22,25 +22,26 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 0,
-   "found": 0,
-   "error": "HTTP 403 for https://basketnews.com/news/rss",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://basketnews.com/news/rss"
+   "checked": 6,
+   "found": 1,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-16",
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Krepsinis.net",
-   "checked": 5,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-15",
+   "oldest": "2026-12-16",
    "stop": "no older pages"
   },
   {
    "site": "15min 24sek",
-   "checked": 5,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -49,7 +50,7 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 6,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -87,7 +88,7 @@
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7f9838ede3c0>, 'C",
+   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x787138b85130>, 'C",
    "pages": 0,
    "oldest": "",
    "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
@@ -103,16 +104,16 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-15",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
-   "checked": 4,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -121,7 +122,7 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 5,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -130,7 +131,7 @@
   },
   {
    "site": "Athletiko",
-   "checked": 17,
+   "checked": 13,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -148,7 +149,7 @@
   },
   {
    "site": "Sport24",
-   "checked": 4,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -157,25 +158,25 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 6,
+   "checked": 7,
    "found": 0,
    "error": "",
-   "pages": 3,
+   "pages": 2,
    "oldest": "2026-12-16",
    "stop": "reached articles checked before"
   },
   {
    "site": "Telesport",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "pages": 2,
+   "oldest": "2026-12-16",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Mozzart Sport",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -184,12 +185,12 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 0,
-   "found": 0,
+   "checked": 6,
+   "found": 1,
    "error": "",
-   "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "pages": 2,
+   "oldest": "2026-12-15",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Encestando",
@@ -211,7 +212,7 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -220,30 +221,31 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 5,
-   "found": 0,
+   "checked": 8,
+   "found": 1,
    "error": "",
    "pages": 3,
    "oldest": "2026-12-10",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
    "site": "Bild Basketball",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-15",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Basketball Sphere",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "oldest": "2026-12-15",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Basketball Sphere",
+   "checked": 2,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-16",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket.zoznam.sk",
@@ -256,29 +258,29 @@
   },
   {
    "site": "Dnevnik.si",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-16",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Ekipa Svet24",
-   "checked": 2,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-16",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Basketball.hr",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Ekipa Svet24",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Basketball.hr",
+   "checked": 3,
+   "found": 0,
+   "error": "",
+   "pages": 3,
+   "oldest": "2026-12-16",
    "stop": "reached articles checked before"
   },
   {
@@ -292,16 +294,16 @@
   },
   {
    "site": "SportoweFakty",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Sporx",
-   "checked": 5,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -427,25 +429,25 @@
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 5,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-16",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "LRT sportas",
-   "checked": 0,
-   "found": 0,
-   "error": "HTTP 403 for https://www.lrt.lt/naujienos/sportas?rss",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://www.lrt.lt/naujienos/sportas?rss"
+   "checked": 7,
+   "found": 1,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-13",
+   "stop": "no older pages"
   },
   {
    "site": "ONE",
-   "checked": 4,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -454,12 +456,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Lucentum Blogging",
@@ -474,14 +476,14 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7f984bf9e870>, 'Conn",
+   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x78713da94320>, 'Conn",
    "pages": 0,
    "oldest": "",
    "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
   },
   {
    "site": "Sportime",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -490,6 +492,263 @@
   }
  ],
  "items": [
+  {
+   "id": "44afa1310c63",
+   "url": "https://www.basketnews.lt/news-261379-po-rinktiniu-pertraukos-vis-dar-be-pergaliu-neptunas-suklupo-prancuzijoje.html#utm_medium=rss&utm_content=news",
+   "title": "Po rinktinių pertraukos – vis dar be pergalių: „Neptūnas“ suklupo Prancūzijoje",
+   "site": "BasketNews.lt",
+   "country": "Lithuania",
+   "published": "2026-12-16",
+   "found": "2026-12-16",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Kalėdiniai rinkiniai nuo 49 €!"
+   ],
+   "amounts": [
+    "49 €"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Neptūnas Klaipėda",
+     "country": "Lithuania",
+     "sheet": [
+      "26/27: budget 3,308,000 €, salary budget 1,900,000 €",
+      "25/26: budget 2,800,000 €, salary budget 1,220,000 €",
+      "24/25: budget 2,600,000 €",
+      "player rows: 26/27 (3), 25/26 (7), 24/25 (3)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "5fe3b08f47a5",
+   "url": "https://www.basketnews.lt/news-261376-salonikuose-kruvinas-konfliktas-diskvalifikacija-bei-intriga-kures-lietkabelis.html#utm_medium=rss&utm_content=news",
+   "title": "Salonikuose – kruvinas konfliktas, diskvalifikacija bei intrigą kūręs „Lietkabelis“",
+   "site": "BasketNews.lt",
+   "country": "Lithuania",
+   "published": "2026-12-16",
+   "found": "2026-12-16",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Kalėdiniai rinkiniai nuo 49 €!"
+   ],
+   "amounts": [
+    "49 €"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Lietkabelis Panevėžys",
+     "country": "Lithuania",
+     "sheet": [
+      "26/27: budget 2,600,000 €, salary budget 1,200,000 €",
+      "25/26: budget 2,600,000 €, salary budget 1,200,000 €",
+      "24/25: budget 2,300,000 €",
+      "player rows: 26/27 (1), 23/24 (3), 22/23 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "c820fd174131",
+   "url": "https://www.basketnews.lt/news-261373-akmeni-i-teiseju-darza-metes-kibirksties-vairininkas-norejau-geresniu-svilpuku.html#utm_medium=rss&utm_content=news",
+   "title": "Akmenį į teisėjų daržą metęs „Kibirkšties“ vairininkas: „Norėjau geresnių švilpukų“",
+   "site": "BasketNews.lt",
+   "country": "Turkey",
+   "published": "2026-12-16",
+   "found": "2026-12-16",
+   "type": [
+    "Budget",
+    "Amount"
+   ],
+   "keywords": [
+    "biudzet",
+    "doleri",
+    "sum of money"
+   ],
+   "snippets": [
+    "JAV dolerių biudžetu disponuojančią komandą.",
+    "Kalėdiniai rinkiniai nuo 49 €!",
+    "– Paminėjote, kad šiandien yra daug liūdnų emocijų, bet „Kibirkštis“ šiandien kone visą laiką pirmavo prieš turnyro gigantę ir 10 mln."
+   ],
+   "amounts": [
+    "49 €",
+    "10 mln"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Galatasaray S.K.",
+     "country": "Turkey",
+     "sheet": [
+      "99/00: budget 1,913,800 €",
+      "97/98: budget 5,455,800 €",
+      "26/27: budget 12,099,291 €, salary budget 7,864,539 €",
+      "player rows: 26/27 (6), 25/26 (1), 24/25 (3)"
+     ]
+    },
+    {
+     "name": "Vilniaus Sakalai",
+     "country": "Lithuania",
+     "sheet": [
+      "12/13: budget 202,720 €",
+      "10/11: budget 217,215 €",
+      "09/10: budget 115,848 €",
+      "player rows: 12/13 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "8953fca48e03",
+   "url": "https://basketnews.com/news-261364-zalgiris-could-join-nba-europe-amid-fragmentation-in-euroleague.html#utm_medium=rss&utm_content=news",
+   "title": "One more EuroLeague team linked to NBA Europe",
+   "site": "BasketNews.com",
+   "country": "Spain",
+   "published": "2026-12-16",
+   "found": "2026-12-16",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "million",
+    "sum of money"
+   ],
+   "snippets": [
+    "Or a 50€ PS Store card or a jersey of your choice!",
+    "or a 50€ PS Store card or a jersey!",
+    "However, joining NBA Europe could cost EuroLeague clubs, including Zalgiris, up to $500 million."
+   ],
+   "amounts": [
+    "50€",
+    "$500 million",
+    "14, EuroLeague"
+   ],
+   "seasons": [
+    "28/29"
+   ],
+   "teams": [
+    {
+     "name": "FC Barcelona Basquet",
+     "country": "Spain",
+     "sheet": [
+      "99/00: budget 11,738,710 €, salary budget 5,899,913 €",
+      "98/99: budget 11,282,710 €, salary budget 5,258,081 €",
+      "97/98: budget 10,180,592 €, salary budget 6,364,616 €",
+      "player rows: 97/98 (2), 26/27 (5), 25/26 (2)"
+     ]
+    },
+    {
+     "name": "Žalgiris Kaunas",
+     "country": "Lithuania",
+     "sheet": [
+      "98/99: budget 910,747 €",
+      "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
+      "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
+      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "8ddd3f3b13c5",
+   "url": "https://meridiansport.rs/kosarka/zalgiris-sve-glasnije-razmislja-o-nba-evropi/",
+   "title": "Žalgiris sve glasnije razmišlja o NBA Evropi",
+   "site": "Meridian Sport",
+   "country": "Lithuania",
+   "published": "2026-12-16",
+   "found": "2026-12-16",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "dolar",
+    "milion",
+    "sum of money"
+   ],
+   "snippets": [
+    "Ipak, ulazak u NBA Evropa mogao bi klubove da košta i do 500 miliona dolara."
+   ],
+   "amounts": [
+    "500 miliona"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Žalgiris Kaunas",
+     "country": "Lithuania",
+     "sheet": [
+      "98/99: budget 910,747 €",
+      "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
+      "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
+      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "c865d1e21304",
+   "url": "https://www.lrt.lt/naujienos/sportas/10/3146426/ziniasklaida-zalgiris-gali-zaisti-nba-europe",
+   "title": "Žiniasklaida: „Žalgiris“ gali žaisti „NBA Europe“",
+   "site": "LRT sportas",
+   "country": "Lithuania",
+   "published": "2026-12-16",
+   "found": "2026-12-16",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Pateikęs paraišką Kauno klubas turėtų nemažai šansų tapti naujos lygos dalimi, tačiau „Žalgiriui“, kaip ir kitiems Eurolygos klubams, prisijungimas prie „NBA Europe“ galėtų kainuoti iki 500 mln."
+   ],
+   "amounts": [
+    "500 mln"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Žalgiris Kaunas",
+     "country": "Lithuania",
+     "sheet": [
+      "98/99: budget 910,747 €",
+      "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
+      "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
+      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "678d1fb6d31c",
    "url": "https://www.basketnews.lt/news-261356-paaiskejo-kmt-atkrintamuju-medis.html#utm_medium=rss&utm_content=news",
@@ -3268,6 +3527,82 @@
     }
    ],
    "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "f6061061a070",
+   "url": "https://sportacentrs.com/(bez)maksas_sports/14122026-matiss_kleinbergs_1797251442",
+   "title": "Nav jāuztraucas pat par divu miljonu algu - LBS skaidro apdrošināšanas līkločus",
+   "site": "Sportacentrs",
+   "country": "Turkey",
+   "published": "2026-12-14",
+   "found": "2026-12-16",
+   "type": [
+    "Budget",
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "algu",
+    "budzet",
+    "eiro",
+    "ligum",
+    "miljon"
+   ],
+   "snippets": [
+    "Ja spēlētājam Eiropā ir līgums līdz diviem miljoniem eiro sezonā, tad mēs bez lieka satraukuma varam to apdrošināt.",
+    "Mediju atbalsta fonda ieguldījums no Latvijas valsts budžeta līdzekļiem.",
+    "Mums tādu spēlētāju nav, bet gadījumā, ja summa ir virs diviem miljoniem sezonā, tad jārunā ar FIBA un apdrošinātājiem."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Anadolu Efes S.K.",
+     "country": "Turkey",
+     "sheet": [
+      "97/98: budget 9,100,000 €",
+      "26/27: row exists, no amounts",
+      "25/26: budget 46,000,000 €, salary budget 31,000,000 €",
+      "player rows: 99/00 (1), 98/99 (1), 97/98 (4)"
+     ]
+    },
+    {
+     "name": "Fenerbahce Istanbul",
+     "country": "Turkey",
+     "sheet": [
+      "98/99: budget 9,080,000 €",
+      "26/27: budget 47,700,000 €, salary budget 30,000,000 €",
+      "25/26: budget 39,800,000 €, salary budget 27,000,000 €",
+      "player rows: 27/28 (1), 26/27 (10), 25/26 (16)"
+     ]
+    },
+    {
+     "name": "Saski Baskonia",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 23,000,000 €, salary budget 13,000,000 €",
+      "25/26: budget 17,000,000 €, salary budget 12,000,000 €",
+      "24/25: budget 16,000,000 €, salary budget 11,300,000 €",
+      "player rows: 25/26 (2), 24/25 (3), 23/24 (4)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Karlis Šilinš",
+     "sheet": [
+      "25/26 Neptūnas Klaipėda: 70,000 €"
+     ]
+    },
+    {
+     "name": "Kristers Zoriks",
+     "sheet": [
+      "24/25 ESSM Le Portel: 130,000 €"
+     ]
+    }
+   ],
    "nba": false,
    "in_sheet": false
   },
