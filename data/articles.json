@@ -1,15 +1,16 @@
 {
- "updated": "2026-12-16T13:47+00:00",
+ "updated": "2026-12-16T14:46+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 1,
-   "found": 0,
+   "checked": 5,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-16",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
    "site": "BasketNews.lt",
@@ -17,13 +18,13 @@
    "found": 1,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-15",
+   "oldest": "2026-12-16",
    "stop": "no older pages"
   },
   {
    "site": "BasketNews.com",
-   "checked": 4,
-   "found": 1,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-16",
@@ -32,12 +33,12 @@
   },
   {
    "site": "Krepsinis.net",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "15min 24sek",
@@ -50,8 +51,8 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 1,
-   "found": 1,
+   "checked": 2,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-03",
@@ -79,19 +80,19 @@
    "site": "Basketfaul",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-14",
-   "stop": "reached articles checked before"
+   "error": "HTTP 403 for https://basketfaul.com.tr/sitemap-news.xml",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTP 403 for https://basketfaul.com.tr/sitemap-news.xml"
   },
   {
    "site": "Basket Dergisi",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-07",
-   "stop": "reached articles checked before"
+   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x718e5a0a8320>, 'C",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
   },
   {
    "site": "TrendBasket",
@@ -113,7 +114,7 @@
   },
   {
    "site": "Eurohoops GR",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -122,16 +123,17 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_gambling": 1
   },
   {
    "site": "Athletiko",
-   "checked": 7,
+   "checked": 10,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -140,8 +142,8 @@
   },
   {
    "site": "SDNA",
-   "checked": 2,
-   "found": 1,
+   "checked": 6,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-15",
@@ -158,10 +160,10 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 5,
+   "checked": 3,
    "found": 1,
    "error": "",
-   "pages": 3,
+   "pages": 2,
    "oldest": "2026-12-15",
    "stop": "reached articles checked before"
   },
@@ -171,26 +173,26 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Mozzart Sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-16",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Meridian Sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
+   "pages": 1,
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Encestando",
@@ -203,13 +205,12 @@
   },
   {
    "site": "Marca",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "no older pages"
   },
   {
    "site": "Mundo Deportivo",
@@ -222,30 +223,30 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 4,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 3,
+   "pages": 1,
    "oldest": "2026-12-10",
    "stop": "reached articles checked before"
   },
   {
    "site": "Bild Basketball",
-   "checked": 2,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-14",
+   "oldest": "2026-12-15",
    "stop": "no older pages"
   },
   {
    "site": "Basketball Sphere",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-12-16",
-   "stop": "reached articles checked before"
+   "pages": 1,
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Basket.zoznam.sk",
@@ -285,25 +286,25 @@
   },
   {
    "site": "Z Krainy NBA",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-15",
    "stop": "reached articles checked before"
   },
   {
    "site": "SportoweFakty",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sporx",
-   "checked": 3,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -313,7 +314,7 @@
   {
    "site": "Walla Sport",
    "checked": 3,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-16",
@@ -393,12 +394,12 @@
   },
   {
    "site": "Palco23",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-14",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-15",
+   "stop": "no older pages"
   },
   {
    "site": "MaxiBasket",
@@ -420,26 +421,26 @@
   },
   {
    "site": "Cronica Global Palco",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-05",
-   "stop": "reached start date"
+   "error": "HTTP 403 for https://cronicaglobal.elespanol.com/rss/culemania/palco/",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTP 403 for https://cronicaglobal.elespanol.com/rss/culemania/palco/"
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "LRT sportas",
-   "checked": 1,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
@@ -447,7 +448,7 @@
   },
   {
    "site": "ONE",
-   "checked": 4,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -456,7 +457,7 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -476,10 +477,10 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-09",
-   "stop": "reached articles checked before"
+   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x718e548a95e0>, 'Conn",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
   },
   {
    "site": "Sportime",
@@ -492,6 +493,230 @@
   }
  ],
  "items": [
+  {
+   "id": "d41d739dc968",
+   "url": "https://sportando.basketball/nba-oggi-il-board-las-vegas-e-seattle-al-centro-possibile-spazio-a-nba-europe/",
+   "title": "NBA, oggi il Board: Las Vegas e Seattle al centro, possibile spazio a NBA Europe - Sportando",
+   "site": "Sportando",
+   "country": "France",
+   "published": "2026-12-16",
+   "found": "2026-12-16",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "dollar",
+    "sum of money"
+   ],
+   "snippets": [
+    "Per Las Vegas, il comitato raccomanderà il gruppo di Nancy Walton Laurie e Bill Laurie , con un investimento da 13 miliardi di dollari, arena inclusa .",
+    "A Seattle è favorita Samantha Holloway: la NBA cerca una quota d’ingresso superiore a 7 miliardi ."
+   ],
+   "amounts": [
+    "13 miliardi",
+    "7 miliardi"
+   ],
+   "seasons": [
+    "29/30"
+   ],
+   "teams": [
+    {
+     "name": "SLUC Nancy Basket",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 6,136,000 €, salary budget 1,816,000 €",
+      "25/26: budget 5,836,000 €, salary budget 1,733,000 €",
+      "24/25: budget 5,769,000 €, salary budget 1,721,000 €",
+      "player rows: 26/27 (11), 25/26 (13), 24/25 (12)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "0db50a437858",
+   "url": "https://www.basketnews.lt/news-261354-istorine-pao-kelione-i-kauna-apgaule-del-sabonio-ir-maskoliuno-pareiskimas.html#utm_medium=rss&utm_content=news",
+   "title": "Istorinė PAO kelionė į Kauną: apgaulė dėl Sabonio ir Maskoliūno pareiškimas",
+   "site": "BasketNews.lt",
+   "country": "Serbia",
+   "published": "2026-12-16",
+   "found": "2026-12-16",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "doleri",
+    "sum of money"
+   ],
+   "snippets": [
+    "Kalėdiniai rinkiniai nuo 49 €!",
+    "Išsiaiškiname, kad dolerių jie nepriima.",
+    "Keturi litai už dolerį."
+   ],
+   "amounts": [
+    "49 €"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 27/28 (1), 26/27 (5), 25/26 (7)"
+     ]
+    },
+    {
+     "name": "KK Plana",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 85,700 €, salary budget 66,846 €",
+      "24/25: budget 54,309 €"
+     ]
+    },
+    {
+     "name": "Panathinaikos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "99/00: salary budget 9,225,943 €",
+      "26/27: budget 64,000,000 €, salary budget 52,600,000 €",
+      "25/26: budget 50,000,000 €, salary budget 39,420,000 €",
+      "player rows: 99/00 (14), 98/99 (3), 97/98 (2)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Arvydas Sabonis",
+     "sheet": [
+      "94/95 Real Madrid Baloncesto: 962,000 €",
+      "93/94 Real Madrid Baloncesto: 962,000 €",
+      "92/93 Real Madrid Baloncesto: 962,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "7e3781961b4c",
+   "url": "https://www.krepsinis.net/naujiena/vilnius-skyre-1-5-mln-euru-moteru-europos-cempionatui/355242",
+   "title": "Vilnius skyrė 1,5 mln. eurų moterų Europos čempionatui | Krepsinis.net",
+   "site": "Krepsinis.net",
+   "country": "Lithuania",
+   "published": "2026-12-16",
+   "found": "2026-12-16",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euru",
+    "sum of money"
+   ],
+   "snippets": [
+    "Trečiadienį sostinės savivaldybės taryba pritarė siūlymui turnyro rengimui skirti 1,5 mln.",
+    "Europos moterų krepšinio pirmenybėms dar 1,3 mln.",
+    "eurų skyrė Švietimo, mokslo ir sporto ministerija."
+   ],
+   "amounts": [
+    "1,5 mln",
+    "1,3 mln"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Vilniaus Sakalai",
+     "country": "Lithuania",
+     "sheet": [
+      "12/13: budget 202,720 €",
+      "10/11: budget 217,215 €",
+      "09/10: budget 115,848 €",
+      "player rows: 12/13 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "f2d3f280003b",
+   "url": "https://www.gazzetta.gr/basketball/basket-league/2595705/oikonomoy-na-niothoyme-xana-perifanoi-gia-elliniko-mpasket",
+   "title": "Οικονόμου: «Από την Κυριακή, να νιώθουμε ξανά περήφανοι για το ελληνικό μπάσκετ»",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-12-16",
+   "found": "2026-12-16",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "χιλιαδ"
+   ],
+   "snippets": [
+    "Το μπάσκετ μας είναι τα σωματεία σε όλη την Ελλάδα και οι χιλιάδες Έλληνες και Ελληνίδες που εργάζονται αθόρυβα καθημερινά."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "c169b89240ad",
+   "url": "https://www.lrt.lt/naujienos/sportas/10/3146301/vilnius-europos-moteru-krepsinio-cempionatui-skirs-pusantro-milijono-euru",
+   "title": "Vilnius Europos moterų krepšinio čempionatui skirs pusantro milijono eurų",
+   "site": "LRT sportas",
+   "country": "Lithuania",
+   "published": "2026-12-16",
+   "found": "2026-12-16",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euru",
+    "milijon",
+    "sum of money"
+   ],
+   "snippets": [
+    "Vilniaus miesto taryba trečiadienį nusprendė skirti 1,5 mln.",
+    "eurų kitąmet vyksiančioms Europos moterų krepšinio čempiona...",
+    "Vilniaus miesto taryba trečiadienį nusprendė skirti 1,5 mln."
+   ],
+   "amounts": [
+    "1,5 mln",
+    "1,3 mln"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Vilniaus Sakalai",
+     "country": "Lithuania",
+     "sheet": [
+      "12/13: budget 202,720 €",
+      "10/11: budget 217,215 €",
+      "09/10: budget 115,848 €",
+      "player rows: 12/13 (1)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Dominykas Domarkas",
+     "sheet": [
+      "21/22 Hermine Nantes Basket: 20,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "edaf785a0411",
    "url": "https://www.basketnews.lt/news-261347-busima-ryto-varzove-papildys-ilgametis-eurolygos-gynejas.html#utm_medium=rss&utm_content=news",
