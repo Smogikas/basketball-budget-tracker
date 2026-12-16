@@ -1,9 +1,18 @@
 {
- "updated": "2026-12-16T17:43+00:00",
+ "updated": "2026-12-16T18:43+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
+   "checked": 6,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-16",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "BasketNews.lt",
    "checked": 0,
    "found": 0,
    "error": "",
@@ -12,23 +21,13 @@
    "stop": "reached articles checked before"
   },
   {
-   "site": "BasketNews.lt",
-   "checked": 1,
-   "found": 1,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-16",
-   "stop": "no older pages"
-  },
-  {
    "site": "BasketNews.com",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-16",
-   "stop": "no older pages",
-   "skipped_gambling": 1
+   "error": "HTTP 403 for https://basketnews.com/news/rss",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTP 403 for https://basketnews.com/news/rss"
   },
   {
    "site": "Krepsinis.net",
@@ -50,8 +49,8 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 3,
-   "found": 1,
+   "checked": 7,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-03",
@@ -69,7 +68,7 @@
   {
    "site": "Sport5",
    "checked": 2,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-16",
@@ -88,14 +87,14 @@
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
+   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x717b240950d0>, 'C",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
   },
   {
    "site": "TrendBasket",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -104,8 +103,8 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 1,
-   "found": 0,
+   "checked": 3,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-15",
@@ -113,7 +112,7 @@
   },
   {
    "site": "Eurohoops GR",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -122,16 +121,16 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-15",
    "stop": "reached articles checked before"
   },
   {
    "site": "Athletiko",
-   "checked": 14,
+   "checked": 11,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -140,8 +139,8 @@
   },
   {
    "site": "SDNA",
-   "checked": 8,
-   "found": 1,
+   "checked": 5,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-15",
@@ -149,7 +148,7 @@
   },
   {
    "site": "Sport24",
-   "checked": 3,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -158,25 +157,25 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 3,
+   "checked": 7,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 3,
    "oldest": "2026-12-16",
    "stop": "reached articles checked before"
   },
   {
    "site": "Telesport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-12-16",
-   "stop": "reached articles checked before"
+   "pages": 1,
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Mozzart Sport",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -185,12 +184,12 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 1,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
+   "pages": 1,
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Encestando",
@@ -212,7 +211,7 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -221,12 +220,12 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 0,
+   "checked": 4,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 3,
    "oldest": "2026-12-10",
-   "stop": "reached start date"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Bild Basketball",
@@ -239,12 +238,12 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-12-16",
-   "stop": "reached articles checked before"
+   "pages": 1,
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Basket.zoznam.sk",
@@ -275,11 +274,11 @@
   },
   {
    "site": "Basketball.hr",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "",
+   "pages": 2,
+   "oldest": "2026-12-16",
    "stop": "reached articles checked before"
   },
   {
@@ -302,7 +301,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 1,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -311,7 +310,7 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 2,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -329,11 +328,11 @@
   },
   {
    "site": "Gigantes",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-12-15",
+   "pages": 2,
+   "oldest": "2026-12-16",
    "stop": "reached articles checked before"
   },
   {
@@ -383,21 +382,21 @@
   },
   {
    "site": "Basket Europe",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Palco23",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "MaxiBasket",
@@ -423,7 +422,7 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-05",
+   "oldest": "2026-12-06",
    "stop": "reached start date"
   },
   {
@@ -437,12 +436,12 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "ONE",
@@ -455,12 +454,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Lucentum Blogging",
@@ -475,15 +474,15 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-09",
-   "stop": "reached articles checked before"
+   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x717b201f3da0>, 'Conn",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
   },
   {
    "site": "Sportime",
    "checked": 1,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
@@ -491,6 +490,106 @@
   }
  ],
  "items": [
+  {
+   "id": "05f9c070a743",
+   "url": "https://www.sport5.co.il/articles.aspx?FolderID=1380&docID=573633",
+   "title": "בכדורסל ובפוטבול: הכשרון שמסעיר את ארה''ב - ערוץ הספורט",
+   "site": "Sport5",
+   "country": "Israel",
+   "published": "2026-12-16",
+   "found": "2026-12-16",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "שקל"
+   ],
+   "snippets": [
+    "כמו אלן אייברסון, בגובה 1.94 ומשקל 104 ק''ג, דילמת טייטאן מקניל"
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "8ce46b6db107",
+   "url": "https://www.eurohoops.net/en/fiba-champions-league/2050908/unicaja-officially-brings-back-nemanja-nedovic/",
+   "title": "Unicaja officially brings back Nemanja Nedovic",
+   "site": "Eurohoops EN",
+   "country": "Spain",
+   "published": "2026-12-16",
+   "found": "2026-12-16",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "He was a key contributor to the club’s second European title, the 2017 EuroCup."
+   ],
+   "amounts": [
+    "2017 EuroCup"
+   ],
+   "seasons": [
+    "17/18"
+   ],
+   "teams": [
+    {
+     "name": "Unicaja Malaga",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 19,000,000 €, salary budget 13,000,000 €",
+      "25/26: budget 17,000,000 €, salary budget 11,500,000 €",
+      "24/25: budget 15,200,000 €, salary budget 10,600,000 €",
+      "player rows: 25/26 (1), 19/20 (1), 17/18 (1)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Nemanja Nedovič",
+     "sheet": [
+      "25/26 AS Monaco Basket: 800,000 €",
+      "24/25 KK Crvena zvezda: 1,050,000 €",
+      "23/24 KK Crvena zvezda: 1,050,000 €",
+      "22/23 KK Crvena zvezda: 1,050,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "cfaffccaeac2",
+   "url": "https://sportime.gr/basket/panathinaikos-toso-kostizi-i-epetiaki-fanela-gia-to-proto-evropaiko?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+   "title": "Παναθηναϊκός: Τόσο κοστίζει η επετειακή φανέλα για το πρώτο ευρωπαϊκό!",
+   "site": "Sportime",
+   "country": "Greece",
+   "published": "2026-12-16",
+   "found": "2026-12-16",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "ευρω"
+   ],
+   "snippets": [
+    "Η επετειακή πράσινη φανέλα είναι πλέον διαθέσιμη προς πώληση, με όσους επιθυμούν να την προσθέσουν στη συλλογή τους να πρέπει να διαθέσουν 120 ευρώ."
+   ],
+   "amounts": [
+    "120 ευρώ"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "6dac74b75940",
    "url": "https://www.basketnews.lt/news-261363-kauno-zalgiris-gali-zaisti-nba-europe.html#utm_medium=rss&utm_content=news",
