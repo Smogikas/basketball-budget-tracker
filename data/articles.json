@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-16T06:54+00:00",
+ "updated": "2026-12-16T07:53+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 3,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -18,20 +18,22 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "BasketNews.com",
-   "checked": 1,
-   "found": 1,
+   "checked": 2,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Krepsinis.net",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -40,7 +42,7 @@
   },
   {
    "site": "15min 24sek",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -49,13 +51,12 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 1,
+   "checked": 8,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-02",
-   "stop": "reached start date",
-   "skipped_nba": 1
+   "stop": "reached start date"
   },
   {
    "site": "Israel Hayom",
@@ -77,7 +78,7 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -88,10 +89,10 @@
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
+   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x750e6a906de0>, 'C",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
   },
   {
    "site": "TrendBasket",
@@ -104,6 +105,24 @@
   },
   {
    "site": "Eurohoops EN",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-15",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Eurohoops GR",
+   "checked": 3,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-15",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Eurohoops TR",
    "checked": 0,
    "found": 0,
    "error": "",
@@ -112,35 +131,17 @@
    "stop": "reached articles checked before"
   },
   {
-   "site": "Eurohoops GR",
-   "checked": 3,
-   "found": 1,
-   "error": "",
-   "pages": 3,
-   "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Eurohoops TR",
-   "checked": 4,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
-  },
-  {
    "site": "Athletiko",
-   "checked": 5,
+   "checked": 10,
    "found": 0,
    "error": "",
    "pages": 2,
-   "oldest": "2026-12-15",
+   "oldest": "2026-12-16",
    "stop": "reached articles checked before"
   },
   {
    "site": "SDNA",
-   "checked": 2,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -149,7 +150,7 @@
   },
   {
    "site": "Sport24",
-   "checked": 4,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -158,8 +159,8 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 7,
-   "found": 0,
+   "checked": 9,
+   "found": 2,
    "error": "",
    "pages": 3,
    "oldest": "2026-12-15",
@@ -171,8 +172,8 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Mozzart Sport",
@@ -189,8 +190,8 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-14",
-   "stop": "reached articles checked before"
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Encestando",
@@ -212,25 +213,25 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-10",
+   "oldest": "2026-12-11",
    "stop": "no older pages"
   },
   {
    "site": "Sportacentrs",
-   "checked": 0,
+   "checked": 4,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 3,
    "oldest": "2026-12-10",
    "stop": "reached articles checked before"
   },
   {
    "site": "Bild Basketball",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -243,8 +244,8 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Basket.zoznam.sk",
@@ -266,12 +267,12 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-16",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball.hr",
@@ -284,25 +285,26 @@
   },
   {
    "site": "Z Krainy NBA",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-14",
    "stop": "reached articles checked before"
   },
   {
    "site": "SportoweFakty",
-   "checked": 0,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-11",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-12",
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Sporx",
-   "checked": 10,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -311,7 +313,7 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -329,12 +331,13 @@
   },
   {
    "site": "Gigantes",
-   "checked": 0,
+   "checked": 6,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
    "site": "2Playbook ACB",
@@ -383,13 +386,12 @@
   },
   {
    "site": "Basket Europe",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-14",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "oldest": "2026-12-15",
+   "stop": "no older pages"
   },
   {
    "site": "Palco23",
@@ -438,16 +440,16 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 0,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "ONE",
-   "checked": 1,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -456,12 +458,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Lucentum Blogging",
@@ -476,10 +478,10 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-09",
-   "stop": "reached articles checked before"
+   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x750e69daf080>, 'Conn",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
   },
   {
    "site": "Sportime",
@@ -492,6 +494,68 @@
   }
  ],
  "items": [
+  {
+   "id": "d862960ea40a",
+   "url": "https://www.gazzetta.gr/basketball/euroleague/2595625/oi-thryloi-epestrepsan-spiti-toys-mia-sygkinitiki-bradia-gemati-apo",
+   "title": "Οι θρύλοι επέστρεψαν σπίτι τους: Μια συγκινητική βραδιά γεμάτη από Παναθηναϊκό!",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-12-16",
+   "found": "2026-12-16",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "μπατζετ"
+   ],
+   "snippets": [
+    "Ο Δημήτρης Γιαννακόπουλος ως συνεχιστής του έργου του πατέρα του και του θείου του, έχει βάλει τη δική του σφραγίδα εντός παρκέ με μπάτζετ που προκαλεί ίλιγγο αλλά και εκτός παρκέ με την ανακαίνιση του ΟΑΚΑ και όλα όσα γίνονται στην ΚΑΕ με αποτέλεσμα να αποτελεί ως ένα από τα κορυφαία brands (αν …"
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Sporting Athens B.C.",
+     "country": "Greece",
+     "sheet": [
+      "99/00: budget 1,230,126 €"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "3a8293931664",
+   "url": "https://www.gazzetta.gr/basketball/euroleague/2595609/olympiakos-eftase-ellada-o-makkisik",
+   "title": "Η μεγάλη επιστροφή είναι γεγονός: Έφτασε Ελλάδα ο Σακίλ ΜακΚίσικ",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-12-16",
+   "found": "2026-12-16",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "απολαβ",
+    "ευρω",
+    "συμβολαι"
+   ],
+   "snippets": [
+    "Ο ΜακΚίσικ υπέγραψε συμβόλαιο 1+1 ετών με τον Ολυμπιακό , ενώ οι συνολικές απολαβές του για το διάστημα που απομένει μέχρι το τέλος της φετινής αγωνιστικής περιόδου θα φτάσουν τις 500.000 ευρώ."
+   ],
+   "amounts": [
+    "500.000 ευρώ"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "018cdf9be414",
    "url": "https://basketnews.com/news-261332-damian-lillard-sets-the-record-straight-on-alarming-blood-clot-reports.html#utm_medium=rss&utm_content=news",
@@ -1205,7 +1269,7 @@
       "26/27: budget 7,177,000 €, salary budget 2,100,000 €",
       "25/26: budget 6,180,000 €, salary budget 1,850,000 €",
       "24/25: budget 5,417,000 €, salary budget 1,406,000 €",
-      "player rows: 26/27 (14), 25/26 (13), 24/25 (12)"
+      "player rows: 26/27 (15), 25/26 (13), 24/25 (12)"
      ]
     }
    ],
