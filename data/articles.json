@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T09:51+00:00",
+ "updated": "2026-12-16T10:50+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 6,
-   "found": 0,
+   "checked": 7,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-16",
@@ -22,8 +22,8 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 1,
-   "found": 1,
+   "checked": 3,
+   "found": 2,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
@@ -40,7 +40,7 @@
   },
   {
    "site": "15min 24sek",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -49,7 +49,7 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 9,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -67,16 +67,16 @@
   },
   {
    "site": "Sport5",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-16",
+   "stop": "no older pages"
   },
   {
    "site": "Basketfaul",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -87,10 +87,10 @@
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
+   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x78ff505c3c80>, 'C",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
   },
   {
    "site": "TrendBasket",
@@ -103,10 +103,10 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 2,
-   "found": 2,
+   "checked": 0,
+   "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-15",
    "stop": "reached articles checked before"
   },
@@ -121,16 +121,16 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 5,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-15",
    "stop": "reached articles checked before"
   },
   {
    "site": "Athletiko",
-   "checked": 14,
+   "checked": 9,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -140,16 +140,17 @@
   },
   {
    "site": "SDNA",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_gambling": 1
   },
   {
    "site": "Sport24",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -158,7 +159,7 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 4,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 3,
@@ -176,8 +177,8 @@
   },
   {
    "site": "Mozzart Sport",
-   "checked": 3,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-16",
@@ -185,10 +186,10 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 1,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-14",
    "stop": "reached articles checked before"
   },
@@ -203,13 +204,12 @@
   },
   {
    "site": "Marca",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "no older pages",
-   "skipped_gambling": 1
+   "stop": "no older pages"
   },
   {
    "site": "Mundo Deportivo",
@@ -222,7 +222,7 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -231,7 +231,7 @@
   },
   {
    "site": "Bild Basketball",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -240,13 +240,13 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 7,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-16",
    "stop": "reached articles checked before",
-   "skipped_gambling": 6
+   "skipped_gambling": 3
   },
   {
    "site": "Basket.zoznam.sk",
@@ -259,21 +259,21 @@
   },
   {
    "site": "Dnevnik.si",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-16",
+   "stop": "no older pages"
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-16",
+   "stop": "no older pages"
   },
   {
    "site": "Basketball.hr",
@@ -286,10 +286,10 @@
   },
   {
    "site": "Z Krainy NBA",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-14",
    "stop": "reached articles checked before"
   },
@@ -304,7 +304,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 7,
+   "checked": 15,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -331,10 +331,10 @@
   },
   {
    "site": "Gigantes",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-15",
    "stop": "reached articles checked before"
   },
@@ -431,7 +431,7 @@
   {
    "site": "Real Olimpia Milano",
    "checked": 1,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
@@ -439,17 +439,17 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "ONE",
-   "checked": 6,
-   "found": 2,
+   "checked": 4,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-07",
@@ -477,22 +477,371 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-09",
-   "stop": "reached articles checked before"
+   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x78ff4ca52a20>, 'Conn",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
   },
   {
    "site": "Sportime",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   }
  ],
  "items": [
+  {
+   "id": "c009dab1295c",
+   "url": "https://sportando.basketball/real-madrid-euroleague-franchigie-nba-europe-florentino-perez/",
+   "title": "Intrigo Real Madrid: il club spagnolo prova a far saltare le franchigie di EuroLeague? L’ombra di NBA Europe - Sportando",
+   "site": "Sportando",
+   "country": "Spain",
+   "published": "2026-12-16",
+   "found": "2026-12-16",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "dollar",
+    "euro",
+    "milion",
+    "sum of money"
+   ],
+   "snippets": [
+    "Secondo le informazioni riportate dalla stampa in questi mesi, la NBA chiederebbe un ingresso da 500 milioni di dollari , circa 440 milioni di euro.",
+    "A questo si aggiungerebbe la penale da 10 milioni prevista per l’uscita unilaterale dall’accordo decennale con EuroLeague."
+   ],
+   "amounts": [
+    "500 milioni",
+    "440 milioni",
+    "10 milioni"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Real Madrid Baloncesto",
+     "country": "Spain",
+     "sheet": [
+      "97/98: budget 6,825,000 €",
+      "26/27: budget 67,200,000 €, salary budget 44,400,000 €",
+      "25/26: budget 61,600,000 €, salary budget 40,500,000 €",
+      "player rows: 97/98 (2), 96/97 (1), 94/95 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "2bcc43d52a82",
+   "url": "https://www.basketnews.lt/news-261345-kipre-istorinis-zalgirio-rekordas-ir-desimtmeti-neregetas-lietuviu-pasirodymas.html#utm_medium=rss&utm_content=news",
+   "title": "Kipre – istorinis „Žalgirio“ rekordas ir dešimtmetį neregėtas lietuvių pasirodymas",
+   "site": "BasketNews.lt",
+   "country": "Lithuania",
+   "published": "2026-12-16",
+   "found": "2026-12-16",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Kalėdiniai rinkiniai nuo 49 €!"
+   ],
+   "amounts": [
+    "49 €"
+   ],
+   "seasons": [
+    "21/22"
+   ],
+   "teams": [
+    {
+     "name": "Žalgiris Kaunas",
+     "country": "Lithuania",
+     "sheet": [
+      "98/99: budget 910,747 €",
+      "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
+      "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
+      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Antanas Kavaliauskas",
+     "sheet": [
+      "18/19 Žalgiris Kaunas: 190,000 €",
+      "17/18 Žalgiris Kaunas: 300,000 €",
+      "16/17 Žalgiris Kaunas: 285,000 €",
+      "15/16 Rytas Vilnius: 350,000 €"
+     ]
+    },
+    {
+     "name": "Artūras Milaknis",
+     "sheet": [
+      "21/22 Žalgiris Kaunas: 200,000 €",
+      "20/21 Žalgiris Kaunas: 250,000 €",
+      "19/20 Žalgiris Kaunas: 280,000 €",
+      "18/19 Žalgiris Kaunas: 330,000 €"
+     ]
+    },
+    {
+     "name": "Ąžuolas Tubelis",
+     "sheet": [
+      "26/27 Žalgiris Kaunas: 2,000,000 €",
+      "25/26 Žalgiris Kaunas: 430,000 €",
+      "24/25 Rytas Vilnius: 280,000 €",
+      "23/24 Neptūnas Klaipėda: 98,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "f31d730050cb",
+   "url": "https://basketnews.com/news-261286-which-players-could-leave-their-current-euroleague-clubs.html#utm_medium=rss&utm_content=news",
+   "title": "Which players could leave their current EuroLeague teams?",
+   "site": "BasketNews.com",
+   "country": "",
+   "published": "2026-12-16",
+   "found": "2026-12-16",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "salar"
+   ],
+   "snippets": [
+    "A potential departure by Micic or Elijah Bryant seems unlikely at this point, partly because both players command very high salaries, and a mid-season transfer of that nature would entail truly enormous costs for any club.",
+    "Had Devin Booker not been injured, the Italian team might have considered trading him midseason to offload a significant salary."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [
+    {
+     "name": "Devin Booker",
+     "sheet": [
+      "25/26 Olimpia Milano: 1,200,000 €",
+      "20/21 BC Khimki Moscow: 1,087,500 €"
+     ]
+    },
+    {
+     "name": "Elijah Bryant",
+     "sheet": [
+      "26/27 Hapoel Tel Aviv: 4,400,000 €",
+      "25/26 Hapoel Tel Aviv: 2,380,000 €",
+      "21/22 Anadolu Efes S.K.: 700,000 €",
+      "20/21 Maccabi Tel Aviv: 522,000 €"
+     ]
+    },
+    {
+     "name": "Eugene German",
+     "sheet": [
+      "26/27 Hapoel Tel Aviv: 660,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "eda559e8e131",
+   "url": "https://basketnews.com/news-261342-nikola-jokic-gets-honest-about-morant-scuffle-questions-ejection.html#utm_medium=rss&utm_content=news",
+   "title": "Nikola Jokic gets honest about Morant scuffle, questions ejection",
+   "site": "BasketNews.com",
+   "country": "USA",
+   "published": "2026-12-16",
+   "found": "2026-12-16",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Or a 50€ PS Store card or a jersey of your choice!",
+    "or a 50€ PS Store card or a jersey!"
+   ],
+   "amounts": [
+    "50€"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Denver Nuggets",
+     "country": "USA",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 26/27 (1), 08/09 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "311549dbf211",
+   "url": "https://www.mozzartsport.com/kosarka/vesti/real-madrid-minira-evroligu-ostali-sumnjaju-da-ima-dogovor-sa-nba/561447",
+   "title": "Real Madrid minira Evroligu, ostali sumnjaju da ima dogovor sa NBA | Mozzart Sport",
+   "site": "Mozzart Sport",
+   "country": "Spain",
+   "published": "2026-12-16",
+   "found": "2026-12-16",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "dolar",
+    "evra",
+    "milion",
+    "sum of money",
+    "ugovor"
+   ],
+   "snippets": [
+    "Predsednik Florentino Perez godinama ne krije želju da košarkaški tim jednog dana bude deo NBA ekosistema, ali se postavlja pitanje finansijske računice, pošto se pominje ulazna naknada od 500 miliona dolara (oko 440 miliona evra), uz penal od 10 miliona dolara za jednostrani raskid desetogodišnj…"
+   ],
+   "amounts": [
+    "500 miliona",
+    "440 miliona",
+    "10 miliona"
+   ],
+   "seasons": [
+    "27/28"
+   ],
+   "teams": [
+    {
+     "name": "Real Madrid Baloncesto",
+     "country": "Spain",
+     "sheet": [
+      "97/98: budget 6,825,000 €",
+      "26/27: budget 67,200,000 €, salary budget 44,400,000 €",
+      "25/26: budget 61,600,000 €, salary budget 40,500,000 €",
+      "player rows: 97/98 (2), 96/97 (1), 94/95 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "8ee1b835017a",
+   "url": "https://www.gigantes.com/euroliga/dueno-virtus-asegura-valencia-basket-bolonia-seran-franquicias-permanentes/",
+   "title": "El dueño de la Virtus asegura que Valencia Basket y Bolonia serán franquicias permanentes de la Euroliga",
+   "site": "Gigantes",
+   "country": "Spain",
+   "published": "2026-12-16",
+   "found": "2026-12-16",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euros",
+    "millon",
+    "sum of money"
+   ],
+   "snippets": [
+    "Las 13 licencias de los accionistas actuales pasarán a ser franquicias a largo plazo sin coste añadido, y la organización recibió más de 20 propuestas formales, que suman una inversión potencial de más de 1.200 millones de euros."
+   ],
+   "amounts": [
+    "1.200 millones"
+   ],
+   "seasons": [
+    "27/28"
+   ],
+   "teams": [
+    {
+     "name": "Valencia Basket",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 48,000,000 €, salary budget 28,000,000 €",
+      "25/26: budget 44,300,000 €, salary budget 19,000,000 €",
+      "24/25: budget 26,950,000 €, salary budget 17,000,000 €",
+      "player rows: 26/27 (4), 25/26 (3), 24/25 (4)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "9234c29821ba",
+   "url": "https://realolimpiamilano.com/2026/12/16/intrigo-real-madrid-tra-euroleague-e-nba-europe-vera-fuga-o-manovra-di-disturbo/",
+   "title": "Intrigo Real Madrid tra EuroLeague e NBA Europe: vera fuga o manovra di disturbo? - RealOlimpiaMilano",
+   "site": "Real Olimpia Milano",
+   "country": "Spain",
+   "published": "2026-12-16",
+   "found": "2026-12-16",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "dollar",
+    "milion",
+    "sum of money"
+   ],
+   "snippets": [
+    "La NBA chiederebbe una quota d’ingresso da 500 milioni di dollari , oltre alla possibile penale da 10 milioni per l’uscita dall’accordo con EuroLeague."
+   ],
+   "amounts": [
+    "500 milioni",
+    "10 milioni"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Real Madrid Baloncesto",
+     "country": "Spain",
+     "sheet": [
+      "97/98: budget 6,825,000 €",
+      "26/27: budget 67,200,000 €, salary budget 44,400,000 €",
+      "25/26: budget 61,600,000 €, salary budget 40,500,000 €",
+      "player rows: 97/98 (2), 96/97 (1), 94/95 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "d55d2290b4d1",
+   "url": "https://www.one.co.il/Article/541881.html?ref=rss",
+   "title": "אז מה באמת עדיף לשריר: העלאת משקל או חזרות?",
+   "site": "ONE",
+   "country": "Israel",
+   "published": "2026-12-16",
+   "found": "2026-12-16",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "רוויח",
+    "שקל"
+   ],
+   "snippets": [
+    "מתאמן שנמצא בתקופה של עומס חיצוני, שינה פחות טובה או תחושת עייפות מצטברת ירוויח לעיתים מהעלאת חזרות מתונה ושמירה על משקל יציב, בעוד שמתאמן רענן ובעל טכניקה יציבה יכול לנצל הזדמנות להוספת משקל.",
+    "העלאת משקל מתאימה לתרגילים מורכבים, והוספת חזרות לנפח",
+    "השאלה אם עדיף להעלות משקל או להוסיף חזרות כדי להגדיל את מסת השריר היא אחת הסוגיות הנפוצות ביותר בחדר הכושר, והתשובה המדעית המדויקת היא ששתי הדרכים מובילות להיפרטרופיה כל עוד האימון מתקרב לכשל שרירי."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "619188bc8682",
    "url": "https://www.basketnews.lt/news-261337-sivakar-gargzduose-kertine-kova-del-kmt-ketvirtfinalio-poru.html#utm_medium=rss&utm_content=news",
