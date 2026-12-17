@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-17T08:29+00:00",
+ "updated": "2026-12-17T09:28+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 4,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -13,7 +13,7 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -22,15 +22,25 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-17",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Krepsinis.net",
+   "checked": 2,
+   "found": 2,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-16",
+   "stop": "no older pages"
+  },
+  {
+   "site": "15min 24sek",
    "checked": 0,
    "found": 0,
    "error": "",
@@ -39,17 +49,8 @@
    "stop": "reached articles checked before"
   },
   {
-   "site": "15min 24sek",
-   "checked": 1,
-   "found": 1,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-16",
-   "stop": "no older pages"
-  },
-  {
    "site": "PianetaBasket",
-   "checked": 8,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -67,29 +68,29 @@
   },
   {
    "site": "Sport5",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-17",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Basketfaul",
-   "checked": 1,
-   "found": 1,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-15",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-16",
+   "oldest": "",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Basketfaul",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-15",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Basket Dergisi",
+   "checked": 2,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-07",
    "stop": "reached articles checked before"
   },
   {
@@ -103,16 +104,16 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 2,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-16",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -121,26 +122,25 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-16",
-   "stop": "reached articles checked before",
-   "skipped_nba": 2
+   "stop": "reached articles checked before"
   },
   {
    "site": "Athletiko",
-   "checked": 12,
-   "found": 1,
+   "checked": 6,
+   "found": 0,
    "error": "",
-   "pages": 3,
+   "pages": 2,
    "oldest": "2026-12-16",
    "stop": "reached articles checked before"
   },
   {
    "site": "SDNA",
-   "checked": 4,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -149,7 +149,7 @@
   },
   {
    "site": "Sport24",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -158,34 +158,36 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 5,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 3,
+   "pages": 2,
    "oldest": "2026-12-16",
    "stop": "reached articles checked before"
   },
   {
    "site": "Telesport",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-16",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
    "site": "Mozzart Sport",
-   "checked": 2,
-   "found": 0,
+   "checked": 3,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-17",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 2
   },
   {
    "site": "Meridian Sport",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -194,26 +196,25 @@
   },
   {
    "site": "Encestando",
-   "checked": 2,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-09",
-   "stop": "reached start date",
-   "skipped_nba": 1
-  },
-  {
-   "site": "Marca",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
+   "oldest": "2026-12-09",
+   "stop": "reached start date"
+  },
+  {
+   "site": "Marca",
+   "checked": 3,
+   "found": 0,
+   "error": "",
+   "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -231,17 +232,18 @@
   },
   {
    "site": "Bild Basketball",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_gambling": 1
   },
   {
    "site": "Basketball Sphere",
-   "checked": 2,
-   "found": 0,
+   "checked": 3,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-16",
@@ -250,13 +252,12 @@
   },
   {
    "site": "Basket.zoznam.sk",
-   "checked": 5,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-08",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "Dnevnik.si",
@@ -269,20 +270,20 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-17",
+   "stop": "no older pages"
   },
   {
    "site": "Basketball.hr",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "",
+   "pages": 2,
+   "oldest": "2026-12-17",
    "stop": "reached articles checked before"
   },
   {
@@ -296,16 +297,16 @@
   },
   {
    "site": "SportoweFakty",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sporx",
-   "checked": 6,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -314,7 +315,7 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -395,12 +396,12 @@
   },
   {
    "site": "Palco23",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "MaxiBasket",
@@ -440,7 +441,7 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -449,8 +450,8 @@
   },
   {
    "site": "ONE",
-   "checked": 9,
-   "found": 1,
+   "checked": 7,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-07",
@@ -494,6 +495,234 @@
   }
  ],
  "items": [
+  {
+   "id": "c2f289ea17a2",
+   "url": "https://www.krepsinis.net/naujiena/zalgirio-varzove-neeilineje-ir-kurioziskoje-situacijoje-atsidurusi-hapoel/355263",
+   "title": "„Žalgirio“ varžovė – neeilinėje ir kurioziškoje situacijoje atsidūrusi „Hapoel“ | Krepsinis.net",
+   "site": "Krepsinis.net",
+   "country": "Serbia",
+   "published": "2026-12-17",
+   "found": "2026-12-17",
+   "type": [
+    "Budget",
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "alga",
+    "atlyginim",
+    "biudzet",
+    "euru",
+    "kontrakt",
+    "milijon",
+    "sum of money",
+    "sutart",
+    "uzdirb"
+   ],
+   "snippets": [
+    "eurų biudžetą deklaravusi „Hapoel“.",
+    "Tiesa, reikia pabrėžti, kad dėl didelių mokesčių bendras biudžetas yra gerokai išpūstas, todėl jis yra pirmas Eurolygoje, o pagal žaidėjams skiriamas lėšas (29 mln.",
+    "Izraelio žiniasklaida skelbia, kad S.Scariolo per 1,5 metų trukmės kontraktą uždirbs 5 milijonus eurų, tik italas ekipos vairą perims kitą savaitę."
+   ],
+   "amounts": [
+    "70 mln",
+    "29 mln",
+    "5 milijonus",
+    "2 mln"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 27/28 (1), 26/27 (5), 25/26 (7)"
+     ]
+    },
+    {
+     "name": "Žalgiris Kaunas",
+     "country": "Lithuania",
+     "sheet": [
+      "98/99: budget 910,747 €",
+      "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
+      "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
+      "player rows: 27/28 (1), 26/27 (15), 25/26 (15)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Tomas Masiulis",
+     "sheet": [
+      "25/26 Žalgiris Kaunas: 300,000 €",
+      "07/08 Arka Gdynia: 300,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "253135c66965",
+   "url": "https://www.krepsinis.net/naujiena/r-butautas-apie-zaidejo-skambuti-maco-diena-ir-treneriu-poziuri-tai-didziausia-klaida/355239",
+   "title": "R.Butautas – apie žaidėjo skambutį mačo dieną ir trenerių požiūrį: tai – didžiausia klaida | Krepsinis.net",
+   "site": "Krepsinis.net",
+   "country": "Lithuania",
+   "published": "2026-12-17",
+   "found": "2026-12-17",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "milijon"
+   ],
+   "snippets": [
+    "Bet nėra jokios garantijos ir yra milijonas pavyzdžių, kur labai geri krepšininkai bandė būti treneriais ir nepavyko.",
+    "Steve‘as Jobsas irgi metė mokslus – tai mes visi irgi meskime ir tapsime milijonieriais?"
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [
+    {
+     "name": "Donatas Motiejūnas",
+     "sheet": [
+      "26/27 PAOK BC: 400,000 €",
+      "25/26 AS Monaco Basket: 860,000 €",
+      "24/25 AS Monaco Basket: 1,000,000 €",
+      "23/24 AS Monaco Basket: 825,000 €"
+     ]
+    },
+    {
+     "name": "Jonas Mačiulis",
+     "sheet": [
+      "20/21 AEK B.C.: 150,000 €",
+      "19/20 AEK B.C.: 220,000 €",
+      "17/18 Real Madrid Baloncesto: 850,000 €",
+      "17/18 Lokomotiv Kuban: 200,000 €"
+     ]
+    },
+    {
+     "name": "Jonas Valančiūnas",
+     "sheet": [
+      "27/28 Žalgiris Kaunas: 2,500,000 €",
+      "26/27 Žalgiris Kaunas: 2,500,000 €",
+      "11/12 Rytas Vilnius: 250,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "43eacdee7af4",
+   "url": "https://www.mozzartsport.com/kosarka/vesti/zalgiris-razmatra-prelazak-u-nba-evropu-kostalo-bi-i-do-500000000-dolara/561531",
+   "title": "Žalgiris razmatra prelazak u NBA Evropu, koštalo bi i do 500.000.000 dolara | Mozzart Sport",
+   "site": "Mozzart Sport",
+   "country": "Lithuania",
+   "published": "2026-12-17",
+   "found": "2026-12-17",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "dolar"
+   ],
+   "snippets": [],
+   "amounts": [],
+   "seasons": [
+    "28/29"
+   ],
+   "teams": [
+    {
+     "name": "Žalgiris Kaunas",
+     "country": "Lithuania",
+     "sheet": [
+      "98/99: budget 910,747 €",
+      "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
+      "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
+      "player rows: 27/28 (1), 26/27 (15), 25/26 (15)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "15ffe71a93a8",
+   "url": "https://basketballsphere.com/en/euroleague-26-27-round-18-marquee-matchup/",
+   "title": "EuroLeague Round 18 Marquee Matchup: Theo Maledon and T.J. Shorts in high-speed showdown",
+   "site": "Basketball Sphere",
+   "country": "Spain",
+   "published": "2026-12-17",
+   "found": "2026-12-17",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "This will be their first meeting since the 2026 EuroLeague Final Four, when Real Madrid prevailed and advanced to the final."
+   ],
+   "amounts": [
+    "2026 EuroLeague"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Real Madrid Baloncesto",
+     "country": "Spain",
+     "sheet": [
+      "97/98: budget 6,825,000 €",
+      "26/27: budget 67,200,000 €, salary budget 44,400,000 €",
+      "25/26: budget 61,600,000 €, salary budget 40,500,000 €",
+      "player rows: 97/98 (2), 96/97 (1), 94/95 (1)"
+     ]
+    },
+    {
+     "name": "Valencia Basket",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 48,000,000 €, salary budget 28,000,000 €",
+      "25/26: budget 44,300,000 €, salary budget 19,000,000 €",
+      "24/25: budget 26,950,000 €, salary budget 17,000,000 €",
+      "player rows: 26/27 (4), 25/26 (3), 24/25 (4)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Pedro Martinez",
+     "sheet": [
+      "26/27 Real Madrid Baloncesto: 1,200,000 €"
+     ]
+    },
+    {
+     "name": "T.J. Shorts",
+     "sheet": [
+      "26/27 Valencia Basket: 2,200,000 €",
+      "25/26 Panathinaikos B.C.: 2,100,000 €",
+      "24/25 Paris Basketball: 450,000 €",
+      "23/24 Paris Basketball: 340,000 €"
+     ]
+    },
+    {
+     "name": "Theo Maledon",
+     "sheet": [
+      "25/26 Real Madrid Baloncesto: 1,500,000 €",
+      "24/25 ASVEL Basket: 300,000 €",
+      "19/20 ASVEL Basket: 70,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "acb581cac6ec",
    "url": "https://www.15min.lt/24sek/naujiena/nba/paaiskejo-uz-kokias-didziules-pinigu-sumas-nba-lyga-papildys-dar-du-klubai-1130-2830948?utm_source=rssfeed_24sek&utm_medium=rss&utm_campaign=rssfeed",
