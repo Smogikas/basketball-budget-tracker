@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-17T10:27+00:00",
+ "updated": "2026-12-17T11:26+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 5,
-   "found": 0,
+   "checked": 11,
+   "found": 1,
    "error": "",
-   "pages": 2,
+   "pages": 3,
    "oldest": "2026-12-17",
    "stop": "reached articles checked before"
   },
   {
    "site": "BasketNews.lt",
-   "checked": 3,
-   "found": 2,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-17",
@@ -22,12 +22,13 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 1,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-17",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Krepsinis.net",
@@ -49,8 +50,8 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 7,
-   "found": 1,
+   "checked": 4,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-04",
@@ -67,29 +68,29 @@
   },
   {
    "site": "Sport5",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-17",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketfaul",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket Dergisi",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-12-07",
+   "pages": 1,
+   "oldest": "2026-12-16",
    "stop": "reached articles checked before"
   },
   {
@@ -103,17 +104,18 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 2,
-   "found": 1,
+   "checked": 3,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-16",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
    "site": "Eurohoops GR",
    "checked": 2,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-16",
@@ -130,17 +132,17 @@
   },
   {
    "site": "Athletiko",
-   "checked": 8,
-   "found": 1,
+   "checked": 13,
+   "found": 0,
    "error": "",
    "pages": 2,
-   "oldest": "2026-12-16",
+   "oldest": "2026-12-17",
    "stop": "reached articles checked before"
   },
   {
    "site": "SDNA",
-   "checked": 2,
-   "found": 1,
+   "checked": 3,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-16",
@@ -157,16 +159,16 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 3,
    "oldest": "2026-12-16",
    "stop": "reached articles checked before"
   },
   {
    "site": "Telesport",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -175,7 +177,7 @@
   },
   {
    "site": "Mozzart Sport",
-   "checked": 2,
+   "checked": 3,
    "found": 1,
    "error": "",
    "pages": 1,
@@ -184,10 +186,10 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 0,
-   "found": 0,
+   "checked": 4,
+   "found": 1,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-15",
    "stop": "reached articles checked before"
   },
@@ -207,12 +209,13 @@
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 2,
-   "found": 1,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-11",
@@ -229,7 +232,7 @@
   },
   {
    "site": "Bild Basketball",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -238,40 +241,40 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 13,
-   "found": 1,
-   "error": "",
-   "pages": 3,
-   "oldest": "2026-12-17",
-   "stop": "reached articles checked before",
-   "skipped_gambling": 12
-  },
-  {
-   "site": "Basket.zoznam.sk",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
+   "oldest": "2026-12-17",
+   "stop": "reached articles checked before",
+   "skipped_gambling": 1
+  },
+  {
+   "site": "Basket.zoznam.sk",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
    "oldest": "2026-12-10",
    "stop": "reached articles checked before"
   },
   {
    "site": "Dnevnik.si",
-   "checked": 1,
-   "found": 1,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-17",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Ekipa Svet24",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-17",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Ekipa Svet24",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball.hr",
@@ -284,10 +287,10 @@
   },
   {
    "site": "Z Krainy NBA",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-15",
    "stop": "reached articles checked before"
   },
@@ -302,7 +305,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 6,
+   "checked": 10,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -311,8 +314,8 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 2,
-   "found": 1,
+   "checked": 3,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-17",
@@ -330,7 +333,7 @@
   {
    "site": "Gigantes",
    "checked": 2,
-   "found": 0,
+   "found": 2,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-16",
@@ -392,12 +395,12 @@
   },
   {
    "site": "Palco23",
-   "checked": 1,
-   "found": 1,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-15",
-   "stop": "no older pages"
+   "checked": 0,
+   "found": 0,
+   "error": "HTTPSConnectionPool(host='palco23.mundodeportivo.com', port=443): Read timed out. (read timeout=10)",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='palco23.mundodeportivo.com', port=443): Read timed out"
   },
   {
    "site": "MaxiBasket",
@@ -437,16 +440,16 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 2,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "ONE",
-   "checked": 4,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -455,12 +458,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-16",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Lucentum Blogging",
@@ -482,15 +485,680 @@
   },
   {
    "site": "Sportime",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-16",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   }
  ],
  "items": [
+  {
+   "id": "ee0df06658df",
+   "url": "https://sportando.basketball/euroleague-multe-a-olympiacos-panathinaikos-e-partizan-sanzionato-pedro-martinez/",
+   "title": "EuroLeague, multe a Olympiacos, Panathinaikos e Partizan. Sanzionato Pedro Martinez - Sportando",
+   "site": "Sportando",
+   "country": "Italy",
+   "published": "2026-12-17",
+   "found": "2026-12-17",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euro",
+    "sum of money"
+   ],
+   "snippets": [
+    "Per l’Olympiacos ammende complessive da 17.000 euro",
+    "L’Olympiacos è stato multato per complessivi 17.000 euro per i cori offensivi dei propri tifosi: 10.000 euro per la partita contro l’Hapoel Tel Aviv del Round 14 e 7.000 euro per quella contro l’ASVEL del Round 15.",
+    "Multato anche il Partizan: 8.000 euro per l’accensione di fumogeni da parte dei tifosi contro il Barcellona."
+   ],
+   "amounts": [
+    "17.000 euro",
+    "10.000 euro",
+    "7.000 euro",
+    "6.000 euro",
+    "8.000 euro"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "ASD Barcellona Basket",
+     "country": "Italy",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 12/13 (2), 11/12 (1)"
+     ]
+    },
+    {
+     "name": "ASVEL Basket",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 24,778,000 €, salary budget 7,884,000 €",
+      "25/26: budget 18,689,000 €, salary budget 4,546,000 €",
+      "24/25: budget 16,223,000 €, salary budget 5,584,000 €",
+      "player rows: 27/28 (1), 26/27 (17), 25/26 (15)"
+     ]
+    },
+    {
+     "name": "Hapoel Tel Aviv",
+     "country": "Israel",
+     "sheet": [
+      "26/27: budget 70,000,000 €, salary budget 43,700,000 €",
+      "25/26: budget 49,400,000 €, salary budget 31,400,000 €",
+      "24/25: budget 25,000,000 €, salary budget 15,700,000 €",
+      "player rows: 27/28 (1), 26/27 (23), 25/26 (23)"
+     ]
+    },
+    {
+     "name": "KK Partizan",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 28,000,000 €, salary budget 18,000,000 €",
+      "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
+      "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
+      "player rows: 97/98 (1), 27/28 (1), 26/27 (7)"
+     ]
+    },
+    {
+     "name": "Olympiacos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "26/27: budget 48,000,000 €, salary budget 35,060,000 €",
+      "25/26: budget 44,000,000 €, salary budget 32,600,000 €",
+      "24/25: budget 43,502,143 €, salary budget 29,000,000 €",
+      "player rows: 99/00 (4), 98/99 (4), 97/98 (1)"
+     ]
+    },
+    {
+     "name": "Panathinaikos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "99/00: salary budget 9,225,943 €",
+      "26/27: budget 64,000,000 €, salary budget 52,600,000 €",
+      "25/26: budget 50,000,000 €, salary budget 39,420,000 €",
+      "player rows: 99/00 (14), 98/99 (3), 97/98 (2)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Pedro Martinez",
+     "sheet": [
+      "26/27 Real Madrid Baloncesto: 1,200,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "ed30a112ae54",
+   "url": "https://www.basketnews.lt/news-261429-eurolyga-paplonino-triju-klubu-ir-real-trenerio-pinigines.html#utm_medium=rss&utm_content=news",
+   "title": "Eurolyga paplonino trijų klubų ir „Real“ trenerio pinigines",
+   "site": "BasketNews.lt",
+   "country": "France",
+   "published": "2026-12-17",
+   "found": "2026-12-17",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "14-ajame ture Pirėjo „ Olympiakos “ klubui skirta 10 tūkst.",
+    "15-ajame ture „Oly“ už tokias pačias skanduotes mače su Vilerbano ASVEL gavo dar 7 tūkst.",
+    "„Real“ vairininkui Martinezui skirta 6 tūkst."
+   ],
+   "amounts": [
+    "10 tūkst",
+    "7 tūkst",
+    "6 tūkst",
+    "8 tūkst"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "ASVEL Basket",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 24,778,000 €, salary budget 7,884,000 €",
+      "25/26: budget 18,689,000 €, salary budget 4,546,000 €",
+      "24/25: budget 16,223,000 €, salary budget 5,584,000 €",
+      "player rows: 27/28 (1), 26/27 (17), 25/26 (15)"
+     ]
+    },
+    {
+     "name": "FC Barcelona Basquet",
+     "country": "Spain",
+     "sheet": [
+      "99/00: budget 11,738,710 €, salary budget 5,899,913 €",
+      "98/99: budget 11,282,710 €, salary budget 5,258,081 €",
+      "97/98: budget 10,180,592 €, salary budget 6,364,616 €",
+      "player rows: 97/98 (2), 26/27 (5), 25/26 (2)"
+     ]
+    },
+    {
+     "name": "KK Partizan",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 28,000,000 €, salary budget 18,000,000 €",
+      "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
+      "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
+      "player rows: 97/98 (1), 27/28 (1), 26/27 (7)"
+     ]
+    },
+    {
+     "name": "Panathinaikos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "99/00: salary budget 9,225,943 €",
+      "26/27: budget 64,000,000 €, salary budget 52,600,000 €",
+      "25/26: budget 50,000,000 €, salary budget 39,420,000 €",
+      "player rows: 99/00 (14), 98/99 (3), 97/98 (2)"
+     ]
+    },
+    {
+     "name": "Paris Basketball",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 30,858,000 €, salary budget 8,177,000 €",
+      "25/26: budget 28,883,000 €, salary budget 7,970,000 €",
+      "24/25: budget 18,885,000 €, salary budget 5,625,000 €",
+      "player rows: 26/27 (17), 25/26 (17), 24/25 (16)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "a4dec76c2a88",
+   "url": "https://basketnews.com/news-261428-euroleague-fines-olympiacos-panathinaikos-partizan-and-pedro-martinez.html#utm_medium=rss&utm_content=news",
+   "title": "EuroLeague fines Olympiacos, Panathinaikos, Partizan and Pedro Martinez",
+   "site": "BasketNews.com",
+   "country": "Serbia",
+   "published": "2026-12-17",
+   "found": "2026-12-17",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Euroleague Basketball has announced the following disciplinary decisions pertaining to incidents that occurred in Rounds 14, 15 and 16 of the 2026-27 EuroLeague Regular Season.",
+    "Euroleague Basketball has announced the following disciplinary decisions pertaining to incidents that occurred in Rounds 14, 15 and 16 of the 2026-27 EuroLeague Regular Season.",
+    "Pedro Martinez, head coach of Real Madrid, has been sanctioned with a fine amounting to €6,000 for insulting and showing a lack of respect towards the officiating crew on occasion of the game Paris Basketball – Real Madrid, under Article 27.2.b) of the Euroleague Basketball Disciplinary Code."
+   ],
+   "amounts": [
+    "27 EuroLeague",
+    "€10,000",
+    "€6,000"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "KK Partizan",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 28,000,000 €, salary budget 18,000,000 €",
+      "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
+      "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
+      "player rows: 97/98 (1), 27/28 (1), 26/27 (7)"
+     ]
+    },
+    {
+     "name": "Olympiacos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "26/27: budget 48,000,000 €, salary budget 35,060,000 €",
+      "25/26: budget 44,000,000 €, salary budget 32,600,000 €",
+      "24/25: budget 43,502,143 €, salary budget 29,000,000 €",
+      "player rows: 99/00 (4), 98/99 (4), 97/98 (1)"
+     ]
+    },
+    {
+     "name": "Panathinaikos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "99/00: salary budget 9,225,943 €",
+      "26/27: budget 64,000,000 €, salary budget 52,600,000 €",
+      "25/26: budget 50,000,000 €, salary budget 39,420,000 €",
+      "player rows: 99/00 (14), 98/99 (3), 97/98 (2)"
+     ]
+    },
+    {
+     "name": "Paris Basketball",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 30,858,000 €, salary budget 8,177,000 €",
+      "25/26: budget 28,883,000 €, salary budget 7,970,000 €",
+      "24/25: budget 18,885,000 €, salary budget 5,625,000 €",
+      "player rows: 26/27 (17), 25/26 (17), 24/25 (16)"
+     ]
+    },
+    {
+     "name": "Real Madrid Baloncesto",
+     "country": "Spain",
+     "sheet": [
+      "97/98: budget 6,825,000 €",
+      "26/27: budget 67,200,000 €, salary budget 44,400,000 €",
+      "25/26: budget 61,600,000 €, salary budget 40,500,000 €",
+      "player rows: 97/98 (2), 96/97 (1), 94/95 (1)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Pedro Martinez",
+     "sheet": [
+      "26/27 Real Madrid Baloncesto: 1,200,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "b932b1cd5e16",
+   "url": "https://www.krepsinis.net/naujiena/eurolyga-pridalino-baudu-real-nubausti-uz-trenerio-elgesi/355268",
+   "title": "Eurolyga pridalino baudų – „Real“ nubausti už trenerio elgesį | Krepsinis.net",
+   "site": "Krepsinis.net",
+   "country": "Spain",
+   "published": "2026-12-17",
+   "found": "2026-12-17",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euru",
+    "sum of money",
+    "tukstan"
+   ],
+   "snippets": [
+    "Belgrado „Partizan“ klubas 8 tūkstančiais eurų nubaustas dėl sirgalių naudotos pirotechnikos per rungtynes su Barselonos „Barcelona“."
+   ],
+   "amounts": [
+    "8 tūkst",
+    "10 tūkst"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "FC Barcelona Basquet",
+     "country": "Spain",
+     "sheet": [
+      "99/00: budget 11,738,710 €, salary budget 5,899,913 €",
+      "98/99: budget 11,282,710 €, salary budget 5,258,081 €",
+      "97/98: budget 10,180,592 €, salary budget 6,364,616 €",
+      "player rows: 97/98 (2), 26/27 (5), 25/26 (2)"
+     ]
+    },
+    {
+     "name": "KK Partizan",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 28,000,000 €, salary budget 18,000,000 €",
+      "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
+      "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
+      "player rows: 97/98 (1), 27/28 (1), 26/27 (7)"
+     ]
+    },
+    {
+     "name": "Olympiacos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "26/27: budget 48,000,000 €, salary budget 35,060,000 €",
+      "25/26: budget 44,000,000 €, salary budget 32,600,000 €",
+      "24/25: budget 43,502,143 €, salary budget 29,000,000 €",
+      "player rows: 99/00 (4), 98/99 (4), 97/98 (1)"
+     ]
+    },
+    {
+     "name": "Panathinaikos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "99/00: salary budget 9,225,943 €",
+      "26/27: budget 64,000,000 €, salary budget 52,600,000 €",
+      "25/26: budget 50,000,000 €, salary budget 39,420,000 €",
+      "player rows: 99/00 (14), 98/99 (3), 97/98 (2)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "b720d70133d2",
+   "url": "https://www.15min.lt/24sek/naujiena/eurolyga/eurolygos-klubams-ir-treneriui-kruva-tukstantiniu-baudu-1362-2831246?utm_source=rssfeed_24sek&utm_medium=rss&utm_campaign=rssfeed",
+   "title": "Eurolygos klubams ir treneriui – krūva tūkstantinių baudų",
+   "site": "15min 24sek",
+   "country": "France",
+   "published": "2026-12-17",
+   "found": "2026-12-17",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euru",
+    "sum of money"
+   ],
+   "snippets": [
+    "„Raudoniesiems“ skirta 10 tūkst.",
+    "eurų bausmė už tą patį aistruolių nusižengimą per rungtynes su Vilerbano ASVEL.",
+    "Taigi iš viso „Olympiakos“ turės sumokėti 17 tūkst."
+   ],
+   "amounts": [
+    "10 tūkst",
+    "7 tūkst",
+    "17 tūkst",
+    "8 tūkst",
+    "6 tūkst"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "ASVEL Basket",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 24,778,000 €, salary budget 7,884,000 €",
+      "25/26: budget 18,689,000 €, salary budget 4,546,000 €",
+      "24/25: budget 16,223,000 €, salary budget 5,584,000 €",
+      "player rows: 27/28 (1), 26/27 (17), 25/26 (15)"
+     ]
+    },
+    {
+     "name": "FC Barcelona Basquet",
+     "country": "Spain",
+     "sheet": [
+      "99/00: budget 11,738,710 €, salary budget 5,899,913 €",
+      "98/99: budget 11,282,710 €, salary budget 5,258,081 €",
+      "97/98: budget 10,180,592 €, salary budget 6,364,616 €",
+      "player rows: 97/98 (2), 26/27 (5), 25/26 (2)"
+     ]
+    },
+    {
+     "name": "KK Partizan",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 28,000,000 €, salary budget 18,000,000 €",
+      "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
+      "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
+      "player rows: 97/98 (1), 27/28 (1), 26/27 (7)"
+     ]
+    },
+    {
+     "name": "Panathinaikos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "99/00: salary budget 9,225,943 €",
+      "26/27: budget 64,000,000 €, salary budget 52,600,000 €",
+      "25/26: budget 50,000,000 €, salary budget 39,420,000 €",
+      "player rows: 99/00 (14), 98/99 (3), 97/98 (2)"
+     ]
+    },
+    {
+     "name": "Paris Basketball",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 30,858,000 €, salary budget 8,177,000 €",
+      "25/26: budget 28,883,000 €, salary budget 7,970,000 €",
+      "24/25: budget 18,885,000 €, salary budget 5,625,000 €",
+      "player rows: 26/27 (17), 25/26 (17), 24/25 (16)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "a00aeea31994",
+   "url": "https://www.mozzartsport.com/kosarka/vesti/ostoja-mijailovic-u-4x10-mozda-nikada-vise-ne-odem-na-utakmicu-a-mogu-da-se-pojavim-na-sledecoj/561545",
+   "title": "Ostoja Mijailović u 4x10: Možda nikada više ne odem na utakmicu, a mogu da se pojavim na sledećoj | Mozzart Sport",
+   "site": "Mozzart Sport",
+   "country": "Serbia",
+   "published": "2026-12-17",
+   "found": "2026-12-17",
+   "type": [
+    "Budget",
+    "Amount"
+   ],
+   "keywords": [
+    "budzet",
+    "evra",
+    "milion",
+    "sum of money"
+   ],
+   "snippets": [
+    "Ako jedan klub napravi jako dobar budžet, ako nikome ništa ne duguje, ako isplaćuje sve plate na vreme, ako ja kao predsednik ne komuniciram ni sa jednim igračem, ako nisam imao nikakve veze sa sastavljanjem tog tima u smislu da sam učestvovao u tome...",
+    "Tu odluku klub je potom korigovao, opredelivši 200.000 evra za uplatu na namenski račun preko Crvenog krsta.",
+    "Hoću da kažem da smo kao fondacija od osnivanja prikupili više od milion evra i donirali ih za različite namene."
+   ],
+   "amounts": [
+    "200.000 evra",
+    "130.000 evra"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Partizan",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 28,000,000 €, salary budget 18,000,000 €",
+      "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
+      "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
+      "player rows: 97/98 (1), 27/28 (1), 26/27 (7)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Željko Obradovič",
+     "sheet": [
+      "26/27 Panathinaikos B.C.: 4,000,000 €",
+      "24/25 KK Partizan: 2,174,600 €",
+      "19/20 Fenerbahce Istanbul: 3,000,000 €",
+      "18/19 Fenerbahce Istanbul: 2,200,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "ccbc5b46ed4a",
+   "url": "https://meridiansport.rs/kosarka/partizan-mora-da-plati-8-000-evra/",
+   "title": "Partizan mora da plati 8.000 evra zbog baklji",
+   "site": "Meridian Sport",
+   "country": "Serbia",
+   "published": "2026-12-17",
+   "found": "2026-12-17",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "evra",
+    "sum of money"
+   ],
+   "snippets": [
+    "Olimpijakos je će morati da plati 10.000 evra zbog uvredljivih skandiranja svojih navijača na utakmici protiv Hapoela iz Tel Aviva."
+   ],
+   "amounts": [
+    "8.000 evra",
+    "10.000 evra",
+    "7.000 evra"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Partizan",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 28,000,000 €, salary budget 18,000,000 €",
+      "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
+      "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
+      "player rows: 97/98 (1), 27/28 (1), 26/27 (7)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "b79ca24bd51c",
+   "url": "https://www.gigantes.com/mas-basket/elisa-aguilar-queremos-estar-en-el-mundial-y-si-vamos-queremos-ganar/",
+   "title": "Elisa Aguilar: balance FEB 2026, Mundial y Eurobasket 2029",
+   "site": "Gigantes",
+   "country": "Italy",
+   "published": "2026-12-17",
+   "found": "2026-12-17",
+   "type": [
+    "Budget",
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "euros",
+    "millon",
+    "por temporada",
+    "presupuest",
+    "sum of money"
+   ],
+   "snippets": [
+    "El acuerdo, de cinco temporadas y unos 15 millones de euros de volumen de negocio, permitirá pasar de 1.000 a 3.000 partidos retransmitidos por temporada; en tres meses ya suma cerca de 50.000 usuarios y más de 5.000 suscriptores de pago.",
+    "Presupuesto: más de 33,5 millones y superávit",
+    "La FEB prevé cerrar 2026 con un presupuesto superior a los 33,5 millones de euros, un 11% más que en 2025 y un 5% por encima de lo aprobado en la Asamblea General de mayo, con un superávit estimado de un millón que se sumará a los seis millones de remanente de ahorro."
+   ],
+   "amounts": [
+    "15 millones",
+    "33,5 millones",
+    "7,5 millones",
+    "14 millones",
+    "413 millones",
+    "9,2 millones",
+    "25 millones"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "Eurobasket Roma",
+     "country": "Italy",
+     "sheet": [
+      "19/20: budget 1,200,000 €",
+      "18/19: budget 1,428,000 €",
+      "17/18: budget 1,492,000 €"
+     ]
+    },
+    {
+     "name": "Saitama Broncos",
+     "country": "Japan",
+     "sheet": [
+      "26/27: salary budget 1,272,498 €",
+      "25/26: budget 3,628,986 €, salary budget 1,094,461 €",
+      "24/25: budget 1,878,147 €, salary budget 619,251 €"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "805f5289ae81",
+   "url": "https://www.gigantes.com/euroliga/pedro-martinez-sancion-euroliga-6000-euros/",
+   "title": "La Euroliga sanciona a Pedro Martínez por \"insultos y falta de respeto\"",
+   "site": "Gigantes",
+   "country": "Serbia",
+   "published": "2026-12-17",
+   "found": "2026-12-17",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "La Euroliga ha impuesto una sanción de 6.000 € a Pedro Martínez tras su expulsión durante el partido ante Paris Basketball",
+    "Junto a sanciones a Olympiacos, Panathinaikos y Partizan Belgrado por distintas situaciones ocurridas en la grada (cánticos, banderas), el técnico blanco ha sido multado con 6.000 € por, según el comunicado, insultar y mostrar falta de respeto hacia el equipo arbitral."
+   ],
+   "amounts": [
+    "6.000 €"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Partizan",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 28,000,000 €, salary budget 18,000,000 €",
+      "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
+      "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
+      "player rows: 97/98 (1), 27/28 (1), 26/27 (7)"
+     ]
+    },
+    {
+     "name": "Olympiacos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "26/27: budget 48,000,000 €, salary budget 35,060,000 €",
+      "25/26: budget 44,000,000 €, salary budget 32,600,000 €",
+      "24/25: budget 43,502,143 €, salary budget 29,000,000 €",
+      "player rows: 99/00 (4), 98/99 (4), 97/98 (1)"
+     ]
+    },
+    {
+     "name": "Panathinaikos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "99/00: salary budget 9,225,943 €",
+      "26/27: budget 64,000,000 €, salary budget 52,600,000 €",
+      "25/26: budget 50,000,000 €, salary budget 39,420,000 €",
+      "player rows: 99/00 (14), 98/99 (3), 97/98 (2)"
+     ]
+    },
+    {
+     "name": "Paris Basketball",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 30,858,000 €, salary budget 8,177,000 €",
+      "25/26: budget 28,883,000 €, salary budget 7,970,000 €",
+      "24/25: budget 18,885,000 €, salary budget 5,625,000 €",
+      "player rows: 26/27 (17), 25/26 (17), 24/25 (16)"
+     ]
+    },
+    {
+     "name": "Real Madrid Baloncesto",
+     "country": "Spain",
+     "sheet": [
+      "97/98: budget 6,825,000 €",
+      "26/27: budget 67,200,000 €, salary budget 44,400,000 €",
+      "25/26: budget 61,600,000 €, salary budget 40,500,000 €",
+      "player rows: 97/98 (2), 96/97 (1), 94/95 (1)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Pedro Martinez",
+     "sheet": [
+      "26/27 Real Madrid Baloncesto: 1,200,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "e06648903692",
    "url": "https://www.basketnews.lt/news-261425-paaiskejo-kmt-ketvirtfinalio-tvarkarastis-ir-transliuotojas.html#utm_medium=rss&utm_content=news",
