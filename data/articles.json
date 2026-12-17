@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-17T20:18+00:00",
+ "updated": "2026-12-17T21:17+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -13,8 +13,8 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 1,
-   "found": 0,
+   "checked": 3,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-17",
@@ -22,16 +22,17 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 0,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-17",
-   "stop": "reached articles checked before"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Krepsinis.net",
-   "checked": 2,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -40,16 +41,16 @@
   },
   {
    "site": "15min 24sek",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-16",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "PianetaBasket",
-   "checked": 4,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -67,7 +68,7 @@
   },
   {
    "site": "Sport5",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -76,20 +77,20 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-16",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basket Dergisi",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-12-16",
+   "pages": 2,
+   "oldest": "2026-12-07",
    "stop": "reached articles checked before"
   },
   {
@@ -103,7 +104,7 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -112,7 +113,7 @@
   },
   {
    "site": "Eurohoops GR",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -121,16 +122,7 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-17",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Athletiko",
-   "checked": 5,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -138,17 +130,26 @@
    "stop": "reached articles checked before"
   },
   {
+   "site": "Athletiko",
+   "checked": 20,
+   "found": 1,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-17",
+   "stop": "reached articles checked before"
+  },
+  {
    "site": "SDNA",
-   "checked": 4,
+   "checked": 3,
    "found": 0,
    "error": "",
-   "pages": 3,
+   "pages": 2,
    "oldest": "2026-12-16",
    "stop": "reached articles checked before"
   },
   {
    "site": "Sport24",
-   "checked": 1,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -157,7 +158,7 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 2,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 3,
@@ -166,10 +167,10 @@
   },
   {
    "site": "Telesport",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-17",
    "stop": "reached articles checked before"
   },
@@ -184,7 +185,7 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -220,28 +221,29 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 0,
+   "checked": 5,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 3,
    "oldest": "2026-12-12",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
    "site": "Bild Basketball",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basketball Sphere",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-17",
    "stop": "reached articles checked before"
   },
@@ -265,15 +267,6 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-17",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Basketball.hr",
    "checked": 0,
    "found": 0,
    "error": "",
@@ -282,22 +275,31 @@
    "stop": "reached articles checked before"
   },
   {
-   "site": "Z Krainy NBA",
-   "checked": 1,
+   "site": "Basketball.hr",
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
+   "oldest": "2026-12-17",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Z Krainy NBA",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
    "oldest": "2026-12-16",
    "stop": "reached articles checked before"
   },
   {
    "site": "SportoweFakty",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-14",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sporx",
@@ -436,21 +438,21 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-14",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "ONE",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-07",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Ynet sport",
@@ -490,6 +492,202 @@
   }
  ],
  "items": [
+  {
+   "id": "cca7e20dcb44",
+   "url": "https://basketfaul.com.tr/avrupa/euroleague/fenerbahce-munihteki-ebinde-kayipsiz-ali-siviloglu/",
+   "title": "Fenerbahçe Münih'teki Evinde Kayıpsız (Ali Şiviloğlu) - Basketfaul",
+   "site": "Basketfaul",
+   "country": "Turkey",
+   "published": "2026-12-18",
+   "found": "2026-12-17",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "butce"
+   ],
+   "snippets": [
+    "Bu da Fenerbahçe Basketbol organizasyonunun neden yıllardır istikrarlı şekilde bütçe anlamında uçup kaçmadan tepeyi hedeflediğini gösteren güzel bir veri olarak cebimize konabilir bence."
+   ],
+   "amounts": [],
+   "seasons": [
+    "61/62"
+   ],
+   "teams": [
+    {
+     "name": "Fenerbahce Istanbul",
+     "country": "Turkey",
+     "sheet": [
+      "98/99: budget 9,080,000 €",
+      "26/27: budget 47,700,000 €, salary budget 30,000,000 €",
+      "25/26: budget 39,800,000 €, salary budget 27,000,000 €",
+      "player rows: 27/28 (1), 26/27 (10), 25/26 (16)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "66c60f1f7841",
+   "url": "https://www.basketnews.lt/news-261460-duokle-serniui-atidaves-williamsas-gossas-ji-tiesiog-imete-i-ugni.html#utm_medium=rss&utm_content=news",
+   "title": "Duoklę Šerniui atidavęs Williamsas-Gossas: „Jį tiesiog įmetė į ugnį“",
+   "site": "BasketNews.lt",
+   "country": "France",
+   "published": "2026-12-17",
+   "found": "2026-12-17",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Kalėdiniai rinkiniai nuo 49 €!"
+   ],
+   "amounts": [
+    "49 €"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Paris Basketball",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 30,858,000 €, salary budget 8,177,000 €",
+      "25/26: budget 28,883,000 €, salary budget 7,970,000 €",
+      "24/25: budget 18,885,000 €, salary budget 5,625,000 €",
+      "player rows: 26/27 (17), 25/26 (17), 24/25 (16)"
+     ]
+    },
+    {
+     "name": "Saski Baskonia",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 23,000,000 €, salary budget 13,000,000 €",
+      "25/26: budget 17,000,000 €, salary budget 12,000,000 €",
+      "24/25: budget 16,000,000 €, salary budget 11,300,000 €",
+      "player rows: 25/26 (2), 24/25 (3), 23/24 (4)"
+     ]
+    },
+    {
+     "name": "Valencia Basket",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 48,000,000 €, salary budget 28,000,000 €",
+      "25/26: budget 44,300,000 €, salary budget 19,000,000 €",
+      "24/25: budget 26,950,000 €, salary budget 17,000,000 €",
+      "player rows: 26/27 (4), 25/26 (3), 24/25 (4)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Antonio Blakeney",
+     "sheet": [
+      "26/27 Hapoel Tel Aviv: 1,936,000 €",
+      "25/26 Hapoel Tel Aviv: 1,190,000 €",
+      "24/25 Hapoel Tel Aviv: 920,000 €"
+     ]
+    },
+    {
+     "name": "Jonas Valančiūnas",
+     "sheet": [
+      "27/28 Žalgiris Kaunas: 2,500,000 €",
+      "26/27 Žalgiris Kaunas: 2,500,000 €",
+      "11/12 Rytas Vilnius: 250,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "71771b0739d6",
+   "url": "https://basketnews.com/news-261458-dimitris-itoudis-addresses-rumors-after-loss-to-zalgiris.html#utm_medium=rss&utm_content=news",
+   "title": "Dimitris Itoudis addresses rumors after loss to Zalgiris",
+   "site": "BasketNews.com",
+   "country": "Serbia",
+   "published": "2026-12-17",
+   "found": "2026-12-17",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "million",
+    "sum of money"
+   ],
+   "snippets": [
+    "On Monday, Hapoel owner Ofer Yannay also confirmed the club's interest in Butler and Jones, revealing that Crvena Zvezda was seeking a $2 million buyout for Butler.",
+    "Following Thursday's defeat, Hapoel dropped to an 8-10 EuroLeague record, having lost eight of its last 10 games after a promising 6-2 start to the season."
+   ],
+   "amounts": [
+    "$2 million",
+    "10 EuroLeague"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 27/28 (1), 26/27 (5), 25/26 (7)"
+     ]
+    },
+    {
+     "name": "Žalgiris Kaunas",
+     "country": "Lithuania",
+     "sheet": [
+      "98/99: budget 910,747 €",
+      "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
+      "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
+      "player rows: 27/28 (1), 26/27 (15), 25/26 (15)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "7fe750b122f7",
+   "url": "https://www.athletiko.gr/to-sport5-apokalypse-tin-apozimiosi-poy-tha-lavei-o-itoydis-apo-ti-chapoel-tel-aviv-123234",
+   "title": "Το «Sport5» αποκάλυψε την αποζημίωση που θα λάβει ο Ιτούδης από τη Χάποελ Τελ Αβίβ | Athletiko",
+   "site": "Athletiko",
+   "country": "Greece",
+   "published": "2026-12-17",
+   "found": "2026-12-17",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "αποδοχ",
+    "δολαρι",
+    "εκατομμυρ",
+    "ευρω",
+    "συμβολαι"
+   ],
+   "snippets": [
+    "Το «Israel Hayom» είχε αποκαλύψει πως ο Σκαριόλο θα υπογράψει στη Χάποελ για μια διετία, με κλειστό συμβόλαιο, το οποίο θα του εξασφαλίσει αποδοχές που υπολογίζονται στα τρία εκατομμύρια ευρώ τον χρόνο.",
+    "«Ο Ιτούδης, πάντως, δεν θα αποχωρήσει χωρίς σημαντική οικονομική αποζημίωση, καθώς θα λάβει ένα ποσό που υπολογίζεται μεταξύ 1,5 και 2 εκατομμυρίων δολαρίων»."
+   ],
+   "amounts": [
+    "2 εκατομμυρίων"
+   ],
+   "seasons": [
+    "19/20"
+   ],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "514bf86963b5",
    "url": "https://www.sdna.gr/mpasket/1497736_zitaei-prostasia-apo-ti-euroleague-o-erythros-asteras-o-paok-milise-apeytheias-me",
