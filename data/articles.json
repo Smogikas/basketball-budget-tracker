@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-17T21:17+00:00",
+ "updated": "2026-12-17T22:16+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 3,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -14,7 +14,7 @@
   {
    "site": "BasketNews.lt",
    "checked": 3,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-17",
@@ -22,8 +22,8 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 2,
-   "found": 1,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-17",
@@ -32,7 +32,7 @@
   },
   {
    "site": "Krepsinis.net",
-   "checked": 4,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -41,7 +41,7 @@
   },
   {
    "site": "15min 24sek",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -50,7 +50,7 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 5,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -78,7 +78,7 @@
   {
    "site": "Basketfaul",
    "checked": 1,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-16",
@@ -104,69 +104,6 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 2,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-17",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Eurohoops GR",
-   "checked": 2,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-17",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Eurohoops TR",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-17",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Athletiko",
-   "checked": 20,
-   "found": 1,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-17",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "SDNA",
-   "checked": 3,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-16",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Sport24",
-   "checked": 4,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-17",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Gazzetta.gr",
-   "checked": 6,
-   "found": 0,
-   "error": "",
-   "pages": 3,
-   "oldest": "2026-12-17",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Telesport",
    "checked": 0,
    "found": 0,
    "error": "",
@@ -175,8 +112,44 @@
    "stop": "reached articles checked before"
   },
   {
-   "site": "Mozzart Sport",
-   "checked": 1,
+   "site": "Eurohoops GR",
+   "checked": 3,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-17",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Eurohoops TR",
+   "checked": 7,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-17",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Athletiko",
+   "checked": 18,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-17",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "SDNA",
+   "checked": 0,
+   "found": 0,
+   "error": "HTTP 403 for https://www.sdna.gr/googlenews.xml",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTP 403 for https://www.sdna.gr/googlenews.xml"
+  },
+  {
+   "site": "Sport24",
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -184,11 +157,38 @@
    "stop": "no older pages"
   },
   {
-   "site": "Meridian Sport",
+   "site": "Gazzetta.gr",
+   "checked": 4,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-17",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Telesport",
    "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
+   "oldest": "2026-12-17",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Mozzart Sport",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Meridian Sport",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
    "oldest": "2026-12-16",
    "stop": "reached articles checked before"
   },
@@ -221,22 +221,21 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 5,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 3,
    "oldest": "2026-12-12",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "Bild Basketball",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball Sphere",
@@ -276,7 +275,7 @@
   },
   {
    "site": "Basketball.hr",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -285,10 +284,10 @@
   },
   {
    "site": "Z Krainy NBA",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-16",
    "stop": "reached articles checked before"
   },
@@ -303,16 +302,16 @@
   },
   {
    "site": "Sporx",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-17",
+   "oldest": "2026-12-18",
    "stop": "no older pages"
   },
   {
    "site": "Walla Sport",
-   "checked": 1,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -438,7 +437,7 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 2,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -447,12 +446,12 @@
   },
   {
    "site": "ONE",
-   "checked": 0,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "oldest": "2026-12-07",
+   "stop": "no older pages"
   },
   {
    "site": "Ynet sport",
