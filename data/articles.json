@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:55+00:00",
+ "updated": "2026-12-17T01:36+00:00",
  "warnings": [],
  "run": [
   {
@@ -22,13 +22,13 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 5,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-16",
    "stop": "no older pages",
-   "skipped_nba": 3
+   "skipped_nba": 1
   },
   {
    "site": "Krepsinis.net",
@@ -70,10 +70,10 @@
    "site": "Sport5",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='www.sport5.co.il', port=443): Read timed out. (read timeout=10)",
-   "pages": 0,
+   "error": "",
+   "pages": 1,
    "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='www.sport5.co.il', port=443): Read timed out. (read ti"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketfaul",
@@ -88,7 +88,7 @@
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7e921fb43680>, 'C",
+   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7f0110d175f0>, 'C",
    "pages": 0,
    "oldest": "",
    "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
@@ -140,10 +140,10 @@
   },
   {
    "site": "SDNA",
-   "checked": 0,
+   "checked": 6,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-16",
    "stop": "reached articles checked before"
   },
@@ -171,8 +171,8 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-16",
-   "stop": "reached articles checked before"
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Mozzart Sport",
@@ -189,8 +189,8 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Encestando",
@@ -243,8 +243,8 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-16",
-   "stop": "reached articles checked before"
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Basket.zoznam.sk",
@@ -475,7 +475,7 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7e921fb41fa0>, 'Conn",
+   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7f0110debe00>, 'Conn",
    "pages": 0,
    "oldest": "",
    "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
