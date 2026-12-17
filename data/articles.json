@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T07:30+00:00",
+ "updated": "2026-12-17T08:29+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 1,
-   "found": 1,
+   "checked": 4,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-17",
@@ -13,7 +13,7 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -22,24 +22,15 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 0,
-   "found": 0,
-   "error": "HTTP 403 for https://basketnews.com/news/rss",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://basketnews.com/news/rss"
-  },
-  {
-   "site": "Krepsinis.net",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-16",
+   "oldest": "2026-12-17",
    "stop": "no older pages"
   },
   {
-   "site": "15min 24sek",
+   "site": "Krepsinis.net",
    "checked": 0,
    "found": 0,
    "error": "",
@@ -48,8 +39,17 @@
    "stop": "reached articles checked before"
   },
   {
+   "site": "15min 24sek",
+   "checked": 1,
+   "found": 1,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-16",
+   "stop": "no older pages"
+  },
+  {
    "site": "PianetaBasket",
-   "checked": 3,
+   "checked": 8,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -67,17 +67,17 @@
   },
   {
    "site": "Sport5",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-17",
+   "stop": "no older pages"
   },
   {
    "site": "Basketfaul",
-   "checked": 2,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
@@ -87,10 +87,10 @@
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x701c9bc309e0>, 'C",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-16",
+   "stop": "reached articles checked before"
   },
   {
    "site": "TrendBasket",
@@ -103,8 +103,8 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 1,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-16",
@@ -122,24 +122,25 @@
   {
    "site": "Eurohoops TR",
    "checked": 2,
-   "found": 1,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-16",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Athletiko",
-   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
+   "oldest": "2026-12-16",
+   "stop": "reached articles checked before",
+   "skipped_nba": 2
+  },
+  {
+   "site": "Athletiko",
+   "checked": 12,
+   "found": 1,
+   "error": "",
+   "pages": 3,
    "oldest": "2026-12-16",
    "stop": "reached articles checked before"
   },
   {
    "site": "SDNA",
-   "checked": 1,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -148,7 +149,7 @@
   },
   {
    "site": "Sport24",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -157,7 +158,7 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 2,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 3,
@@ -170,35 +171,36 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
-  },
-  {
-   "site": "Mozzart Sport",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "",
+   "oldest": "2026-12-16",
    "stop": "reached articles checked before"
   },
   {
-   "site": "Meridian Sport",
-   "checked": 0,
+   "site": "Mozzart Sport",
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "oldest": "2026-12-17",
+   "stop": "no older pages"
+  },
+  {
+   "site": "Meridian Sport",
+   "checked": 2,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-15",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Encestando",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-08",
-   "stop": "reached start date"
+   "oldest": "2026-12-09",
+   "stop": "reached start date",
+   "skipped_nba": 1
   },
   {
    "site": "Marca",
@@ -211,7 +213,7 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -238,21 +240,23 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "pages": 2,
+   "oldest": "2026-12-16",
+   "stop": "reached articles checked before",
+   "skipped_gambling": 1
   },
   {
    "site": "Basket.zoznam.sk",
-   "checked": 0,
+   "checked": 5,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-12-01",
-   "stop": "reached start date"
+   "pages": 2,
+   "oldest": "2026-12-08",
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
    "site": "Dnevnik.si",
@@ -297,26 +301,25 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "no older pages"
   },
   {
    "site": "Sporx",
-   "checked": 0,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-17",
+   "stop": "no older pages"
   },
   {
    "site": "Walla Sport",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-17",
+   "stop": "no older pages"
   },
   {
    "site": "El Correo",
@@ -383,12 +386,12 @@
   },
   {
    "site": "Basket Europe",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-16",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Palco23",
@@ -428,16 +431,16 @@
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-16",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "LRT sportas",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -446,8 +449,8 @@
   },
   {
    "site": "ONE",
-   "checked": 1,
-   "found": 0,
+   "checked": 9,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-07",
@@ -475,10 +478,10 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x701c9831a540>, 'Conn",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-09",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sportime",
@@ -491,6 +494,181 @@
   }
  ],
  "items": [
+  {
+   "id": "acb581cac6ec",
+   "url": "https://www.15min.lt/24sek/naujiena/nba/paaiskejo-uz-kokias-didziules-pinigu-sumas-nba-lyga-papildys-dar-du-klubai-1130-2830948?utm_source=rssfeed_24sek&utm_medium=rss&utm_campaign=rssfeed",
+   "title": "Paaiškėjo, už kokias didžiules pinigų sumas NBA lygą papildys dar du klubai",
+   "site": "15min 24sek",
+   "country": "France",
+   "published": "2026-12-17",
+   "found": "2026-12-17",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "doleri",
+    "sum of money"
+   ],
+   "snippets": [
+    "JAV dolerių, o šią įspūdingą sumą turėtų sumokėti didžiausio JAV prekybos centrų tinklo „Walmart“ paveldėtoja Nancy Walton Laurie ir jos vyras Billas Laurie.",
+    "JAV dolerių suma, kurią turėtų pakloti amerikietiškojo futbolo komandos „Seattle Kraken“ savininkė Samantha Holloway.",
+    "dolerių suma atiteks kitų 30-ties klubų savininkams, kurie išsidalins po maždaug 600 mln."
+   ],
+   "amounts": [
+    "600 mln",
+    "142 mln"
+   ],
+   "seasons": [
+    "29/30"
+   ],
+   "teams": [
+    {
+     "name": "SLUC Nancy Basket",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 6,136,000 €, salary budget 1,816,000 €",
+      "25/26: budget 5,836,000 €, salary budget 1,733,000 €",
+      "24/25: budget 5,769,000 €, salary budget 1,721,000 €",
+      "player rows: 26/27 (11), 25/26 (13), 24/25 (12)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "aee829312767",
+   "url": "https://basketfaul.com.tr/gundem/nereye-gidiyoruz-necip-kapanli/",
+   "title": "Nereye Gidiyoruz? (Necip Kapanlı) - Basketfaul",
+   "site": "Basketfaul",
+   "country": "Serbia",
+   "published": "2026-12-17",
+   "found": "2026-12-17",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Sektöründe çok başarılı olmuş, 5 adet yaprak dolmasını 1000 TL’ye satan, açtıkları mekanlarda çok büyük paralar kazanan üç büyük şef, yemek programını reyting uğruna insanların kötü yanlarını ön plana alan bir formata soktu."
+   ],
+   "amounts": [
+    "1000 TL"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Plana",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 85,700 €, salary budget 66,846 €",
+      "24/25: budget 54,309 €"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "bbb7f944486f",
+   "url": "https://www.eurohoops.net/en/nba-news/2051246/nba-is-set-to-award-new-las-vegas-and-seattle-expansion-teams-for-valuation-totals-of-18-5-billion/",
+   "title": "NBA is set to award new Las Vegas and Seattle expansion teams for valuation totals of $18.5 billion",
+   "site": "Eurohoops EN",
+   "country": "France",
+   "published": "2026-12-17",
+   "found": "2026-12-17",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "million",
+    "sum of money"
+   ],
+   "snippets": [
+    "As reported by Shams Charania , the NBA is expected to award the Las Vegas expansion team to Walmart heiress Nancy Walton Laurie and her husband Bill Laurie for $13 billion for the franchise and new arena and award the Seattle expansion team to NHL Kraken owner Samantha Holloway for a valuation o…",
+    "The total team valuations are projected at $18.5 billion, with Las Vegas at $10.5 billion and Seattle at $8 billion, meaning expansion fees will exceed $600 million per team."
+   ],
+   "amounts": [
+    "$18.5",
+    "$13",
+    "$8",
+    "$10.5",
+    "$600 million"
+   ],
+   "seasons": [
+    "29/30"
+   ],
+   "teams": [
+    {
+     "name": "SLUC Nancy Basket",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 6,136,000 €, salary budget 1,816,000 €",
+      "25/26: budget 5,836,000 €, salary budget 1,733,000 €",
+      "24/25: budget 5,769,000 €, salary budget 1,721,000 €",
+      "player rows: 26/27 (11), 25/26 (13), 24/25 (12)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "0673393c8e26",
+   "url": "https://www.athletiko.gr/thelei-ton-kiton-goyalas-tis-makampi-o-olympiakos-123098",
+   "title": "«Θέλει τον Κίτον Γουάλας της Μακάμπι ο Ολυμπιακός»! | Athletiko",
+   "site": "Athletiko",
+   "country": "Greece",
+   "published": "2026-12-17",
+   "found": "2026-12-17",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Αγωνίζεται στις θέσεις των γκαρντ, διανύει μόλις το 27ο έτος της ζωής του και είναι επιδραστικός τόσο στην επίθεση, όσο και στα αμυντικά καθήκοντά του, καθώς έχει ύψος 191 εκατοστών που του επιτρέπει να ακολουθήσει κάθε φάση είτε ψηλά, είτε χαμηλά."
+   ],
+   "amounts": [
+    "191 εκατοστών"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "da8f41195ef5",
+   "url": "https://www.one.co.il/Article/541946.html?ref=rss",
+   "title": "דונצ'יץ': מדהים להיות ברשימה עם קובי ומג'יק",
+   "site": "ONE",
+   "country": "Israel",
+   "published": "2026-12-17",
+   "found": "2026-12-17",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "שקל"
+   ],
+   "snippets": [
+    "קליבלנד קאבלירס רשמה ניצחון 112:130 על אורלנדו מג'יק, בהובלת ג'יימס הארדן , שקלע 26 נקודות, ואוון מובלי שהוסיף 24 נקודות ו-12 ריבאונדים.",
+    "הפייסרס קלעו באחוזים מצוינים מהשדה, כשקלי אוברה ג'וניור הוביל עם 33 נקודות, כולל שמונה שלשות, ואובי טופין הוסיף 15."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "2a4e053ab7aa",
    "url": "https://sportando.basketball/zanetti-virtus-licenza-euroleague-17-dicembre-2026/",
@@ -634,7 +812,7 @@
       "98/99: budget 910,747 €",
       "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
+      "player rows: 27/28 (1), 26/27 (15), 25/26 (15)"
      ]
     }
    ],
@@ -1471,7 +1649,7 @@
       "98/99: budget 910,747 €",
       "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
+      "player rows: 27/28 (1), 26/27 (15), 25/26 (15)"
      ]
     }
    ],
@@ -1510,7 +1688,7 @@
       "98/99: budget 910,747 €",
       "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
+      "player rows: 27/28 (1), 26/27 (15), 25/26 (15)"
      ]
     }
    ],
@@ -1547,7 +1725,7 @@
       "98/99: budget 910,747 €",
       "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
+      "player rows: 27/28 (1), 26/27 (15), 25/26 (15)"
      ]
     }
    ],
@@ -1750,7 +1928,7 @@
       "26/27: budget 19,000,000 €, salary budget 13,000,000 €",
       "25/26: budget 17,000,000 €, salary budget 11,500,000 €",
       "24/25: budget 15,200,000 €, salary budget 10,600,000 €",
-      "player rows: 25/26 (1), 19/20 (1), 17/18 (1)"
+      "player rows: 26/27 (1), 25/26 (1), 19/20 (1)"
      ]
     }
    ],
@@ -1826,7 +2004,7 @@
       "98/99: budget 910,747 €",
       "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
+      "player rows: 27/28 (1), 26/27 (15), 25/26 (15)"
      ]
     }
    ],
@@ -2435,7 +2613,7 @@
       "26/27: budget 19,000,000 €, salary budget 13,000,000 €",
       "25/26: budget 17,000,000 €, salary budget 11,500,000 €",
       "24/25: budget 15,200,000 €, salary budget 10,600,000 €",
-      "player rows: 25/26 (1), 19/20 (1), 17/18 (1)"
+      "player rows: 26/27 (1), 25/26 (1), 19/20 (1)"
      ]
     },
     {
@@ -2662,7 +2840,7 @@
       "26/27: budget 70,000,000 €, salary budget 43,700,000 €",
       "25/26: budget 49,400,000 €, salary budget 31,400,000 €",
       "24/25: budget 25,000,000 €, salary budget 15,700,000 €",
-      "player rows: 26/27 (22), 25/26 (23), 24/25 (17)"
+      "player rows: 27/28 (1), 26/27 (23), 25/26 (23)"
      ]
     }
    ],
@@ -2823,7 +3001,7 @@
       "26/27: budget 19,000,000 €, salary budget 13,000,000 €",
       "25/26: budget 17,000,000 €, salary budget 11,500,000 €",
       "24/25: budget 15,200,000 €, salary budget 10,600,000 €",
-      "player rows: 25/26 (1), 19/20 (1), 17/18 (1)"
+      "player rows: 26/27 (1), 25/26 (1), 19/20 (1)"
      ]
     },
     {
@@ -2872,7 +3050,7 @@
       "98/99: budget 910,747 €",
       "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
+      "player rows: 27/28 (1), 26/27 (15), 25/26 (15)"
      ]
     }
    ],
@@ -3297,7 +3475,7 @@
       "98/99: budget 910,747 €",
       "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
+      "player rows: 27/28 (1), 26/27 (15), 25/26 (15)"
      ]
     }
    ],
@@ -3938,7 +4116,7 @@
       "26/27: budget 19,000,000 €, salary budget 13,000,000 €",
       "25/26: budget 17,000,000 €, salary budget 11,500,000 €",
       "24/25: budget 15,200,000 €, salary budget 10,600,000 €",
-      "player rows: 25/26 (1), 19/20 (1), 17/18 (1)"
+      "player rows: 26/27 (1), 25/26 (1), 19/20 (1)"
      ]
     }
    ],
@@ -3946,6 +4124,7 @@
     {
      "name": "Mike Tobey",
      "sheet": [
+      "26/27 Unicaja Malaga: 276,000 €",
       "26/27 Scaligera Basket Verona: 220,000 €"
      ]
     }
@@ -4884,7 +5063,7 @@
       "98/99: budget 910,747 €",
       "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
+      "player rows: 27/28 (1), 26/27 (15), 25/26 (15)"
      ]
     }
    ],
@@ -5112,7 +5291,7 @@
       "98/99: budget 910,747 €",
       "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
+      "player rows: 27/28 (1), 26/27 (15), 25/26 (15)"
      ]
     }
    ],
@@ -5862,7 +6041,7 @@
    "teams": [],
    "players": [],
    "nba": false,
-   "in_sheet": false
+   "in_sheet": true
   },
   {
    "id": "a569bfe78258",
@@ -6165,7 +6344,7 @@
       "98/99: budget 910,747 €",
       "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
+      "player rows: 27/28 (1), 26/27 (15), 25/26 (15)"
      ]
     }
    ],
@@ -6468,6 +6647,7 @@
     {
      "name": "Shaquielle McKissic",
      "sheet": [
+      "26/27 Olympiacos B.C.: 475,000 €",
       "25/26 Olympiacos B.C.: 700,000 €",
       "24/25 Olympiacos B.C.: 650,000 €"
      ]
@@ -6507,7 +6687,7 @@
    "teams": [],
    "players": [],
    "nba": false,
-   "in_sheet": false
+   "in_sheet": true
   },
   {
    "id": "304c1322c37a",
@@ -6593,6 +6773,7 @@
     {
      "name": "Shaquielle McKissic",
      "sheet": [
+      "26/27 Olympiacos B.C.: 475,000 €",
       "25/26 Olympiacos B.C.: 700,000 €",
       "24/25 Olympiacos B.C.: 650,000 €"
      ]
@@ -6655,7 +6836,7 @@
       "26/27: budget 19,000,000 €, salary budget 13,000,000 €",
       "25/26: budget 17,000,000 €, salary budget 11,500,000 €",
       "24/25: budget 15,200,000 €, salary budget 10,600,000 €",
-      "player rows: 25/26 (1), 19/20 (1), 17/18 (1)"
+      "player rows: 26/27 (1), 25/26 (1), 19/20 (1)"
      ]
     }
    ],
@@ -7056,7 +7237,7 @@
       "26/27: budget 70,000,000 €, salary budget 43,700,000 €",
       "25/26: budget 49,400,000 €, salary budget 31,400,000 €",
       "24/25: budget 25,000,000 €, salary budget 15,700,000 €",
-      "player rows: 26/27 (22), 25/26 (23), 24/25 (17)"
+      "player rows: 27/28 (1), 26/27 (23), 25/26 (23)"
      ]
     }
    ],
@@ -7064,10 +7245,10 @@
     {
      "name": "Sergio Scariolo",
      "sheet": [
+      "27/28 Hapoel Tel Aviv: 3,125,000 €",
+      "26/27 Hapoel Tel Aviv: 1,875,000 €",
       "25/26 Real Madrid Baloncesto: 1,500,000 €",
-      "10/11 BC Khimki Moscow: 800,000 €",
-      "09/10 BC Khimki Moscow: 700,000 €",
-      "08/09 BC Khimki Moscow: 422,500 €"
+      "10/11 BC Khimki Moscow: 800,000 €"
      ]
     }
    ],
@@ -7493,7 +7674,7 @@
       "26/27: budget 70,000,000 €, salary budget 43,700,000 €",
       "25/26: budget 49,400,000 €, salary budget 31,400,000 €",
       "24/25: budget 25,000,000 €, salary budget 15,700,000 €",
-      "player rows: 26/27 (22), 25/26 (23), 24/25 (17)"
+      "player rows: 27/28 (1), 26/27 (23), 25/26 (23)"
      ]
     }
    ],
@@ -7565,7 +7746,7 @@
       "98/99: budget 910,747 €",
       "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
+      "player rows: 27/28 (1), 26/27 (15), 25/26 (15)"
      ]
     }
    ],
@@ -8527,7 +8708,7 @@
       "26/27: budget 70,000,000 €, salary budget 43,700,000 €",
       "25/26: budget 49,400,000 €, salary budget 31,400,000 €",
       "24/25: budget 25,000,000 €, salary budget 15,700,000 €",
-      "player rows: 26/27 (22), 25/26 (23), 24/25 (17)"
+      "player rows: 27/28 (1), 26/27 (23), 25/26 (23)"
      ]
     }
    ],
@@ -8655,7 +8836,7 @@
       "98/99: budget 910,747 €",
       "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
+      "player rows: 27/28 (1), 26/27 (15), 25/26 (15)"
      ]
     }
    ],
@@ -9036,7 +9217,7 @@
       "26/27: budget 70,000,000 €, salary budget 43,700,000 €",
       "25/26: budget 49,400,000 €, salary budget 31,400,000 €",
       "24/25: budget 25,000,000 €, salary budget 15,700,000 €",
-      "player rows: 26/27 (22), 25/26 (23), 24/25 (17)"
+      "player rows: 27/28 (1), 26/27 (23), 25/26 (23)"
      ]
     }
    ],
@@ -9581,7 +9762,7 @@
       "26/27: budget 19,000,000 €, salary budget 13,000,000 €",
       "25/26: budget 17,000,000 €, salary budget 11,500,000 €",
       "24/25: budget 15,200,000 €, salary budget 10,600,000 €",
-      "player rows: 25/26 (1), 19/20 (1), 17/18 (1)"
+      "player rows: 26/27 (1), 25/26 (1), 19/20 (1)"
      ]
     }
    ],
@@ -9589,12 +9770,13 @@
     {
      "name": "Mike Tobey",
      "sheet": [
+      "26/27 Unicaja Malaga: 276,000 €",
       "26/27 Scaligera Basket Verona: 220,000 €"
      ]
     }
    ],
    "nba": false,
-   "in_sheet": false
+   "in_sheet": true
   },
   {
    "id": "7a747ccd6996",
@@ -9821,7 +10003,7 @@
       "26/27: budget 70,000,000 €, salary budget 43,700,000 €",
       "25/26: budget 49,400,000 €, salary budget 31,400,000 €",
       "24/25: budget 25,000,000 €, salary budget 15,700,000 €",
-      "player rows: 26/27 (22), 25/26 (23), 24/25 (17)"
+      "player rows: 27/28 (1), 26/27 (23), 25/26 (23)"
      ]
     }
    ],
@@ -10318,7 +10500,7 @@
       "26/27: budget 70,000,000 €, salary budget 43,700,000 €",
       "25/26: budget 49,400,000 €, salary budget 31,400,000 €",
       "24/25: budget 25,000,000 €, salary budget 15,700,000 €",
-      "player rows: 26/27 (22), 25/26 (23), 24/25 (17)"
+      "player rows: 27/28 (1), 26/27 (23), 25/26 (23)"
      ]
     },
     {
@@ -10636,7 +10818,7 @@
       "26/27: budget 19,000,000 €, salary budget 13,000,000 €",
       "25/26: budget 17,000,000 €, salary budget 11,500,000 €",
       "24/25: budget 15,200,000 €, salary budget 10,600,000 €",
-      "player rows: 25/26 (1), 19/20 (1), 17/18 (1)"
+      "player rows: 26/27 (1), 25/26 (1), 19/20 (1)"
      ]
     },
     {
@@ -10696,7 +10878,7 @@
       "26/27: budget 70,000,000 €, salary budget 43,700,000 €",
       "25/26: budget 49,400,000 €, salary budget 31,400,000 €",
       "24/25: budget 25,000,000 €, salary budget 15,700,000 €",
-      "player rows: 26/27 (22), 25/26 (23), 24/25 (17)"
+      "player rows: 27/28 (1), 26/27 (23), 25/26 (23)"
      ]
     }
    ],
@@ -10847,7 +11029,7 @@
       "98/99: budget 910,747 €",
       "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
+      "player rows: 27/28 (1), 26/27 (15), 25/26 (15)"
      ]
     }
    ],
@@ -11298,7 +11480,7 @@
       "26/27: budget 70,000,000 €, salary budget 43,700,000 €",
       "25/26: budget 49,400,000 €, salary budget 31,400,000 €",
       "24/25: budget 25,000,000 €, salary budget 15,700,000 €",
-      "player rows: 26/27 (22), 25/26 (23), 24/25 (17)"
+      "player rows: 27/28 (1), 26/27 (23), 25/26 (23)"
      ]
     },
     {
@@ -11576,7 +11758,7 @@
       "98/99: budget 910,747 €",
       "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
+      "player rows: 27/28 (1), 26/27 (15), 25/26 (15)"
      ]
     }
    ],
@@ -11712,7 +11894,7 @@
       "98/99: budget 910,747 €",
       "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
+      "player rows: 27/28 (1), 26/27 (15), 25/26 (15)"
      ]
     }
    ],
@@ -11726,7 +11908,7 @@
     }
    ],
    "nba": false,
-   "in_sheet": false
+   "in_sheet": true
   },
   {
    "id": "826af7a931a6",
@@ -11760,7 +11942,7 @@
       "98/99: budget 910,747 €",
       "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
+      "player rows: 27/28 (1), 26/27 (15), 25/26 (15)"
      ]
     }
    ],
@@ -11942,7 +12124,7 @@
       "98/99: budget 910,747 €",
       "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
+      "player rows: 27/28 (1), 26/27 (15), 25/26 (15)"
      ]
     }
    ],
@@ -12004,10 +12186,10 @@
     {
      "name": "Sergio Scariolo",
      "sheet": [
+      "27/28 Hapoel Tel Aviv: 3,125,000 €",
+      "26/27 Hapoel Tel Aviv: 1,875,000 €",
       "25/26 Real Madrid Baloncesto: 1,500,000 €",
-      "10/11 BC Khimki Moscow: 800,000 €",
-      "09/10 BC Khimki Moscow: 700,000 €",
-      "08/09 BC Khimki Moscow: 422,500 €"
+      "10/11 BC Khimki Moscow: 800,000 €"
      ]
     }
    ],
@@ -12069,6 +12251,7 @@
     {
      "name": "Jonas Valančiūnas",
      "sheet": [
+      "27/28 Žalgiris Kaunas: 2,500,000 €",
       "26/27 Žalgiris Kaunas: 2,500,000 €",
       "11/12 Rytas Vilnius: 250,000 €"
      ]
@@ -12196,7 +12379,7 @@
       "98/99: budget 910,747 €",
       "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
+      "player rows: 27/28 (1), 26/27 (15), 25/26 (15)"
      ]
     }
    ],
@@ -12204,10 +12387,10 @@
     {
      "name": "Sergio Scariolo",
      "sheet": [
+      "27/28 Hapoel Tel Aviv: 3,125,000 €",
+      "26/27 Hapoel Tel Aviv: 1,875,000 €",
       "25/26 Real Madrid Baloncesto: 1,500,000 €",
-      "10/11 BC Khimki Moscow: 800,000 €",
-      "09/10 BC Khimki Moscow: 700,000 €",
-      "08/09 BC Khimki Moscow: 422,500 €"
+      "10/11 BC Khimki Moscow: 800,000 €"
      ]
     }
    ],
@@ -12319,7 +12502,7 @@
       "26/27: budget 70,000,000 €, salary budget 43,700,000 €",
       "25/26: budget 49,400,000 €, salary budget 31,400,000 €",
       "24/25: budget 25,000,000 €, salary budget 15,700,000 €",
-      "player rows: 26/27 (22), 25/26 (23), 24/25 (17)"
+      "player rows: 27/28 (1), 26/27 (23), 25/26 (23)"
      ]
     },
     {
@@ -12523,7 +12706,7 @@
       "26/27: budget 19,000,000 €, salary budget 13,000,000 €",
       "25/26: budget 17,000,000 €, salary budget 11,500,000 €",
       "24/25: budget 15,200,000 €, salary budget 10,600,000 €",
-      "player rows: 25/26 (1), 19/20 (1), 17/18 (1)"
+      "player rows: 26/27 (1), 25/26 (1), 19/20 (1)"
      ]
     }
    ],
@@ -12531,6 +12714,7 @@
     {
      "name": "Mike Tobey",
      "sheet": [
+      "26/27 Unicaja Malaga: 276,000 €",
       "26/27 Scaligera Basket Verona: 220,000 €"
      ]
     }
@@ -13049,7 +13233,7 @@
       "98/99: budget 910,747 €",
       "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
+      "player rows: 27/28 (1), 26/27 (15), 25/26 (15)"
      ]
     }
    ],
@@ -13253,7 +13437,7 @@
       "26/27: budget 70,000,000 €, salary budget 43,700,000 €",
       "25/26: budget 49,400,000 €, salary budget 31,400,000 €",
       "24/25: budget 25,000,000 €, salary budget 15,700,000 €",
-      "player rows: 26/27 (22), 25/26 (23), 24/25 (17)"
+      "player rows: 27/28 (1), 26/27 (23), 25/26 (23)"
      ]
     },
     {
@@ -13271,10 +13455,10 @@
     {
      "name": "Sergio Scariolo",
      "sheet": [
+      "27/28 Hapoel Tel Aviv: 3,125,000 €",
+      "26/27 Hapoel Tel Aviv: 1,875,000 €",
       "25/26 Real Madrid Baloncesto: 1,500,000 €",
-      "10/11 BC Khimki Moscow: 800,000 €",
-      "09/10 BC Khimki Moscow: 700,000 €",
-      "08/09 BC Khimki Moscow: 422,500 €"
+      "10/11 BC Khimki Moscow: 800,000 €"
      ]
     }
    ],
@@ -13391,7 +13575,7 @@
       "98/99: budget 910,747 €",
       "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
+      "player rows: 27/28 (1), 26/27 (15), 25/26 (15)"
      ]
     }
    ],
@@ -13613,6 +13797,7 @@
     {
      "name": "Shaquielle McKissic",
      "sheet": [
+      "26/27 Olympiacos B.C.: 475,000 €",
       "25/26 Olympiacos B.C.: 700,000 €",
       "24/25 Olympiacos B.C.: 650,000 €"
      ]
@@ -13956,7 +14141,7 @@
       "98/99: budget 910,747 €",
       "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
+      "player rows: 27/28 (1), 26/27 (15), 25/26 (15)"
      ]
     }
    ],
@@ -14062,7 +14247,7 @@
       "98/99: budget 910,747 €",
       "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
+      "player rows: 27/28 (1), 26/27 (15), 25/26 (15)"
      ]
     }
    ],
@@ -14298,7 +14483,7 @@
       "98/99: budget 910,747 €",
       "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
+      "player rows: 27/28 (1), 26/27 (15), 25/26 (15)"
      ]
     }
    ],
@@ -14483,7 +14668,7 @@
       "98/99: budget 910,747 €",
       "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
+      "player rows: 27/28 (1), 26/27 (15), 25/26 (15)"
      ]
     }
    ],
@@ -14611,7 +14796,7 @@
       "98/99: budget 910,747 €",
       "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
+      "player rows: 27/28 (1), 26/27 (15), 25/26 (15)"
      ]
     }
    ],
@@ -14699,7 +14884,7 @@
       "26/27: budget 70,000,000 €, salary budget 43,700,000 €",
       "25/26: budget 49,400,000 €, salary budget 31,400,000 €",
       "24/25: budget 25,000,000 €, salary budget 15,700,000 €",
-      "player rows: 26/27 (22), 25/26 (23), 24/25 (17)"
+      "player rows: 27/28 (1), 26/27 (23), 25/26 (23)"
      ]
     }
    ],
@@ -15014,7 +15199,7 @@
       "26/27: budget 70,000,000 €, salary budget 43,700,000 €",
       "25/26: budget 49,400,000 €, salary budget 31,400,000 €",
       "24/25: budget 25,000,000 €, salary budget 15,700,000 €",
-      "player rows: 26/27 (22), 25/26 (23), 24/25 (17)"
+      "player rows: 27/28 (1), 26/27 (23), 25/26 (23)"
      ]
     },
     {
@@ -15030,7 +15215,7 @@
    ],
    "players": [],
    "nba": false,
-   "in_sheet": false
+   "in_sheet": true
   },
   {
    "id": "46cbb4d74143",
@@ -15323,7 +15508,7 @@
       "98/99: budget 910,747 €",
       "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
+      "player rows: 27/28 (1), 26/27 (15), 25/26 (15)"
      ]
     }
    ],
@@ -15610,7 +15795,7 @@
    "teams": [],
    "players": [],
    "nba": false,
-   "in_sheet": false
+   "in_sheet": true
   },
   {
    "id": "a0a738f3cf91",
@@ -16185,7 +16370,7 @@
       "98/99: budget 910,747 €",
       "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
+      "player rows: 27/28 (1), 26/27 (15), 25/26 (15)"
      ]
     }
    ],
@@ -16540,7 +16725,7 @@
       "98/99: budget 910,747 €",
       "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
+      "player rows: 27/28 (1), 26/27 (15), 25/26 (15)"
      ]
     }
    ],
@@ -16734,7 +16919,7 @@
       "98/99: budget 910,747 €",
       "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 26/27 (15), 25/26 (15), 24/25 (15)"
+      "player rows: 27/28 (1), 26/27 (15), 25/26 (15)"
      ]
     }
    ],
@@ -17057,7 +17242,7 @@
       "26/27: budget 70,000,000 €, salary budget 43,700,000 €",
       "25/26: budget 49,400,000 €, salary budget 31,400,000 €",
       "24/25: budget 25,000,000 €, salary budget 15,700,000 €",
-      "player rows: 26/27 (22), 25/26 (23), 24/25 (17)"
+      "player rows: 27/28 (1), 26/27 (23), 25/26 (23)"
      ]
     },
     {
