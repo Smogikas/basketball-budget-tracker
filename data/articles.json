@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-17T15:23+00:00",
+ "updated": "2026-12-17T16:22+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 5,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -13,8 +13,8 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 1,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-17",
@@ -22,7 +22,7 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -37,7 +37,8 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-12-17",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "15min 24sek",
@@ -50,8 +51,8 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 7,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-04",
@@ -68,27 +69,27 @@
   },
   {
    "site": "Sport5",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-17",
+   "stop": "no older pages"
   },
   {
    "site": "Basketfaul",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
+   "error": "HTTP 403 for https://basketfaul.com.tr/sitemap-news.xml",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTP 403 for https://basketfaul.com.tr/sitemap-news.xml"
   },
   {
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x75b6dc58a090>, 'C",
+   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7f886847c5c0>, 'C",
    "pages": 0,
    "oldest": "",
    "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
@@ -104,69 +105,15 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 1,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-16",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
-   "checked": 4,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-17",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Eurohoops TR",
-   "checked": 3,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-16",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Athletiko",
-   "checked": 8,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-17",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "SDNA",
-   "checked": 6,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-16",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Sport24",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-17",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Gazzetta.gr",
-   "checked": 5,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-16",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Telesport",
    "checked": 2,
    "found": 0,
    "error": "",
@@ -175,22 +122,76 @@
    "stop": "reached articles checked before"
   },
   {
-   "site": "Mozzart Sport",
+   "site": "Eurohoops TR",
+   "checked": 2,
+   "found": 1,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-16",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Athletiko",
+   "checked": 18,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-17",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "SDNA",
+   "checked": 3,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-16",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Sport24",
+   "checked": 3,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-17",
+   "stop": "no older pages"
+  },
+  {
+   "site": "Gazzetta.gr",
+   "checked": 3,
+   "found": 1,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-16",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Telesport",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "",
-   "stop": "reached articles checked before"
+   "stop": "no more pages"
+  },
+  {
+   "site": "Mozzart Sport",
+   "checked": 3,
+   "found": 1,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-17",
+   "stop": "no older pages"
   },
   {
    "site": "Meridian Sport",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-16",
-   "stop": "reached articles checked before"
+   "error": "HTTP 409 for https://meridiansport.rs/kosarka/feed/",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTP 409 for https://meridiansport.rs/kosarka/feed/"
   },
   {
    "site": "Encestando",
@@ -221,13 +222,12 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 3,
-   "oldest": "2026-12-11",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
+   "pages": 2,
+   "oldest": "2026-12-12",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Bild Basketball",
@@ -240,12 +240,12 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-12-17",
-   "stop": "reached articles checked before"
+   "pages": 1,
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Basket.zoznam.sk",
@@ -303,7 +303,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -312,12 +312,12 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-17",
+   "stop": "no older pages"
   },
   {
    "site": "El Correo",
@@ -330,10 +330,10 @@
   },
   {
    "site": "Gigantes",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-17",
    "stop": "reached articles checked before"
   },
@@ -393,21 +393,21 @@
   },
   {
    "site": "Palco23",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "MaxiBasket",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-11-30",
-   "stop": "reached start date"
+   "error": "HTTP 503 for https://maxibasket.fr/feed/",
+   "pages": 0,
+   "oldest": "",
+   "stop": "site asked to slow down on page 1 (continues next run)"
   },
   {
    "site": "Cronica Vasca",
@@ -422,14 +422,14 @@
    "site": "Cronica Global Palco",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-07",
-   "stop": "reached start date"
+   "error": "HTTP 403 for https://cronicaglobal.elespanol.com/rss/culemania/palco/",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTP 403 for https://cronicaglobal.elespanol.com/rss/culemania/palco/"
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -438,17 +438,17 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "ONE",
-   "checked": 7,
-   "found": 2,
+   "checked": 2,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-07",
@@ -476,22 +476,240 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x75b6dc732570>, 'Conn",
+   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7f886b3cefc0>, 'Conn",
    "pages": 0,
    "oldest": "",
    "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
   },
   {
    "site": "Sportime",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-17",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   }
  ],
  "items": [
+  {
+   "id": "3966829ccdea",
+   "url": "https://www.basketnews.lt/news-261444-pribloskianti-wrighto-serija-tarp-skambiausiu-eurolygos-istorijoje.html#utm_medium=rss&utm_content=news",
+   "title": "Pribloškianti Wrighto serija – tarp skambiausių Eurolygos istorijoje",
+   "site": "BasketNews.lt",
+   "country": "France",
+   "published": "2026-12-17",
+   "found": "2026-12-17",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Kalėdiniai rinkiniai nuo 49 €!"
+   ],
+   "amounts": [
+    "49 €"
+   ],
+   "seasons": [
+    "00/01"
+   ],
+   "teams": [
+    {
+     "name": "ASVEL Basket",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 24,778,000 €, salary budget 7,884,000 €",
+      "25/26: budget 18,689,000 €, salary budget 4,546,000 €",
+      "24/25: budget 16,223,000 €, salary budget 5,584,000 €",
+      "player rows: 27/28 (1), 26/27 (17), 25/26 (15)"
+     ]
+    },
+    {
+     "name": "Anadolu Efes S.K.",
+     "country": "Turkey",
+     "sheet": [
+      "97/98: budget 9,100,000 €",
+      "26/27: row exists, no amounts",
+      "25/26: budget 46,000,000 €, salary budget 31,000,000 €",
+      "player rows: 99/00 (1), 98/99 (1), 97/98 (4)"
+     ]
+    },
+    {
+     "name": "Bayern Munich",
+     "country": "Germany",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 48,420,000 €, salary budget 18,030,000 €",
+      "24/25: budget 46,266,939 €, salary budget 22,915,705 €",
+      "player rows: 26/27 (1), 25/26 (5), 24/25 (2)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Luca Banchi",
+     "sheet": [
+      "18/19 AEK B.C.: 175,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "f09530d736d2",
+   "url": "https://www.pianetabasket.com/euroleague/il-partizan-belgrado-svela-le-cifre-per-la-franchigia-permanente-di-euroleague-50-milioni-di-cui-125-subito",
+   "title": "Il Partizan Belgrado svela le cifre per la franchigia permanente di EuroLeague: 50 milioni, di cui 12,5 subito",
+   "site": "PianetaBasket",
+   "country": "Serbia",
+   "published": "2026-12-17",
+   "found": "2026-12-17",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "milion",
+    "sum of money"
+   ],
+   "snippets": [],
+   "amounts": [
+    "50 milioni"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "KK Partizan",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 28,000,000 €, salary budget 18,000,000 €",
+      "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
+      "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
+      "player rows: 97/98 (1), 27/28 (1), 26/27 (7)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "abd1a3062244",
+   "url": "https://www.eurohoops.net/tr/euroleague-tr/2051415/partizan-baskani-devlet-bize-soz-verdigi-paranin-sadece-yuzde-25ini-odedi/",
+   "title": "Partizan Başkanı: “Devlet, Bize Söz Verdiği Paranın Sadece Yüzde 25’ini Ödedi”",
+   "site": "Eurohoops TR",
+   "country": "Serbia",
+   "published": "2026-12-17",
+   "found": "2026-12-17",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "maas"
+   ],
+   "snippets": [
+    "Şu ana kadar kulüp tüm maaşları ve vergileri ödedi."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Partizan",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 28,000,000 €, salary budget 18,000,000 €",
+      "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
+      "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
+      "player rows: 97/98 (1), 27/28 (1), 26/27 (7)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "db871cf869a2",
+   "url": "https://www.gazzetta.gr/basketball/euroleague/2596030/erythros-asteras-apo-ti-tha-exartithei-ayrio-tis-omadas",
+   "title": "Μετρούν αντίστροφα για τις εξελίξεις στον Ερυθρό Αστέρα: «Από τι θα εξαρτηθεί το αύριο της ομάδας»",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-12-17",
+   "found": "2026-12-17",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "μισθ"
+   ],
+   "snippets": [
+    "Παράλληλα γίνονται προσπάθειες για την εύρεση χορηγών, οι οποίοι θα προσφέρουν οικονομική αρωγή στον οργανισμό, ενώ σύμφωνα πάντα με το ίδιο δημοσίευμα διευθετήθηκαν άμεσα κάποιες καθυστερήσεις στην καταβολή μισθών."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "cf20a42ab4cb",
+   "url": "https://www.mozzartsport.com/kosarka/vesti/ostoja-mijailovic-107-je-vrhunski-skor-budzet-za-tim-slican-ali-pametniji-karlik-ne-moze-da-ide/561566",
+   "title": "Ostoja Mijailović: 10-7 je vrhunski skor! Budžet za tim sličan, ali pametniji; Karlik ne može da ide | Mozzart Sport",
+   "site": "Mozzart Sport",
+   "country": "United Arab Emirates",
+   "published": "2026-12-17",
+   "found": "2026-12-17",
+   "type": [
+    "Budget",
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "budzet",
+    "dolar",
+    "evra",
+    "milion",
+    "sum of money",
+    "ugovor",
+    "zaradil"
+   ],
+   "snippets": [
+    "Bilo je veoma važno da prošlu sezonu završimo što bolje i dođemo u situaciju da izgubimo što manje novca, kako bismo sa što boljim i kvalitetnijim budžetom ušli u ovu sezonu.",
+    "Problem je bio u tome što smo bili svesni da imamo potpisane ugovore u vrednosti od preko 15.000.000 evra, koji moraju da se isplate.",
+    "Bili smo svesni da moramo da izađemo iz ugovora sa Parkerom, koji nam je zauzimao veliki deo budžeta."
+   ],
+   "amounts": [
+    "15.000.000 evra"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Dubai Basketball",
+     "country": "United Arab Emirates",
+     "sheet": [
+      "26/27: budget 32,000,000 €, salary budget 21,000,000 €",
+      "25/26: budget 27,000,000 €, salary budget 18,500,000 €",
+      "24/25: budget 9,000,000 €, salary budget 4,500,000 €",
+      "player rows: 26/27 (7), 25/26 (2), 24/25 (1)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Vanja Marinkovič",
+     "sheet": [
+      "25/26 KK Partizan: 680,000 €",
+      "24/25 KK Partizan: 800,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "b9947c525483",
    "url": "https://www.eurohoops.net/en/euroleague/2051401/partizan-president-ostoja-mijailovic-i-might-never-go-to-another-game/",
