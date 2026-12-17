@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-17T18:20+00:00",
+ "updated": "2026-12-17T19:19+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 3,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -22,40 +22,40 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 4,
+   "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-17",
-   "stop": "no older pages",
-   "skipped_nba": 3
+   "error": "HTTP 403 for https://basketnews.com/news/rss",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTP 403 for https://basketnews.com/news/rss"
   },
   {
    "site": "Krepsinis.net",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-17",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "15min 24sek",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-16",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "PianetaBasket",
-   "checked": 5,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-04",
-   "stop": "reached start date"
+   "stop": "reached start date",
+   "skipped_nba": 2
   },
   {
    "site": "Israel Hayom",
@@ -68,7 +68,7 @@
   },
   {
    "site": "Sport5",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -88,7 +88,7 @@
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7f85ccb9f050>, 'C",
+   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7c55dd0a9310>, 'C",
    "pages": 0,
    "oldest": "",
    "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
@@ -131,7 +131,7 @@
   },
   {
    "site": "Athletiko",
-   "checked": 4,
+   "checked": 15,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -140,8 +140,8 @@
   },
   {
    "site": "SDNA",
-   "checked": 3,
-   "found": 0,
+   "checked": 6,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-16",
@@ -150,7 +150,7 @@
   {
    "site": "Sport24",
    "checked": 2,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-17",
@@ -158,21 +158,21 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 4,
+   "checked": 6,
    "found": 1,
    "error": "",
    "pages": 3,
-   "oldest": "2026-12-16",
+   "oldest": "2026-12-17",
    "stop": "reached articles checked before"
   },
   {
    "site": "Telesport",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-12-17",
-   "stop": "reached articles checked before"
+   "pages": 1,
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Mozzart Sport",
@@ -185,12 +185,12 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-12-16",
-   "stop": "reached articles checked before"
+   "pages": 1,
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Encestando",
@@ -203,7 +203,7 @@
   },
   {
    "site": "Marca",
-   "checked": 2,
+   "checked": 1,
    "found": 1,
    "error": "",
    "pages": 1,
@@ -212,12 +212,12 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 0,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Sportacentrs",
@@ -239,13 +239,12 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 10,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-12-17",
-   "stop": "reached articles checked before",
-   "skipped_gambling": 7
+   "pages": 1,
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Basket.zoznam.sk",
@@ -258,21 +257,21 @@
   },
   {
    "site": "Dnevnik.si",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-17",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-17",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball.hr",
@@ -285,10 +284,10 @@
   },
   {
    "site": "Z Krainy NBA",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-15",
    "stop": "reached articles checked before"
   },
@@ -312,8 +311,8 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 5,
-   "found": 1,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-17",
@@ -384,12 +383,12 @@
   },
   {
    "site": "Basket Europe",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-16",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Palco23",
@@ -438,7 +437,7 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -447,8 +446,8 @@
   },
   {
    "site": "ONE",
-   "checked": 8,
-   "found": 1,
+   "checked": 4,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-07",
@@ -456,7 +455,7 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -476,7 +475,7 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7f85d03abdd0>, 'Conn",
+   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7c55db83b920>, 'Conn",
    "pages": 0,
    "oldest": "",
    "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
@@ -492,6 +491,213 @@
   }
  ],
  "items": [
+  {
+   "id": "514bf86963b5",
+   "url": "https://www.sdna.gr/mpasket/1497736_zitaei-prostasia-apo-ti-euroleague-o-erythros-asteras-o-paok-milise-apeytheias-me",
+   "title": "«Ζητάει προστασία από τη Euroleague ο Ερυθρός Αστέρας - Ο ΠΑΟΚ μίλησε απευθείας με τον Τζόουνς»",
+   "site": "SDNA",
+   "country": "Greece",
+   "published": "2026-12-17",
+   "found": "2026-12-17",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "ευρω",
+    "συμβολαι",
+    "χιλιαδ"
+   ],
+   "snippets": [
+    "Προσθέτει δε, πως δεν υπάρχει τώρα ρήτρα αποδέσμευσης του παίκτη, αλλά το καλοκαίρι, με το ποσό αυτό να ανέρχεται στις 500 χιλιάδες ευρώ, ένα ποσό που μπορεί να καλύψει ο ΠΑΟΚ, ενώ ο Τζόουνς δεσμεύεται με συμβόλαιο ως το 2028."
+   ],
+   "amounts": [
+    "500 χιλιάδες"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "f1968e79f9a1",
+   "url": "https://www.sport24.gr/basket/euroleague-basketball/o-erithros-asteras-zitaei-tin-prostasia-tis-euroleague-gia-ton-kris-tzoouns-katangellei-ton-paok-oti-ton-prosengise-paranoma-simfona-me-tous-servous/",
+   "title": "Ο Ερυθρός Αστέρας ζητάει την προστασία της EuroLeague για τον Κρις Τζόουνς: Καταγγέλλει τον ΠΑΟΚ ότι τον προσέγγισε παράνομα σύμφωνα με τους Σέρβους",
+   "site": "Sport24",
+   "country": "Greece",
+   "published": "2026-12-17",
+   "found": "2026-12-17",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "ευρω",
+    "συμβολαι"
+   ],
+   "snippets": [
+    "ευρώ για συμβόλαιο τριετούς διάρκειας στον Κρις Τζόουνς , με τους Σέρβους να διαψεύδουν κατηγορηματικά οποιαδήποτε επίσημη επαφή μεταξύ των δύο κλαμπ και να προειδοποιούν με νομικές ενέργειες .",
+    "Έντονη ήταν η αντίδραση στις τάξεις του Ερυθρού Αστέρα μετά τα ελληνικά δημοσιεύματα, στα οποία αναφέρεται ότι ο ΠΑΟΚ προσφέρει 9 εκατ."
+   ],
+   "amounts": [
+    "9 εκατ"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "5cdb987905bb",
+   "url": "https://www.gazzetta.gr/basketball/euroleague/2596066/erythros-asteras-kataggellei-ton-paok-sti-euroleague-gia-paranomi",
+   "title": "Περνά στην αντεπίθεση ο Ερυθρός Αστέρας: «Καταγγέλλει τον ΠΑΟΚ στη Euroleague για παράνομη προσέγγιση του Τζόουνς»!",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-12-17",
+   "found": "2026-12-17",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "εκατομμυρ",
+    "ευρω",
+    "συμβολαι"
+   ],
+   "snippets": [
+    "Τότε θα ενεργοποιηθεί η δυνατότητα εξαγοράς του συμβολαίου του έναντι 500.000 ευρώ, ποσό που, σύμφωνα με το δημοσίευμα, δεν θα αποτελέσει πρόβλημα για τον Δικέφαλο.",
+    "Συγκεκριμένα, η φερόμενη προσφορά του ΠΑΟΚ ύψους 9 εκατομμυρίων ευρώ για τρία έτη προς τον γκαρντ του Ερυθρού Αστέρα έχει προκαλέσει την αντίδραση των «ερυθρόλευκων» του Βελιγραδίου που εξετάζουν την προσφυγή στη EuroLeague ζητώντας την προστασία τόσο του συλλόγου, όσο και του παίκτη από τις κινή…"
+   ],
+   "amounts": [
+    "9 εκατομμυρίων",
+    "500.000 ευρώ"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "601fbd617eff",
+   "url": "https://www.marca.com/baloncesto/euroliga/2026/12/17/pivot-barca-dejo-escapar-domina-europa.html",
+   "title": "El pívot que el Barça dejó escapar y ahora domina Europa",
+   "site": "Marca",
+   "country": "France",
+   "published": "2026-12-17",
+   "found": "2026-12-17",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euros",
+    "millon"
+   ],
+   "snippets": [
+    "Sin embargo, un mes después pagó su cláusula de salida, cifrada en un millón de euros, y se marchó a Milán."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "ASVEL Basket",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 24,778,000 €, salary budget 7,884,000 €",
+      "25/26: budget 18,689,000 €, salary budget 4,546,000 €",
+      "24/25: budget 16,223,000 €, salary budget 5,584,000 €",
+      "player rows: 27/28 (1), 26/27 (17), 25/26 (15)"
+     ]
+    },
+    {
+     "name": "Bayern Munich",
+     "country": "Germany",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 48,420,000 €, salary budget 18,030,000 €",
+      "24/25: budget 46,266,939 €, salary budget 22,915,705 €",
+      "player rows: 26/27 (1), 25/26 (5), 24/25 (2)"
+     ]
+    },
+    {
+     "name": "Besiktas J.K.",
+     "country": "Turkey",
+     "sheet": [
+      "99/00: budget 1,913,800 €",
+      "26/27: budget 20,000,000 €, salary budget 13,000,000 €",
+      "25/26: budget 10,260,000 €, salary budget 6,410,000 €",
+      "player rows: 26/27 (1), 25/26 (3), 24/25 (1)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Josh Nebo",
+     "sheet": [
+      "26/27 FC Barcelona Basquet: 2,376,000 €",
+      "25/26 Olimpia Milano: 1,275,000 €",
+      "24/25 Olimpia Milano: 1,380,000 €",
+      "23/24 Maccabi Tel Aviv: 720,000 €"
+     ]
+    },
+    {
+     "name": "Luca Banchi",
+     "sheet": [
+      "18/19 AEK B.C.: 175,000 €"
+     ]
+    },
+    {
+     "name": "Moses Wright",
+     "sheet": [
+      "26/27 Olimpia Milano: 2,200,000 €",
+      "25/26 Žalgiris Kaunas: 1,000,000 €",
+      "24/25 Olympiacos B.C.: 550,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "c18eaf800850",
+   "url": "https://www.mundodeportivo.com/baloncesto/20261217/1004264357/project-b-reduce-formato-inicial-cuatro-equipos.html",
+   "title": "Project B reduce su formato inicial a cuatro equipos",
+   "site": "Mundo Deportivo",
+   "country": "Spain",
+   "published": "2026-12-17",
+   "found": "2026-12-17",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "dolar"
+   ],
+   "snippets": [
+    "Jokic y Morant, multados con 25.000 dólares tras su expulsión en Portland"
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Valencia Basket",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 48,000,000 €, salary budget 28,000,000 €",
+      "25/26: budget 44,300,000 €, salary budget 19,000,000 €",
+      "24/25: budget 26,950,000 €, salary budget 17,000,000 €",
+      "player rows: 26/27 (4), 25/26 (3), 24/25 (4)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "b65ca6e94e87",
    "url": "https://www.gazzetta.gr/basketball/eurocup/2596058/lorentzo-mpraoyn-oi-almyres-apolabes-toy-apo-dyo-omades",
