@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T04:11+00:00",
+ "updated": "2026-12-18T05:10+00:00",
  "warnings": [],
  "run": [
   {
@@ -13,12 +13,12 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-17",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "BasketNews.com",
@@ -26,27 +26,26 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-17",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "oldest": "2026-12-18",
+   "stop": "no older pages"
   },
   {
    "site": "Krepsinis.net",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-17",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "15min 24sek",
    "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-16",
+   "oldest": "2026-12-17",
    "stop": "no older pages"
+  },
+  {
+   "site": "15min 24sek",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-16",
+   "stop": "reached articles checked before"
   },
   {
    "site": "PianetaBasket",
@@ -68,17 +67,17 @@
   },
   {
    "site": "Sport5",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-18",
+   "stop": "no older pages"
   },
   {
    "site": "Basketfaul",
    "checked": 1,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-16",
@@ -104,12 +103,13 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 0,
+   "checked": 4,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-17",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
    "site": "Eurohoops GR",
@@ -140,7 +140,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -208,16 +208,17 @@
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Sportacentrs",
@@ -230,21 +231,22 @@
   },
   {
    "site": "Bild Basketball",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-16",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basketball Sphere",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-17",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_gambling": 1
   },
   {
    "site": "Basket.zoznam.sk",
@@ -266,12 +268,12 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-18",
+   "stop": "no older pages"
   },
   {
    "site": "Basketball.hr",
@@ -311,12 +313,12 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 0,
-   "found": 0,
+   "checked": 4,
+   "found": 1,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-18",
+   "stop": "no older pages"
   },
   {
    "site": "El Correo",
@@ -392,12 +394,12 @@
   },
   {
    "site": "Palco23",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "MaxiBasket",
@@ -428,12 +430,12 @@
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-17",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "LRT sportas",
@@ -446,20 +448,20 @@
   },
   {
    "site": "ONE",
-   "checked": 0,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-07",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Ynet sport",
-   "checked": 1,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-16",
+   "oldest": "2026-12-17",
    "stop": "no older pages"
   },
   {
@@ -491,6 +493,74 @@
   }
  ],
  "items": [
+  {
+   "id": "af33fb728d7d",
+   "url": "https://basketfaul.com.tr/yazarlar/macera-dolu-amerika-murat-ozyer/",
+   "title": "Macera Dolu Amerika (Murat Özyer) - Basketfaul",
+   "site": "Basketfaul",
+   "country": "Russia",
+   "published": "2026-12-18",
+   "found": "2026-12-18",
+   "type": [
+    "Budget",
+    "Amount"
+   ],
+   "keywords": [
+    "butce",
+    "dolar",
+    "milyon",
+    "sum of money"
+   ],
+   "snippets": [
+    "Üstelik sınır ötesi geçişlerde yetiştirme emeğini ve kulüp yatırımını dengeleyecek yerleşik bir tazminat/karşılık mekanizmasının eksikliği, kulüp bütçeleriyle oyuncu-menajer kararları arasında ciddi bir gerilim ve hak kaybı üretti.",
+    "* Doğrudan ödemeler ve elde tutma fonu: Okulların gelir paylaşımı düzenini korurken, yasal koşullara bağlı olarak yıllık 22,5 milyon dolara kadar ek bir “takımda/okulda tutma” fonu oluşturulmasını öngörür."
+   ],
+   "amounts": [
+    "22,5 milyon"
+   ],
+   "seasons": [
+    "29/30"
+   ],
+   "teams": [
+    {
+     "name": "BC UNICS Kazan",
+     "country": "Russia",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 12,247,000 €",
+      "24/25: budget 13,647,000 €",
+      "player rows: 21/22 (3), 20/21 (1), 18/19 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "332fc162e8d5",
+   "url": "https://sports.walla.co.il/item/3879890",
+   "title": "\"אם עמדנו ככה נגד פנרבחצ'ה, יכולנו לעשות דברים יפים\" - וואלה ספורט",
+   "site": "Walla Sport",
+   "country": "Israel",
+   "published": "2026-12-18",
+   "found": "2026-12-18",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "שקל"
+   ],
+   "snippets": [
+    "אושיי בריסט היה השחקן הטוב ביותר של הצהובים אחרי תקופה ארוכה ומאכזבת, כשקלע 19 נקודות והיה אגרסיבי מאוד."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "bcadc9fb6a25",
    "url": "https://basketnews.com/news-261476-stephen-curry-teases-team-usa-return-for-2028-olympics.html#utm_medium=rss&utm_content=news",
