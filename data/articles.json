@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:25+00:00",
+ "updated": "2026-12-18T12:03+00:00",
  "warnings": [],
  "run": [
   {
@@ -22,21 +22,21 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
-   "error": "HTTP 403 for https://basketnews.com/news/rss",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://basketnews.com/news/rss"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-18",
+   "stop": "no older pages"
   },
   {
    "site": "Krepsinis.net",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-17",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "15min 24sek",
@@ -76,21 +76,21 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-16",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7fd09e4c5820>, 'C",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-17",
+   "stop": "reached articles checked before"
   },
   {
    "site": "TrendBasket",
@@ -103,24 +103,6 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-17",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Eurohoops GR",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-17",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Eurohoops TR",
    "checked": 1,
    "found": 0,
    "error": "",
@@ -129,13 +111,32 @@
    "stop": "reached articles checked before"
   },
   {
+   "site": "Eurohoops GR",
+   "checked": 2,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-17",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Eurohoops TR",
+   "checked": 1,
+   "found": 1,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-17",
+   "stop": "reached articles checked before"
+  },
+  {
    "site": "Athletiko",
-   "checked": 5,
+   "checked": 9,
    "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-18",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_gambling": 1
   },
   {
    "site": "SDNA",
@@ -157,37 +158,37 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-17",
    "stop": "reached articles checked before"
   },
   {
    "site": "Telesport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-17",
    "stop": "reached articles checked before"
   },
   {
    "site": "Mozzart Sport",
-   "checked": 2,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-18",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Meridian Sport",
-   "checked": 1,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-16",
    "stop": "reached articles checked before"
   },
@@ -220,21 +221,21 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 3,
+   "pages": 1,
    "oldest": "2026-12-13",
    "stop": "reached articles checked before"
   },
   {
    "site": "Bild Basketball",
-   "checked": 0,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-16",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basketball Sphere",
@@ -249,10 +250,10 @@
    "site": "Basket.zoznam.sk",
    "checked": 0,
    "found": 0,
-   "error": "HTTP 403 for https://basket.zoznam.sk/feed/",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://basket.zoznam.sk/feed/"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-10",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Dnevnik.si",
@@ -265,12 +266,12 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-18",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball.hr",
@@ -301,7 +302,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 1,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -310,12 +311,12 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-18",
+   "stop": "no older pages"
   },
   {
    "site": "El Correo",
@@ -382,21 +383,22 @@
   },
   {
    "site": "Basket Europe",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-17",
-   "stop": "reached articles checked before"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Palco23",
-   "checked": 0,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-16",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "MaxiBasket",
@@ -429,14 +431,14 @@
    "site": "Real Olimpia Milano",
    "checked": 0,
    "found": 0,
-   "error": "HTTP 429 for https://realolimpiamilano.com/feed/",
-   "pages": 0,
-   "oldest": "",
-   "stop": "site asked to slow down on page 1 (continues next run)"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-17",
+   "stop": "reached articles checked before"
   },
   {
    "site": "LRT sportas",
-   "checked": 6,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -445,7 +447,7 @@
   },
   {
    "site": "ONE",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -474,10 +476,10 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7fd09e58c560>, 'Conn",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-09",
+   "stop": "reached start date"
   },
   {
    "site": "Sportime",
@@ -490,6 +492,124 @@
   }
  ],
  "items": [
+  {
+   "id": "9d51e1a02cf9",
+   "url": "https://www.eurohoops.net/tr/euroleague-tr/2051735/ozkan-arseven-bedelini-odersek-euroleaguee-girebiliriz-su-anki-amacimiz/",
+   "title": "Özkan Arseven: “Bedelini Ödersek EuroLeague’e Girebiliriz, Şu Anki Amacımız…”",
+   "site": "Eurohoops TR",
+   "country": "Turkey",
+   "published": "2026-12-18",
+   "found": "2026-12-18",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "butce"
+   ],
+   "snippets": [
+    "Sezon başında belirlenen bütçe ve kadro yapılanmasına değinen Arseven, sakatlıklar nedeniyle tam takım çalışamadıklarını belirtti:",
+    "Sezon başı yapılanmamızda biz geçen seneye göre bir bütçe artışı sağladık ve her pozisyonda üçer oyuncu transfer ettik.",
+    "O nedenle de bütçemize göre iyi bir takım kurduğumuzu düşünüyorum."
+   ],
+   "amounts": [],
+   "seasons": [
+    "12/13"
+   ],
+   "teams": [
+    {
+     "name": "Besiktas J.K.",
+     "country": "Turkey",
+     "sheet": [
+      "99/00: budget 1,913,800 €",
+      "26/27: budget 20,000,000 €, salary budget 13,000,000 €",
+      "25/26: budget 10,260,000 €, salary budget 6,410,000 €",
+      "player rows: 26/27 (1), 25/26 (3), 24/25 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "aab28bb6025c",
+   "url": "https://www.gazzetta.gr/basketball/basket-league/2596244/koygios-sto-gazzetta-na-papsoyn-oi-nisiotikes-omades-na-einai",
+   "title": "Κουγιός στο Gazzetta: «Να πάψουν οι νησιωτικές ομάδες να είναι δεύτερης κατηγορίας και να λυθεί το πρόβλημα της διαιτησίας, άξιοι και οι τρεις υποψήφιοι»",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-12-18",
+   "found": "2026-12-18",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "απολαβ"
+   ],
+   "snippets": [
+    "« Το ελληνικό μπάσκετ να σταματήσει να ταλαιπωρείται από κάποιους ψευτοπαράγοντες που ενδιαφέρονται μόνο για το ίδιον όφελος και τις προσωπικές τους απολαβές »."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "01dcf598af9e",
+   "url": "https://palco23.mundodeportivo.com/competiciones/la-feb-se-acerca-al-millon-de-beneficio-y-eleva-sus-ingresos-un-11-en-2026",
+   "title": "La FEB se acerca al millón de beneficio y eleva sus ingresos un 11% en 2026",
+   "site": "Palco23",
+   "country": "Italy",
+   "published": "2026-12-18",
+   "found": "2026-12-18",
+   "type": [
+    "Budget",
+    "Amount"
+   ],
+   "keywords": [
+    "euros",
+    "millon",
+    "presupuest",
+    "sum of money"
+   ],
+   "snippets": [
+    "La Federación Española de Baloncesto (FEB) prevé cerrar 2026 con un presupuesto superior a 33,5 millones de euros , un 11% más que en 2025 y un 5% por encima de lo aprobado en la Asamblea General de mayo.",
+    "Además, excluidas las subvenciones específicas del Consejo Superior de Deportes (CSD) para la Liga U y la Liga Femenina Endesa, el 82% del presupuesto procede de recursos propios.",
+    "El campeonato, que se celebrará entre el 28 de agosto y el 16 de septiembre, contará con un presupuesto estimado de 25 millones de euros ."
+   ],
+   "amounts": [
+    "33,5 millones",
+    "7,5 millones",
+    "14 millones",
+    "25 millones"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Eurobasket Roma",
+     "country": "Italy",
+     "sheet": [
+      "19/20: budget 1,200,000 €",
+      "18/19: budget 1,428,000 €",
+      "17/18: budget 1,492,000 €"
+     ]
+    },
+    {
+     "name": "Real Madrid Baloncesto",
+     "country": "Spain",
+     "sheet": [
+      "97/98: budget 6,825,000 €",
+      "26/27: budget 67,200,000 €, salary budget 44,400,000 €",
+      "25/26: budget 61,600,000 €, salary budget 40,500,000 €",
+      "player rows: 97/98 (2), 96/97 (1), 94/95 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "13c2042cddbc",
    "url": "https://www.mozzartsport.com/kosarka/vesti/mijailovic-o-potencijalnoj-privatizaciji-navijacima-30-odsto-ostalih-70-nikako-kod-jednog-vlasnika/561625",
