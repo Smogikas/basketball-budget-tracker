@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T11:04+00:00",
+ "updated": "2026-12-18T11:25+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 4,
-   "found": 1,
+   "checked": 2,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-18",
@@ -13,44 +13,43 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "BasketNews.com",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-18",
-   "stop": "no older pages"
+   "error": "HTTP 403 for https://basketnews.com/news/rss",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTP 403 for https://basketnews.com/news/rss"
   },
   {
    "site": "Krepsinis.net",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-17",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "15min 24sek",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-17",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "PianetaBasket",
-   "checked": 7,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -88,10 +87,10 @@
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-17",
-   "stop": "reached articles checked before"
+   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7fd09e4c5820>, 'C",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
   },
   {
    "site": "TrendBasket",
@@ -104,25 +103,25 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-17",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-17",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops TR",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -131,8 +130,8 @@
   },
   {
    "site": "Athletiko",
-   "checked": 13,
-   "found": 1,
+   "checked": 5,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-18",
@@ -140,16 +139,16 @@
   },
   {
    "site": "SDNA",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-17",
    "stop": "reached articles checked before"
   },
   {
    "site": "Sport24",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -158,26 +157,26 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-17",
    "stop": "reached articles checked before"
   },
   {
    "site": "Telesport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-17",
    "stop": "reached articles checked before"
   },
   {
    "site": "Mozzart Sport",
-   "checked": 1,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
@@ -186,7 +185,7 @@
   {
    "site": "Meridian Sport",
    "checked": 1,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-16",
@@ -212,37 +211,37 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sportacentrs",
-   "checked": 5,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 3,
-   "oldest": "2026-12-12",
+   "oldest": "2026-12-13",
    "stop": "reached articles checked before"
   },
   {
    "site": "Bild Basketball",
-   "checked": 5,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-16",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball Sphere",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-18",
    "stop": "reached articles checked before"
   },
@@ -250,10 +249,10 @@
    "site": "Basket.zoznam.sk",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-10",
-   "stop": "reached articles checked before"
+   "error": "HTTP 403 for https://basket.zoznam.sk/feed/",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTP 403 for https://basket.zoznam.sk/feed/"
   },
   {
    "site": "Dnevnik.si",
@@ -266,12 +265,12 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-18",
+   "stop": "no older pages"
   },
   {
    "site": "Basketball.hr",
@@ -302,7 +301,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 14,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -311,12 +310,12 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-18",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "El Correo",
@@ -392,12 +391,12 @@
   },
   {
    "site": "Palco23",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-16",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "MaxiBasket",
@@ -428,25 +427,25 @@
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 2,
-   "found": 1,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-17",
-   "stop": "no older pages"
+   "checked": 0,
+   "found": 0,
+   "error": "HTTP 429 for https://realolimpiamilano.com/feed/",
+   "pages": 0,
+   "oldest": "",
+   "stop": "site asked to slow down on page 1 (continues next run)"
   },
   {
    "site": "LRT sportas",
-   "checked": 0,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-14",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-15",
+   "stop": "no older pages"
   },
   {
    "site": "ONE",
-   "checked": 7,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -475,10 +474,10 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-09",
-   "stop": "reached start date"
+   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7fd09e58c560>, 'Conn",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
   },
   {
    "site": "Sportime",
@@ -491,6 +490,117 @@
   }
  ],
  "items": [
+  {
+   "id": "13c2042cddbc",
+   "url": "https://www.mozzartsport.com/kosarka/vesti/mijailovic-o-potencijalnoj-privatizaciji-navijacima-30-odsto-ostalih-70-nikako-kod-jednog-vlasnika/561625",
+   "title": "Mijailović o potencijalnoj privatizaciji: Navijačima 30 odsto, ostalih 70 nikako kod jednog vlasnika | Mozzart Sport",
+   "site": "Mozzart Sport",
+   "country": "United Arab Emirates",
+   "published": "2026-12-18",
+   "found": "2026-12-18",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "evra",
+    "milion",
+    "sum of money"
+   ],
+   "snippets": [
+    "ABA liga je pre neki dan isplatila 1.800.000 evra dividende klubovima, svojim suosnivačima.",
+    "Ako dođete u situaciju da klub kupi jedna kompanija, a za taj klub žive milioni ljudi, onda taj klub praktično deli sudbinu jedne kompanije."
+   ],
+   "amounts": [
+    "1.800.000 evra"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Dubai Basketball",
+     "country": "United Arab Emirates",
+     "sheet": [
+      "26/27: budget 32,000,000 €, salary budget 21,000,000 €",
+      "25/26: budget 27,000,000 €, salary budget 18,500,000 €",
+      "24/25: budget 9,000,000 €, salary budget 4,500,000 €",
+      "player rows: 26/27 (7), 25/26 (2), 24/25 (1)"
+     ]
+    },
+    {
+     "name": "KK Buducnost",
+     "country": "Montenegro",
+     "sheet": [
+      "26/27: budget 7,000,000 €, salary budget 5,400,000 €",
+      "25/26: budget 5,670,000 €, salary budget 4,200,000 €",
+      "24/25: budget 5,200,000 €, salary budget 3,800,000 €",
+      "player rows: 25/26 (1), 24/25 (1), 18/19 (10)"
+     ]
+    },
+    {
+     "name": "KK Cedevita",
+     "country": "Croatia",
+     "sheet": [
+      "18/19: budget 4,728,580 €, salary budget 2,117,500 €",
+      "12/13: salary budget 3,872,000 €",
+      "player rows: 12/13 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "e2391d377a12",
+   "url": "https://meridiansport.rs/kosarka/lazar-stojkovic-baric-intervju/",
+   "title": "Veliko srce Stojkovića kuca za Barič: Pitino mi poslao poruku posle Zvezdine pobede",
+   "site": "Meridian Sport",
+   "country": "Serbia",
+   "published": "2026-12-18",
+   "found": "2026-12-18",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "hiljad"
+   ],
+   "snippets": [
+    "Možda zato što je hiljadama kilometara daleko od svoje zemlje, još teže je podneo vesti o tragediji u Bariču."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "BKK Radnički",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 332,637 €, salary budget 201,510 €",
+      "24/25: budget 275,068 €"
+     ]
+    },
+    {
+     "name": "KD Nova Gorica mladi",
+     "country": "Slovenia",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 297,096 €"
+     ]
+    },
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 27/28 (1), 26/27 (5), 25/26 (7)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "5d078108e2f2",
    "url": "https://sportando.basketball/armani-accordo-per-il-15-loreal-al-10-essilorluxottica-al-2/",
