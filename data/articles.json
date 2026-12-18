@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:13+00:00",
+ "updated": "2026-12-18T02:12+00:00",
  "warnings": [],
  "run": [
   {
@@ -22,13 +22,12 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 2,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-17",
-   "stop": "no older pages",
-   "skipped_nba": 2
+   "stop": "no older pages"
   },
   {
    "site": "Krepsinis.net",
@@ -140,11 +139,11 @@
   },
   {
    "site": "SDNA",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
-   "oldest": "2026-12-16",
+   "oldest": "2026-12-17",
    "stop": "reached articles checked before"
   },
   {
@@ -185,10 +184,10 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-16",
    "stop": "reached articles checked before"
   },
@@ -239,13 +238,12 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-17",
-   "stop": "reached articles checked before",
-   "skipped_gambling": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket.zoznam.sk",
@@ -492,6 +490,50 @@
   }
  ],
  "items": [
+  {
+   "id": "dc2403ee1360",
+   "url": "https://basketnews.com/news-261474-cavs-make-firm-stance-on-future-of-mitchell-mobley-atkinson-amid-brutal-season.html#utm_medium=rss&utm_content=news",
+   "title": "Cavs make firm stance on futures of Mitchell, Mobley, Atkinson amid brutal season",
+   "site": "BasketNews.com",
+   "country": "USA",
+   "published": "2026-12-18",
+   "found": "2026-12-18",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "contract",
+    "million",
+    "sum of money"
+   ],
+   "snippets": [
+    "Mitchell, who is averaging 25.2 points, 5.3 assists, and 4.5 rebounds across 26 games this season, notably signed a massive four-year, $275.97 million contract extension with the franchise last summer.",
+    "Or a 50€ PS Store card or a jersey of your choice!",
+    "or a 50€ PS Store card or a jersey!"
+   ],
+   "amounts": [
+    "50€",
+    "$275.97 million",
+    "$269 million"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "Orlando Magic",
+     "country": "USA",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 21/22 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "37fe08dd1410",
    "url": "https://www.one.co.il/Article/542040.html?ref=rss",
