@@ -1,61 +1,60 @@
 {
- "updated": "2026-12-18T18:57+00:00",
+ "updated": "2026-12-18T20:56+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 4,
+   "checked": 9,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 3,
    "oldest": "2026-12-18",
    "stop": "reached articles checked before"
   },
   {
    "site": "BasketNews.lt",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "BasketNews.com",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-18",
-   "stop": "reached articles checked before"
+   "error": "HTTP 403 for https://basketnews.com/news/rss",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTP 403 for https://basketnews.com/news/rss"
   },
   {
    "site": "Krepsinis.net",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-17",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "15min 24sek",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-17",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "PianetaBasket",
-   "checked": 10,
+   "checked": 8,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-05",
-   "stop": "reached start date",
-   "skipped_nba": 1
+   "oldest": "2026-12-06",
+   "stop": "reached start date"
   },
   {
    "site": "Israel Hayom",
@@ -77,21 +76,21 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-16",
+   "oldest": "2026-12-17",
    "stop": "no older pages"
   },
   {
    "site": "Basket Dergisi",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-07",
-   "stop": "reached articles checked before"
+   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7fee60759af0>, 'C",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
   },
   {
    "site": "TrendBasket",
@@ -104,16 +103,16 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-17",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
-   "checked": 2,
+   "checked": 9,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -122,17 +121,17 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 1,
-   "found": 0,
+   "checked": 4,
+   "found": 1,
    "error": "",
    "pages": 2,
-   "oldest": "2026-12-17",
+   "oldest": "2026-12-18",
    "stop": "reached articles checked before"
   },
   {
    "site": "Athletiko",
-   "checked": 11,
-   "found": 0,
+   "checked": 27,
+   "found": 2,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-18",
@@ -140,7 +139,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 6,
+   "checked": 16,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -149,7 +148,7 @@
   },
   {
    "site": "Sport24",
-   "checked": 4,
+   "checked": 17,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -158,16 +157,16 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 5,
-   "found": 0,
+   "checked": 25,
+   "found": 2,
    "error": "",
-   "pages": 2,
+   "pages": 3,
    "oldest": "2026-12-18",
    "stop": "reached articles checked before"
   },
   {
    "site": "Telesport",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -176,8 +175,8 @@
   },
   {
    "site": "Mozzart Sport",
-   "checked": 3,
-   "found": 0,
+   "checked": 7,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
@@ -185,10 +184,10 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 0,
+   "checked": 4,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-17",
    "stop": "reached articles checked before"
   },
@@ -212,8 +211,8 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 4,
-   "found": 1,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
@@ -221,16 +220,16 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-13",
    "stop": "reached articles checked before"
   },
   {
    "site": "Bild Basketball",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -239,22 +238,21 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 7,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-18",
-   "stop": "reached articles checked before",
-   "skipped_gambling": 7
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket.zoznam.sk",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-10",
-   "stop": "reached articles checked before"
+   "error": "HTTP 403 for https://basket.zoznam.sk/feed/",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTP 403 for https://basket.zoznam.sk/feed/"
   },
   {
    "site": "Dnevnik.si",
@@ -285,25 +283,25 @@
   },
   {
    "site": "Z Krainy NBA",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-17",
    "stop": "reached articles checked before"
   },
   {
    "site": "SportoweFakty",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-14",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Sporx",
-   "checked": 4,
+   "checked": 17,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -312,7 +310,7 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -384,12 +382,12 @@
   },
   {
    "site": "Basket Europe",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-17",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Palco23",
@@ -429,25 +427,25 @@
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 0,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "LRT sportas",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "ONE",
-   "checked": 1,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -456,12 +454,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-17",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Lucentum Blogging",
@@ -476,14 +474,14 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-09",
-   "stop": "reached start date"
+   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7fee60bef440>, 'Conn",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
   },
   {
    "site": "Sportime",
-   "checked": 1,
+   "checked": 8,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -492,6 +490,209 @@
   }
  ],
  "items": [
+  {
+   "id": "5dbca21f5150",
+   "url": "https://www.eurohoops.net/tr/euroleague-tr/2051972/evan-fournier-skorer-oynadi-olympiakos-evinde-partizana-ustun-geldi/",
+   "title": "Evan Fournier Skorer Oynadı; Olympiakos, Evinde Partizan’a Üstün Geldi",
+   "site": "Eurohoops TR",
+   "country": "Serbia",
+   "published": "2026-12-18",
+   "found": "2026-12-18",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "A three-pointer to hit 4.000 EuroLeague points 🎯"
+   ],
+   "amounts": [
+    "4.000 EuroLeague"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Partizan",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 28,000,000 €, salary budget 18,000,000 €",
+      "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
+      "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
+      "player rows: 97/98 (1), 27/28 (1), 26/27 (7)"
+     ]
+    },
+    {
+     "name": "Olympiacos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "26/27: budget 48,000,000 €, salary budget 35,060,000 €",
+      "25/26: budget 44,000,000 €, salary budget 32,600,000 €",
+      "24/25: budget 43,502,143 €, salary budget 29,000,000 €",
+      "player rows: 99/00 (4), 98/99 (4), 97/98 (1)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Evan Fournier",
+     "sheet": [
+      "26/27 Olympiacos B.C.: 3,000,000 €",
+      "25/26 Olympiacos B.C.: 3,000,000 €",
+      "24/25 Olympiacos B.C.: 2,000,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "f390eba24ccb",
+   "url": "https://www.athletiko.gr/o-panathinaikos-epevale-ton-nomo-toy-sto-prasino-sap-garden-kai-epestrepse-stis-nikes-123462",
+   "title": "Ο Παναθηναϊκός επέβαλε τον νόμο του στο.... πράσινο SAP Garden και επέστρεψε στις νίκες | Athletiko",
+   "site": "Athletiko",
+   "country": "Greece",
+   "published": "2026-12-18",
+   "found": "2026-12-18",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "χιλιαδ"
+   ],
+   "snippets": [
+    "Η ομάδα του Ζέλικο Ομπράντοβιτς αντιμετώπισε το παιχνίδι απέναντι στη Μπάγερν Μονάχου με τη μέγιστη δυνατή σοβαρότητα και έχοντας στο πλευρό του 5 και πλέον χιλιάδες φιλάθλους του, πέρασε από το SAP Garden και παρέμεινε ψηλά."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "51684c5eba4e",
+   "url": "https://www.athletiko.gr/o-olympiakos-katharise-tin-partizan-kai-den-apochorizetai-tin-koryfi-me-protagonistes-vezenkof-kai-foyrnie-123435",
+   "title": "Ολυμπιακός - Παρτιζάν 80-71 : Ο Ολυμπιακός «καθάρισε» την Παρτιζάν και δεν αποχωρίζεται την κορυφή με πρωταγωνιστές Βεζένκοφ και Φουρνιέ | Athletiko",
+   "site": "Athletiko",
+   "country": "Serbia",
+   "published": "2026-12-18",
+   "found": "2026-12-18",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "A three-pointer to hit 4.000 EuroLeague points 🎯  #MotorolaMagicMoment @Moto I @Olympiacos_BC https://t.co/My4uh40DBO"
+   ],
+   "amounts": [
+    "4.000 EuroLeague"
+   ],
+   "seasons": [
+    "53/54"
+   ],
+   "teams": [
+    {
+     "name": "KK Partizan",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 28,000,000 €, salary budget 18,000,000 €",
+      "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
+      "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
+      "player rows: 97/98 (1), 27/28 (1), 26/27 (7)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "ee80340d4596",
+   "url": "https://www.gazzetta.gr/basketball/euroleague/2596414/blahopoylos-sto-gazz-floor-meta-xefonito-sti-sunel-arena-boithaei-gia",
+   "title": "Βλαχόπουλος στο Gazz Floor: «Μετά το ξεφωνητό στη Sunel Arena, βοηθάει για να τελειώσει του Ντόρσεϊ στον ΠΑΟΚ με 1.7 εκατ.»",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-12-18",
+   "found": "2026-12-18",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [],
+   "amounts": [
+    "1.7 εκατ"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "533207647759",
+   "url": "https://www.gazzetta.gr/basketball/basket-league/2596387/panathinaikos-o-proin-paiktis-toy-goyinston-dilose-enohos-gia",
+   "title": "Ο πρώην παίκτης του Παναθηναϊκού, Γουίνστον, δήλωσε ένοχος για κλεμμένες επιταγές και απειλείται με 30 χρόνια φυλάκιση!",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-12-18",
+   "found": "2026-12-18",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "δολαρι",
+    "εκατομμυρ"
+   ],
+   "snippets": [
+    "Στο πλαίσιο της συμφωνίας του με τις αρχές, αποδέχθηκε την κατάσχεση 9.967 δολαρίων και μιας Porsche Panamera.",
+    "Σύμφωνα με το κατηγορητήριο της Υπηρεσίας Εσωτερικών Εσόδων των ΗΠΑ (IRS), η ομάδα φέρεται να υπέβαλε περισσότερες από 9.000 ψευδείς δηλώσεις, διεκδικώντας επιστροφές φόρων που ξεπερνούσαν τα 177 εκατομμύρια δολάρια.",
+    "Από αυτά, οι αρχές φέρονται να είχαν καταβάλει περίπου 81 εκατομμύρια."
+   ],
+   "amounts": [
+    "177 εκατομμύρια",
+    "81 εκατομμύρια"
+   ],
+   "seasons": [
+    "07/08"
+   ],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "73a98ea0992a",
+   "url": "https://www.mozzartsport.com/kosarka/vesti/nevolje-pred-mec-s-partizanom-okrsaj-navijaca-olimpijakosa-i-tajlera-dorsija-video/561672",
+   "title": "Nevolje pred meč s Partizanom: Okršaj navijača Olimpijakosa i Tajlera Dorsija (VIDEO) | Mozzart Sport",
+   "site": "Mozzart Sport",
+   "country": "Serbia",
+   "published": "2026-12-18",
+   "found": "2026-12-18",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "evra",
+    "milion",
+    "platu"
+   ],
+   "snippets": [
+    "Nedavno je solunskom Paoku tražio čak pet miliona evra na ime obeštećenja za svog beka, dok on i dalje redovno dobija platu."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "1edf22977fcc",
    "url": "https://www.mundodeportivo.com/baloncesto/20261218/1004264717/estados-unidos-estudia-blindar-deporte-universitario-tope-20-extranjeros.html",
