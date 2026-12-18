@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-18T15:01+00:00",
+ "updated": "2026-12-18T16:00+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 7,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -14,7 +14,7 @@
   {
    "site": "BasketNews.lt",
    "checked": 1,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
@@ -22,13 +22,12 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
-   "stop": "no older pages",
-   "skipped_nba": 2
+   "stop": "no older pages"
   },
   {
    "site": "Krepsinis.net",
@@ -41,16 +40,16 @@
   },
   {
    "site": "15min 24sek",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-17",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "PianetaBasket",
-   "checked": 4,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -88,10 +87,10 @@
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7fd348b470b0>, 'C",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-17",
+   "stop": "reached articles checked before"
   },
   {
    "site": "TrendBasket",
@@ -104,34 +103,34 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-17",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-12-17",
+   "pages": 2,
+   "oldest": "2026-12-18",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops TR",
-   "checked": 0,
-   "found": 0,
+   "checked": 3,
+   "found": 2,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-17",
    "stop": "reached articles checked before"
   },
   {
    "site": "Athletiko",
-   "checked": 10,
+   "checked": 12,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -140,8 +139,8 @@
   },
   {
    "site": "SDNA",
-   "checked": 6,
-   "found": 1,
+   "checked": 2,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-17",
@@ -149,7 +148,7 @@
   },
   {
    "site": "Sport24",
-   "checked": 6,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -158,7 +157,7 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 1,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -177,7 +176,7 @@
   {
    "site": "Mozzart Sport",
    "checked": 1,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
@@ -185,16 +184,17 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 0,
-   "found": 0,
+   "checked": 4,
+   "found": 1,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-12-16",
-   "stop": "reached articles checked before"
+   "pages": 2,
+   "oldest": "2026-12-17",
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
    "site": "Encestando",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -230,12 +230,12 @@
   },
   {
    "site": "Bild Basketball",
-   "checked": 0,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-16",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-17",
+   "stop": "no older pages"
   },
   {
    "site": "Basketball Sphere",
@@ -266,12 +266,12 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-18",
+   "stop": "no older pages"
   },
   {
    "site": "Basketball.hr",
@@ -302,7 +302,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 7,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -311,8 +311,8 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 6,
-   "found": 1,
+   "checked": 2,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
@@ -432,22 +432,22 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-17",
+   "oldest": "2026-12-18",
    "stop": "no older pages"
   },
   {
    "site": "LRT sportas",
-   "checked": 5,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "ONE",
-   "checked": 6,
-   "found": 1,
+   "checked": 3,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-07",
@@ -475,22 +475,252 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7fd3489f6960>, 'Conn",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-09",
+   "stop": "reached start date"
   },
   {
    "site": "Sportime",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   }
  ],
  "items": [
+  {
+   "id": "a42f27f61ca0",
+   "url": "https://www.eurohoops.net/en/euroleague/2051836/ozkan-arseven-besiktas-is-17th-in-the-budget-rankings-we-are-hoping-to-stay-in-the-euroleague/",
+   "title": "Ozkan Arseven: “Besiktas is 17th in the budget rankings, we are hoping to stay in the EuroLeague”",
+   "site": "Eurohoops EN",
+   "country": "Turkey",
+   "published": "2026-12-18",
+   "found": "2026-12-18",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "budget"
+   ],
+   "snippets": [
+    "Arseven spoke about the budget, a new signing, and Besiktas' future plans at the jersey promotion event",
+    "In our preseason planning, we secured a budget increase compared to last year and signed three players for each position.",
+    "Arseven mentioned that Beşiktaş has the 17th largest budget in the EuroLeague and is one win away from reaching the 12th-13th place."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Besiktas J.K.",
+     "country": "Turkey",
+     "sheet": [
+      "99/00: budget 1,913,800 €",
+      "26/27: budget 20,000,000 €, salary budget 13,000,000 €",
+      "25/26: budget 10,260,000 €, salary budget 6,410,000 €",
+      "player rows: 26/27 (1), 25/26 (3), 24/25 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "a0e314f2feae",
+   "url": "https://www.eurohoops.net/tr/euroleague-tr/2051842/olympiakos-tyler-dorsey-krizinde-yeni-perde-takipten-cikti/",
+   "title": "Olympiakos – Tyler Dorsey Krizinde Yeni Perde: Takipten Çıktı!",
+   "site": "Eurohoops TR",
+   "country": "Turkey",
+   "published": "2026-12-18",
+   "found": "2026-12-18",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "maas"
+   ],
+   "snippets": [
+    "Bundan yaklaşık 2 ay önce kulübüne sosyal medya üzerinden isyan eden Dorsey, ‘yazın bitecek olan sözleşmesini uzatmadığı ve yüksek maaş istediği için bilinçli olarak az oynatıldığını’ iddia etmiş, bunun üzerine de kadro dışı bırakılmıştı."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [
+    {
+     "name": "Tyler Dorsey",
+     "sheet": [
+      "26/27 Olympiacos B.C.: 1,800,000 €",
+      "25/26 Olympiacos B.C.: 1,400,000 €",
+      "24/25 Olympiacos B.C.: 1,450,000 €",
+      "23/24 Fenerbahce Istanbul: 1,485,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "b4192049227b",
+   "url": "https://www.eurohoops.net/tr/euroleague-tr/2051816/hapoel-baskani-acikladi-kizilyildizin-skorerini-transfer-edecekler-mi/",
+   "title": "Hapoel Başkanı Açıkladı: Kızılyıldız’ın Skorerini Transfer Edecekler Mi?",
+   "site": "Eurohoops TR",
+   "country": "Serbia",
+   "published": "2026-12-18",
+   "found": "2026-12-18",
+   "type": [
+    "Budget",
+    "Amount"
+   ],
+   "keywords": [
+    "butce",
+    "sum of money"
+   ],
+   "snippets": [
+    "Sırbistan’da hükümetin değişmesi ve bu bağlamda Devletten kulübe aktarılan paranın azalması, tıpkı Partizan’da olduğu gibi Kızılyıldız’ın bütçesini de etkiledi.",
+    "Bu sezon Kızılyıldız formasıyla toplam 14 EuroLeague maçına çıkan Jared Butler, maç başına 10.9 sayı, 1.4 ribaund ve 2.7 asist ortalamaları ile oynuyor."
+   ],
+   "amounts": [
+    "14 EuroLeague"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Partizan",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 28,000,000 €, salary budget 18,000,000 €",
+      "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
+      "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
+      "player rows: 97/98 (1), 27/28 (1), 26/27 (7)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Jared Butler",
+     "sheet": [
+      "27/28 KK Crvena zvezda: 2,500,000 €",
+      "26/27 KK Crvena zvezda: 2,500,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "b10659ec96f8",
+   "url": "https://www.mozzartsport.com/kosarka/vesti/rajakovic-u-velikom-problemu-kavaj-mozda-propusti-celu-sezonu/561651",
+   "title": "Rajaković u velikom problemu: Kavaj možda propusti celu sezonu | Mozzart Sport",
+   "site": "Mozzart Sport",
+   "country": "USA",
+   "published": "2026-12-18",
+   "found": "2026-12-18",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "dolar",
+    "ugovor"
+   ],
+   "snippets": [
+    "Ne treba zaboraviti činjenicu da je posle trejda, po dolasku, Kavaj Lenard potpisao novi, dvogodišnji ugovor vredan 115.000.000 dolara."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Detroit Pistons",
+     "country": "USA",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 21/22 (1), 20/21 (1)"
+     ]
+    },
+    {
+     "name": "Orlando Magic",
+     "country": "USA",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 21/22 (1)"
+     ]
+    },
+    {
+     "name": "Orleans Loiret Basket",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 7,131,000 €, salary budget 1,950,000 €",
+      "25/26: budget 5,254,000 €, salary budget 1,385,000 €",
+      "24/25: budget 4,839,000 €, salary budget 1,243,000 €",
+      "player rows: 25/26 (10), 24/25 (11), 23/24 (12)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "1cbc9305c09e",
+   "url": "https://meridiansport.rs/kosarka/zvezda-besiktas-alimpijevic-devet/",
+   "title": "Iz Bešiktaša najavili: Protiv Zvezde sa samo devetoricom, Alimpijeviću stiže pojačanje u januaru",
+   "site": "Meridian Sport",
+   "country": "Turkey",
+   "published": "2026-12-18",
+   "found": "2026-12-18",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "budzet"
+   ],
+   "snippets": [
+    "budžetom među 20 evroligaških klubova, zbog čega bi plasman na 12."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Besiktas J.K.",
+     "country": "Turkey",
+     "sheet": [
+      "99/00: budget 1,913,800 €",
+      "26/27: budget 20,000,000 €, salary budget 13,000,000 €",
+      "25/26: budget 10,260,000 €, salary budget 6,410,000 €",
+      "player rows: 26/27 (1), 25/26 (3), 24/25 (1)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Ante Žižič",
+     "sheet": [
+      "25/26 Besiktas J.K.: 1,000,000 €",
+      "24/25 Virtus Bologna: 1,200,000 €",
+      "22/23 Anadolu Efes S.K.: 2,000,000 €",
+      "21/22 Maccabi Tel Aviv: 935,000 €"
+     ]
+    },
+    {
+     "name": "Berk Ugurlu",
+     "sheet": [
+      "16/17 Fenerbahce Istanbul: 200,000 €"
+     ]
+    },
+    {
+     "name": "Dušan Alimpijevič",
+     "sheet": [
+      "25/26 Besiktas J.K.: 450,000 €",
+      "24/25 Besiktas J.K.: 450,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "da41973edb76",
    "url": "https://www.basketnews.lt/news-261511-aiskeja-butlerio-perejimo-i-hapoel-ispirka.html#utm_medium=rss&utm_content=news",
