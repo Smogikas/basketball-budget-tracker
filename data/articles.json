@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-18T16:00+00:00",
+ "updated": "2026-12-18T16:59+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 5,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -13,21 +13,22 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "BasketNews.com",
-   "checked": 1,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Krepsinis.net",
@@ -49,7 +50,7 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 7,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -96,15 +97,15 @@
    "site": "TrendBasket",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-11-28",
-   "stop": "reached start date"
+   "error": "HTTPSConnectionPool(host='trendbasket.net', port=443): Read timed out. (read timeout=10)",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='trendbasket.net', port=443): Read timed out. (read tim"
   },
   {
    "site": "Eurohoops EN",
-   "checked": 1,
-   "found": 1,
+   "checked": 2,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-17",
@@ -112,17 +113,17 @@
   },
   {
    "site": "Eurohoops GR",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-18",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops TR",
-   "checked": 3,
-   "found": 2,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-17",
@@ -130,12 +131,13 @@
   },
   {
    "site": "Athletiko",
-   "checked": 12,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-18",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_gambling": 1
   },
   {
    "site": "SDNA",
@@ -148,7 +150,7 @@
   },
   {
    "site": "Sport24",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -158,25 +160,25 @@
   {
    "site": "Gazzetta.gr",
    "checked": 5,
-   "found": 0,
+   "found": 1,
+   "error": "",
+   "pages": 3,
+   "oldest": "2026-12-17",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Telesport",
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-17",
    "stop": "reached articles checked before"
   },
   {
-   "site": "Telesport",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-17",
-   "stop": "reached articles checked before"
-  },
-  {
    "site": "Mozzart Sport",
-   "checked": 1,
-   "found": 1,
+   "checked": 4,
+   "found": 2,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
@@ -184,13 +186,12 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 4,
-   "found": 1,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-17",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "Encestando",
@@ -212,25 +213,26 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Sportacentrs",
-   "checked": 0,
-   "found": 0,
+   "checked": 12,
+   "found": 2,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-12-13",
-   "stop": "reached articles checked before"
+   "pages": 2,
+   "oldest": "2026-12-12",
+   "stop": "reached start date",
+   "skipped_nba": 1
   },
   {
    "site": "Bild Basketball",
-   "checked": 4,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -240,7 +242,7 @@
   {
    "site": "Basketball Sphere",
    "checked": 1,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-18",
@@ -266,7 +268,7 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -302,7 +304,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 6,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -311,7 +313,7 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -437,16 +439,16 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "ONE",
-   "checked": 3,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -473,7 +475,7 @@
   },
   {
    "site": "Super Basket",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -482,7 +484,7 @@
   },
   {
    "site": "Sportime",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -491,6 +493,454 @@
   }
  ],
  "items": [
+  {
+   "id": "1d514e667250",
+   "url": "https://basketnews.com/news-261515-luka-doncic-admits-desire-to-win-mvp-race-names-main-competition.html#utm_medium=rss&utm_content=news",
+   "title": "Luka Doncic admits desire to win MVP race, names main competition",
+   "site": "BasketNews.com",
+   "country": "Spain",
+   "published": "2026-12-18",
+   "found": "2026-12-18",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Or a 50€ PS Store card or a jersey of your choice!",
+    "or a 50€ PS Store card or a jersey!"
+   ],
+   "amounts": [
+    "50€"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "Real Madrid Baloncesto",
+     "country": "Spain",
+     "sheet": [
+      "97/98: budget 6,825,000 €",
+      "26/27: budget 67,200,000 €, salary budget 44,400,000 €",
+      "25/26: budget 61,600,000 €, salary budget 40,500,000 €",
+      "player rows: 97/98 (2), 96/97 (1), 94/95 (1)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Victor Wembanyama",
+     "sheet": [
+      "22/23 Metropolitans Basketball Club: 250,000 €",
+      "21/22 ASVEL Basket: 180,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "c9a57897a220",
+   "url": "https://www.gazzetta.gr/basketball/euroleague/2596351/hapoel-tel-abib-hryso-symbolaio-toy-skariolo-i-diarkeia-kai-oi",
+   "title": "Το «χρυσό» συμβόλαιο του Σκαριόλο στη Χάποελ: Για πόσα χρόνια θα υπογράψει και οι ετήσιες απολαβές του",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-12-18",
+   "found": "2026-12-18",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "απολαβ",
+    "δολαρι",
+    "εκατομμυρ",
+    "συμβολαι"
+   ],
+   "snippets": [
+    "Σύμφωνα με όσα γράφονται στο Ισραήλ , ο Σέρτζιο Σκαριόλο αναμένεται να υπογράψει διετές συμβόλαιο με οψιόν ανανέωσης, με τις ετήσιες απολαβές του να είναι δύο εκατομμύρια δολάρια ανά σεζόν!"
+   ],
+   "amounts": [],
+   "seasons": [
+    "24/25"
+   ],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "adac75382cfa",
+   "url": "https://telesport.rs/2026/12/18/obradovic-37/",
+   "title": "Željko Obradović i Bogdan Bogdanović ponovo zajedno?! - Telesport",
+   "site": "Telesport",
+   "country": "Turkey",
+   "published": "2026-12-18",
+   "found": "2026-12-18",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "evra",
+    "milion"
+   ],
+   "snippets": [
+    "Turski novinar izneo je procenu da bi klub iz Atine mogao da ponudi čak pet miliona evra za Bogdanovića , dok bi Fenerbahče navodno mogao da izdvoji između milion i po i dva miliona evra."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Fenerbahce Istanbul",
+     "country": "Turkey",
+     "sheet": [
+      "98/99: budget 9,080,000 €",
+      "26/27: budget 47,700,000 €, salary budget 30,000,000 €",
+      "25/26: budget 39,800,000 €, salary budget 27,000,000 €",
+      "player rows: 27/28 (1), 26/27 (10), 25/26 (16)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Bogdan Bogdanovič",
+     "sheet": [
+      "16/17 Fenerbahce Istanbul: 1,300,000 €",
+      "15/16 Fenerbahce Istanbul: 1,300,000 €"
+     ]
+    },
+    {
+     "name": "Željko Obradovič",
+     "sheet": [
+      "26/27 Panathinaikos B.C.: 4,000,000 €",
+      "24/25 KK Partizan: 2,174,600 €",
+      "19/20 Fenerbahce Istanbul: 3,000,000 €",
+      "18/19 Fenerbahce Istanbul: 2,200,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "e1b832055b73",
+   "url": "https://www.mozzartsport.com/kosarka/vesti/iz-besiktasa-otkrili-dogovoreno-pojacanje-za-januar-budzet-nam-17-u-evroligi/561662",
+   "title": "Iz Bešiktaša otkrili: Dogovoreno pojačanje za januar, budžet nam 17. u Evroligi | Mozzart Sport",
+   "site": "Mozzart Sport",
+   "country": "Turkey",
+   "published": "2026-12-18",
+   "found": "2026-12-18",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "budzet"
+   ],
+   "snippets": [
+    "Prema njegovim rečima, samo tri kluba u elitnom takmičenju raspolažu manjim budžetom od istanbulskih crno-belih.",
+    "Od 20 klubova u Evroligi, mi smo po visini budžeta na 17.",
+    "Mi, vodeći računa o finansijama Bešiktaša, nismo bili u mogućnosti da potpisujemo ugovore sa igračima na dve ili tri godine, pa smo nastavili sa ovakvim budžetom."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Besiktas J.K.",
+     "country": "Turkey",
+     "sheet": [
+      "99/00: budget 1,913,800 €",
+      "26/27: budget 20,000,000 €, salary budget 13,000,000 €",
+      "25/26: budget 10,260,000 €, salary budget 6,410,000 €",
+      "player rows: 26/27 (1), 25/26 (3), 24/25 (1)"
+     ]
+    },
+    {
+     "name": "KK Buducnost",
+     "country": "Montenegro",
+     "sheet": [
+      "26/27: budget 7,000,000 €, salary budget 5,400,000 €",
+      "25/26: budget 5,670,000 €, salary budget 4,200,000 €",
+      "24/25: budget 5,200,000 €, salary budget 3,800,000 €",
+      "player rows: 25/26 (1), 24/25 (1), 18/19 (10)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "f30e3327fdd8",
+   "url": "https://www.mozzartsport.com/kosarka/vesti/sve-se-glasnije-prica-panatinaikos-i-obradovic-spremaju-ponudu-za-bogdana/561658",
+   "title": "Sve se glasnije priča: Panatinaikos i Obradović spremaju ponudu za Bogdana | Mozzart Sport",
+   "site": "Mozzart Sport",
+   "country": "Turkey",
+   "published": "2026-12-18",
+   "found": "2026-12-18",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "budzet"
+   ],
+   "snippets": [
+    "Atinski velikan godinama gradi projekat zasnovan na visokim budžetima, punim tribinama i ambiciji da se redovno napada sam vrh takmičenja, pa bi dolazak igrača Bogdanovićevog profila odmah promenio odnos snaga na spoljnim pozicijama."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Fenerbahce Istanbul",
+     "country": "Turkey",
+     "sheet": [
+      "98/99: budget 9,080,000 €",
+      "26/27: budget 47,700,000 €, salary budget 30,000,000 €",
+      "25/26: budget 39,800,000 €, salary budget 27,000,000 €",
+      "player rows: 27/28 (1), 26/27 (10), 25/26 (16)"
+     ]
+    },
+    {
+     "name": "KK Partizan",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 28,000,000 €, salary budget 18,000,000 €",
+      "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
+      "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
+      "player rows: 97/98 (1), 27/28 (1), 26/27 (7)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Bogdan Bogdanovič",
+     "sheet": [
+      "16/17 Fenerbahce Istanbul: 1,300,000 €",
+      "15/16 Fenerbahce Istanbul: 1,300,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "46349c6498e7",
+   "url": "https://www.mundodeportivo.com/baloncesto/acb/20261218/1004264687/asisa-joventut-busca-malaga-golpe-timon-unicaja-necesitado.html",
+   "title": "El Asisa Joventut busca en Málaga un golpe de timón ante un Unicaja también necesitado",
+   "site": "Mundo Deportivo",
+   "country": "Spain",
+   "published": "2026-12-18",
+   "found": "2026-12-18",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Enfrente espera un Unicaja que tampoco atraviesa su mejor momento liguero, tras encadenar tres derrotas consecutivas, aunque al igual que los catalanes también certificó su pase directo al Top-16 europeo."
+   ],
+   "amounts": [
+    "16 europeo"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Club Joventut Badalona",
+     "country": "Spain",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 9,000,000 €, salary budget 6,000,000 €",
+      "24/25: budget 9,150,000 €, salary budget 5,750,000 €",
+      "player rows: 25/26 (1), 08/09 (2)"
+     ]
+    },
+    {
+     "name": "Unicaja Malaga",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 19,000,000 €, salary budget 13,000,000 €",
+      "25/26: budget 17,000,000 €, salary budget 11,500,000 €",
+      "24/25: budget 15,200,000 €, salary budget 10,600,000 €",
+      "player rows: 26/27 (1), 25/26 (1), 19/20 (1)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Cameron Hunt",
+     "sheet": [
+      "23/24 JDA Dijon Basket: 135,000 €"
+     ]
+    },
+    {
+     "name": "Mike Tobey",
+     "sheet": [
+      "26/27 Unicaja Malaga: 276,000 €",
+      "26/27 Scaligera Basket Verona: 220,000 €"
+     ]
+    },
+    {
+     "name": "Nemanja Nedovič",
+     "sheet": [
+      "25/26 AS Monaco Basket: 800,000 €",
+      "24/25 KK Crvena zvezda: 1,050,000 €",
+      "23/24 KK Crvena zvezda: 1,050,000 €",
+      "22/23 KK Crvena zvezda: 1,050,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "0c146a956430",
+   "url": "http://sportacentrs.com/basketbols/eirokausi/18122026-hapoel_gatava_galda_likt_miljonu_par_crve",
+   "title": "\"Hapoel\" gatava galdā likt miljonu par \"Crvena Zvezda\" aizsargu",
+   "site": "Sportacentrs",
+   "country": "Serbia",
+   "published": "2026-12-18",
+   "found": "2026-12-18",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "eiro",
+    "ligum",
+    "miljon"
+   ],
+   "snippets": [
+    "\"Hapoel\" par 26 gadus vecā amerikāņa līguma izpirkšanu gatava galdā likt vienu miljonu eiro.",
+    "Vēl šīs nedēļas sākumā kluba īpašnieks Ofers Janajs atklāja, ka serbi par Batleru sākotnēji prasījuši pat divus miljonus."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 27/28 (1), 26/27 (5), 25/26 (7)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "7d8b1d7842fc",
+   "url": "http://sportacentrs.com/basketbols/legionari/18122026-divi_menesi_kina_vai_no_zagara_gaidijam_v",
+   "title": "Divi mēneši Ķīnā – vai no Žagara gaidījām vairāk?",
+   "site": "Sportacentrs",
+   "country": "Turkey",
+   "published": "2026-12-18",
+   "found": "2026-12-18",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "dolar",
+    "ligum",
+    "miljon",
+    "nopeln"
+   ],
+   "snippets": [
+    "Pēc līguma parakstīšanas tika ziņots, ka aizsargs sezonas laikā nopelnītu aptuveni miljonu dolāru."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Fenerbahce Istanbul",
+     "country": "Turkey",
+     "sheet": [
+      "98/99: budget 9,080,000 €",
+      "26/27: budget 47,700,000 €, salary budget 30,000,000 €",
+      "25/26: budget 39,800,000 €, salary budget 27,000,000 €",
+      "player rows: 27/28 (1), 26/27 (10), 25/26 (16)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "fd058b9c9c18",
+   "url": "https://basketballsphere.com/en/besiktas-frontcourt-reinforcement-injury-problems/",
+   "title": "Besiktas to sign new frontcourt player amid injury crisis",
+   "site": "Basketball Sphere",
+   "country": "Turkey",
+   "published": "2026-12-18",
+   "found": "2026-12-18",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "budget"
+   ],
+   "snippets": [
+    "Considering our budget, I believe finishing 12th or 13th would be a successful result for us.”"
+   ],
+   "amounts": [],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "Besiktas J.K.",
+     "country": "Turkey",
+     "sheet": [
+      "99/00: budget 1,913,800 €",
+      "26/27: budget 20,000,000 €, salary budget 13,000,000 €",
+      "25/26: budget 10,260,000 €, salary budget 6,410,000 €",
+      "player rows: 26/27 (1), 25/26 (3), 24/25 (1)"
+     ]
+    },
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 27/28 (1), 26/27 (5), 25/26 (7)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Lonnie Walker",
+     "sheet": [
+      "25/26 Maccabi Tel Aviv: 1,870,000 €",
+      "24/25 Žalgiris Kaunas: 300,000 €"
+     ]
+    },
+    {
+     "name": "Metecan Birsen",
+     "sheet": [
+      "26/27 Besiktas J.K.: 855,000 €",
+      "25/26 Fenerbahce Istanbul: 735,000 €"
+     ]
+    },
+    {
+     "name": "Wenyen Gabriel",
+     "sheet": [
+      "24/25 Panathinaikos B.C.: 500,000 €",
+      "24/25 Maccabi Tel Aviv: 690,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "a42f27f61ca0",
    "url": "https://www.eurohoops.net/en/euroleague/2051836/ozkan-arseven-besiktas-is-17th-in-the-budget-rankings-we-are-hoping-to-stay-in-the-euroleague/",
