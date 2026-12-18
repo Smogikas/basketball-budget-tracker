@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-18T14:02+00:00",
+ "updated": "2026-12-18T15:01+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 4,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -13,8 +13,8 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 2,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
@@ -23,21 +23,21 @@
   {
    "site": "BasketNews.com",
    "checked": 2,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
    "stop": "no older pages",
-   "skipped_nba": 1
+   "skipped_nba": 2
   },
   {
    "site": "Krepsinis.net",
-   "checked": 2,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-17",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "15min 24sek",
@@ -68,12 +68,12 @@
   },
   {
    "site": "Sport5",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-18",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketfaul",
@@ -88,10 +88,10 @@
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-17",
-   "stop": "reached articles checked before"
+   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7fd348b470b0>, 'C",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
   },
   {
    "site": "TrendBasket",
@@ -104,19 +104,19 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 2,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-17",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-17",
    "stop": "reached articles checked before"
   },
@@ -131,8 +131,8 @@
   },
   {
    "site": "Athletiko",
-   "checked": 12,
-   "found": 1,
+   "checked": 10,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-18",
@@ -140,16 +140,16 @@
   },
   {
    "site": "SDNA",
-   "checked": 0,
-   "found": 0,
+   "checked": 6,
+   "found": 1,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-17",
    "stop": "reached articles checked before"
   },
   {
    "site": "Sport24",
-   "checked": 4,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -158,7 +158,7 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 4,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -167,34 +167,34 @@
   },
   {
    "site": "Telesport",
-   "checked": 2,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-17",
    "stop": "reached articles checked before"
   },
   {
    "site": "Mozzart Sport",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-18",
+   "stop": "no older pages"
+  },
+  {
+   "site": "Meridian Sport",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Meridian Sport",
-   "checked": 2,
-   "found": 0,
-   "error": "",
-   "pages": 2,
    "oldest": "2026-12-16",
    "stop": "reached articles checked before"
   },
   {
    "site": "Encestando",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -230,19 +230,19 @@
   },
   {
    "site": "Bild Basketball",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-16",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Basketball Sphere",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
+   "oldest": "2026-12-16",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Basketball Sphere",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 2,
    "oldest": "2026-12-18",
    "stop": "reached articles checked before"
   },
@@ -257,21 +257,21 @@
   },
   {
    "site": "Dnevnik.si",
-   "checked": 1,
-   "found": 1,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-18",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Ekipa Svet24",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-18",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Ekipa Svet24",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball.hr",
@@ -284,10 +284,10 @@
   },
   {
    "site": "Z Krainy NBA",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-17",
    "stop": "reached articles checked before"
   },
@@ -302,7 +302,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 6,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -311,12 +311,12 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 0,
-   "found": 0,
-   "error": "HTTP 503 for https://sports.walla.co.il/category/151?r=1",
-   "pages": 0,
-   "oldest": "",
-   "stop": "site asked to slow down on page 1 (continues next run)"
+   "checked": 6,
+   "found": 1,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-18",
+   "stop": "no older pages"
   },
   {
    "site": "El Correo",
@@ -437,17 +437,17 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 0,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "ONE",
-   "checked": 2,
-   "found": 0,
+   "checked": 6,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-07",
@@ -455,12 +455,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-17",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Lucentum Blogging",
@@ -475,10 +475,10 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-09",
-   "stop": "reached start date"
+   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7fd3489f6960>, 'Conn",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
   },
   {
    "site": "Sportime",
@@ -486,11 +486,176 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-17",
+   "oldest": "2026-12-18",
    "stop": "reached articles checked before"
   }
  ],
  "items": [
+  {
+   "id": "da41973edb76",
+   "url": "https://www.basketnews.lt/news-261511-aiskeja-butlerio-perejimo-i-hapoel-ispirka.html#utm_medium=rss&utm_content=news",
+   "title": "Aiškėja Butlerio perėjimo į „Hapoel“ išpirka",
+   "site": "BasketNews.lt",
+   "country": "Serbia",
+   "published": "2026-12-18",
+   "found": "2026-12-18",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Šių šaltinių duomenimis, Izraelio klubas už 26-erių amerikietį pasirengęs sumokėti 1 mln.",
+    "Šios savaitės pradžioje „Hapoel“ savininkas Oferas Yannay interviu „Meridian Sport“ atskleidė, jog Belgrado ekipa už gynėją reikalavo 2 mln."
+   ],
+   "amounts": [
+    "1 mln",
+    "2 mln"
+   ],
+   "seasons": [
+    "27/28"
+   ],
+   "teams": [
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 27/28 (1), 26/27 (5), 25/26 (7)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Sergio Scariolo",
+     "sheet": [
+      "27/28 Hapoel Tel Aviv: 3,125,000 €",
+      "26/27 Hapoel Tel Aviv: 1,875,000 €",
+      "25/26 Real Madrid Baloncesto: 1,500,000 €",
+      "10/11 BC Khimki Moscow: 800,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "223afa90cae5",
+   "url": "https://www.sdna.gr/mpasket/1498010_ekleise-deal-mpatler-hapoel-tel-abib-tha-parei-1-ekat-o-erythros-asteras",
+   "title": "«Έκλεισε το deal Μπάτλερ - Χάποελ Τελ Αβίβ, θα πάρει 1 εκατ. ο Ερυθρός Αστέρας»",
+   "site": "SDNA",
+   "country": "Israel",
+   "published": "2026-12-18",
+   "found": "2026-12-18",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "δολαρι",
+    "εκατομμυρ"
+   ],
+   "snippets": [
+    "Όπως σημειώνεται από το Ισραήλ, το deal ολοκληρώθηκε μεταξύ των τριών εμπλεκομένων πλευρών μετά από πολλές ημέρες διαπραγματεύσεων, με τον παίκτη να καταλήγει στη Χάποελ Τελ Αβίβ και τον Ερυθρό Αστέρα να λαμβάνει ως buy out το ποσό του 1 εκατομμυρίου δολαρίων.",
+    "Σύμφωνα με πληροφορίες ο Ο Ερυθρός Αστέρας φέρεται αρχικά να αξίωνε το διπλάσιο buy out (κοντά στα 2 εκατομμύρια δολάρια), ωστόσο τα δεδομένα διαφοροποιήθηκαν τις τελευταίες ημέρες.",
+    "After intense negotiations, Red Star will receive a $1M buyout and the guard will arrive very soon."
+   ],
+   "amounts": [
+    "1 εκατ",
+    "1 εκατομμυρίου",
+    "2 εκατομμύρια",
+    "$1M"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Hapoel Tel Aviv",
+     "country": "Israel",
+     "sheet": [
+      "26/27: budget 70,000,000 €, salary budget 43,700,000 €",
+      "25/26: budget 49,400,000 €, salary budget 31,400,000 €",
+      "24/25: budget 25,000,000 €, salary budget 15,700,000 €",
+      "player rows: 27/28 (1), 26/27 (23), 25/26 (23)"
+     ]
+    },
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 27/28 (1), 26/27 (5), 25/26 (7)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Jared Butler",
+     "sheet": [
+      "27/28 KK Crvena zvezda: 2,500,000 €",
+      "26/27 KK Crvena zvezda: 2,500,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "93ec91e42bf3",
+   "url": "https://sports.walla.co.il/item/3879934",
+   "title": "ג'רמן שוחרר, דיווח: זה הסכום שתשלם הפועל ת\"א על באטלר - וואלה ספורט",
+   "site": "Walla Sport",
+   "country": "Israel",
+   "published": "2026-12-18",
+   "found": "2026-12-18",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "חוזה",
+    "מיליון"
+   ],
+   "snippets": [
+    "\"אבל יש לו אפשרות לצאת מהחוזה שלו בקיץ, והכוכב האדום דורשת כרגע פיצוי של שני מיליון."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "431cb2144550",
+   "url": "https://www.one.co.il/Article/542103.html?ref=rss",
+   "title": "נתניה ניצחה בעוטף, אשקלון קטעה את הרצף של יבנה",
+   "site": "ONE",
+   "country": "Israel",
+   "published": "2026-12-18",
+   "found": "2026-12-18",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "שקל"
+   ],
+   "snippets": [
+    "מוליכת הלאומית גברה 63:73 על עוטף דרום, אשקלון ניצחה 62:69 את יבנה, הפועל חיפה התפוצצה עם 83:102 על רמה\"ש.",
+    "במקביל, עירוני אשקלון קטעה את רצף הניצחונות של אליצור יבנה, הפועל חיפה חגגה ברמת השרון וגם מכבי רעננה, עירוני נהריה ואליצור שומרון רשמו ניצחונות.",
+    "אליצור יבנה – עירוני אשקלון 69:62"
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "a04ef08c25eb",
    "url": "https://basketnews.com/news-261508-hapoel-tel-aviv-jared-butler-transfer-crvena-zvezda-euroleague.html#utm_medium=rss&utm_content=news",
