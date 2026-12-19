@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T03:49+00:00",
+ "updated": "2026-12-19T04:48+00:00",
  "warnings": [],
  "run": [
   {
@@ -26,9 +26,8 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-18",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "oldest": "2026-12-19",
+   "stop": "no older pages"
   },
   {
    "site": "Krepsinis.net",
@@ -77,12 +76,12 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-17",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket Dergisi",
@@ -105,7 +104,7 @@
   {
    "site": "Eurohoops EN",
    "checked": 1,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-18",
@@ -140,7 +139,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -230,12 +229,12 @@
   },
   {
    "site": "Bild Basketball",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-17",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basketball Sphere",
@@ -266,12 +265,12 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-19",
+   "stop": "no older pages"
   },
   {
    "site": "Basketball.hr",
@@ -392,12 +391,12 @@
   },
   {
    "site": "Palco23",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-16",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "MaxiBasket",
@@ -410,7 +409,7 @@
   },
   {
    "site": "Cronica Vasca",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -419,7 +418,7 @@
   },
   {
    "site": "Cronica Global Palco",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -446,12 +445,12 @@
   },
   {
    "site": "ONE",
-   "checked": 0,
-   "found": 0,
+   "checked": 7,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-07",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Ynet sport",
@@ -491,6 +490,79 @@
   }
  ],
  "items": [
+  {
+   "id": "d3278929f2cd",
+   "url": "https://www.eurohoops.net/en/nba-news/2052252/juan-nunez-nba-update-san-antonio-spurs-barcelona/",
+   "title": "Barcelona’s Juan Nunez fits San Antonio Spurs future plans",
+   "site": "Eurohoops EN",
+   "country": "Spain",
+   "published": "2026-12-19",
+   "found": "2026-12-19",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "He also captured gold at the junior level in both the FIBA U16 and FIBA U20 European Championships in 2019 and 2022."
+   ],
+   "amounts": [
+    "20 European"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "FC Barcelona Basquet",
+     "country": "Spain",
+     "sheet": [
+      "99/00: budget 11,738,710 €, salary budget 5,899,913 €",
+      "98/99: budget 11,282,710 €, salary budget 5,258,081 €",
+      "97/98: budget 10,180,592 €, salary budget 6,364,616 €",
+      "player rows: 97/98 (2), 26/27 (5), 25/26 (2)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Juan Nunez",
+     "sheet": [
+      "26/27 FC Barcelona Basquet: 1,000,000 €",
+      "24/25 FC Barcelona Basquet: 690,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "194b57c3f4b3",
+   "url": "https://www.one.co.il/Article/542132.html?ref=rss",
+   "title": "דונצ'יץ' להט, בוסטון פלרטטה עם שיא השלשות",
+   "site": "ONE",
+   "country": "Israel",
+   "published": "2026-12-19",
+   "found": "2026-12-19",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "שקל"
+   ],
+   "snippets": [
+    "הבולס קטעו את רצף ששת הניצחונות של הספרס בזכות הופעה נהדרת של נורמן פאוול, שקלע 24 נקודות, כולל שש הנקודות האחרונות של קבוצתו.",
+    "ויקטור וומבניאמה סיפק 28 נקודות, 13 ריבאונדים ו-5 חסימות, בעוד שדילן הארפר, שקלע שבע נקודות רצופות תוך 47 שניות והשווה ל-105:105 כדקה לסיום, תרם 25 נקודות.",
+    "הראפטורס קטעו רצף של שלושה הפסדים בזכות שיא עונתי של עמנואל קוויקלי, שקלע 30 נקודות, וסל מכריע של אר ג'יי בארט, שסיים עם 19 נקודות והעלה את המארחת ליתרון 51 שניות לסיום."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": true,
+   "in_sheet": false
+  },
   {
    "id": "c50605169022",
    "url": "https://basketnews.com/news-261536-fc-barcelona-extend-club-record-euroleague-losing-streak-against-virtus.html#utm_medium=rss&utm_content=news",
