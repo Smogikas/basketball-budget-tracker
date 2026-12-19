@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T09:43+00:00",
+ "updated": "2026-12-19T10:42+00:00",
  "warnings": [],
  "run": [
   {
@@ -13,17 +13,17 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "BasketNews.com",
-   "checked": 3,
-   "found": 1,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
@@ -31,15 +31,6 @@
   },
   {
    "site": "Krepsinis.net",
-   "checked": 4,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-18",
-   "stop": "no older pages"
-  },
-  {
-   "site": "15min 24sek",
    "checked": 1,
    "found": 0,
    "error": "",
@@ -48,8 +39,17 @@
    "stop": "no older pages"
   },
   {
+   "site": "15min 24sek",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-18",
+   "stop": "reached articles checked before"
+  },
+  {
    "site": "PianetaBasket",
-   "checked": 9,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -67,7 +67,7 @@
   },
   {
    "site": "Sport5",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -76,7 +76,7 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -85,12 +85,12 @@
   },
   {
    "site": "Basket Dergisi",
-   "checked": 6,
+   "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-07",
-   "stop": "reached articles checked before"
+   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7f36eaf42720>, 'C",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
   },
   {
    "site": "TrendBasket",
@@ -112,8 +112,8 @@
   },
   {
    "site": "Eurohoops GR",
-   "checked": 4,
-   "found": 1,
+   "checked": 2,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-18",
@@ -121,7 +121,7 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -130,7 +130,7 @@
   },
   {
    "site": "Athletiko",
-   "checked": 50,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -139,7 +139,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -148,7 +148,7 @@
   },
   {
    "site": "Sport24",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -157,8 +157,8 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 3,
-   "found": 1,
+   "checked": 2,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-18",
@@ -166,7 +166,7 @@
   },
   {
    "site": "Telesport",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -175,16 +175,16 @@
   },
   {
    "site": "Mozzart Sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-19",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Meridian Sport",
-   "checked": 4,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -194,7 +194,7 @@
   {
    "site": "Encestando",
    "checked": 1,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-10",
@@ -211,7 +211,7 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -220,31 +220,31 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 3,
    "oldest": "2026-12-13",
    "stop": "reached articles checked before"
   },
   {
    "site": "Bild Basketball",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball Sphere",
-   "checked": 10,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-19",
    "stop": "reached articles checked before",
-   "skipped_gambling": 6
+   "skipped_gambling": 1
   },
   {
    "site": "Basket.zoznam.sk",
@@ -266,12 +266,12 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-19",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball.hr",
@@ -284,10 +284,10 @@
   },
   {
    "site": "Z Krainy NBA",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-17",
    "stop": "reached articles checked before"
   },
@@ -302,7 +302,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 13,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -437,16 +437,16 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-16",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "ONE",
-   "checked": 4,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -455,12 +455,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Lucentum Blogging",
@@ -475,14 +475,14 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-09",
-   "stop": "reached start date"
+   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7f36e0e8fb30>, 'Conn",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
   },
   {
    "site": "Sportime",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -491,6 +491,90 @@
   }
  ],
  "items": [
+  {
+   "id": "fa05f5bf9b3b",
+   "url": "https://www.eurohoops.net/en/euroleague/2052315/chris-jones-round-18-mvp-euroleague/",
+   "title": "Chris Jones powers Zvezda to earn EuroLeague Round 18 MVP award",
+   "site": "Eurohoops EN",
+   "country": "Serbia",
+   "published": "2026-12-19",
+   "found": "2026-12-19",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "earn",
+    "sum of money"
+   ],
+   "snippets": [
+    "A performance index rating of 34 earns 33-year-old Chris Jones the Round 18 Most Valuable Player award in the 2026–27 EuroLeague Regular Season",
+    "Chris Jones has been named Most Valuable Player for Round 18 of the 2026–27 EuroLeague Regular Season after recording a performance index rating of 34 on Friday to close out a double-game week."
+   ],
+   "amounts": [
+    "27 EuroLeague"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 27/28 (1), 26/27 (5), 25/26 (7)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Chris Jones",
+     "sheet": [
+      "26/27 KK Crvena zvezda: 1,320,000 €",
+      "25/26 Hapoel Tel Aviv: 935,000 €",
+      "23/24 Valencia Basket: 1,170,000 €",
+      "22/23 Valencia Basket: 725,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "24ae2e2351c2",
+   "url": "https://encestando.es/tri-un-libro-para-regalar-saborear-y-recordar-con-sus-protagonistas-el-gran-salto-que-dio-el-baloncesto-espanol/",
+   "title": "‘Tri, tri, triple’, un libro para regalar, saborear y recordar, con sus protagonistas, el gran salto que dio el baloncesto español",
+   "site": "Encestando",
+   "country": "Argentina",
+   "published": "2026-12-19",
+   "found": "2026-12-19",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "millon"
+   ],
+   "snippets": [
+    "Millones de personas empezaron a interesarse por el baloncesto, a practicarlo en los colegios e institutos, nacieron varias revistas, todas las emisoras de radio crearon un carrusel los sábados, las audiencias televisivas fueron enormes y la popularidad de Díaz-Miguel, Iturriaga, Epi, Romay, Vill…"
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "San Martin de Corrientes",
+     "country": "Argentina",
+     "sheet": [
+      "16/17: budget 1,223,563 €"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "98b11e1d6456",
    "url": "https://basketnews.com/news-261561-nikola-topic-delivers-season-best-performance-despite-thunders-loss.html#utm_medium=rss&utm_content=news",
