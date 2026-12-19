@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-19T19:34+00:00",
+ "updated": "2026-12-19T20:33+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 4,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -13,7 +13,16 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 1,
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-19",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "BasketNews.com",
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -21,18 +30,8 @@
    "stop": "no older pages"
   },
   {
-   "site": "BasketNews.com",
-   "checked": 2,
-   "found": 1,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-19",
-   "stop": "no older pages",
-   "skipped_nba": 1
-  },
-  {
    "site": "Krepsinis.net",
-   "checked": 4,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -41,16 +40,16 @@
   },
   {
    "site": "15min 24sek",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "PianetaBasket",
-   "checked": 5,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -68,27 +67,27 @@
   },
   {
    "site": "Sport5",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-19",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketfaul",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7fb73031e300>, 'C",
+   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7f2df0521a60>, 'C",
    "pages": 0,
    "oldest": "",
    "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
@@ -113,7 +112,7 @@
   },
   {
    "site": "Eurohoops GR",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -131,8 +130,8 @@
   },
   {
    "site": "Athletiko",
-   "checked": 4,
-   "found": 0,
+   "checked": 24,
+   "found": 2,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-19",
@@ -140,8 +139,8 @@
   },
   {
    "site": "SDNA",
-   "checked": 5,
-   "found": 1,
+   "checked": 4,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-18",
@@ -150,7 +149,7 @@
   {
    "site": "Sport24",
    "checked": 3,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
@@ -158,15 +157,6 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 7,
-   "found": 0,
-   "error": "",
-   "pages": 3,
-   "oldest": "2026-12-19",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Telesport",
    "checked": 2,
    "found": 0,
    "error": "",
@@ -175,9 +165,18 @@
    "stop": "reached articles checked before"
   },
   {
+   "site": "Telesport",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-19",
+   "stop": "reached articles checked before"
+  },
+  {
    "site": "Mozzart Sport",
-   "checked": 2,
-   "found": 2,
+   "checked": 3,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
@@ -185,10 +184,10 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-18",
    "stop": "reached articles checked before"
   },
@@ -203,12 +202,12 @@
   },
   {
    "site": "Marca",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Mundo Deportivo",
@@ -221,21 +220,21 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 5,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 3,
+   "pages": 2,
    "oldest": "2026-12-14",
    "stop": "reached articles checked before"
   },
   {
    "site": "Bild Basketball",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basketball Sphere",
@@ -266,12 +265,12 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-19",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball.hr",
@@ -284,11 +283,11 @@
   },
   {
    "site": "Z Krainy NBA",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-12-17",
+   "pages": 2,
+   "oldest": "2026-12-18",
    "stop": "reached articles checked before"
   },
   {
@@ -302,7 +301,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 12,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -311,7 +310,7 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -383,12 +382,12 @@
   },
   {
    "site": "Basket Europe",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Palco23",
@@ -419,7 +418,7 @@
   },
   {
    "site": "Cronica Global Palco",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -428,16 +427,16 @@
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "LRT sportas",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -446,21 +445,21 @@
   },
   {
    "site": "ONE",
-   "checked": 0,
+   "checked": 10,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "oldest": "2026-12-07",
+   "stop": "no older pages"
   },
   {
    "site": "Ynet sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Lucentum Blogging",
@@ -475,7 +474,7 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7fb7287d8da0>, 'Conn",
+   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7f2df07b8b30>, 'Conn",
    "pages": 0,
    "oldest": "",
    "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
@@ -491,6 +490,89 @@
   }
  ],
  "items": [
+  {
+   "id": "a35d7703075f",
+   "url": "https://www.athletiko.gr/kataggelia-dorodokias-gia-tis-ekloges-tis-eok-katethesan-504-eyro-gia-na-psifisoyme-123726",
+   "title": "Καταγγελία δωροδοκίας για τις εκλογές της ΕΟΚ - «Κατέθεσαν 504 ευρώ για να ψηφίσουμε Δελημπαλταδάκη» | Athletiko",
+   "site": "Athletiko",
+   "country": "Greece",
+   "published": "2026-12-19",
+   "found": "2026-12-19",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "ευρω"
+   ],
+   "snippets": [
+    "Το εν λόγω έμβασμα που έφτασε στον Λόκρο Αταλάντης , ανέρχεται στα 504 ευρώ.",
+    "Κάποιοι πιστεύουν ότι με 500 ευρώ μπορούν να μας εξαγοράσουν.",
+    "Για είναι απολύτως πειστικοί, έσπευσαν να καταθέσουν στις 7.12.2026 το ποσό των 504 ευρώ στο λογαριασμό του σωματείου μου."
+   ],
+   "amounts": [
+    "504 ευρώ",
+    "500 ευρώ"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "a44910da0260",
+   "url": "https://www.athletiko.gr/i-prasini-katalipsi-sto-monacho-me-allo-mati-sta-adyta-tis-nikis-toy-panathinaikoy-epi-tis-mpagern-video-123724",
+   "title": "Η πράσινη κατάληψη στο Μόναχο με… άλλο μάτι: Στα άδυτα της νίκης του Παναθηναϊκου επι της Μπάγερν (video) | Athletiko",
+   "site": "Athletiko",
+   "country": "Greece",
+   "published": "2026-12-19",
+   "found": "2026-12-19",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "χιλιαδ"
+   ],
+   "snippets": [
+    "Η ομάδα του Ζέλικο Ομπράντοβιτς αντιμετώπισε το παιχνίδι απέναντι στη Μπάγερν Μονάχου με τη μέγιστη δυνατή σοβαρότητα και έχοντας στο πλευρό του 5 και πλέον χιλιάδες φιλάθλους του, πέρασε από το SAP Garden και παρέμεινε ψηλά."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "8cdc8f699675",
+   "url": "https://www.sport24.gr/basket/katangelia-tou-proedrou-tou-lokrou-atalantis-mas-dorodokisan-me-504-evro-gia-na-psifisoume-delimpaltadaki/",
+   "title": "Καταγγελία του προέδρου του Λοκρού Αταλάντης: \"Μας δωροδόκησαν με 504 ευρώ για να ψηφίσουμε Δελημπαλταδάκη\"",
+   "site": "Sport24",
+   "country": "Greece",
+   "published": "2026-12-19",
+   "found": "2026-12-19",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "ευρω"
+   ],
+   "snippets": [
+    "Κάποιοι πιστεύουν ότι με 500 ευρώ μπορούν να μας εξαγοράσουν.",
+    "Για είναι απολύτως πειστικοί, έσπευσαν να καταθέσουν στις 7.12.2026 το ποσό των 504 ευρώ στο λογαριασμό του σωματείου μου."
+   ],
+   "amounts": [
+    "504 ευρώ",
+    "500 ευρώ"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "3356a0885ee4",
    "url": "https://basketnews.com/news-261586-okc-suffer-another-major-injury-setback-with-devastating-ajay-mitchell-update.html#utm_medium=rss&utm_content=news",
