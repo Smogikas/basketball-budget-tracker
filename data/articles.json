@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:14+00:00",
+ "updated": "2026-12-19T21:32+00:00",
  "warnings": [],
  "run": [
   {
@@ -22,22 +22,21 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "Krepsinis.net",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "15min 24sek",
@@ -68,12 +67,12 @@
   },
   {
    "site": "Sport5",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-19",
+   "stop": "no older pages"
   },
   {
    "site": "Basketfaul",
@@ -113,10 +112,10 @@
   },
   {
    "site": "Eurohoops GR",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-19",
    "stop": "reached articles checked before"
   },
@@ -131,35 +130,35 @@
   },
   {
    "site": "Athletiko",
-   "checked": 4,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-19",
    "stop": "reached articles checked before"
   },
   {
    "site": "SDNA",
-   "checked": 2,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-18",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Sport24",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
+   "oldest": "2026-12-19",
    "stop": "reached articles checked before"
+  },
+  {
+   "site": "Sport24",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-19",
+   "stop": "no older pages"
   },
   {
    "site": "Gazzetta.gr",
    "checked": 1,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-19",
@@ -203,28 +202,28 @@
   },
   {
    "site": "Marca",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2020-12-18",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Mundo Deportivo",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-15",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Sportacentrs",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
+   "oldest": "2020-12-18",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Mundo Deportivo",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-15",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Sportacentrs",
+   "checked": 3,
+   "found": 0,
+   "error": "",
+   "pages": 3,
    "oldest": "2026-12-14",
    "stop": "reached articles checked before"
   },
@@ -275,11 +274,11 @@
   },
   {
    "site": "Basketball.hr",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-12-19",
+   "pages": 1,
+   "oldest": "",
    "stop": "reached articles checked before"
   },
   {
@@ -302,21 +301,21 @@
   },
   {
    "site": "Sporx",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-19",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Walla Sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-19",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "El Correo",
@@ -455,12 +454,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Lucentum Blogging",
@@ -482,15 +481,45 @@
   },
   {
    "site": "Sportime",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   }
  ],
  "items": [
+  {
+   "id": "8025c88b6084",
+   "url": "https://www.eurohoops.net/el/ellada/2052613/proedros-lokrou-gia-delimpaltadaki-thelisan-na-me-pisoun-na-ton-psifiso-katethesan-504-evro/",
+   "title": "Πρόεδρος Λοκρού για Δελημπαλταδάκη: “Θέλησαν να με πείσουν να τον ψηφίσω – Κατέθεσαν 504 ευρώ…”",
+   "site": "Eurohoops GR",
+   "country": "Greece",
+   "published": "2026-12-19",
+   "found": "2026-12-19",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "ευρω"
+   ],
+   "snippets": [
+    "Ο Γιώργος Μάτος εν τω μεταξύ, ανέφερε ότι κατατέθηκε ένα ποσό ύψους 504 ευρώ στον λογαριασμό της ομάδας του, με σκοπό να πειστεί (σ.σ.",
+    "Κάποιοι πιστεύουν ότι με 500 ευρώ μπορούν να μας εξαγοράσουν.",
+    "Για είναι απολύτως πειστικοί, έσπευσαν να καταθέσουν στις 7.12.2026 το ποσό των 504 ευρώ στο λογαριασμό του σωματείου μου."
+   ],
+   "amounts": [
+    "504 ευρώ",
+    "500 ευρώ"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "79f36c02eb40",
    "url": "https://www.gazzetta.gr/basketball/2596694/ekloges-eok-o-proedros-toy-lokroy-emplekei-ton-delimpaltadaki-se-kataggelia-gia",
