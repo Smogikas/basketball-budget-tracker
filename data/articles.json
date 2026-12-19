@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-19T10:42+00:00",
+ "updated": "2026-12-19T11:41+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 4,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -22,8 +22,8 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 1,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
@@ -31,7 +31,7 @@
   },
   {
    "site": "Krepsinis.net",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -67,7 +67,7 @@
   },
   {
    "site": "Sport5",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -76,21 +76,21 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-17",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7f36eaf42720>, 'C",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-18",
+   "stop": "reached articles checked before"
   },
   {
    "site": "TrendBasket",
@@ -104,7 +104,7 @@
   {
    "site": "Eurohoops EN",
    "checked": 1,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-18",
@@ -121,8 +121,8 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 1,
-   "found": 0,
+   "checked": 3,
+   "found": 2,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-18",
@@ -130,7 +130,7 @@
   },
   {
    "site": "Athletiko",
-   "checked": 6,
+   "checked": 9,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -139,8 +139,8 @@
   },
   {
    "site": "SDNA",
-   "checked": 1,
-   "found": 0,
+   "checked": 6,
+   "found": 3,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-18",
@@ -148,8 +148,8 @@
   },
   {
    "site": "Sport24",
-   "checked": 2,
-   "found": 0,
+   "checked": 3,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
@@ -157,8 +157,8 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 2,
-   "found": 0,
+   "checked": 4,
+   "found": 2,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-18",
@@ -166,7 +166,7 @@
   },
   {
    "site": "Telesport",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -175,26 +175,26 @@
   },
   {
    "site": "Mozzart Sport",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-19",
+   "stop": "no older pages"
   },
   {
    "site": "Meridian Sport",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
-   "oldest": "2026-12-17",
+   "oldest": "2026-12-18",
    "stop": "reached articles checked before"
   },
   {
    "site": "Encestando",
-   "checked": 1,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-10",
@@ -202,28 +202,28 @@
   },
   {
    "site": "Marca",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2020-12-18",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Mundo Deportivo",
    "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-14",
+   "oldest": "2020-12-18",
    "stop": "no older pages"
   },
   {
-   "site": "Sportacentrs",
-   "checked": 3,
+   "site": "Mundo Deportivo",
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 3,
+   "pages": 1,
+   "oldest": "2026-12-14",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Sportacentrs",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 2,
    "oldest": "2026-12-13",
    "stop": "reached articles checked before"
   },
@@ -238,8 +238,8 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 1,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-19",
@@ -284,10 +284,10 @@
   },
   {
    "site": "Z Krainy NBA",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-17",
    "stop": "reached articles checked before"
   },
@@ -302,7 +302,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 5,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -311,12 +311,12 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-19",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "El Correo",
@@ -437,16 +437,16 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 0,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-16",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "ONE",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -473,16 +473,16 @@
   },
   {
    "site": "Super Basket",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7f36e0e8fb30>, 'Conn",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-09",
+   "stop": "reached start date"
   },
   {
    "site": "Sportime",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -491,6 +491,352 @@
   }
  ],
  "items": [
+  {
+   "id": "96a7644ed98a",
+   "url": "https://basketnews.com/news-261567-2x-nba-all-star-comments-on-jared-butlers-departure-from-zvezda-i-am-feeling-sad.html#utm_medium=rss&utm_content=news",
+   "title": "2x NBA All-Star comments on Jared Butler's departure from Zvezda: 'I am feeling sad'",
+   "site": "BasketNews.com",
+   "country": "Serbia",
+   "published": "2026-12-19",
+   "found": "2026-12-19",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Or a 50€ PS Store card or a jersey of your choice!",
+    "or a 50€ PS Store card or a jersey!"
+   ],
+   "amounts": [
+    "50€"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 27/28 (1), 26/27 (5), 25/26 (7)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Jared Butler",
+     "sheet": [
+      "27/28 KK Crvena zvezda: 2,500,000 €",
+      "26/27 KK Crvena zvezda: 2,500,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "448db574a8f0",
+   "url": "https://www.eurohoops.net/tr/heba-tr/2052409/panathinaikostan-baskan-adayina-agir-suclama-hakeme-rusvet-veriyor/",
+   "title": "Panathinaikos’tan Başkan Adayına Ağır Suçlama: “Hakeme Rüşvet Veriyor”",
+   "site": "Eurohoops TR",
+   "country": "Greece",
+   "published": "2026-12-19",
+   "found": "2026-12-19",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Kendisini tutuklu bulunan eski yönetimden “bağımsız” olarak tanıtan Delimbaltadakis’in Nafpaktos’taki otelinin, görev süresi boyunca eski federasyon başkanı Vangelis Liolios tarafından 450 bin 517 euroya satın alındığı hatırlatıldı."
+   ],
+   "amounts": [
+    "450 bin",
+    "517 euroya"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Panathinaikos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "99/00: salary budget 9,225,943 €",
+      "26/27: budget 64,000,000 €, salary budget 52,600,000 €",
+      "25/26: budget 50,000,000 €, salary budget 39,420,000 €",
+      "player rows: 99/00 (14), 98/99 (3), 97/98 (2)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "ad41bfd56da9",
+   "url": "https://www.eurohoops.net/tr/nba-news-tr/2052382/nbade-en-cok-para-kaybettiren-7-sakatlik/",
+   "title": "NBA’de En Çok Para Kaybettiren 7 Sakatlık",
+   "site": "Eurohoops TR",
+   "country": "USA",
+   "published": "2026-12-19",
+   "found": "2026-12-19",
+   "type": [
+    "Budget",
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "butce",
+    "dolar",
+    "maas",
+    "milyon",
+    "sozlesme",
+    "sum of money"
+   ],
+   "snippets": [
+    "Aynı zamanda gelecek yaz kendi takımlarıyla sözleşme uzatma hakkı kazandıklarında, 100 milyon doların üzerinde garanti paraya mal olabilir.",
+    "Kalça sakatlığını yaşadığında Thomas, ligin en iyi fiyat-performans sözleşmesine dönüşen dört yıllık, 27 milyon dolarlık anlaşmasının üçüncü sezonundaydı.",
+    "Bunun yerine Thomas, 2018-19 ile 2023-24 yılları arasındaki NBA sözleşmelerinden toplamda 6 milyon dolardan daha az kazandı."
+   ],
+   "amounts": [
+    "100 milyon",
+    "27 milyon",
+    "136,9 milyon",
+    "177,3 milyon",
+    "131,4 milyon",
+    "6 milyon",
+    "5,3 milyon",
+    "14 milyon"
+   ],
+   "seasons": [
+    "26/27",
+    "16/17",
+    "18/19",
+    "23/24",
+    "21/22"
+   ],
+   "teams": [
+    {
+     "name": "Orlando Magic",
+     "country": "USA",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 21/22 (1)"
+     ]
+    },
+    {
+     "name": "Orleans Loiret Basket",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 7,131,000 €, salary budget 1,950,000 €",
+      "25/26: budget 5,254,000 €, salary budget 1,385,000 €",
+      "24/25: budget 4,839,000 €, salary budget 1,243,000 €",
+      "player rows: 25/26 (10), 24/25 (11), 23/24 (12)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "b20ec012e553",
+   "url": "https://www.sdna.gr/mpasket/1498304_apohairetise-ton-erythro-astera-o-mpatler-kai-paei-hapoel-tel-abib-pic",
+   "title": "Αποχαιρέτησε τον Ερυθρό Αστέρα ο Μπάτλερ και… πάει Χάποελ Τελ Αβίβ (pic)",
+   "site": "SDNA",
+   "country": "Greece",
+   "published": "2026-12-19",
+   "found": "2026-12-19",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "δολαρι",
+    "εκατομμυρ"
+   ],
+   "snippets": [
+    "Ο Αμερικανός γκαρντ, ο οποίος έχει ήδη συμφωνήσει με την ισραηλινή ομάδα, με τον Ερυθρό Αστέρα να βάζει στα ταμεία του 1 εκατομμύριο δολάρια , δημοσίευσε στα social media του πολλές από τις στιγμές του με τους «ερυθρόλευκους» του Βελιγραδίου."
+   ],
+   "amounts": [
+    "1 εκατομμύριο"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "c12c2cb078d6",
+   "url": "https://www.sdna.gr/mpasket/1498301_ametanoitos-o-delimpaltadakis-oyte-koybenta-gia-tis-kataggelies-ametakinitoi-stis",
+   "title": "Αμετανόητος ο Δελημπαλταδάκης, ούτε κουβέντα για τις καταγγελίες: «Αμετακίνητοι στις θέσεις μας, δεν απαντάμε σε τοξικότητα και συκοφαντίες»",
+   "site": "SDNA",
+   "country": "Greece",
+   "published": "2026-12-19",
+   "found": "2026-12-19",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "αποδοχ"
+   ],
+   "snippets": [
+    "Στην τελική ευθεία για τις εκλογές της ΕΟΚ, όλοι οι ασχολούμενοι με το μπάσκετ έχουν κατανοήσει τη δυναμική και την αποδοχή του συνδυασμού «ΟΡΑΜΑ»."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "78f08b77feca",
+   "url": "https://www.sdna.gr/mpasket/1498293_treis-ladi-treis-xydi-bgazei-neo-proedro-i-eok",
+   "title": "Τρεις το LADI, τρεις το ξύδι, βγάζει νέο πρόεδρο η ΕΟΚ",
+   "site": "SDNA",
+   "country": "Greece",
+   "published": "2026-12-19",
+   "found": "2026-12-19",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "εκατομμυρ"
+   ],
+   "snippets": [
+    "Μία στο εκατομμύριο αν κάτι πάει να στραβώσει, θα χρησιμοποιηθούν μερικοί τενεκέδες επιπλέον για να έχουν ανατροπή όπως στις βουλευτικές εκλογές του 2000."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "ec1e84fe973e",
+   "url": "https://www.sport24.gr/basket/delimpaltadakis-kapoioi-diavlepontas-tin-eperxomeni-itta-tou-ipopsifiou-tous-stis-ekloges-tis-eok-epelexan-toxikotita-kai-sikofanties/",
+   "title": "Δελημπαλταδάκης: \"Κάποιοι διαβλέποντας την επερχόμενη ήττα του υποψηφίου τους στις εκλογές της ΕΟΚ επέλεξαν τοξικότητα και συκοφαντίες\"",
+   "site": "Sport24",
+   "country": "Greece",
+   "published": "2026-12-19",
+   "found": "2026-12-19",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "αποδοχ"
+   ],
+   "snippets": [
+    "“Στην τελική ευθεία για τις εκλογές της ΕΟΚ, όλοι οι ασχολούμενοι με το μπάσκετ έχουν κατανοήσει τη δυναμική και την αποδοχή του συνδυασμού «ΟΡΑΜΑ»."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "6de371f1dbd5",
+   "url": "https://www.gazzetta.gr/basketball/basket-league/2596519/delimpaltadakis-oi-apantiseis-tha-dothoyn-thesmika-kai-dikastika",
+   "title": "Δελημπαλταδάκης: «Οι απαντήσεις θα δοθούν θεσμικά και δικαστικά, προέχει να αφήσει πίσω το μπάσκετ όσα μας πληγώνουν»",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-12-19",
+   "found": "2026-12-19",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "αποδοχ"
+   ],
+   "snippets": [
+    "Στην τελική ευθεία για τις εκλογές της ΕΟΚ, όλοι οι ασχολούμενοι με το μπάσκετ έχουν κατανοήσει τη δυναμική και την αποδοχή του συνδυασμού «ΟΡΑΜΑ»."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "3d0793bf3efa",
+   "url": "https://www.gazzetta.gr/basketball/euroleague/2596502/olympiakos-sygnomi-tailer-alla-poia-omada-tha-se-parei-sobara",
+   "title": "Ολυμπιακός: Συγνώμη Τάιλερ, αλλά ποια ομάδα θα σε πάρει σοβαρά;",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-12-19",
+   "found": "2026-12-19",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "αποδοχ"
+   ],
+   "snippets": [
+    "Το ότι ο Καλιφορνέζος guard έχει μία «ηγεμονική» πρόταση στα χέρια του και φέρεται να λειτουργεί εκ του ασφαλώς, γνωρίζοντας τον επόμενο σταθμό της καριέρας του και μάλιστα με υπερδιπλασιασμό των αποδοχών του, δεν σημαίνει ότι οι πράξεις και η συνολική του προσέγγιση δεν έχουν ήδη αντίκτυπο στο π…"
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "8a466e1fd3fa",
+   "url": "https://basketballsphere.com/en/jasikevicius-wade-baldwin-fenerbahce-absence/",
+   "title": "Sarunas Jasikevicius backs Wade Baldwin's decision",
+   "site": "Basketball Sphere",
+   "country": "",
+   "published": "2026-12-19",
+   "found": "2026-12-19",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "The 30-year-old has averaged 11.9 points, 4.4 assists and 3.2 rebounds across 17 EuroLeague appearances this season, making his availability important to Sarunas Jasikevicius as the campaign progresses."
+   ],
+   "amounts": [
+    "17 EuroLeague"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [],
+   "players": [
+    {
+     "name": "Šarūnas Jasikevičius",
+     "sheet": [
+      "99/00 KK Olimpija: 120,000 €",
+      "98/99 Rytas Vilnius: 63,700 €",
+      "25/26 Fenerbahce Istanbul: 1,000,000 €",
+      "22/23 FC Barcelona Basquet: 1,200,000 €"
+     ]
+    },
+    {
+     "name": "Wade Baldwin",
+     "sheet": [
+      "25/26 Fenerbahce Istanbul: 2,200,000 €",
+      "24/25 Fenerbahce Istanbul: 2,000,000 €",
+      "23/24 Maccabi Tel Aviv: 1,350,000 €",
+      "22/23 Maccabi Tel Aviv: 1,200,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "fa05f5bf9b3b",
    "url": "https://www.eurohoops.net/en/euroleague/2052315/chris-jones-round-18-mvp-euroleague/",
