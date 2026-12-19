@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:51+00:00",
+ "updated": "2026-12-19T02:50+00:00",
  "warnings": [],
  "run": [
   {
@@ -28,7 +28,7 @@
    "pages": 1,
    "oldest": "2026-12-18",
    "stop": "no older pages",
-   "skipped_nba": 2
+   "skipped_nba": 1
   },
   {
    "site": "Krepsinis.net",
@@ -140,10 +140,10 @@
   },
   {
    "site": "SDNA",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-18",
    "stop": "reached articles checked before"
   },
@@ -239,13 +239,12 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-18",
-   "stop": "reached articles checked before",
-   "skipped_gambling": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket.zoznam.sk",
@@ -305,10 +304,10 @@
    "site": "Sporx",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
+   "error": "HTTPSConnectionPool(host='www.sporx.com', port=443): Read timed out. (read timeout=10)",
+   "pages": 0,
    "oldest": "",
-   "stop": "reached articles checked before"
+   "stop": "page 1 failed: HTTPSConnectionPool(host='www.sporx.com', port=443): Read timed out. (read timeo"
   },
   {
    "site": "Walla Sport",
