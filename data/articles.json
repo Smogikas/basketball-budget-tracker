@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T02:50+00:00",
+ "updated": "2026-12-19T03:49+00:00",
  "warnings": [],
  "run": [
   {
@@ -22,7 +22,7 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -77,12 +77,12 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-17",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basket Dergisi",
@@ -104,10 +104,10 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-18",
    "stop": "reached articles checked before"
   },
@@ -140,7 +140,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -304,10 +304,10 @@
    "site": "Sporx",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='www.sporx.com', port=443): Read timed out. (read timeout=10)",
-   "pages": 0,
+   "error": "",
+   "pages": 1,
    "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='www.sporx.com', port=443): Read timed out. (read timeo"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Walla Sport",
@@ -419,7 +419,7 @@
   },
   {
    "site": "Cronica Global Palco",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -446,12 +446,12 @@
   },
   {
    "site": "ONE",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-07",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Ynet sport",
