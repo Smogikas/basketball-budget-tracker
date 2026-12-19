@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-19T18:35+00:00",
+ "updated": "2026-12-19T19:34+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 2,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -27,11 +27,12 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Krepsinis.net",
-   "checked": 2,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -40,16 +41,16 @@
   },
   {
    "site": "15min 24sek",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "PianetaBasket",
-   "checked": 2,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -67,30 +68,30 @@
   },
   {
    "site": "Sport5",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-19",
+   "stop": "no older pages"
   },
   {
    "site": "Basketfaul",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-18",
-   "stop": "reached articles checked before"
+   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7fb73031e300>, 'C",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
   },
   {
    "site": "TrendBasket",
@@ -112,7 +113,7 @@
   },
   {
    "site": "Eurohoops GR",
-   "checked": 4,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -130,7 +131,7 @@
   },
   {
    "site": "Athletiko",
-   "checked": 9,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -139,8 +140,8 @@
   },
   {
    "site": "SDNA",
-   "checked": 7,
-   "found": 0,
+   "checked": 5,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-18",
@@ -148,7 +149,7 @@
   },
   {
    "site": "Sport24",
-   "checked": 6,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -157,7 +158,7 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 17,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 3,
@@ -166,17 +167,17 @@
   },
   {
    "site": "Telesport",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-12-18",
+   "pages": 2,
+   "oldest": "2026-12-19",
    "stop": "reached articles checked before"
   },
   {
    "site": "Mozzart Sport",
-   "checked": 1,
-   "found": 0,
+   "checked": 2,
+   "found": 2,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
@@ -202,12 +203,12 @@
   },
   {
    "site": "Marca",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Mundo Deportivo",
@@ -216,36 +217,34 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "no older pages"
   },
   {
    "site": "Sportacentrs",
-   "checked": 4,
-   "found": 1,
+   "checked": 5,
+   "found": 0,
    "error": "",
    "pages": 3,
-   "oldest": "2026-12-13",
+   "oldest": "2026-12-14",
    "stop": "reached articles checked before"
   },
   {
    "site": "Bild Basketball",
-   "checked": 4,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball Sphere",
-   "checked": 4,
-   "found": 2,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-19",
-   "stop": "reached articles checked before",
-   "skipped_gambling": 2
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket.zoznam.sk",
@@ -258,21 +257,21 @@
   },
   {
    "site": "Dnevnik.si",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-19",
+   "stop": "no older pages"
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-19",
+   "stop": "no older pages"
   },
   {
    "site": "Basketball.hr",
@@ -294,16 +293,16 @@
   },
   {
    "site": "SportoweFakty",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Sporx",
-   "checked": 8,
+   "checked": 12,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -384,12 +383,12 @@
   },
   {
    "site": "Basket Europe",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Palco23",
@@ -429,21 +428,21 @@
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "LRT sportas",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-16",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "ONE",
@@ -451,8 +450,8 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-07",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Ynet sport",
@@ -476,22 +475,187 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-09",
-   "stop": "reached start date"
+   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7fb7287d8da0>, 'Conn",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
   },
   {
    "site": "Sportime",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   }
  ],
  "items": [
+  {
+   "id": "3356a0885ee4",
+   "url": "https://basketnews.com/news-261586-okc-suffer-another-major-injury-setback-with-devastating-ajay-mitchell-update.html#utm_medium=rss&utm_content=news",
+   "title": "OKC suffer another major injury setback with devastating Ajay Mitchell update",
+   "site": "BasketNews.com",
+   "country": "USA",
+   "published": "2026-12-19",
+   "found": "2026-12-19",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Or a 50€ PS Store card or a jersey of your choice!",
+    "or a 50€ PS Store card or a jersey!"
+   ],
+   "amounts": [
+    "50€"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "Charlotte Hornets",
+     "country": "USA",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 21/22 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "59e31c3ed912",
+   "url": "https://www.sdna.gr/mpasket/1498452_bomba-megatonon-stis-ekloges-tis-eok-mas-dorodokisan-me-504-eyro-gia-na-psifisoyme",
+   "title": "Βόμβα μεγατόνων στις εκλογές της ΕΟΚ: «Μας δωροδόκησαν με 504 ευρώ για να ψηφίσουμε Δελημπαλταδάκη», καταγγέλει ο ΑΣ Λοκρός Αταλάντης!",
+   "site": "SDNA",
+   "country": "Greece",
+   "published": "2026-12-19",
+   "found": "2026-12-19",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "ευρω"
+   ],
+   "snippets": [
+    "Τινάζει στον αέρα τις εκλογές της ΕΟΚ και την υποψηφιότητα Δελημπαλταδάκη το σωματείο της Αταλάντης αφού επιβεβαιώνει απόλυτα τους ισχυρισμούς του Παναθηναϊκού για δωροδοκία από τον Δελημπαλταδάκη μέσω… τραπέζης με έμβασμα 504 ευρώ!",
+    "Κάποιοι πιστεύουν ότι με 500 ευρώ μπορούν να μας εξαγοράσουν.",
+    "Για είναι απολύτως πειστικοί, έσπευσαν να καταθέσουν στις 7.12.2026 το ποσό των 504 ευρώ στο λογαριασμό του σωματείου μου."
+   ],
+   "amounts": [
+    "504 ευρώ",
+    "500 ευρώ"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "6f3855692720",
+   "url": "https://www.mozzartsport.com/kosarka/vesti/itudis-otisao-micic-procvetao-hapoel-prekinuo-seriju-poraza-skariolo-sve-pratio/561753",
+   "title": "Itudis otišao, Micić procvetao: Hapoel prekinuo seriju poraza, Skariolo sve pratio | Mozzart Sport",
+   "site": "Mozzart Sport",
+   "country": "Serbia",
+   "published": "2026-12-19",
+   "found": "2026-12-19",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "budzet"
+   ],
+   "snippets": [
+    "Imao je Hapoel pred sobom ozbiljnog protivnika, bez obzira na razliku u kvalitetu i budžetima dva kluba."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [
+    {
+     "name": "Tomer Ginat",
+     "sheet": [
+      "26/27 Hapoel Tel Aviv: 968,000 €",
+      "25/26 Hapoel Tel Aviv: 850,000 €",
+      "24/25 Hapoel Tel Aviv: 460,000 €",
+      "23/24 Hapoel Tel Aviv: 198,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "70e1b1208dba",
+   "url": "https://www.mozzartsport.com/kosarka/vesti/novi-4x10-batlerov-iznueni-odlazak-dzonsov-mvp-ples-i-penjarojin-atinski-bes/561751",
+   "title": "Novi 4x10: Batlerov iznuđeni odlazak, Džonsov MVP ples i Penjarojin atinski bes | Mozzart Sport",
+   "site": "Mozzart Sport",
+   "country": "USA",
+   "published": "2026-12-19",
+   "found": "2026-12-19",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "dolar",
+    "evra",
+    "milion",
+    "platama",
+    "sum of money",
+    "ugovor"
+   ],
+   "snippets": [
+    "Ovim transferom Crvena zvezda je rasteretila težak ugovor i obezbedila obeštećenje od milion dolara (oko 920.000 evra), dok u Izraelu tek sledi slaganje kockica u već popunjenoj bekovskoj liniji u kojoj su Vasilije Micić , Ilajdža Brajant i ostali.",
+    "Glavni finansijski dobitak za Denver je spuštanje ispod drugog ejrpona i ušteda od oko 55 miliona dolara na platama i porezu, ali uz osetan gubitak defanzivne čvrstine i pikova prve runde."
+   ],
+   "amounts": [
+    "920.000 evra",
+    "55 miliona"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Denver Nuggets",
+     "country": "USA",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 26/27 (1), 08/09 (1)"
+     ]
+    },
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 27/28 (1), 26/27 (5), 25/26 (7)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Vasilije Micič",
+     "sheet": [
+      "26/27 Hapoel Tel Aviv: 5,280,000 €",
+      "25/26 Hapoel Tel Aviv: 5,100,000 €",
+      "22/23 Anadolu Efes S.K.: 3,300,000 €",
+      "21/22 Anadolu Efes S.K.: 2,550,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "868be74928a4",
    "url": "https://basketnews.com/news-261584-guerschon-yabuseles-injury-situation-revealed-following-exit-vs-bayern.html#utm_medium=rss&utm_content=news",
@@ -2471,7 +2635,7 @@
       "98/99: budget 910,747 €",
       "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 27/28 (1), 26/27 (15), 25/26 (15)"
+      "player rows: 98/99 (9), 27/28 (1), 26/27 (15)"
      ]
     }
    ],
@@ -2667,7 +2831,7 @@
       "26/27: row exists, no amounts",
       "25/26: budget 4,500,000 €, salary budget 2,700,000 €",
       "24/25: budget 5,323,132 €, salary budget 3,700,000 €",
-      "player rows: 22/23 (1), 19/20 (1), 10/11 (1)"
+      "player rows: 22/23 (1), 19/20 (1), 16/17 (1)"
      ]
     },
     {
@@ -5543,7 +5707,7 @@
       "98/99: budget 910,747 €",
       "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 27/28 (1), 26/27 (15), 25/26 (15)"
+      "player rows: 98/99 (9), 27/28 (1), 26/27 (15)"
      ]
     }
    ],
@@ -5869,7 +6033,7 @@
       "98/99: budget 910,747 €",
       "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 27/28 (1), 26/27 (15), 25/26 (15)"
+      "player rows: 98/99 (9), 27/28 (1), 26/27 (15)"
      ]
     }
    ],
@@ -6468,7 +6632,7 @@
       "98/99: budget 910,747 €",
       "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 27/28 (1), 26/27 (15), 25/26 (15)"
+      "player rows: 98/99 (9), 27/28 (1), 26/27 (15)"
      ]
     }
    ],
@@ -7703,7 +7867,7 @@
       "98/99: budget 910,747 €",
       "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 27/28 (1), 26/27 (15), 25/26 (15)"
+      "player rows: 98/99 (9), 27/28 (1), 26/27 (15)"
      ]
     }
    ],
@@ -7761,7 +7925,7 @@
       "98/99: budget 910,747 €",
       "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 27/28 (1), 26/27 (15), 25/26 (15)"
+      "player rows: 98/99 (9), 27/28 (1), 26/27 (15)"
      ]
     }
    ],
@@ -8943,7 +9107,7 @@
       "98/99: budget 910,747 €",
       "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 27/28 (1), 26/27 (15), 25/26 (15)"
+      "player rows: 98/99 (9), 27/28 (1), 26/27 (15)"
      ]
     }
    ],
@@ -9634,7 +9798,7 @@
       "98/99: budget 910,747 €",
       "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 27/28 (1), 26/27 (15), 25/26 (15)"
+      "player rows: 98/99 (9), 27/28 (1), 26/27 (15)"
      ]
     }
    ],
@@ -9642,6 +9806,7 @@
     {
      "name": "Tomas Masiulis",
      "sheet": [
+      "98/99 Žalgiris Kaunas: 40,950 €",
       "25/26 Žalgiris Kaunas: 300,000 €",
       "07/08 Arka Gdynia: 300,000 €"
      ]
@@ -9729,7 +9894,7 @@
       "98/99: budget 910,747 €",
       "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 27/28 (1), 26/27 (15), 25/26 (15)"
+      "player rows: 98/99 (9), 27/28 (1), 26/27 (15)"
      ]
     }
    ],
