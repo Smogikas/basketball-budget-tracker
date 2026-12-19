@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-19T14:38+00:00",
+ "updated": "2026-12-19T15:37+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 6,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -13,44 +13,45 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "BasketNews.com",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-19",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Krepsinis.net",
    "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-18",
+   "oldest": "2026-12-19",
+   "stop": "no older pages",
+   "skipped_nba": 1
+  },
+  {
+   "site": "Krepsinis.net",
+   "checked": 3,
+   "found": 1,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-19",
    "stop": "no older pages"
   },
   {
    "site": "15min 24sek",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "PianetaBasket",
    "checked": 7,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-06",
@@ -67,16 +68,16 @@
   },
   {
    "site": "Sport5",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-19",
+   "stop": "no older pages"
   },
   {
    "site": "Basketfaul",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -85,11 +86,11 @@
   },
   {
    "site": "Basket Dergisi",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-12-18",
+   "pages": 2,
+   "oldest": "2026-12-07",
    "stop": "reached articles checked before"
   },
   {
@@ -121,7 +122,7 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -130,8 +131,8 @@
   },
   {
    "site": "Athletiko",
-   "checked": 14,
-   "found": 1,
+   "checked": 18,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-19",
@@ -139,7 +140,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 7,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -148,16 +149,16 @@
   },
   {
    "site": "Sport24",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-19",
+   "stop": "no older pages"
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 2,
+   "checked": 9,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -175,7 +176,7 @@
   },
   {
    "site": "Mozzart Sport",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -184,7 +185,7 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -202,17 +203,17 @@
   },
   {
    "site": "Marca",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 1,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-14",
@@ -220,8 +221,8 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 3,
-   "found": 0,
+   "checked": 4,
+   "found": 1,
    "error": "",
    "pages": 3,
    "oldest": "2026-12-14",
@@ -238,13 +239,13 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 4,
+   "checked": 17,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 3,
    "oldest": "2026-12-19",
    "stop": "reached articles checked before",
-   "skipped_gambling": 3
+   "skipped_gambling": 16
   },
   {
    "site": "Basket.zoznam.sk",
@@ -284,25 +285,25 @@
   },
   {
    "site": "Z Krainy NBA",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-17",
    "stop": "reached articles checked before"
   },
   {
    "site": "SportoweFakty",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sporx",
-   "checked": 5,
+   "checked": 10,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -311,7 +312,7 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 5,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -419,11 +420,11 @@
   },
   {
    "site": "Cronica Global Palco",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-09",
+   "oldest": "2026-12-10",
    "stop": "reached start date"
   },
   {
@@ -437,16 +438,16 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-16",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "ONE",
-   "checked": 4,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -455,12 +456,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Lucentum Blogging",
@@ -482,15 +483,196 @@
   },
   {
    "site": "Sportime",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   }
  ],
  "items": [
+  {
+   "id": "e546f59cafd6",
+   "url": "https://www.krepsinis.net/naujiena/r-kondrataviciaus-aukletiniai-triuskinanciai-perzenge-latvijos-taures-astuntfinali/355323",
+   "title": "R.Kondratavičiaus auklėtiniai triuškinančiai peržengė Latvijos taurės aštuntfinalį | Krepsinis.net",
+   "site": "Krepsinis.net",
+   "country": "Latvia",
+   "published": "2026-12-19",
+   "found": "2026-12-19",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "tukstan"
+   ],
+   "snippets": [
+    "Latvijoje dėl taurės grumiasi įvairaus lygio klubai, šio mačo šeimininkai – antrosios šalies lygos vidutiniokai, įsikūrę nė 4 tūkstančių gyventojų neturinčiame miestelyje."
+   ],
+   "amounts": [
+    "4 tūkst"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Rigas Zelli",
+     "country": "Latvia",
+     "sheet": [
+      "26/27: budget 2,500,000 €, salary budget 1,200,000 €",
+      "25/26: budget 950,000 €, salary budget 560,000 €",
+      "24/25: budget 750,000 €"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Martynas Varnas",
+     "sheet": [
+      "22/23 BC Šiauliai: 60,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "9031483c9995",
+   "url": "https://www.pianetabasket.com/olimpiadi/lolimpia-milano-inarrestabile-e-fa-il-bis-ad-istanbul",
+   "title": "L'Olimpia Milano inarrestabile e fa il bis ad Istanbul",
+   "site": "PianetaBasket",
+   "country": "Italy",
+   "published": "2026-12-19",
+   "found": "2026-12-19",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "milion"
+   ],
+   "snippets": [
+    "Domenica 24 agosto 2008, nella finale del torneo di basket dei Giochi Olimpici, Team USA e la Nazionale Spagnola offrirono a 11.083 fortunati in una sede di Pechino e a milioni di telespettatori di tu..."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Olimpia Milano",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 40,000,000 €, salary budget 25,000,000 €",
+      "25/26: budget 40,511,000 €, salary budget 26,000,000 €",
+      "24/25: budget 41,507,000 €, salary budget 25,230,000 €",
+      "player rows: 91/92 (1), 26/27 (7), 25/26 (11)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "e11a78acf6d0",
+   "url": "https://www.mundodeportivo.com/baloncesto/acb/20261219/1004264953/derbi-aroma-copero.html",
+   "title": "Un derbi con aroma copero",
+   "site": "Mundo Deportivo",
+   "country": "Spain",
+   "published": "2026-12-19",
+   "found": "2026-12-19",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "millon",
+    "sum of money"
+   ],
+   "snippets": [
+    "Nikola Jovic, tras renovar por 62 millones con los Miami Heat: \"Después de firmar, fueron los dos o tres meses más duros de mi vida."
+   ],
+   "amounts": [
+    "62 millones"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Basquet Coruna",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 5,870,000 €, salary budget 3,250,000 €",
+      "25/26: budget 3,300,000 €, salary budget 1,800,000 €",
+      "24/25: budget 5,200,000 €"
+     ]
+    },
+    {
+     "name": "Basquet Manresa",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 4,500,000 €, salary budget 3,000,000 €",
+      "25/26: budget 4,100,000 €, salary budget 2,800,000 €",
+      "24/25: budget 3,900,000 €, salary budget 2,700,000 €",
+      "player rows: 21/22 (1), 10/11 (1)"
+     ]
+    },
+    {
+     "name": "Bilbao Surne Basket",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 5,400,000 €, salary budget 2,390,000 €",
+      "25/26: budget 5,400,000 €, salary budget 2,392,576 €",
+      "24/25: budget 4,013,347 €, salary budget 2,155,000 €",
+      "player rows: 21/22 (1), 12/13 (1)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Juan Nunez",
+     "sheet": [
+      "26/27 FC Barcelona Basquet: 1,000,000 €",
+      "24/25 FC Barcelona Basquet: 690,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "7411ef513977",
+   "url": "http://sportacentrs.com/basketbols/damas/19122026-bagatie_atkal_raud_stambulas_superklubs_a",
+   "title": "Bagātie atkal raud: Stambulas superklubs atlaiž treneri un komandas simbolu",
+   "site": "Sportacentrs",
+   "country": "Turkey",
+   "published": "2026-12-19",
+   "found": "2026-12-19",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "budzet"
+   ],
+   "snippets": [
+    "“Galatasaray” sieviešu vienībai šosezon ir lielākais budžets kluba vēsturē."
+   ],
+   "amounts": [],
+   "seasons": [
+    "22/23"
+   ],
+   "teams": [
+    {
+     "name": "Galatasaray S.K.",
+     "country": "Turkey",
+     "sheet": [
+      "99/00: budget 1,913,800 €",
+      "97/98: budget 5,455,800 €",
+      "26/27: budget 12,099,291 €, salary budget 7,864,539 €",
+      "player rows: 26/27 (6), 25/26 (1), 24/25 (3)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "66431c76dfe1",
    "url": "https://www.athletiko.gr/i-emmoni-toy-komisarioy-toy-nba-me-tin-techniti-noimosyni-prokalei-antidraseis-123626",
