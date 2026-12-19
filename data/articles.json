@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:47+00:00",
+ "updated": "2026-12-19T06:17+00:00",
  "warnings": [],
  "run": [
   {
@@ -22,22 +22,21 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "Krepsinis.net",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "15min 24sek",
@@ -77,21 +76,21 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-17",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-18",
-   "stop": "reached articles checked before"
+   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7f6a0cca4f80>, 'C",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
   },
   {
    "site": "TrendBasket",
@@ -104,10 +103,10 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-18",
    "stop": "reached articles checked before"
   },
@@ -122,7 +121,7 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -131,7 +130,7 @@
   },
   {
    "site": "Athletiko",
-   "checked": 3,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -140,16 +139,16 @@
   },
   {
    "site": "SDNA",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-18",
    "stop": "reached articles checked before"
   },
   {
    "site": "Sport24",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -158,10 +157,10 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 3,
    "oldest": "2026-12-18",
    "stop": "reached articles checked before"
   },
@@ -311,8 +310,8 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 5,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
@@ -383,12 +382,12 @@
   },
   {
    "site": "Basket Europe",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-17",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Palco23",
@@ -428,12 +427,12 @@
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "LRT sportas",
@@ -441,13 +440,13 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-15",
+   "oldest": "2026-12-16",
    "stop": "no older pages"
   },
   {
    "site": "ONE",
-   "checked": 5,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-07",
@@ -455,11 +454,11 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 4,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-17",
+   "oldest": "2026-12-18",
    "stop": "no older pages"
   },
   {
@@ -475,10 +474,10 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-09",
-   "stop": "reached start date"
+   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7f6a0cd3fef0>, 'Conn",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
   },
   {
    "site": "Sportime",
@@ -491,6 +490,109 @@
   }
  ],
  "items": [
+  {
+   "id": "2c118b8d4570",
+   "url": "https://sports.walla.co.il/item/3879965",
+   "title": "עופר ינאי חשף: מועד החתימה של ג'ארד באטלר בהפועל תל אביב - וואלה ספורט",
+   "site": "Walla Sport",
+   "country": "Israel",
+   "published": "2026-12-19",
+   "found": "2026-12-19",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "שכר"
+   ],
+   "snippets": [
+    "ב\"ארנה ספורט\" ציינו כי השילוב בין שכרו הגבוה לקשיים הכלכליים של המועדון הפך את עזיבתו לפתרון ההגיוני היחיד."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "9a8ded4f9fd0",
+   "url": "https://www.basketeurope.com/espagne-un-budget-et-un-nombre-de-licencies-en-hausse/",
+   "title": "Espagne : Un budget et un nombre de licenciés en hausse",
+   "site": "Basket Europe",
+   "country": "Italy",
+   "published": "2026-12-19",
+   "found": "2026-12-19",
+   "type": [
+    "Budget",
+    "Amount"
+   ],
+   "keywords": [
+    "budget",
+    "euros",
+    "million",
+    "sum of money"
+   ],
+   "snippets": [
+    "Par ailleurs, hors subventions spécifiques du Conseil supérieur des sports (CSD) pour la Liga U et la Liga Femenina Endesa, 82 % du budget provient de ses fonds propres.",
+    "Ce championnat, qui se déroulera du 28 août au 16 septembre, dispose d'un budget estimé à 25 millions d'euros.",
+    "La Fédération espagnole de basketball (FEB) prévoit de clôturer l'année 2026 avec un chiffre d'affaires de 33,5 millions d'euros et un excédent de près d'un million d'euros."
+   ],
+   "amounts": [
+    "33,5 millions",
+    "7,5 millions",
+    "14 millions",
+    "25 millions"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Eurobasket Roma",
+     "country": "Italy",
+     "sheet": [
+      "19/20: budget 1,200,000 €",
+      "18/19: budget 1,428,000 €",
+      "17/18: budget 1,492,000 €"
+     ]
+    },
+    {
+     "name": "Real Madrid Baloncesto",
+     "country": "Spain",
+     "sheet": [
+      "97/98: budget 6,825,000 €",
+      "26/27: budget 67,200,000 €, salary budget 44,400,000 €",
+      "25/26: budget 61,600,000 €, salary budget 40,500,000 €",
+      "player rows: 97/98 (2), 96/97 (1), 94/95 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "3b811a2d3ef8",
+   "url": "https://www.one.co.il/Article/542152.html?ref=rss",
+   "title": "באטלר כבר נפרד, ינאי חשף מתי תושלם העסקה",
+   "site": "ONE",
+   "country": "Israel",
+   "published": "2026-12-19",
+   "found": "2026-12-19",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "שכר"
+   ],
+   "snippets": [
+    "בתקשורת הסרבית הסבירו כי ההחלטה להיפרד מהגארד נבעה בעיקר משיקולים כלכליים, בעקבות שכרו הגבוה והקשיים שאליהם נקלע המועדון."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "d3278929f2cd",
    "url": "https://www.eurohoops.net/en/nba-news/2052252/juan-nunez-nba-update-san-antonio-spurs-barcelona/",
