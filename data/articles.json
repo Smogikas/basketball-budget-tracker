@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-20T13:17+00:00",
+ "updated": "2026-12-20T14:16+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 1,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -22,20 +22,21 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 0,
-   "found": 0,
-   "error": "HTTP 403 for https://basketnews.com/news/rss",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://basketnews.com/news/rss"
-  },
-  {
-   "site": "Krepsinis.net",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-19",
+   "oldest": "2026-12-20",
+   "stop": "no older pages",
+   "skipped_nba": 2
+  },
+  {
+   "site": "Krepsinis.net",
+   "checked": 4,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-20",
    "stop": "no older pages"
   },
   {
@@ -49,7 +50,7 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -67,12 +68,12 @@
   },
   {
    "site": "Sport5",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-20",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketfaul",
@@ -87,10 +88,10 @@
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7f5eec9a3e30>, 'C",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-19",
+   "stop": "reached articles checked before"
   },
   {
    "site": "TrendBasket",
@@ -107,12 +108,12 @@
    "found": 0,
    "error": "",
    "pages": 2,
-   "oldest": "2026-12-18",
+   "oldest": "2026-12-19",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
-   "checked": 2,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -121,22 +122,21 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-19",
    "stop": "reached articles checked before"
   },
   {
    "site": "Athletiko",
-   "checked": 13,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-20",
-   "stop": "reached articles checked before",
-   "skipped_gambling": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "SDNA",
@@ -149,8 +149,8 @@
   },
   {
    "site": "Sport24",
-   "checked": 4,
-   "found": 0,
+   "checked": 3,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-20",
@@ -158,7 +158,7 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 9,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -167,10 +167,10 @@
   },
   {
    "site": "Telesport",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-19",
    "stop": "reached articles checked before"
   },
@@ -186,7 +186,7 @@
   {
    "site": "Meridian Sport",
    "checked": 2,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-18",
@@ -203,26 +203,26 @@
   },
   {
    "site": "Marca",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-16",
+   "stop": "no older pages"
   },
   {
    "site": "Sportacentrs",
    "checked": 3,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 3,
    "oldest": "2026-12-15",
@@ -230,12 +230,12 @@
   },
   {
    "site": "Bild Basketball",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-18",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-19",
+   "stop": "no older pages"
   },
   {
    "site": "Basketball Sphere",
@@ -244,17 +244,16 @@
    "error": "",
    "pages": 2,
    "oldest": "2026-12-20",
-   "stop": "reached articles checked before",
-   "skipped_gambling": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket.zoznam.sk",
    "checked": 0,
    "found": 0,
-   "error": "HTTP 403 for https://basket.zoznam.sk/feed/",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://basket.zoznam.sk/feed/"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-10",
+   "stop": "reached start date"
   },
   {
    "site": "Dnevnik.si",
@@ -267,12 +266,12 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-20",
+   "stop": "no older pages"
   },
   {
    "site": "Basketball.hr",
@@ -303,7 +302,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 8,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -313,7 +312,7 @@
   {
    "site": "Walla Sport",
    "checked": 2,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-20",
@@ -384,12 +383,12 @@
   },
   {
    "site": "Basket Europe",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Palco23",
@@ -429,12 +428,12 @@
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "LRT sportas",
@@ -447,8 +446,8 @@
   },
   {
    "site": "ONE",
-   "checked": 7,
-   "found": 0,
+   "checked": 11,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-07",
@@ -456,12 +455,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Lucentum Blogging",
@@ -476,14 +475,14 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7f5ed8ade5a0>, 'Conn",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-09",
+   "stop": "reached start date"
   },
   {
    "site": "Sportime",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -492,6 +491,94 @@
   }
  ],
  "items": [
+  {
+   "id": "ce70b9812912",
+   "url": "https://www.sport24.gr/basket/fournie-to-sigouro-einai-oti-tha-aposirtho-ston-olimpiako/",
+   "title": "Φουρνιέ: \"Το σίγουρο είναι ότι θα αποσυρθώ στον Ολυμπιακό\"",
+   "site": "Sport24",
+   "country": "Greece",
+   "published": "2026-12-20",
+   "found": "2026-12-20",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "χιλιαδ"
+   ],
+   "snippets": [
+    "Παράλληλα, θυμήθηκε τη μαγική βραδιά της κατάκτησης της EuroLeague, περιγράφοντας το πανηγυρικό κλίμα που επικράτησε μετά τον τελικό, αλλά και την αποθεωτική υποδοχή που επιφύλαξαν χιλιάδες φίλοι του Ολυμπιακού στην ομάδα στο Δημοτικό Θέατρο Πειραιά."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [
+    {
+     "name": "Evan Fournier",
+     "sheet": [
+      "26/27 Olympiacos B.C.: 3,000,000 €",
+      "25/26 Olympiacos B.C.: 3,000,000 €",
+      "24/25 Olympiacos B.C.: 2,000,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "48eeb91f8711",
+   "url": "https://www.one.co.il/Article/542287.html?ref=rss",
+   "title": "ארגון השחקנים יפנה בבקשה לפירוק הפועל חיפה",
+   "site": "ONE",
+   "country": "Israel",
+   "published": "2026-12-20",
+   "found": "2026-12-20",
+   "type": [
+    "Budget",
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "מיליון",
+    "משכורת",
+    "שכר",
+    "שקל",
+    "תקציב"
+   ],
+   "snippets": [
+    "כזכור, האדומים מהכרמל מצויים במשבר כלכלי חריף , כאשר השחקנים והצוות המקצועי לא קיבלו את שכר חודש נובמבר וגם את מרבית שכר חודש אוקטובר, כאשר ישנם שחקנים שגם מספטמבר עוד חייבים להם חלק מהכסף.",
+    "התקציב שבנינו בקיץ נבנה מתוך אחריות ולאחר מחשבה עמוקה ובחינת כלל גורמי ההכנסות, הן מספונסרים והן מגופי מדינה ובניית תקציב מאפשר על פי הכנסות  שמתקבלות לאורך העונה כולה”.",
+    "שינויים שלא מאפשרים לנו לעמוד בתקציב שרצינו."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "5273ff6a67b2",
+   "url": "https://www.ynet.co.il/sport/israelibasketball/article/ry0t2ihwqx",
+   "title": "חצי מיליון שקל עד מחר: הפועל חיפה בכדורסל בסכנת הפסקת פעילות",
+   "site": "Ynet sport",
+   "country": "Israel",
+   "published": "2026-12-20",
+   "found": "2026-12-20",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "מיליון",
+    "שקל"
+   ],
+   "snippets": [],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "7a351a774364",
    "url": "https://meridiansport.rs/kosarka/napoli-uveren-da-postaje-deo-evrolige-hapoel-aris-nikakav-problem/",
