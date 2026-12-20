@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T03:27+00:00",
+ "updated": "2026-12-20T04:26+00:00",
  "warnings": [],
  "run": [
   {
@@ -78,28 +78,28 @@
    "site": "Basketfaul",
    "checked": 0,
    "found": 0,
-   "error": "HTTP 403 for https://basketfaul.com.tr/sitemap-news.xml",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://basketfaul.com.tr/sitemap-news.xml"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-18",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7f467cc50080>, 'C",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-18",
+   "stop": "reached articles checked before"
   },
   {
    "site": "TrendBasket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='trendbasket.net', port=443): Read timed out. (read timeout=10)",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='trendbasket.net', port=443): Read timed out. (read tim"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-11-28",
+   "stop": "reached start date"
   },
   {
    "site": "Eurohoops EN",
@@ -170,8 +170,8 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "oldest": "2026-12-19",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Mozzart Sport",
@@ -188,8 +188,8 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "oldest": "2026-12-18",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Encestando",
@@ -238,12 +238,13 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "pages": 2,
+   "oldest": "2026-12-19",
+   "stop": "reached articles checked before",
+   "skipped_gambling": 1
   },
   {
    "site": "Basket.zoznam.sk",
@@ -310,21 +311,21 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-20",
+   "stop": "no older pages"
   },
   {
    "site": "El Correo",
    "checked": 0,
    "found": 0,
-   "error": "HTTP 403 for https://www.elcorreo.com/rss/2.0/?section=deportes/baloncesto",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://www.elcorreo.com/rss/2.0/?section=deportes/baloncesto"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-05-20",
+   "stop": "reached start date"
   },
   {
    "site": "Gigantes",
@@ -402,18 +403,18 @@
    "site": "MaxiBasket",
    "checked": 0,
    "found": 0,
-   "error": "HTTP 503 for https://maxibasket.fr/feed/",
-   "pages": 0,
-   "oldest": "",
-   "stop": "site asked to slow down on page 1 (continues next run)"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-11-30",
+   "stop": "reached start date"
   },
   {
    "site": "Cronica Vasca",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
-   "oldest": "2026-08-26",
+   "oldest": "2026-08-29",
    "stop": "reached start date"
   },
   {
@@ -474,10 +475,10 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7f467cb90e00>, 'Conn",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-09",
+   "stop": "reached start date"
   },
   {
    "site": "Sportime",
@@ -490,6 +491,85 @@
   }
  ],
  "items": [
+  {
+   "id": "fe2d8e11d2c4",
+   "url": "https://cronicavasca.elespanol.com/deportes/20261220/baskonia-dispara-coste-plantilla-ejercicio-numeros-rojos/1003742821633_0.html",
+   "title": "El Baskonia dispara su coste de plantilla un 41% en tres años y suma otro ejercicio en números rojos",
+   "site": "Cronica Vasca",
+   "country": "Germany",
+   "published": "2026-12-20",
+   "found": "2026-12-20",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euros",
+    "millon",
+    "sum of money"
+   ],
+   "snippets": [
+    "Con la llegada de Pablo Laso a los banquillos, el coste de la plantilla aumentó 3 millones de euros, mientras que con el aterrizaje de Galbiati, tan solo fue de 700.000 euros más Más información: El Baskonia desembolsa en un año casi un millón de euros por el despido de sus dos últimos técnicos",
+    "Según detalla El Correo, en 2022, algo más de 7,5 millones de euros iban destinados a la plantilla, pero las renovaciones y, sobre todo, el cambio de 'cromos' con nuevos jugadores ha hecho que, a escasos días para finalizar 2026, esa cifra haya ascendido a 12 millones .",
+    "Para ponerlo en perspectiva histórica, el Baskonia que llegó a la Final Four de Berlín 2016 con Perasovic costó 6,5 millones"
+   ],
+   "amounts": [
+    "3 millones",
+    "700.000 euros",
+    "7,5 millones",
+    "12 millones",
+    "6,5 millones",
+    "4 millones",
+    "21,5 millones",
+    "599.278 euros"
+   ],
+   "seasons": [
+    "25/26"
+   ],
+   "teams": [
+    {
+     "name": "Alba Berlin",
+     "country": "Germany",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 11,420,000 €, salary budget 4,690,000 €",
+      "24/25: budget 12,830,000 €, salary budget 6,790,000 €",
+      "player rows: 25/26 (1), 23/24 (1), 22/23 (2)"
+     ]
+    },
+    {
+     "name": "CB San Pablo Burgos",
+     "country": "Spain",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 5,000,000 €, salary budget 3,000,000 €",
+      "23/24: budget 2,880,000 €"
+     ]
+    },
+    {
+     "name": "Saski Baskonia",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 23,000,000 €, salary budget 13,000,000 €",
+      "25/26: budget 17,000,000 €, salary budget 12,000,000 €",
+      "24/25: budget 16,000,000 €, salary budget 11,300,000 €",
+      "player rows: 26/27 (1), 25/26 (2), 24/25 (3)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Pablo Laso",
+     "sheet": [
+      "24/25 Saski Baskonia: 1,000,000 €",
+      "15/16 Real Madrid Baloncesto: 930,000 €",
+      "14/15 Real Madrid Baloncesto: 900,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false,
+   "relay": "El Correo"
+  },
   {
    "id": "5dcd08f8999c",
    "url": "https://www.sdna.gr/mpasket/1498531_exontotiki-poini-toy-nba-stoys-mpaks-gia-symbolaio-toy-gkari-trent-tzoynior",
