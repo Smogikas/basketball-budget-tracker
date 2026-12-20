@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:25+00:00",
+ "updated": "2026-12-20T06:24+00:00",
  "warnings": [],
  "run": [
   {
@@ -13,26 +13,27 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "BasketNews.com",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
-   "stop": "reached articles checked before"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Krepsinis.net",
    "checked": 1,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
@@ -49,7 +50,7 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -76,21 +77,21 @@
   },
   {
    "site": "Basketfaul",
+   "checked": 2,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-18",
+   "stop": "no older pages"
+  },
+  {
+   "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
    "stop": "reached articles checked before"
-  },
-  {
-   "site": "Basket Dergisi",
-   "checked": 0,
-   "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7f926e55d7c0>, 'C",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
   },
   {
    "site": "TrendBasket",
@@ -148,19 +149,19 @@
   },
   {
    "site": "Sport24",
-   "checked": 0,
-   "found": 0,
+   "checked": 3,
+   "found": 1,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-20",
+   "stop": "no older pages"
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-19",
    "stop": "reached articles checked before"
   },
@@ -170,8 +171,8 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "oldest": "2026-12-19",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Mozzart Sport",
@@ -188,8 +189,8 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "oldest": "2026-12-18",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Encestando",
@@ -202,12 +203,12 @@
   },
   {
    "site": "Marca",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Mundo Deportivo",
@@ -229,12 +230,12 @@
   },
   {
    "site": "Bild Basketball",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basketball Sphere",
@@ -242,8 +243,8 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "oldest": "2026-12-19",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket.zoznam.sk",
@@ -265,21 +266,21 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-20",
+   "stop": "no older pages"
   },
   {
    "site": "Basketball.hr",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
+   "error": "HTTPSConnectionPool(host='basketball.hr', port=443): Read timed out. (read timeout=10)",
+   "pages": 0,
    "oldest": "",
-   "stop": "reached articles checked before"
+   "stop": "page 1 failed: HTTPSConnectionPool(host='basketball.hr', port=443): Read timed out. (read timeo"
   },
   {
    "site": "Z Krainy NBA",
@@ -301,16 +302,16 @@
   },
   {
    "site": "Sporx",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-20",
+   "stop": "no older pages"
   },
   {
    "site": "Walla Sport",
-   "checked": 5,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -382,12 +383,12 @@
   },
   {
    "site": "Basket Europe",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Palco23",
@@ -427,25 +428,25 @@
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-19",
-   "stop": "no older pages"
-  },
-  {
-   "site": "LRT sportas",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-16",
+   "oldest": "2026-12-19",
    "stop": "reached articles checked before"
   },
   {
-   "site": "ONE",
+   "site": "LRT sportas",
    "checked": 2,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-16",
+   "stop": "no older pages"
+  },
+  {
+   "site": "ONE",
+   "checked": 8,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -454,7 +455,7 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -474,10 +475,10 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7f926e49e120>, 'Conn",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-09",
+   "stop": "reached start date"
   },
   {
    "site": "Sportime",
@@ -490,6 +491,91 @@
   }
  ],
  "items": [
+  {
+   "id": "81b5f07458aa",
+   "url": "https://www.krepsinis.net/naujiena/k-jakucionio-klubas-grieztai-nubaustas-uz-manipuliavima-kontraktais/355341",
+   "title": "K.Jakučionio klubas griežtai nubaustas už manipuliavimą kontraktais | Krepsinis.net",
+   "site": "Krepsinis.net",
+   "country": "Italy",
+   "published": "2026-12-20",
+   "found": "2026-12-20",
+   "type": [
+    "Budget",
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "algu",
+    "atlyginim",
+    "doleri",
+    "kontrakt",
+    "milijon",
+    "salar",
+    "salary cap",
+    "sum of money"
+   ],
+   "snippets": [
+    "Kasparo Jakučionio atstovaujamas Milvokio Bucks klubas įkliuvo nesąžiningai tvarkęs algų kepurės reikalus.",
+    "Kasparo Jakučionio atstovaujamas Milvokio „Bucks“ klubas įkliuvo nesąžiningai tvarkęs „algų kepurės“ reikalus.",
+    "BREAKING: The NBA has ruled the Milwaukee Bucks guilty of salary cap circumvention for an improper contract with Gary Trent Jr."
+   ],
+   "amounts": [
+    "22,5 milijono",
+    "$15",
+    "7,5 milijono",
+    "64 milijono"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Aquila Trento",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 7,000,000 €, salary budget 3,000,000 €",
+      "25/26: budget 6,222,222 €, salary budget 2,900,000 €",
+      "24/25: budget 5,910,000 €, salary budget 2,870,000 €",
+      "player rows: 25/26 (1), 24/25 (2), 16/17 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "40e1ca9df9b6",
+   "url": "https://www.sport24.gr/basket/to-nba-timorise-tous-baks-gia-paraviasi-tou-salary-cap-prostimo-15-ekat-dolarion-afairesi-dio-epilogon-sto-draft-kai-apokleismos-xorst-gia-mines/",
+   "title": "Το NBA τιμώρησε τους Μπακς: Πρόστιμο 15 εκατ. δολαρίων, αφαίρεση δύο επιλογων στο draft και αποκλεισμός Χορστ για μήνες",
+   "site": "Sport24",
+   "country": "Greece",
+   "published": "2026-12-20",
+   "found": "2026-12-20",
+   "type": [
+    "Budget",
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "salar",
+    "salary cap",
+    "sum of money",
+    "αποδοχ",
+    "συμβολαι"
+   ],
+   "snippets": [
+    "Το NBA τιμώρησε τους Μιλγουόκι Μπακς για παραβίαση του salary cap γύρω από την υπόθεση του Γκάρι Τρεντ Τζούνιορ.",
+    "Το NBA ανακοίνωσε την τιμωρία των Μιλγουόκι Μπακς για παραβίαση του salary cap στην υπόθεση του Γκάρι Τρεντ Τζούνιορ.",
+    "Τα “ελάφια” είχαν συνάψει συμφωνία με τον παίκτη τον Ιούνιο του 2025, προκειμένου ο ίδιος να υπογράψει ένα συμβόλαιο με μειωμένες αποδοχές και στη συνέχεια να βάλει την υπογραφή του σε ένα τετραετές με μεγαλύτερες, όταν οι Μπακς θα είχαν την οικονομική ευελιξία λόγω του salary cap."
+   ],
+   "amounts": [
+    "15 εκατ"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": true,
+   "in_sheet": false
+  },
   {
    "id": "fe2d8e11d2c4",
    "url": "https://cronicavasca.elespanol.com/deportes/20261220/baskonia-dispara-coste-plantilla-ejercicio-numeros-rojos/1003742821633_0.html",
