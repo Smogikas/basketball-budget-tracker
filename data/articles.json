@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-20T11:19+00:00",
+ "updated": "2026-12-20T12:18+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-20",
    "stop": "reached articles checked before"
   },
@@ -23,7 +23,7 @@
   {
    "site": "BasketNews.com",
    "checked": 1,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-20",
@@ -31,12 +31,12 @@
   },
   {
    "site": "Krepsinis.net",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "15min 24sek",
@@ -77,7 +77,7 @@
   {
    "site": "Basketfaul",
    "checked": 1,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
@@ -85,12 +85,12 @@
   },
   {
    "site": "Basket Dergisi",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7ffa94895e80>, 'C",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-07",
+   "stop": "reached articles checked before"
   },
   {
    "site": "TrendBasket",
@@ -103,16 +103,16 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-18",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -121,8 +121,8 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 1,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-19",
@@ -130,25 +130,26 @@
   },
   {
    "site": "Athletiko",
-   "checked": 3,
+   "checked": 8,
    "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-20",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_gambling": 1
   },
   {
    "site": "SDNA",
-   "checked": 4,
-   "found": 1,
+   "checked": 5,
+   "found": 0,
    "error": "",
-   "pages": 3,
+   "pages": 2,
    "oldest": "2026-12-19",
    "stop": "reached articles checked before"
   },
   {
    "site": "Sport24",
-   "checked": 1,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -157,16 +158,16 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 4,
+   "checked": 5,
    "found": 0,
    "error": "",
-   "pages": 3,
+   "pages": 2,
    "oldest": "2026-12-19",
    "stop": "reached articles checked before"
   },
   {
    "site": "Telesport",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -175,7 +176,7 @@
   },
   {
    "site": "Mozzart Sport",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -193,57 +194,58 @@
   },
   {
    "site": "Encestando",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-10",
+   "oldest": "2026-12-11",
    "stop": "reached start date"
   },
   {
    "site": "Marca",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Sportacentrs",
-   "checked": 0,
+   "checked": 4,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
+   "pages": 2,
+   "oldest": "2026-12-14",
+   "stop": "reached start date"
   },
   {
    "site": "Bild Basketball",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basketball Sphere",
-   "checked": 1,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-20",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_gambling": 1
   },
   {
    "site": "Basket.zoznam.sk",
@@ -301,7 +303,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 2,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -310,7 +312,7 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 2,
+   "checked": 3,
    "found": 1,
    "error": "",
    "pages": 1,
@@ -445,8 +447,8 @@
   },
   {
    "site": "ONE",
-   "checked": 1,
-   "found": 0,
+   "checked": 5,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-07",
@@ -458,7 +460,7 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-18",
+   "oldest": "2026-12-19",
    "stop": "no older pages"
   },
   {
@@ -474,22 +476,234 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7ffa94d63b00>, 'Conn",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-09",
+   "stop": "reached start date"
   },
   {
    "site": "Sportime",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   }
  ],
  "items": [
+  {
+   "id": "a7dff6d323ec",
+   "url": "https://basketnews.com/news-261608-six-potential-anthony-davis-trade-destinations-revealed.html#utm_medium=rss&utm_content=news",
+   "title": "Six potential Anthony Davis trade destinations revealed, per report",
+   "site": "BasketNews.com",
+   "country": "USA",
+   "published": "2026-12-20",
+   "found": "2026-12-20",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "earn",
+    "million",
+    "sum of money"
+   ],
+   "snippets": [
+    "The 33-year-old is earning $58.46 million this season and holds a $62.79 million player option for the 2027-28 campaign."
+   ],
+   "amounts": [
+    "$58.46 million",
+    "$62.79 million"
+   ],
+   "seasons": [
+    "27/28"
+   ],
+   "teams": [
+    {
+     "name": "Detroit Pistons",
+     "country": "USA",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 21/22 (1), 20/21 (1)"
+     ]
+    },
+    {
+     "name": "Illawarra Hawks",
+     "country": "Australia",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 3,700,000 €, salary budget 1,732,994 €",
+      "24/25: budget 3,600,000 €, salary budget 1,695,651 €"
+     ]
+    },
+    {
+     "name": "Washington Wizards",
+     "country": "USA",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 08/09 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "4b9f32190502",
+   "url": "https://www.eurohoops.net/tr/euroleague-tr/2052727/besiktas-fuzulun-2026-27-sezonu-butcesi-aciklandi/",
+   "title": "Beşiktaş Fuzul’un 2026-27 Sezonu Bütçesi Açıklandı",
+   "site": "Eurohoops TR",
+   "country": "Turkey",
+   "published": "2026-12-20",
+   "found": "2026-12-20",
+   "type": [
+    "Budget",
+    "Amount"
+   ],
+   "keywords": [
+    "butce",
+    "euro",
+    "milyon",
+    "sum of money"
+   ],
+   "snippets": [
+    "Hal böyle olunca Erkek Basketbol şubesinin bütçesi de bir önceki yıla kıyasla ciddi bir artış gösterdi.",
+    "Uğur Fora, Beşiktaş’ın bu sezon için toplam bütçesinin 30 milyon euro olduğunu açıkladı:",
+    "Geçen yıl toplam bütçemiz 15 milyon euroyken gelirimiz ise 5 milyon euroydu."
+   ],
+   "amounts": [
+    "30 milyon",
+    "15 milyon",
+    "5 milyon",
+    "10 milyon"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "Besiktas J.K.",
+     "country": "Turkey",
+     "sheet": [
+      "99/00: budget 1,913,800 €",
+      "26/27: budget 20,000,000 €, salary budget 13,000,000 €",
+      "25/26: budget 10,260,000 €, salary budget 6,410,000 €",
+      "player rows: 26/27 (1), 25/26 (3), 24/25 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "e172f70eede9",
+   "url": "https://basketballsphere.com/en/valencia-tj-shorts-injury/",
+   "title": "Valencia worried as T.J. Shorts suffers injury setback",
+   "site": "Basketball Sphere",
+   "country": "Spain",
+   "published": "2026-12-20",
+   "found": "2026-12-20",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "After 18 EuroLeague rounds, the American guard is averaging 16.6 points, 2.2 rebounds and 5.7 assists per game, with an impressive performance index rating of 19.2."
+   ],
+   "amounts": [
+    "18 EuroLeague"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "Valencia Basket",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 48,000,000 €, salary budget 28,000,000 €",
+      "25/26: budget 44,300,000 €, salary budget 19,000,000 €",
+      "24/25: budget 26,950,000 €, salary budget 17,000,000 €",
+      "player rows: 26/27 (4), 25/26 (3), 24/25 (4)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "T.J. Shorts",
+     "sheet": [
+      "26/27 Valencia Basket: 2,200,000 €",
+      "25/26 Panathinaikos B.C.: 2,100,000 €",
+      "24/25 Paris Basketball: 450,000 €",
+      "23/24 Paris Basketball: 340,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "315e31b372a5",
+   "url": "https://sports.walla.co.il/item/3880110",
+   "title": "המתחרה על הכרטיס ליורוליג: \"הפועל ירושלים היא לא בעיה\" - וואלה ספורט",
+   "site": "Walla Sport",
+   "country": "Israel",
+   "published": "2026-12-20",
+   "found": "2026-12-20",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "יורו",
+    "מיליון"
+   ],
+   "snippets": [
+    "במקרה שנאפולי תתקבל למפעל, היא תידרש להשקיע בין ארבעה לחמישה מיליון יורו בשדרוג האולם הנוכחי שלה."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "d80ca31a8cea",
+   "url": "https://www.one.co.il/Article/542270.html?ref=rss",
+   "title": "\"לא ברור אם נצליח לעמוד בתשלום של כחצי מיליון\"",
+   "site": "ONE",
+   "country": "Israel",
+   "published": "2026-12-20",
+   "found": "2026-12-20",
+   "type": [
+    "Budget",
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "מיליון",
+    "משכורת",
+    "שכר",
+    "שקל",
+    "תקציב"
+   ],
+   "snippets": [
+    "כזכור, האדומים מהכרמל לא עמדו במלוא תשלומי השכר של חודש אוקטובר, כשגם משכורות חודש נובמבר לא שולמו לשחקנים ולאנשי הצוות.",
+    "\"התקציב שבנינו בקיץ נבנה מתוך אחריות ולאחר מחשבה עמוקה ובחינת כלל גורמי ההכנסות, הן מספונסרים והן מגופי מדינה, ובניית תקציב מאפשר על פי הכנסות שמתקבלות לאורך העונה כולה.",
+    "שינויים שלא מאפשרים לנו לעמוד בתקציב שרצינו."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "5fbedea771df",
    "url": "https://basketfaul.com.tr/turkiye/bsl/besiktas-yoneticisi-fora-gider-10-milyon-gelir-10-milyon-euro/",
