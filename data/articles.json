@@ -1,15 +1,16 @@
 {
- "updated": "2026-12-20T07:23+00:00",
+ "updated": "2026-12-20T08:22+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 3,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-19",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_nba": 2
   },
   {
    "site": "BasketNews.lt",
@@ -18,13 +19,12 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "no older pages"
   },
   {
    "site": "BasketNews.com",
-   "checked": 2,
-   "found": 1,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
@@ -32,8 +32,8 @@
   },
   {
    "site": "Krepsinis.net",
-   "checked": 4,
-   "found": 1,
+   "checked": 3,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
@@ -41,7 +41,7 @@
   },
   {
    "site": "15min 24sek",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -50,13 +50,12 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 6,
+   "checked": 10,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-07",
-   "stop": "reached start date",
-   "skipped_nba": 2
+   "stop": "reached start date"
   },
   {
    "site": "Israel Hayom",
@@ -69,12 +68,12 @@
   },
   {
    "site": "Sport5",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-20",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketfaul",
@@ -87,11 +86,11 @@
   },
   {
    "site": "Basket Dergisi",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-12-18",
+   "pages": 2,
+   "oldest": "2026-12-07",
    "stop": "reached articles checked before"
   },
   {
@@ -114,10 +113,10 @@
   },
   {
    "site": "Eurohoops GR",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-19",
    "stop": "reached articles checked before"
   },
@@ -127,23 +126,22 @@
    "found": 0,
    "error": "",
    "pages": 2,
-   "oldest": "2026-12-18",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
+   "oldest": "2026-12-19",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Athletiko",
-   "checked": 12,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-19",
    "stop": "reached articles checked before"
   },
   {
    "site": "SDNA",
-   "checked": 5,
-   "found": 1,
+   "checked": 2,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-19",
@@ -160,8 +158,8 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 2,
-   "found": 0,
+   "checked": 5,
+   "found": 1,
    "error": "",
    "pages": 3,
    "oldest": "2026-12-19",
@@ -178,12 +176,12 @@
   },
   {
    "site": "Mozzart Sport",
-   "checked": 0,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-20",
+   "stop": "no older pages"
   },
   {
    "site": "Meridian Sport",
@@ -215,24 +213,25 @@
   {
    "site": "Mundo Deportivo",
    "checked": 2,
-   "found": 1,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-15",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Sportacentrs",
-   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
+   "stop": "no older pages",
+   "skipped_nba": 1
+  },
+  {
+   "site": "Sportacentrs",
+   "checked": 4,
+   "found": 0,
+   "error": "",
+   "pages": 3,
+   "oldest": "2026-12-14",
    "stop": "reached articles checked before"
   },
   {
    "site": "Bild Basketball",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -241,12 +240,13 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 0,
+   "checked": 7,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-12-19",
-   "stop": "reached articles checked before"
+   "pages": 2,
+   "oldest": "2026-12-20",
+   "stop": "reached articles checked before",
+   "skipped_gambling": 5
   },
   {
    "site": "Basket.zoznam.sk",
@@ -255,16 +255,16 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-12-10",
-   "stop": "reached articles checked before"
+   "stop": "reached start date"
   },
   {
    "site": "Dnevnik.si",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-20",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Ekipa Svet24",
@@ -286,25 +286,27 @@
   },
   {
    "site": "Z Krainy NBA",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-18",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_nba": 2
   },
   {
    "site": "SportoweFakty",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-16",
-   "stop": "reached articles checked before"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Sporx",
-   "checked": 5,
+   "checked": 9,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -313,7 +315,7 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -385,13 +387,12 @@
   },
   {
    "site": "Basket Europe",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "no older pages"
   },
   {
    "site": "Palco23",
@@ -440,17 +441,17 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-16",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "ONE",
-   "checked": 7,
-   "found": 1,
+   "checked": 4,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-07",
@@ -458,7 +459,7 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -485,15 +486,46 @@
   },
   {
    "site": "Sportime",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   }
  ],
  "items": [
+  {
+   "id": "cd248ab2055e",
+   "url": "https://www.gazzetta.gr/basketball/nba/2596737/nba-baria-timoria-gia-toys-mpaks",
+   "title": "Πρόστιμο 15 εκατ. δολαρίων στους Μπακς για παραβίαση των κανονισμών, σε διαθεσιμότητα ο Τζον Χορστ!",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-12-20",
+   "found": "2026-12-20",
+   "type": [
+    "Budget",
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "salar",
+    "salary cap",
+    "αποδοχ",
+    "δολαρι"
+   ],
+   "snippets": [
+    "δολαρίων για παραβίαση του salary cap, σχετικά με την υπόθεση του Γκάρι Τρεντ Τζούνιορ.",
+    "δολαρίων για παραβίαση του salary cap , σχετικά με την υπόθεση του Γκάρι Τρεντ Τζούνιορ.",
+    "Η πρώην ομάδα του Γιάννη Αντετοκούνμπο είχε συνάψει συμφωνία με τον παίκτη τον Ιούνιο του 2025, προκειμένου ο ίδιος να υπογράψει ένα συμβόλαιο με μειωμένες αποδοχές και στη συνέχεια να βάλει την υπογραφή του σε ένα τετραετές με μεγαλύτερες, όταν οι Μπακς θα είχαν την οικονομική ευελιξία, λόγω του…"
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": true,
+   "in_sheet": false
+  },
   {
    "id": "f23126c8cebe",
    "url": "https://basketnews.com/news-261599-sergio-scariolo-hapoel-tel-aviv-contract.html#utm_medium=rss&utm_content=news",
