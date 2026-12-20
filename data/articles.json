@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-20T22:09+00:00",
+ "updated": "2026-12-20T23:08+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-20",
    "stop": "reached articles checked before"
   },
@@ -22,21 +22,22 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 0,
-   "found": 0,
-   "error": "HTTP 403 for https://basketnews.com/news/rss",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://basketnews.com/news/rss"
+   "checked": 3,
+   "found": 1,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-20",
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Krepsinis.net",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-20",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "15min 24sek",
@@ -49,7 +50,7 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 9,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -85,12 +86,12 @@
   },
   {
    "site": "Basket Dergisi",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7faaa04ba300>, 'C",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-07",
+   "stop": "reached articles checked before"
   },
   {
    "site": "TrendBasket",
@@ -103,16 +104,16 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-19",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -130,7 +131,7 @@
   },
   {
    "site": "Athletiko",
-   "checked": 11,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -139,7 +140,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 5,
+   "checked": 8,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -148,7 +149,7 @@
   },
   {
    "site": "Sport24",
-   "checked": 12,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -157,7 +158,16 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 4,
+   "checked": 7,
+   "found": 0,
+   "error": "",
+   "pages": 3,
+   "oldest": "2026-12-20",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Telesport",
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -165,17 +175,8 @@
    "stop": "reached articles checked before"
   },
   {
-   "site": "Telesport",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
-  },
-  {
    "site": "Mozzart Sport",
-   "checked": 4,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -184,12 +185,12 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 0,
-   "found": 0,
+   "checked": 6,
+   "found": 1,
    "error": "",
-   "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "pages": 2,
+   "oldest": "2026-12-19",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Encestando",
@@ -211,25 +212,25 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-16",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Sportacentrs",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
+   "oldest": "2026-12-16",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Sportacentrs",
+   "checked": 2,
+   "found": 0,
+   "error": "",
+   "pages": 3,
    "oldest": "2026-12-15",
    "stop": "reached articles checked before"
   },
   {
    "site": "Bild Basketball",
-   "checked": 6,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -238,21 +239,21 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 0,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
-   "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "pages": 2,
+   "oldest": "2026-12-20",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket.zoznam.sk",
    "checked": 0,
    "found": 0,
-   "error": "HTTP 403 for https://basket.zoznam.sk/feed/",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://basket.zoznam.sk/feed/"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-10",
+   "stop": "reached start date"
   },
   {
    "site": "Dnevnik.si",
@@ -287,35 +288,35 @@
    "found": 0,
    "error": "",
    "pages": 2,
-   "oldest": "2026-12-18",
+   "oldest": "2026-12-19",
    "stop": "reached articles checked before"
   },
   {
    "site": "SportoweFakty",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-16",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sporx",
-   "checked": 5,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-21",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Walla Sport",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-20",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "El Correo",
@@ -436,12 +437,12 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
-   "error": "HTTP 403 for https://www.lrt.lt/naujienos/sportas?rss",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://www.lrt.lt/naujienos/sportas?rss"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-17",
+   "stop": "no older pages"
   },
   {
    "site": "ONE",
@@ -474,10 +475,10 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7faa9c77bdd0>, 'Conn",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-09",
+   "stop": "reached start date"
   },
   {
    "site": "Sportime",
@@ -490,6 +491,218 @@
   }
  ],
  "items": [
+  {
+   "id": "4f9d1caf442c",
+   "url": "https://basketnews.com/news-261634-zeljko-obradovic-confirms-key-players-missing-for-upcoming-dubai-clash.html#utm_medium=rss&utm_content=news",
+   "title": "Zeljko Obradovic reveals which Panathinaikos players will miss Dubai clash",
+   "site": "BasketNews.com",
+   "country": "Germany",
+   "published": "2026-12-20",
+   "found": "2026-12-20",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "After a convincing victory in the Greek league, Panathinaikos AKTOR Athens looks ahead to their Round 19 EuroLeague matchup against Dubai Basketball, a contest they will have to play without two of their star players.",
+    "After a convincing victory in the Greek league, Panathinaikos AKTOR Athens looks ahead to their Round 19 EuroLeague matchup against Dubai Basketball, a contest they will have to play without two of their star players.",
+    "Prior to the Bayern clash, Yabusele had appeared in all 17 EuroLeague games for Panathinaikos this season, averaging 8.5 points, 4.7 rebounds, and 1.2 assists in around 23 minutes per contest."
+   ],
+   "amounts": [
+    "19 EuroLeague",
+    "17 EuroLeague"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Bayern Munich",
+     "country": "Germany",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 48,420,000 €, salary budget 18,030,000 €",
+      "24/25: budget 46,266,939 €, salary budget 22,915,705 €",
+      "player rows: 26/27 (1), 25/26 (5), 24/25 (2)"
+     ]
+    },
+    {
+     "name": "Dubai Basketball",
+     "country": "United Arab Emirates",
+     "sheet": [
+      "26/27: budget 32,000,000 €, salary budget 21,000,000 €",
+      "25/26: budget 27,000,000 €, salary budget 18,500,000 €",
+      "24/25: budget 9,000,000 €, salary budget 4,500,000 €",
+      "player rows: 26/27 (7), 25/26 (2), 24/25 (1)"
+     ]
+    },
+    {
+     "name": "Panathinaikos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "99/00: salary budget 9,225,943 €",
+      "26/27: budget 64,000,000 €, salary budget 52,600,000 €",
+      "25/26: budget 50,000,000 €, salary budget 39,420,000 €",
+      "player rows: 99/00 (14), 98/99 (3), 97/98 (2)"
+     ]
+    },
+    {
+     "name": "Sporting Athens B.C.",
+     "country": "Greece",
+     "sheet": [
+      "99/00: budget 1,230,126 €"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Guerschon Yabusele",
+     "sheet": [
+      "28/29 Panathinaikos B.C.: 4,000,000 €",
+      "27/28 Panathinaikos B.C.: 4,000,000 €",
+      "26/27 Panathinaikos B.C.: 4,000,000 €",
+      "20/21 ASVEL Basket: 300,000 €"
+     ]
+    },
+    {
+     "name": "Nigel Hayes - Davis",
+     "sheet": [
+      "26/27 Panathinaikos B.C.: 4,500,000 €",
+      "25/26 Panathinaikos B.C.: 2,000,000 €",
+      "24/25 Fenerbahce Istanbul: 2,024,000 €",
+      "20/21 Žalgiris Kaunas: 370,000 €"
+     ]
+    },
+    {
+     "name": "Željko Obradovič",
+     "sheet": [
+      "26/27 Panathinaikos B.C.: 4,000,000 €",
+      "24/25 KK Partizan: 2,174,600 €",
+      "19/20 Fenerbahce Istanbul: 3,000,000 €",
+      "18/19 Fenerbahce Istanbul: 2,200,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "efd0c7ad248d",
+   "url": "https://meridiansport.rs/kosarka/makabi-razmatra-smenu-katasa/",
+   "title": "Makabi razmatra smenu Odeda Kataša",
+   "site": "Meridian Sport",
+   "country": "Montenegro",
+   "published": "2026-12-20",
+   "found": "2026-12-20",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "dolar",
+    "milion",
+    "ugovor",
+    "zaraduje"
+   ],
+   "snippets": [
+    "Otežavajuća okolnost za čelnike Ponosa Izraela jeste činjenica da je Kataš u aprilu produžio ugovor, prema kojem zarađuje milion dolara po sezoni."
+   ],
+   "amounts": [],
+   "seasons": [
+    "24/25"
+   ],
+   "teams": [
+    {
+     "name": "KK Buducnost",
+     "country": "Montenegro",
+     "sheet": [
+      "26/27: budget 7,000,000 €, salary budget 5,400,000 €",
+      "25/26: budget 5,670,000 €, salary budget 4,200,000 €",
+      "24/25: budget 5,200,000 €, salary budget 3,800,000 €",
+      "player rows: 25/26 (1), 24/25 (1), 19/20 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "99410a6eb444",
+   "url": "https://basketballsphere.com/en/nigel-hayes-davis-guerschon-yabusele-panathinaikos-injury-update/",
+   "title": "Panathinaikos hit with double blow: Nigel Hayes-Davis and Guerschon Yabusele out for Dubai",
+   "site": "Basketball Sphere",
+   "country": "Germany",
+   "published": "2026-12-20",
+   "found": "2026-12-20",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Prior to the game against Bayern, Yabusele had appeared in all 17 EuroLeague games for Panathinaikos this season, averaging 8.5 points and 4.7 rebounds."
+   ],
+   "amounts": [
+    "17 EuroLeague"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Bayern Munich",
+     "country": "Germany",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 48,420,000 €, salary budget 18,030,000 €",
+      "24/25: budget 46,266,939 €, salary budget 22,915,705 €",
+      "player rows: 26/27 (1), 25/26 (5), 24/25 (2)"
+     ]
+    },
+    {
+     "name": "Dubai Basketball",
+     "country": "United Arab Emirates",
+     "sheet": [
+      "26/27: budget 32,000,000 €, salary budget 21,000,000 €",
+      "25/26: budget 27,000,000 €, salary budget 18,500,000 €",
+      "24/25: budget 9,000,000 €, salary budget 4,500,000 €",
+      "player rows: 26/27 (7), 25/26 (2), 24/25 (1)"
+     ]
+    },
+    {
+     "name": "Panathinaikos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "99/00: salary budget 9,225,943 €",
+      "26/27: budget 64,000,000 €, salary budget 52,600,000 €",
+      "25/26: budget 50,000,000 €, salary budget 39,420,000 €",
+      "player rows: 99/00 (14), 98/99 (3), 97/98 (2)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Guerschon Yabusele",
+     "sheet": [
+      "28/29 Panathinaikos B.C.: 4,000,000 €",
+      "27/28 Panathinaikos B.C.: 4,000,000 €",
+      "26/27 Panathinaikos B.C.: 4,000,000 €",
+      "20/21 ASVEL Basket: 300,000 €"
+     ]
+    },
+    {
+     "name": "Nigel Hayes - Davis",
+     "sheet": [
+      "26/27 Panathinaikos B.C.: 4,500,000 €",
+      "25/26 Panathinaikos B.C.: 2,000,000 €",
+      "24/25 Fenerbahce Istanbul: 2,024,000 €",
+      "20/21 Žalgiris Kaunas: 370,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "e9605916b8e7",
    "url": "https://www.one.co.il/Article/542322.html?ref=rss",
@@ -5569,7 +5782,7 @@
       "26/27: budget 7,000,000 €, salary budget 5,400,000 €",
       "25/26: budget 5,670,000 €, salary budget 4,200,000 €",
       "24/25: budget 5,200,000 €, salary budget 3,800,000 €",
-      "player rows: 25/26 (1), 24/25 (1), 18/19 (10)"
+      "player rows: 25/26 (1), 24/25 (1), 19/20 (1)"
      ]
     }
    ],
@@ -7160,7 +7373,7 @@
       "26/27: budget 7,000,000 €, salary budget 5,400,000 €",
       "25/26: budget 5,670,000 €, salary budget 4,200,000 €",
       "24/25: budget 5,200,000 €, salary budget 3,800,000 €",
-      "player rows: 25/26 (1), 24/25 (1), 18/19 (10)"
+      "player rows: 25/26 (1), 24/25 (1), 19/20 (1)"
      ]
     },
     {
