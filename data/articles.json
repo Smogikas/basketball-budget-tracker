@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-20T15:15+00:00",
+ "updated": "2026-12-20T16:07+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 3,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -13,12 +13,12 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-20",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "BasketNews.com",
@@ -27,12 +27,13 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-12-20",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Krepsinis.net",
    "checked": 2,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-20",
@@ -49,7 +50,7 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 5,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -85,43 +86,44 @@
   },
   {
    "site": "Basket Dergisi",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-07",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "TrendBasket",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-11-28",
-   "stop": "reached start date"
+   "oldest": "2026-12-19",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "TrendBasket",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-11-29",
+   "stop": "reached start date",
+   "skipped_nba": 1
   },
   {
    "site": "Eurohoops EN",
-   "checked": 2,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-19",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-19",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops TR",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -130,7 +132,7 @@
   },
   {
    "site": "Athletiko",
-   "checked": 8,
+   "checked": 16,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -139,7 +141,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 4,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -157,10 +159,10 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 4,
+   "checked": 3,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 3,
    "oldest": "2026-12-19",
    "stop": "reached articles checked before"
   },
@@ -170,30 +172,30 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-19",
-   "stop": "reached articles checked before"
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Mozzart Sport",
+   "checked": 7,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-20",
+   "stop": "no older pages"
+  },
+  {
+   "site": "Meridian Sport",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Meridian Sport",
-   "checked": 3,
-   "found": 1,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-18",
-   "stop": "reached articles checked before"
+   "stop": "no more pages"
   },
   {
    "site": "Encestando",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -202,16 +204,16 @@
   },
   {
    "site": "Marca",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -220,16 +222,16 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-15",
    "stop": "reached articles checked before"
   },
   {
    "site": "Bild Basketball",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -238,12 +240,12 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 2,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-12-20",
-   "stop": "reached articles checked before"
+   "pages": 1,
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Basket.zoznam.sk",
@@ -301,7 +303,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 9,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -310,7 +312,7 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 4,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -328,13 +330,12 @@
   },
   {
    "site": "Gigantes",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-20",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "2Playbook ACB",
@@ -383,21 +384,21 @@
   },
   {
    "site": "Basket Europe",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-19",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Palco23",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-16",
+   "oldest": "2026-12-19",
    "stop": "reached articles checked before"
+  },
+  {
+   "site": "Palco23",
+   "checked": 1,
+   "found": 1,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-16",
+   "stop": "no older pages"
   },
   {
    "site": "MaxiBasket",
@@ -428,12 +429,12 @@
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "LRT sportas",
@@ -446,7 +447,7 @@
   },
   {
    "site": "ONE",
-   "checked": 10,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -455,12 +456,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Lucentum Blogging",
@@ -477,8 +478,8 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-09",
-   "stop": "reached start date"
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Sportime",
@@ -486,11 +487,129 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-19",
+   "oldest": "2026-12-20",
    "stop": "reached articles checked before"
   }
  ],
  "items": [
+  {
+   "id": "0d95ac196d10",
+   "url": "https://www.krepsinis.net/naujiena/atskleistas-besiktas-biudzetas-gerokai-virsija-planuota/355360",
+   "title": "Atskleistas „Bešiktaš“ biudžetas – gerokai viršija planuotą | Krepsinis.net",
+   "site": "Krepsinis.net",
+   "country": "Turkey",
+   "published": "2026-12-20",
+   "found": "2026-12-20",
+   "type": [
+    "Budget",
+    "Amount"
+   ],
+   "keywords": [
+    "biudzet",
+    "euru",
+    "sum of money"
+   ],
+   "snippets": [
+    "Stambulo Bešiktaš vadovybė atskleidė, kokiu biudžetu disponuoja šį sezoną.",
+    "Stambulo „Bešiktaš“ vadovybė atskleidė, kokiu biudžetu disponuoja šį sezoną.",
+    "Nors prieš sezoną buvo minimas 20 mln."
+   ],
+   "amounts": [
+    "20 mln",
+    "30 mln",
+    "15 mln"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Besiktas J.K.",
+     "country": "Turkey",
+     "sheet": [
+      "99/00: budget 1,913,800 €",
+      "26/27: budget 20,000,000 €, salary budget 13,000,000 €",
+      "25/26: budget 10,260,000 €, salary budget 6,410,000 €",
+      "player rows: 26/27 (1), 25/26 (3), 24/25 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "2377c5e9c1ff",
+   "url": "https://palco23.mundodeportivo.com/entorno/resumen-de-la-semana-de-los-4000-millones-de-netflix-al-nuevo-estadio-del-newcastle",
+   "title": "Resumen de la semana: De los 4.000 millones de Netflix al nuevo estadio del Newcastle",
+   "site": "Palco23",
+   "country": "Spain",
+   "published": "2026-12-20",
+   "found": "2026-12-20",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "contrat",
+    "dolar",
+    "euros",
+    "millon",
+    "sum of money"
+   ],
+   "snippets": [
+    "La franquicia reclama a Spectrum SportsNet que cumpla su contrato televisivo, valorado en 200 millones de dólares anuales y vigente hasta 2032, después de que la cadena anunciase su futuro cierre.",
+    "El fútbol mueve millones entre cuentas y derechos: mientras que Netflix entra en el Mundial, LaLiga reparte sus ingresos y varios clubes ajustan su…",
+    "Netflix refuerza su apuesta por el deporte en directo al hacerse con los derechos audiovisuales en inglés de los Mundiales de fútbol de 2030 y 2034 en Estados Unidos por cerca de 4.000 millones de dólares, mientras que el Newcastle United apuesta por construir un nuevo estadio con una inversión e…"
+   ],
+   "amounts": [
+    "4.000 millones",
+    "1.500 millones",
+    "162,9 millones",
+    "15,2 millones",
+    "15 millones",
+    "30 millones",
+    "27,4 millones",
+    "70 millones"
+   ],
+   "seasons": [
+    "25/26",
+    "27/28"
+   ],
+   "teams": [
+    {
+     "name": "Club Baloncesto Valladolid",
+     "country": "Spain",
+     "sheet": [
+      "13/14: budget 1,500,000 €, salary budget 800,000 €",
+      "12/13: budget 1,000,000 €, salary budget 900,000 €",
+      "11/12: budget 3,300,000 €",
+      "player rows: 91/92 (1), 90/91 (2), 89/90 (1)"
+     ]
+    },
+    {
+     "name": "Real Betis Baloncesto",
+     "country": "Spain",
+     "sheet": [
+      "23/24: budget 1,700,000 €",
+      "22/23: budget 3,500,000 €, salary budget 2,200,000 €",
+      "21/22: budget 3,500,000 €, salary budget 2,800,000 €",
+      "player rows: 22/23 (3), 21/22 (1), 08/09 (1)"
+     ]
+    },
+    {
+     "name": "Real Madrid Baloncesto",
+     "country": "Spain",
+     "sheet": [
+      "97/98: budget 6,825,000 €",
+      "26/27: budget 67,200,000 €, salary budget 44,400,000 €",
+      "25/26: budget 61,600,000 €, salary budget 40,500,000 €",
+      "player rows: 97/98 (2), 96/97 (1), 94/95 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "c2c6907f336a",
    "url": "https://www.eurohoops.net/en/euroleague/2052875/besiktas-reveal-e30-million-budget-for-the-2026-27-season/",
