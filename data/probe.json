@@ -1,115 +1,11 @@
 [
  {
-  "input": "https://www.israelhayom.co.il/sport/israeli-basketball",
-  "status": 403,
-  "final": "https://www.israelhayom.co.il/sport/israeli-basketball",
-  "bytes": 409,
-  "robots_sitemaps": [
-   "https://www.israelhayom.co.il/sitemaps/sitemap.xml",
-   "https://www.israelhayom.co.il/sitemaps/googlenews.xml"
-  ],
-  "feeds": []
- },
- {
-  "input": "https://www.israelhayom.co.il/rss.xml",
+  "input": "https://feed.delfi.lt/v2?format=rss",
   "status": 200,
-  "final": "https://www.israelhayom.co.il/rss.xml",
-  "bytes": 91612,
+  "final": "https://feed.delfi.lt/v2?format=rss",
+  "bytes": 10798,
   "article_links": 0,
   "article_sample": [],
-  "robots_sitemaps": [
-   "https://www.israelhayom.co.il/sitemaps/sitemap.xml",
-   "https://www.israelhayom.co.il/sitemaps/googlenews.xml"
-  ],
   "feeds": []
- },
- {
-  "input": "https://basketfaul.com.tr/",
-  "status": 200,
-  "final": "https://basketfaul.com.tr/",
-  "bytes": 627467,
-  "article_links": 60,
-  "article_sample": [
-   "https://basketfaul.com.tr/gundem/besiktasta-perry-fenerbahce-macinda-oynayacak/",
-   "https://basketfaul.com.tr/gundem/alimpijevic-fenerbahcenin-guard-rotasyonu-cok-zengin/",
-   "https://basketfaul.com.tr/gundem/jasikevicius-besiktas-zor-deplasman/",
-   "https://basketfaul.com.tr/turkiye/bsl/tibet-gorener-roportaji-gece-2de-sut-attigim-olmustur/",
-   "https://basketfaul.com.tr/gundem/tblde-16-haftanin-takimlariankaragucu-ormanspor/",
-   "https://basketfaul.com.tr/gundem/omer-faruktan-yine-double-double-2/",
-   "https://basketfaul.com.tr/gundem/bslde-12-haftanin-takimi-trabzonspor/",
-   "https://basketfaul.com.tr/gundem/besiktas-kazandi-erokun-kotu-serisi-7-maca-uzadi/"
-  ],
-  "robots_sitemaps": [
-   "https://basketfaul.com.tr/sitemap_index.xml",
-   "https://basketfaul.com.tr/sitemap-news.xml"
-  ],
-  "feeds": [
-   {
-    "url": "https://basketfaul.com.tr/feed/",
-    "kind": "rss",
-    "items": 10,
-    "newest": [
-     "Mon, 21 Dec 2026 19:30:37 +0000"
-    ],
-    "sample": [
-     {
-      "title": "Beşiktaş’ta Perry, Fenerbahçe Maçında Oynayacak",
-      "link": "https://basketfaul.com.tr/gundem/besiktasta-perry-fenerbahce-macinda-oynayacak/"
-     },
-     {
-      "title": "Alimpijevic: Fenerbahçe’nin Guard Rotasyonu Çok Zengin",
-      "link": "https://basketfaul.com.tr/gundem/alimpijevic-fenerbahcenin-guard-rotasyonu-cok-zengin/"
-     },
-     {
-      "title": "Jasikevicius: Beşiktaş Zor Deplasman",
-      "link": "https://basketfaul.com.tr/gundem/jasikevicius-besiktas-zor-deplasman/"
-     },
-     {
-      "title": "Tibet Görener Röportajı (Gece 2’de Şut Attığım Olmuştur)",
-      "link": "https://basketfaul.com.tr/turkiye/bsl/tibet-gorener-roportaji-gece-2de-sut-attigim-olmustur/"
-     }
-    ]
-   },
-   {
-    "url": "https://basketfaul.com.tr/comments/feed/",
-    "kind": "rss",
-    "items": 10,
-    "newest": [
-     "Mon, 21 Dec 2026 14:42:41 +0000"
-    ],
-    "sample": [
-     {
-      "title": "\n\t\tLabirentten Çıkışın İki Anahtarı: Eğitim ve Liyakat… (Naci Özonay) yazısına Roundsphere",
-      "link": "https://basketfaul.com.tr/yazarlar/labirentten-cikisin-iki-anahtari-egitim-ve-liyakat-naci-ozonay/#comment-28466"
-     },
-     {
-      "title": "\n\t\tLabirentten Çıkışın İki Anahtarı: Eğitim ve Liyakat… (Naci Özonay) yazısına Gencer Bayt",
-      "link": "https://basketfaul.com.tr/yazarlar/labirentten-cikisin-iki-anahtari-egitim-ve-liyakat-naci-ozonay/#comment-28464"
-     },
-     {
-      "title": "\n\t\tLabirentten Çıkışın İki Anahtarı: Eğitim ve Liyakat… (Naci Özonay) yazısına Mahmut abi ",
-      "link": "https://basketfaul.com.tr/yazarlar/labirentten-cikisin-iki-anahtari-egitim-ve-liyakat-naci-ozonay/#comment-28463"
-     },
-     {
-      "title": "\n\t\tLabirentten Çıkışın İki Anahtarı: Eğitim ve Liyakat… (Naci Özonay) yazısına Hakiimmm ta",
-      "link": "https://basketfaul.com.tr/yazarlar/labirentten-cikisin-iki-anahtari-egitim-ve-liyakat-naci-ozonay/#comment-28451"
-     }
-    ]
-   },
-   {
-    "url": "https://basketfaul.com.tr/home/feed/",
-    "kind": "rss",
-    "items": 1,
-    "newest": [
-     "Fri, 30 Aug 2024 08:39:53 +0000"
-    ],
-    "sample": [
-     {
-      "title": "\n\t\tYazar: Ahmet Gürçağ Akçam\t\t",
-      "link": "https://basketfaul.com.tr/#comment-6575"
-     }
-    ]
-   }
-  ]
  }
 ]
