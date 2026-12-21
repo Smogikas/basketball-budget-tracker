@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T01:06+00:00",
+ "updated": "2026-12-21T02:51+00:00",
  "warnings": [],
  "run": [
   {
@@ -22,13 +22,12 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-20",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "no older pages"
   },
   {
    "site": "Krepsinis.net",
@@ -50,7 +49,7 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -79,18 +78,18 @@
    "site": "Basketfaul",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-19",
-   "stop": "reached articles checked before"
+   "error": "HTTPSConnectionPool(host='basketfaul.com.tr', port=443): Read timed out. (read timeout=10)",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='basketfaul.com.tr', port=443): Read timed out. (read t"
   },
   {
    "site": "Basket Dergisi",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-12-07",
+   "pages": 1,
+   "oldest": "2026-12-19",
    "stop": "reached articles checked before"
   },
   {
@@ -104,10 +103,10 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-19",
    "stop": "reached articles checked before"
   },
@@ -140,7 +139,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 5,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -167,10 +166,10 @@
   },
   {
    "site": "Telesport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-20",
    "stop": "reached articles checked before"
   },
@@ -230,12 +229,12 @@
   },
   {
    "site": "Bild Basketball",
-   "checked": 0,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basketball Sphere",
@@ -491,6 +490,37 @@
   }
  ],
  "items": [
+  {
+   "id": "654e66606310",
+   "url": "https://www.bild.de/sport/mehr-sport/donald-trump-vor-mega-umbau-im-us-sport-6b287826b95cbfb855ace020",
+   "title": "Donald Trump vor Mega-Umbau im US-Sport",
+   "site": "Bild Basketball",
+   "country": "Germany",
+   "published": "2026-12-21",
+   "found": "2026-12-21",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "dollar",
+    "million",
+    "sum of money"
+   ],
+   "snippets": [
+    "College-Sport: 50 Millionen Dollar für Sportler und strengere Wechselregeln",
+    "Universitäten sollen künftig rund 50 Millionen Dollar jährlich direkt an ihre Sportler ausschütten dürfen."
+   ],
+   "amounts": [
+    "50 Millionen"
+   ],
+   "seasons": [
+    "29/30"
+   ],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "4f9d1caf442c",
    "url": "https://basketnews.com/news-261634-zeljko-obradovic-confirms-key-players-missing-for-upcoming-dubai-clash.html#utm_medium=rss&utm_content=news",
