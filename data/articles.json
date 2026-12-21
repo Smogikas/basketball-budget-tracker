@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-21T15:52+00:00",
+ "updated": "2026-12-21T16:51+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 2,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -13,21 +13,22 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "BasketNews.com",
-   "checked": 1,
-   "found": 1,
+   "checked": 2,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Krepsinis.net",
@@ -40,17 +41,17 @@
   },
   {
    "site": "15min 24sek",
-   "checked": 0,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-19",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-20",
+   "stop": "no older pages"
   },
   {
    "site": "PianetaBasket",
-   "checked": 2,
-   "found": 1,
+   "checked": 5,
+   "found": 2,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-09",
@@ -67,30 +68,30 @@
   },
   {
    "site": "Sport5",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-21",
+   "stop": "no older pages"
   },
   {
    "site": "Basketfaul",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-20",
-   "stop": "reached articles checked before"
+   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7f9a94804590>, 'C",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
   },
   {
    "site": "TrendBasket",
@@ -112,7 +113,7 @@
   },
   {
    "site": "Eurohoops GR",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -121,17 +122,17 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-20",
    "stop": "reached articles checked before"
   },
   {
    "site": "Athletiko",
-   "checked": 9,
-   "found": 0,
+   "checked": 12,
+   "found": 2,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-21",
@@ -139,7 +140,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 4,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -148,8 +149,8 @@
   },
   {
    "site": "Sport24",
-   "checked": 1,
-   "found": 0,
+   "checked": 3,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
@@ -157,37 +158,37 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 3,
+   "checked": 6,
    "found": 1,
    "error": "",
-   "pages": 2,
+   "pages": 3,
    "oldest": "2026-12-21",
    "stop": "reached articles checked before"
   },
   {
    "site": "Telesport",
-   "checked": 1,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 2,
-   "oldest": "2026-12-20",
+   "oldest": "2026-12-21",
    "stop": "reached articles checked before"
   },
   {
    "site": "Mozzart Sport",
-   "checked": 2,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-21",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Meridian Sport",
-   "checked": 1,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-20",
    "stop": "reached articles checked before"
   },
@@ -202,12 +203,12 @@
   },
   {
    "site": "Marca",
-   "checked": 1,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Mundo Deportivo",
@@ -220,16 +221,17 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 6,
-   "found": 1,
+   "checked": 1,
+   "found": 0,
    "error": "",
-   "pages": 3,
-   "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
+   "pages": 2,
+   "oldest": "2026-12-16",
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
    "site": "Bild Basketball",
-   "checked": 6,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -238,13 +240,12 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 9,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-21",
-   "stop": "reached articles checked before",
-   "skipped_gambling": 9
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket.zoznam.sk",
@@ -293,16 +294,16 @@
   },
   {
    "site": "SportoweFakty",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-17",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sporx",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -311,8 +312,8 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 3,
-   "found": 1,
+   "checked": 2,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
@@ -329,13 +330,12 @@
   },
   {
    "site": "Gigantes",
-   "checked": 6,
-   "found": 2,
+   "checked": 0,
+   "found": 0,
    "error": "",
-   "pages": 3,
-   "oldest": "2026-12-20",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
+   "pages": 1,
+   "oldest": "2026-12-21",
+   "stop": "reached articles checked before"
   },
   {
    "site": "2Playbook ACB",
@@ -429,12 +429,12 @@
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-20",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-21",
+   "stop": "no older pages"
   },
   {
    "site": "LRT sportas",
@@ -442,12 +442,12 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-17",
+   "oldest": "2026-12-18",
    "stop": "no older pages"
   },
   {
    "site": "ONE",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -476,10 +476,10 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-09",
-   "stop": "reached start date"
+   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7f9a94858e90>, 'Conn",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
   },
   {
    "site": "Sportime",
@@ -492,6 +492,315 @@
   }
  ],
  "items": [
+  {
+   "id": "4f2f95374130",
+   "url": "https://www.15min.lt/24sek/naujiena/eurolyga/kaledinese-rungtynese-ispudingas-zalgirio-jubiliejus-1362-2833970?utm_source=rssfeed_24sek&utm_medium=rss&utm_campaign=rssfeed",
+   "title": "Kalėdinėse rungtynėse – įspūdingas „Žalgirio“ jubiliejus",
+   "site": "15min 24sek",
+   "country": "Spain",
+   "published": "2026-12-21",
+   "found": "2026-12-21",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "tukstan"
+   ],
+   "snippets": [
+    "Į rungtynes atvykstantys aistruoliai kviečiami pasipuošti žaliai balta atributika, nepamiršti savo „Žalgirio“ šalikų ir prieš pat rungtynių pradžią kartu su tūkstantine minia iškelti juos į viršų."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Valencia Basket",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 48,000,000 €, salary budget 28,000,000 €",
+      "25/26: budget 44,300,000 €, salary budget 19,000,000 €",
+      "24/25: budget 26,950,000 €, salary budget 17,000,000 €",
+      "player rows: 26/27 (4), 25/26 (3), 24/25 (4)"
+     ]
+    },
+    {
+     "name": "Žalgiris Kaunas",
+     "country": "Lithuania",
+     "sheet": [
+      "98/99: budget 910,747 €",
+      "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
+      "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
+      "player rows: 98/99 (9), 93/94 (1), 27/28 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "938392fa493e",
+   "url": "https://www.pianetabasket.com/legabasket-serie-a/francesco-totti-e-la-maxima-roma-cosa-faccio-niente-guardo-sto-spesso-con-la-squadra",
+   "title": "Francesco Totti e la Maxima Roma: «Cosa faccio? Niente, guardo. Sto spesso con la squadra»",
+   "site": "PianetaBasket",
+   "country": "Italy",
+   "published": "2026-12-21",
+   "found": "2026-12-21",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euro",
+    "sum of money"
+   ],
+   "snippets": [
+    "Il Giudice Sportivo ha inflitto cinque ammende per un totale di 8.332 euro dopo le gare del 19 e 20 dicembre.",
+    "La sanzione più alta è quella da 2.666 euro alla Reyer Venezia per offese agli arbitri e a..."
+   ],
+   "amounts": [
+    "8.332 euro",
+    "2.666 euro"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Maxima Roma",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 10,000,000 €, salary budget 7,000,000 €",
+      "player rows: 26/27 (1)"
+     ]
+    },
+    {
+     "name": "Umana Reyer Venezia",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 11,000,000 €, salary budget 7,500,000 €",
+      "25/26: row exists, no amounts",
+      "24/25: budget 11,840,000 €, salary budget 8,160,000 €",
+      "player rows: 25/26 (2), 21/22 (1), 17/18 (2)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Francesco Totti",
+     "sheet": [
+      "26/27 Maxima Roma: 1,000,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "0491dac30165",
+   "url": "https://www.pianetabasket.com/serie-a2/serie-a2-multe-per-8166-euro-petardo-a-brindisi-doppia-ammenda-a-pesaro",
+   "title": "Serie A2, multe per 8.166 euro. Petardo a Brindisi, doppia ammenda a Pesaro",
+   "site": "PianetaBasket",
+   "country": "Italy",
+   "published": "2026-12-21",
+   "found": "2026-12-21",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euro",
+    "sum of money"
+   ],
+   "snippets": [
+    "Il Giudice Sportivo ha inflitto sette ammende a sei società, per un totale di 8.166 euro, dopo le gare del 19 e 20 dicembre."
+   ],
+   "amounts": [
+    "8.166 euro",
+    "2.833 euro"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "New Basket Brindisi",
+     "country": "Italy",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: row exists, no amounts",
+      "24/25: budget 3,600,000 €, salary budget 1,230,000 €",
+      "player rows: 15/16 (1), 13/14 (1)"
+     ]
+    },
+    {
+     "name": "Victoria Libertas Pesaro",
+     "country": "Italy",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: row exists, no amounts",
+      "24/25: budget 3,449,000 €, salary budget 1,750,000 €",
+      "player rows: 97/98 (2), 96/97 (1), 93/94 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "13e86db024a6",
+   "url": "https://www.athletiko.gr/ta-oikonomika-dedomena-toy-deal-tis-chapoel-tel-aviv-me-ton-tzarent-mpatler-124131",
+   "title": "Τα οικονομικά δεδομένα του deal της Χάποελ Τελ Αβίβ με τον Τζάρεντ Μπάτλερ | Athletiko",
+   "site": "Athletiko",
+   "country": "Greece",
+   "published": "2026-12-21",
+   "found": "2026-12-21",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "δολαρι",
+    "εισπραττ",
+    "εκατομμυρ",
+    "συμβολαι"
+   ],
+   "snippets": [
+    "Από την πλευρά του, ο Μπάτλερ εξασφάλισε ένα ιδιαίτερα παχυλό συμβόλαιο, καθώς θα εισπράττει 2.5 εκατομμύρια δολάρια ετησίως , έχοντας βάλει την υπογραφή του σε συνεργασία διάρκειας δυόμισι ετών με τη νέα του ομάδα.",
+    "Συγκεκριμένα, οι «ερυθρόλευκοι» του Βελιγραδίου έβαλαν στα ταμεία τους το ποσό του 1 εκατομμυρίου δολαρίων για να παραχωρήσουν τον παίκτη."
+   ],
+   "amounts": [
+    "1 εκατομμυρίου",
+    "2.5 εκατομμύρια"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "ee5028d75ef3",
+   "url": "https://www.athletiko.gr/21-dekemvrioy-pagkosmia-imera-mpasket-i-istoria-piso-apo-tin-kathierosi-tis-124105",
+   "title": "21 Δεκεμβρίου: Παγκόσμια Ημέρα Μπάσκετ - Η ιστορία πίσω από την καθιέρωσή της | Athletiko",
+   "site": "Athletiko",
+   "country": "Greece",
+   "published": "2026-12-21",
+   "found": "2026-12-21",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "εκατομμυρ"
+   ],
+   "snippets": [
+    "Ωστόσο, για εκατομμύρια ανθρώπους σε ολόκληρο τον κόσμο, η συγκεκριμένη ημερομηνία έχει έναν ακόμη ξεχωριστό λόγο εορτασμού: είναι η Παγκόσμια Ημέρα Μπάσκετ!",
+    "Πώς, όμως, συνδέθηκε η 21η Δεκεμβρίου με το αγαπημένο άθλημα εκατομμυρίων ανθρώπων; Από πότε γιορτάζεται επίσημα και ποιος αποφασίζει τελικά ποιες ημέρες αποκτούν παγκόσμιο χαρακτήρα;"
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "7b12fdaa3902",
+   "url": "https://www.sport24.gr/basket/euroleague-basketball/afta-einai-ta-oikonomika-dedomena-gia-to-deal-erithrou-astera-xapoel-tel-aviv-gia-ton-batler-simfona-me-dimosievma-apo-to-israil/",
+   "title": "Αυτά είναι τα οικονομικά δεδομένα για το deal Ερυθρού Αστέρα - Χάποελ Τελ Αβίβ για τον Μπάτλερ, σύμφωνα με δημοσίευμα από το Ισραήλ",
+   "site": "Sport24",
+   "country": "Greece",
+   "published": "2026-12-21",
+   "found": "2026-12-21",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "απολαβ",
+    "ευρω",
+    "συμβολαι"
+   ],
+   "snippets": [
+    "ευρώ ενώ οι ετήσιες απολαβές του παίκτη, δηλαδή το συμβόλαιό του, φτάνει τα 2.5 εκατ.",
+    "Η Χάποελ Τελ Αβίβ θα καταβάλει στον Ερυθρό Αστέρα αποζημίωση που ανέρχεται στο 1 εκατ."
+   ],
+   "amounts": [
+    "1 εκατ",
+    "2.5 εκατ"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "bf8e4c8f49f6",
+   "url": "https://www.gazzetta.gr/basketball/nba/2597161/hezonia-o-efialtis-toy-epestrepse-sto-apolyto-miden-kai-pali",
+   "title": "Ο εφιάλτης του Χεζόνια επέστρεψε: Στο απόλυτο μηδέν και πάλι",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-12-21",
+   "found": "2026-12-21",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "δολαρι",
+    "εκατομμυρ",
+    "συμβολαι",
+    "συμβολαιο αξιασ"
+   ],
+   "snippets": [
+    "Μάλιστα με τις εμφανίσεις του έπεισε και τους Καβαλίερς να του προσφέρουν εγγυημένο συμβόλαιο, αξίας 2.8 εκατομμυρίων δολαρίων."
+   ],
+   "amounts": [
+    "2.8 εκατομμυρίων"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "259188191dee",
+   "url": "https://telesport.rs/2026/12/21/drcelic-odrzava-likvidnost-zvezda-hitno-trazi-resenje/",
+   "title": "Drčelić održava likvidnost, Zvezda hitno traži rešenje? - Telesport",
+   "site": "Telesport",
+   "country": "Serbia",
+   "published": "2026-12-21",
+   "found": "2026-12-21",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "evra",
+    "milion",
+    "sum of money"
+   ],
+   "snippets": [
+    "Svaki mesec funkcionisanja crveno-bele košta oko 2,5 miliona evra, navodi Mozzart Sport."
+   ],
+   "amounts": [
+    "2,5 miliona"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 27/28 (1), 26/27 (5), 25/26 (7)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "391cf15697d8",
    "url": "https://basketnews.com/news-261677-three-potential-kyrie-irving-trade-destinations-revealed.html#utm_medium=rss&utm_content=news",
