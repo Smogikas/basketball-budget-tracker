@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T04:03+00:00",
+ "updated": "2026-12-21T05:02+00:00",
  "warnings": [],
  "run": [
   {
@@ -13,17 +13,17 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-20",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "BasketNews.com",
-   "checked": 1,
-   "found": 1,
+   "checked": 2,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-20",
@@ -67,21 +67,21 @@
   },
   {
    "site": "Sport5",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-21",
+   "stop": "no older pages"
   },
   {
    "site": "Basketfaul",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basket Dergisi",
@@ -103,11 +103,11 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-12-19",
+   "pages": 2,
+   "oldest": "2026-12-20",
    "stop": "reached articles checked before"
   },
   {
@@ -139,10 +139,10 @@
   },
   {
    "site": "SDNA",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 3,
    "oldest": "2026-12-20",
    "stop": "reached articles checked before"
   },
@@ -211,12 +211,12 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-16",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Sportacentrs",
@@ -229,12 +229,12 @@
   },
   {
    "site": "Bild Basketball",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basketball Sphere",
@@ -265,12 +265,12 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-21",
+   "stop": "no older pages"
   },
   {
    "site": "Basketball.hr",
@@ -283,10 +283,10 @@
   },
   {
    "site": "Z Krainy NBA",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-19",
    "stop": "reached articles checked before"
   },
@@ -391,12 +391,12 @@
   },
   {
    "site": "Palco23",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-17",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "MaxiBasket",
@@ -445,12 +445,12 @@
   },
   {
    "site": "ONE",
-   "checked": 0,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-07",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Ynet sport",
@@ -490,6 +490,65 @@
   }
  ],
  "items": [
+  {
+   "id": "6d3deb0d3e00",
+   "url": "https://www.basketnews.lt/news-261647-galinga-saboni-uzgoze-nesulaikomi-giannis-ir-adebayo.html#utm_medium=rss&utm_content=news",
+   "title": "Galingą Sabonį užgožė nesulaikomi Giannis ir Adebayo",
+   "site": "BasketNews.lt",
+   "country": "USA",
+   "published": "2026-12-21",
+   "found": "2026-12-21",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "„Heat“ gynėjas Klay Thompsonas šiose rungtynėse tris kartus pataikė iš toli ir prie 3 tūkst."
+   ],
+   "amounts": [
+    "3 tūkst"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Orlando Magic",
+     "country": "USA",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 21/22 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "b4d5d1bb93fd",
+   "url": "https://www.one.co.il/Article/542331.html?ref=rss",
+   "title": "\"כרגע מוציאים עלינו עצבים בליגה, זו לא מכבי\"",
+   "site": "ONE",
+   "country": "Israel",
+   "published": "2026-12-21",
+   "found": "2026-12-21",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "שקל"
+   ],
+   "snippets": [
+    "במועדון התקשו להסביר את אשר קרה וההפסד הוביל לכך שבמערכת הבינו שהם חייבים לבצע שינוי כאשר כל האופציות על השולחן - ומעבר לשינוי על הקווים ובסגל השחקנים שנשקל ים, גם האופציה של שינוי בעמדת המנהל המקצועי על הפרק, כפי שפורסם לראשונה ב -ONE ."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "1343458dc34c",
    "url": "https://basketnews.com/news-261645-zach-lavine-praises-miami-heat-amid-rumors-of-potential-trade.html#utm_medium=rss&utm_content=news",
