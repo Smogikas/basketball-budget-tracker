@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-21T11:55+00:00",
+ "updated": "2026-12-21T12:55+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 6,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -13,7 +13,16 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 2,
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-21",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "BasketNews.com",
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -21,19 +30,9 @@
    "stop": "no older pages"
   },
   {
-   "site": "BasketNews.com",
-   "checked": 3,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-21",
-   "stop": "no older pages",
-   "skipped_nba": 1
-  },
-  {
    "site": "Krepsinis.net",
    "checked": 1,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-20",
@@ -41,16 +40,16 @@
   },
   {
    "site": "15min 24sek",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "PianetaBasket",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -77,12 +76,12 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basket Dergisi",
@@ -104,16 +103,17 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 1,
-   "found": 0,
+   "checked": 3,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-20",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
    "site": "Eurohoops GR",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -131,8 +131,8 @@
   },
   {
    "site": "Athletiko",
-   "checked": 13,
-   "found": 1,
+   "checked": 8,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-21",
@@ -140,8 +140,8 @@
   },
   {
    "site": "SDNA",
-   "checked": 3,
-   "found": 0,
+   "checked": 6,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-20",
@@ -149,8 +149,8 @@
   },
   {
    "site": "Sport24",
-   "checked": 7,
-   "found": 1,
+   "checked": 5,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
@@ -158,7 +158,7 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 3,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 3,
@@ -167,7 +167,7 @@
   },
   {
    "site": "Telesport",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -185,7 +185,7 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -203,12 +203,12 @@
   },
   {
    "site": "Marca",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Mundo Deportivo",
@@ -230,22 +230,22 @@
   },
   {
    "site": "Bild Basketball",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-20",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball Sphere",
-   "checked": 10,
-   "found": 1,
+   "checked": 2,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-21",
    "stop": "reached articles checked before",
-   "skipped_gambling": 8
+   "skipped_gambling": 1
   },
   {
    "site": "Basket.zoznam.sk",
@@ -258,12 +258,12 @@
   },
   {
    "site": "Dnevnik.si",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-21",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Ekipa Svet24",
@@ -278,10 +278,10 @@
    "site": "Basketball.hr",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketball.hr', port=443): Read timed out. (read timeout=10)",
-   "pages": 0,
+   "error": "",
+   "pages": 1,
    "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketball.hr', port=443): Read timed out. (read timeo"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Z Krainy NBA",
@@ -303,7 +303,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 11,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -312,7 +312,7 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 3,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -420,7 +420,7 @@
   },
   {
    "site": "Cronica Global Palco",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -430,7 +430,7 @@
   {
    "site": "Real Olimpia Milano",
    "checked": 1,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-20",
@@ -438,12 +438,12 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-17",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "ONE",
@@ -456,12 +456,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-20",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Lucentum Blogging",
@@ -492,6 +492,155 @@
   }
  ],
  "items": [
+  {
+   "id": "9f4f622cced8",
+   "url": "https://www.krepsinis.net/naujiena/i-fiba-sloves-muzieju-itraukiami-astuoni-nauji-veidai/355385",
+   "title": "Į FIBA Šlovės muziejų įtraukiami aštuoni nauji veidai | Krepsinis.net",
+   "site": "Krepsinis.net",
+   "country": "Lithuania",
+   "published": "2026-12-21",
+   "found": "2026-12-21",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Be sėkmės su nacionaline rinktine, Obradovičius įsitvirtino kaip sėkmingiausias visų laikų Europos klubų treneris, iškovojęs 11 Europos taurių ir daugybę nacionalinių čempionatų titulų."
+   ],
+   "amounts": [
+    "11 Europos"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "556268d08195",
+   "url": "https://www.eurohoops.net/en/euroleague/2053368/kostas-papanikolaou-out-olympiacos-at-bayern-euroleague/",
+   "title": "Olympiacos captain Kostas Papanikolaou out again for Munich trip",
+   "site": "Eurohoops EN",
+   "country": "Germany",
+   "published": "2026-12-21",
+   "found": "2026-12-21",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "A second straight absence for 36-year-old Kostas Papanikolaou in the 2026–27 EuroLeague Regular Season",
+    "Olympiacos heads to Germany to take on FC Bayern at SAP Garden in Round 19 of the 2026–27 EuroLeague Regular Season on Tuesday."
+   ],
+   "amounts": [
+    "27 EuroLeague"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "Bayern Munich",
+     "country": "Germany",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 48,420,000 €, salary budget 18,030,000 €",
+      "24/25: budget 46,266,939 €, salary budget 22,915,705 €",
+      "player rows: 26/27 (1), 25/26 (5), 24/25 (2)"
+     ]
+    },
+    {
+     "name": "Olympiacos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "26/27: budget 48,000,000 €, salary budget 35,060,000 €",
+      "25/26: budget 44,000,000 €, salary budget 32,600,000 €",
+      "24/25: budget 43,502,143 €, salary budget 29,000,000 €",
+      "player rows: 99/00 (4), 98/99 (4), 97/98 (1)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Kostas Papanikolaou",
+     "sheet": [
+      "26/27 Olympiacos B.C.: 800,000 €",
+      "25/26 Olympiacos B.C.: 1,200,000 €",
+      "24/25 Olympiacos B.C.: 1,200,000 €",
+      "17/18 Olympiacos B.C.: 500,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "52cc43508033",
+   "url": "https://www.sdna.gr/mpasket/1498981_panathinaikos-anakoinose-nea-horigiki-symfonia",
+   "title": "Παναθηναϊκός: Ανακοίνωσε νέα χορηγική συμφωνία",
+   "site": "SDNA",
+   "country": "Greece",
+   "published": "2026-12-21",
+   "found": "2026-12-21",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "μισθ"
+   ],
+   "snippets": [
+    "Η DigiCar, με ισχυρή εμπορική παρουσία στον χώρο της μίσθωσης αυτοκινήτων, προσφέρει ευέλικτες και σύγχρονες λύσεις κινητικότητας για ιδιώτες και επιχειρήσεις, ανταποκρινόμενη στις υψηλές απαιτήσεις τεχνολογίας, ταχύτητας και εξυπηρέτησης."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "3e9b3da92295",
+   "url": "https://realolimpiamilano.com/2026/12/21/ncaa-riforma-20-percento-stranieri-italiani-2029/",
+   "title": "NCAA, rivoluzione per gli italiani: dal 2029 massimo tre stranieri per squadra. Approvata la riforma - RealOlimpiaMilano",
+   "site": "Real Olimpia Milano",
+   "country": "Italy",
+   "published": "2026-12-21",
+   "found": "2026-12-21",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "dollar",
+    "milion",
+    "sum of money"
+   ],
+   "snippets": [
+    "Nel breve periodo, però, le università avranno maggiori risorse economiche , con un tetto complessivo che potrà raggiungere circa 49 milioni di dollari annui per l’intero dipartimento sportivo."
+   ],
+   "amounts": [
+    "49 milioni"
+   ],
+   "seasons": [
+    "29/30",
+    "26/27"
+   ],
+   "teams": [],
+   "players": [
+    {
+     "name": "Saliou Niang",
+     "sheet": [
+      "25/26 Virtus Bologna: 400,000 €",
+      "24/25 Aquila Trento: 90,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "c40e4d361426",
    "url": "https://www.athletiko.gr/argyropoylos-gia-ti-diakrisi-toy-pisteya-oti-tha-einai-kapoios-ellinas-kai-to-axize-kapoios-ellinas-124033",
