@@ -1,15 +1,16 @@
 {
- "updated": "2026-12-21T18:49+00:00",
+ "updated": "2026-12-21T19:48+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 3,
-   "found": 0,
+   "checked": 6,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-21",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_nba": 2
   },
   {
    "site": "BasketNews.lt",
@@ -76,16 +77,16 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-19",
+   "oldest": "2026-12-20",
    "stop": "no older pages"
   },
   {
    "site": "Basket Dergisi",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -112,25 +113,25 @@
   },
   {
    "site": "Eurohoops GR",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-21",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops TR",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-20",
    "stop": "reached articles checked before"
   },
   {
    "site": "Athletiko",
-   "checked": 12,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -157,17 +158,17 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 1,
+   "checked": 4,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 3,
    "oldest": "2026-12-21",
    "stop": "reached articles checked before"
   },
   {
    "site": "Telesport",
    "checked": 1,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-21",
@@ -175,12 +176,13 @@
   },
   {
    "site": "Mozzart Sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-21",
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Meridian Sport",
@@ -193,8 +195,8 @@
   },
   {
    "site": "Encestando",
-   "checked": 1,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
@@ -202,12 +204,12 @@
   },
   {
    "site": "Marca",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Mundo Deportivo",
@@ -225,16 +227,16 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-12-16",
-   "stop": "reached articles checked before"
+   "stop": "reached start date"
   },
   {
    "site": "Bild Basketball",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-20",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball Sphere",
@@ -256,12 +258,12 @@
   },
   {
    "site": "Dnevnik.si",
-   "checked": 1,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-21",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Ekipa Svet24",
@@ -274,20 +276,20 @@
   },
   {
    "site": "Basketball.hr",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "",
+   "pages": 2,
+   "oldest": "2026-12-21",
    "stop": "reached articles checked before"
   },
   {
    "site": "Z Krainy NBA",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-12-19",
+   "pages": 2,
+   "oldest": "2026-12-20",
    "stop": "reached articles checked before"
   },
   {
@@ -301,7 +303,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 2,
+   "checked": 8,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -382,12 +384,12 @@
   },
   {
    "site": "Basket Europe",
-   "checked": 1,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-20",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Palco23",
@@ -436,17 +438,17 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 0,
-   "found": 0,
+   "checked": 2,
+   "found": 2,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "ONE",
-   "checked": 4,
-   "found": 0,
+   "checked": 3,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-07",
@@ -454,7 +456,7 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -490,6 +492,151 @@
   }
  ],
  "items": [
+  {
+   "id": "43d1515fc966",
+   "url": "https://sportando.basketball/hapoel-tel-aviv-le-cifre-dellaffare-jared-butler-un-milione-di-buyout-e-25-a-stagione/",
+   "title": "Hapoel Tel Aviv, le cifre dell’affare Jared Butler: un milione di buyout e 2,5 a stagione - Sportando",
+   "site": "Sportando",
+   "country": "Israel",
+   "published": "2026-12-21",
+   "found": "2026-12-21",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euro",
+    "milion",
+    "sum of money"
+   ],
+   "snippets": [
+    "Secondo la testata israeliana, l’ Hapoel verserà alla Stella Rossa un buyout da un milione di euro , mentre il giocatore percepirà 2,5 milioni di euro a stagione ."
+   ],
+   "amounts": [
+    "2,5 milioni"
+   ],
+   "seasons": [
+    "28/29"
+   ],
+   "teams": [
+    {
+     "name": "Hapoel Tel Aviv",
+     "country": "Israel",
+     "sheet": [
+      "26/27: budget 70,000,000 €, salary budget 43,700,000 €",
+      "25/26: budget 49,400,000 €, salary budget 31,400,000 €",
+      "24/25: budget 25,000,000 €, salary budget 15,700,000 €",
+      "player rows: 27/28 (1), 26/27 (23), 25/26 (23)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Jared Butler",
+     "sheet": [
+      "27/28 KK Crvena zvezda: 2,500,000 €",
+      "26/27 KK Crvena zvezda: 2,500,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false,
+   "relay": "Sport5"
+  },
+  {
+   "id": "c1ed5eb939c8",
+   "url": "https://www.lrt.lt/naujienos/sportas/10/3151455/paskelbti-nauji-fiba-sloves-muziejaus-nariai-tarp-ju-obradovicius-parkeris-ir-anthony",
+   "title": "Paskelbti nauji FIBA Šlovės muziejaus nariai – tarp jų Obradovičius, Parkeris ir Anthony",
+   "site": "LRT sportas",
+   "country": "Lithuania",
+   "published": "2026-12-21",
+   "found": "2026-12-21",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Obradovičius su Jugoslavijos rinktine tapo Europos ir pasaulio čempionu, o klubiniame krepšinyje iškovojo net 11 Eurolygos titulų."
+   ],
+   "amounts": [
+    "11 Eurolygos"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "d140d83ba5ce",
+   "url": "https://www.lrt.lt/naujienos/sportas/10/3151438/serija-tesiasi-zalgirio-arena-eurolygos-rungtynese-bus-sausakimsa-50-a-karta-is-eiles",
+   "title": "Serija tęsiasi: „Žalgirio“ arena Eurolygos rungtynėse bus sausakimša 50-ą kartą iš eilės",
+   "site": "LRT sportas",
+   "country": "Spain",
+   "published": "2026-12-21",
+   "found": "2026-12-21",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "tukstan"
+   ],
+   "snippets": [
+    "Į rungtynes atvykstantys aistruoliai kviečiami pasipuošti žaliai balta atributika, nepamiršti savo „Žalgirio“ šalikų ir prieš pat rungtynių pradžią kartu su tūkstantine minia iškelti juos į viršų."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Valencia Basket",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 48,000,000 €, salary budget 28,000,000 €",
+      "25/26: budget 44,300,000 €, salary budget 19,000,000 €",
+      "24/25: budget 26,950,000 €, salary budget 17,000,000 €",
+      "player rows: 26/27 (4), 25/26 (3), 24/25 (4)"
+     ]
+    },
+    {
+     "name": "Žalgiris Kaunas",
+     "country": "Lithuania",
+     "sheet": [
+      "98/99: budget 910,747 €",
+      "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
+      "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
+      "player rows: 98/99 (9), 93/94 (1), 27/28 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "dbed2bc404c9",
+   "url": "https://www.one.co.il/Article/542415.html?ref=rss",
+   "title": "רמת גן בפסגה, ראשון לציון עם ריצת 0:33 מדהימה",
+   "site": "ONE",
+   "country": "Israel",
+   "published": "2026-12-21",
+   "found": "2026-12-21",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "שקל"
+   ],
+   "snippets": [
+    "הדרומיות הגיעו להתמודדות אחרי 6 ניצחונות ב-7 משחקים ואף הובילו 20:22 בתום הרבע הראשון, אך פתח תקווה השתלטה על העניינים ברבע השני, שבו ניצחה 5:19 בהובלת לורן טיילור שקלעה בו 14 נקודות."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "375ed123a3ff",
    "url": "https://telesport.rs/2026/12/21/hezonja-je-vrlo-moguce-naredna-evroligaska-bomba/",
