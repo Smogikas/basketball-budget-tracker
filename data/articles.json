@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-21T21:46+00:00",
+ "updated": "2026-12-21T22:37+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -22,12 +22,12 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 0,
-   "found": 0,
+   "checked": 2,
+   "found": 2,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Krepsinis.net",
@@ -50,10 +50,10 @@
   {
    "site": "PianetaBasket",
    "checked": 1,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-09",
+   "oldest": "2026-12-10",
    "stop": "reached start date"
   },
   {
@@ -87,14 +87,14 @@
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7f6e5f293da0>, 'C",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-20",
+   "stop": "reached articles checked before"
   },
   {
    "site": "TrendBasket",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -130,8 +130,8 @@
   },
   {
    "site": "Athletiko",
-   "checked": 2,
-   "found": 1,
+   "checked": 3,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-21",
@@ -139,37 +139,37 @@
   },
   {
    "site": "SDNA",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-20",
    "stop": "reached articles checked before"
   },
   {
    "site": "Sport24",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-21",
+   "stop": "no older pages"
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-21",
    "stop": "reached articles checked before"
   },
   {
    "site": "Telesport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-21",
    "stop": "reached articles checked before"
   },
@@ -184,10 +184,10 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-20",
    "stop": "reached articles checked before"
   },
@@ -211,12 +211,12 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-17",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Sportacentrs",
@@ -229,21 +229,22 @@
   },
   {
    "site": "Bild Basketball",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-20",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basketball Sphere",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-21",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_gambling": 1
   },
   {
    "site": "Basket.zoznam.sk",
@@ -301,21 +302,21 @@
   },
   {
    "site": "Sporx",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-22",
+   "stop": "no older pages"
   },
   {
    "site": "Walla Sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-21",
+   "stop": "no older pages"
   },
   {
    "site": "El Correo",
@@ -427,39 +428,39 @@
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "LRT sportas",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "ONE",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-07",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Ynet sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-20",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Lucentum Blogging",
@@ -474,10 +475,10 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7f6e5f2b4ad0>, 'Conn",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-09",
+   "stop": "reached start date"
   },
   {
    "site": "Sportime",
@@ -499,21 +500,21 @@
   },
   {
    "site": "Jauns.lv sports",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='jauns.lv', port=443) at 0x7f6e4c8d0e30>, 'Connection to jauns.",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-21",
+   "stop": "no older pages"
   },
   {
    "site": "TV3 sportas",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Delfi krepšinis",
@@ -526,21 +527,21 @@
   },
   {
    "site": "Basketbolazinas",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-19",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-20",
+   "stop": "no older pages"
   },
   {
    "site": "ERR sport",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-20",
-   "stop": "reached articles checked before"
+   "error": "HTTP 403 for https://sport.err.ee/rss",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTP 403 for https://sport.err.ee/rss"
   },
   {
    "site": "Postimees sport",
@@ -616,15 +617,6 @@
   },
   {
    "site": "Telegraf sport",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-21",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Sportklub",
    "checked": 1,
    "found": 0,
    "error": "",
@@ -633,13 +625,22 @@
    "stop": "no older pages"
   },
   {
+   "site": "Sportklub",
+   "checked": 3,
+   "found": 1,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-21",
+   "stop": "no older pages"
+  },
+  {
    "site": "Vijesti sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Antena Zadar",
@@ -652,12 +653,12 @@
   },
   {
    "site": "Sportal.gr basket",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Interia koszykówka",
@@ -670,6 +671,149 @@
   }
  ],
  "items": [
+  {
+   "id": "bd24b1ef1ade",
+   "url": "https://basketnews.com/news-261689-reason-why-nike-terminated-kevin-durant-deal-revealed.html#utm_medium=rss&utm_content=news",
+   "title": "Reason why Nike terminated Kevin Durant deal revealed",
+   "site": "BasketNews.com",
+   "country": "",
+   "published": "2026-12-22",
+   "found": "2026-12-21",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Or a 50€ PS Store card or a jersey of your choice!",
+    "or a 50€ PS Store card or a jersey!"
+   ],
+   "amounts": [
+    "50€"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "fb813a417a1b",
+   "url": "https://basketnews.com/news-261688-nike-terminates-partnership-with-kevin-durant-per-report.html#utm_medium=rss&utm_content=news",
+   "title": "Nike terminates partnership with Kevin Durant, per report",
+   "site": "BasketNews.com",
+   "country": "",
+   "published": "2026-12-21",
+   "found": "2026-12-21",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "deal worth",
+    "dollar",
+    "million",
+    "sum of money"
+   ],
+   "snippets": [
+    "Kevin Durant first signed with Nike in July 2007, agreeing to a seven-year deal worth $60 million shortly after being selected by the Seattle SuperSonics with the 2nd pick.",
+    "Or a 50€ PS Store card or a jersey of your choice!",
+    "or a 50€ PS Store card or a jersey!"
+   ],
+   "amounts": [
+    "50€",
+    "$60 million",
+    "$155",
+    "$1"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "97cde73cecf0",
+   "url": "https://basketbolazinas.com/eirokausi/vel-viena-jauna-arena-italija-soreiz-jaunas-majas-venecijai-video/",
+   "title": "Vēl viena jauna arēna Itālijā - šoreiz jaunas mājas Venēcijai (video) - Basketbola ziņas",
+   "site": "Basketbolazinas",
+   "country": "Italy",
+   "published": "2026-12-21",
+   "found": "2026-12-21",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "tukstos"
+   ],
+   "snippets": [
+    "Pagaidām \"Umana Reyer\" turpina spēlēt Džuzepes Taljerčo vārdā nosauktajā arēnā Mestrē, kur ir vietas trīs ar pusi tūkstošiem skatītāju."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Basket Mestre 1958",
+     "country": "Italy",
+     "sheet": [
+      "25/26: row exists, no amounts",
+      "24/25: budget 1,416,000 €",
+      "23/24: budget 809,000 €"
+     ]
+    },
+    {
+     "name": "Umana Reyer Venezia",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 11,000,000 €, salary budget 7,500,000 €",
+      "25/26: row exists, no amounts",
+      "24/25: budget 11,840,000 €, salary budget 8,160,000 €",
+      "player rows: 25/26 (2), 21/22 (1), 17/18 (2)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "d87f1cfde71d",
+   "url": "https://sportklub.rs/kosarka/nba/demarkuskazins-skrti-denvernagets-nba-kofa-sa-vodom-trening/",
+   "title": "Kazins: Nagetsi su toliko škrti da smo trenirali oko kofe",
+   "site": "Sportklub",
+   "country": "USA",
+   "published": "2026-12-21",
+   "found": "2026-12-21",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "KOŠARKA Euroleague pre 36 min 0 Euroleague 21:48 0"
+   ],
+   "amounts": [
+    "0 Euroleague"
+   ],
+   "seasons": [
+    "21/22"
+   ],
+   "teams": [
+    {
+     "name": "Denver Nuggets",
+     "country": "USA",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 26/27 (1), 08/09 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "82181d10b2bc",
    "url": "https://www.pianetabasket.com/euroleague/nba-europe-anche-il-maccabi-tel-aviv-entra-in-gioco-la-clausola-da-10-milioni-per-lasciare-leuroleague",
@@ -1087,7 +1231,7 @@
       "26/27: budget 28,000,000 €, salary budget 18,000,000 €",
       "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
       "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
-      "player rows: 97/98 (1), 27/28 (1), 26/27 (7)"
+      "player rows: 97/98 (1), 27/28 (2), 26/27 (8)"
      ]
     }
    ],
@@ -1193,7 +1337,7 @@
       "26/27: budget 28,000,000 €, salary budget 18,000,000 €",
       "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
       "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
-      "player rows: 97/98 (1), 27/28 (1), 26/27 (7)"
+      "player rows: 97/98 (1), 27/28 (2), 26/27 (8)"
      ]
     }
    ],
@@ -1251,7 +1395,7 @@
       "26/27: budget 28,000,000 €, salary budget 18,000,000 €",
       "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
       "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
-      "player rows: 97/98 (1), 27/28 (1), 26/27 (7)"
+      "player rows: 97/98 (1), 27/28 (2), 26/27 (8)"
      ]
     }
    ],
