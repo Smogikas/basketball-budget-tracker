@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-21T15:10+00:00",
+ "updated": "2026-12-21T15:52+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -22,12 +22,12 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Krepsinis.net",
@@ -50,7 +50,7 @@
   {
    "site": "PianetaBasket",
    "checked": 2,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-09",
@@ -78,19 +78,19 @@
    "site": "Basketfaul",
    "checked": 0,
    "found": 0,
-   "error": "HTTP 403 for https://basketfaul.com.tr/sitemap-news.xml",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://basketfaul.com.tr/sitemap-news.xml"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-19",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7f0c3a97be60>, 'C",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-20",
+   "stop": "reached articles checked before"
   },
   {
    "site": "TrendBasket",
@@ -121,17 +121,16 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-20",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "Athletiko",
-   "checked": 4,
+   "checked": 9,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -140,7 +139,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 1,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -167,17 +166,17 @@
   },
   {
    "site": "Telesport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "pages": 2,
+   "oldest": "2026-12-20",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Mozzart Sport",
-   "checked": 1,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
@@ -185,12 +184,12 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
-   "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "pages": 2,
+   "oldest": "2026-12-20",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Encestando",
@@ -203,12 +202,12 @@
   },
   {
    "site": "Marca",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Mundo Deportivo",
@@ -221,16 +220,16 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 0,
-   "found": 0,
+   "checked": 6,
+   "found": 1,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-12-16",
+   "pages": 3,
+   "oldest": "2026-12-15",
    "stop": "reached articles checked before"
   },
   {
    "site": "Bild Basketball",
-   "checked": 3,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -239,12 +238,13 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 0,
+   "checked": 9,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "pages": 2,
+   "oldest": "2026-12-21",
+   "stop": "reached articles checked before",
+   "skipped_gambling": 9
   },
   {
    "site": "Basket.zoznam.sk",
@@ -275,11 +275,11 @@
   },
   {
    "site": "Basketball.hr",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-12-21",
+   "pages": 1,
+   "oldest": "",
    "stop": "reached articles checked before"
   },
   {
@@ -293,12 +293,12 @@
   },
   {
    "site": "SportoweFakty",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-17",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Sporx",
@@ -311,8 +311,8 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 1,
-   "found": 0,
+   "checked": 3,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
@@ -329,12 +329,13 @@
   },
   {
    "site": "Gigantes",
-   "checked": 0,
-   "found": 0,
+   "checked": 6,
+   "found": 2,
    "error": "",
-   "pages": 1,
+   "pages": 3,
    "oldest": "2026-12-20",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
    "site": "2Playbook ACB",
@@ -403,10 +404,10 @@
    "site": "MaxiBasket",
    "checked": 0,
    "found": 0,
-   "error": "HTTP 503 for https://maxibasket.fr/feed/",
-   "pages": 0,
-   "oldest": "",
-   "stop": "site asked to slow down on page 1 (continues next run)"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-11-30",
+   "stop": "reached start date"
   },
   {
    "site": "Cronica Vasca",
@@ -421,28 +422,28 @@
    "site": "Cronica Global Palco",
    "checked": 0,
    "found": 0,
-   "error": "HTTP 403 for https://cronicaglobal.elespanol.com/rss/culemania/palco/",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://cronicaglobal.elespanol.com/rss/culemania/palco/"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-13",
+   "stop": "reached start date"
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-20",
-   "stop": "no older pages"
-  },
-  {
-   "site": "LRT sportas",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-17",
+   "oldest": "2026-12-20",
    "stop": "reached articles checked before"
+  },
+  {
+   "site": "LRT sportas",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-17",
+   "stop": "no older pages"
   },
   {
    "site": "ONE",
@@ -455,7 +456,7 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -475,10 +476,10 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7f0c3a9fed50>, 'Conn",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-09",
+   "stop": "reached start date"
   },
   {
    "site": "Sportime",
@@ -491,6 +492,486 @@
   }
  ],
  "items": [
+  {
+   "id": "391cf15697d8",
+   "url": "https://basketnews.com/news-261677-three-potential-kyrie-irving-trade-destinations-revealed.html#utm_medium=rss&utm_content=news",
+   "title": "Three potential Kyrie Irving trade destinations revealed",
+   "site": "BasketNews.com",
+   "country": "USA",
+   "published": "2026-12-21",
+   "found": "2026-12-21",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "contract",
+    "million",
+    "sum of money"
+   ],
+   "snippets": [
+    "The 34-year-old, who is in the final guaranteed year of a $39 million contract and holds a $42 million player option for the summer, is currently averaging 19.5 points, 3.6 rebounds, and 4.9 assists per game.",
+    "Or a 50€ PS Store card or a jersey of your choice!",
+    "or a 50€ PS Store card or a jersey!"
+   ],
+   "amounts": [
+    "50€",
+    "$39 million",
+    "$42 million"
+   ],
+   "seasons": [
+    "25/26"
+   ],
+   "teams": [
+    {
+     "name": "Dallas Mavericks",
+     "country": "USA",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 26/27 (1)"
+     ]
+    },
+    {
+     "name": "Detroit Pistons",
+     "country": "USA",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 21/22 (1), 20/21 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "e9c8a9cad882",
+   "url": "https://www.pianetabasket.com/legabasket-serie-a/serie-a-5-club-multati-per-8332-euro-i-provvedimenti-della-12a-giornata",
+   "title": "Serie A, 5 club multati per 8.332 euro: i provvedimenti della 12a giornata",
+   "site": "PianetaBasket",
+   "country": "Italy",
+   "published": "2026-12-21",
+   "found": "2026-12-21",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euro",
+    "sum of money"
+   ],
+   "snippets": [
+    "Il Giudice Sportivo ha inflitto cinque ammende per un totale di 8.332 euro dopo le gare del 19 e 20 dicembre.",
+    "La sanzione più alta è quella da 2.666 euro alla Reyer Venezia per offese agli arbitri e a..."
+   ],
+   "amounts": [
+    "8.332 euro",
+    "2.666 euro"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Pallacanestro Reggiana",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 9,000,000 €, salary budget 5,000,000 €",
+      "25/26: row exists, no amounts",
+      "24/25: budget 8,400,000 €, salary budget 3,820,000 €",
+      "player rows: 23/24 (1), 22/23 (2), 21/22 (2)"
+     ]
+    },
+    {
+     "name": "Umana Reyer Venezia",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 11,000,000 €, salary budget 7,500,000 €",
+      "25/26: row exists, no amounts",
+      "24/25: budget 11,840,000 €, salary budget 8,160,000 €",
+      "player rows: 25/26 (2), 21/22 (1), 17/18 (2)"
+     ]
+    },
+    {
+     "name": "Virtus Bologna",
+     "country": "Italy",
+     "sheet": [
+      "97/98: salary budget 6,249,349 €",
+      "26/27: budget 25,000,000 €, salary budget 14,000,000 €",
+      "25/26: budget 29,300,000 €, salary budget 15,000,000 €",
+      "player rows: 98/99 (1), 97/98 (4), 94/95 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "927f2d71bbe6",
+   "url": "https://www.gazzetta.gr/basketball/euroleague/2597133/deal-erythroy-astera-hapoel-tel-abib-gia-ton-mpatler-buy-out-kai",
+   "title": "To deal Ερυθρού Αστέρα - Χάποελ Τελ Αβίβ για τον Μπάτλερ: Το buy - out και το συμβόλαιο του Αμερικανού",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-12-21",
+   "found": "2026-12-21",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "απολαβ",
+    "ευρω"
+   ],
+   "snippets": [
+    "ευρώ ενώ ο παίκτης θα έχει απολαβές 2,5 εκατ.",
+    "Σύμφωνα με το Sports Channel , ύστερα από αρκετές μέρες διαπραγματεύσεων, η Χάποελ θα καταβάλει αποζημίωση στον Ερυθρό Αστέρα ύψους 1 εκατ."
+   ],
+   "amounts": [
+    "1 εκατ",
+    "2,5 εκατ"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "df34eccf5327",
+   "url": "https://www.mozzartsport.com/kosarka/vesti/nba-evropa-vec-ima-dogovore-sa-buducim-ucesnicima-cetiri-evroligasa-meu-glavnim-kandidatima/561889",
+   "title": "NBA Evropa već ima dogovore sa budućim učesnicima, četiri evroligaša među glavnim kandidatima | Mozzart Sport",
+   "site": "Mozzart Sport",
+   "country": "Italy",
+   "published": "2026-12-21",
+   "found": "2026-12-21",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "dolar",
+    "evro"
+   ],
+   "snippets": [
+    "Početak nove godine se bliži, a prema svim dosadašnjim najavama, do sredine januara trebalo bi da bude mnogo jasnije kako će izgledati košarkaška Evro...",
+    "Za franšizu u Londonu kanadski milijarder i nekadašnji manjinski vlasnik Toronto Reptorsa Lari Tanenbaum navodno je ponudio čak 1.000.000.000 dolara."
+   ],
+   "amounts": [],
+   "seasons": [
+    "27/28"
+   ],
+   "teams": [
+    {
+     "name": "BC Roma SPQR",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 12,000,000 €, salary budget 8,000,000 €",
+      "player rows: 26/27 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "d418979b21a1",
+   "url": "https://meridiansport.rs/kosarka/gavrilovic-skariolo-micic-nedovic/",
+   "title": "Gavrilović: Skariolo znao sa Teodosićem, znaće i sa Batlerom i Micićem",
+   "site": "Meridian Sport",
+   "country": "Israel",
+   "published": "2026-12-21",
+   "found": "2026-12-21",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "budzet"
+   ],
+   "snippets": [
+    "„ Sada je trend da u Evroligi postoje klubovi sa budžetima koji rastu."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Hapoel Tel Aviv",
+     "country": "Israel",
+     "sheet": [
+      "26/27: budget 70,000,000 €, salary budget 43,700,000 €",
+      "25/26: budget 49,400,000 €, salary budget 31,400,000 €",
+      "24/25: budget 25,000,000 €, salary budget 15,700,000 €",
+      "player rows: 27/28 (1), 26/27 (23), 25/26 (23)"
+     ]
+    },
+    {
+     "name": "KK Buducnost",
+     "country": "Montenegro",
+     "sheet": [
+      "26/27: budget 7,000,000 €, salary budget 5,400,000 €",
+      "25/26: budget 5,670,000 €, salary budget 4,200,000 €",
+      "24/25: budget 5,200,000 €, salary budget 3,800,000 €",
+      "player rows: 25/26 (1), 24/25 (1), 19/20 (1)"
+     ]
+    },
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 27/28 (1), 26/27 (5), 25/26 (7)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Nemanja Nedovič",
+     "sheet": [
+      "25/26 AS Monaco Basket: 800,000 €",
+      "24/25 KK Crvena zvezda: 1,050,000 €",
+      "23/24 KK Crvena zvezda: 1,050,000 €",
+      "22/23 KK Crvena zvezda: 1,050,000 €"
+     ]
+    },
+    {
+     "name": "Vasilije Micič",
+     "sheet": [
+      "26/27 Hapoel Tel Aviv: 5,280,000 €",
+      "25/26 Hapoel Tel Aviv: 5,100,000 €",
+      "22/23 Anadolu Efes S.K.: 3,300,000 €",
+      "21/22 Anadolu Efes S.K.: 2,550,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "dfc168bc7dbb",
+   "url": "https://www.marca.com/baloncesto/nba/2026/12/21/hezonja-revive-fantasmas-nba.html",
+   "title": "Hezonja revive sus fantasmas en la NBA",
+   "site": "Marca",
+   "country": "Spain",
+   "published": "2026-12-21",
+   "found": "2026-12-21",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "contrat",
+    "dolar",
+    "millon",
+    "sum of money"
+   ],
+   "snippets": [
+    "Su buen rendimiento le valió para que los Cavaliers le garantizaran completamente el contrato por 2,8 millones de dólares que había firmado por un año después de abonar su cláusula de salida al Madrid."
+   ],
+   "amounts": [
+    "2,8 millones"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Real Madrid Baloncesto",
+     "country": "Spain",
+     "sheet": [
+      "97/98: budget 6,825,000 €",
+      "26/27: budget 67,200,000 €, salary budget 44,400,000 €",
+      "25/26: budget 61,600,000 €, salary budget 40,500,000 €",
+      "player rows: 97/98 (2), 96/97 (1), 94/95 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "7a30e440b498",
+   "url": "https://sportacentrs.com/basketbols/eirokausi/21122026-crvena_zvezda_atvadas_no_aizsarga_ar_gand",
+   "title": "\"Crvena Zvezda\" atvadās no aizsarga ar gandrīz 150 spēļu pieredzi NBA",
+   "site": "Sportacentrs",
+   "country": "Serbia",
+   "published": "2026-12-21",
+   "found": "2026-12-21",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "eiro",
+    "miljon"
+   ],
+   "snippets": [
+    "Ārzemju medijos tiek lēsts, ka ″Hapoel″ par Batlera pakalpojumiem Belgradas klubam samaksāja miljonu eiro."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 27/28 (1), 26/27 (5), 25/26 (7)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "44196f2dfecf",
+   "url": "https://sports.walla.co.il/item/3880258",
+   "title": "גם מכבי תל אביב ברשימה: נחשפו היעדים של NBA אירופה - וואלה ספורט",
+   "site": "Walla Sport",
+   "country": "Israel",
+   "published": "2026-12-21",
+   "found": "2026-12-21",
+   "type": [
+    "Budget",
+    "Amount"
+   ],
+   "keywords": [
+    "דולר",
+    "תקציב"
+   ],
+   "snippets": [
+    "ז'לגיריס, ממייסדות היורוליג במתכונתה המודרנית, הגדילה את תקציבה מ-10 ל-29 מיליון יורו בתוך חמש שנים ורשמה 49 משחקי בית רצופים ביורוליג שבהם נמכרו כל הכרטיסים.",
+    "בלונדון צפוי לקום מועדון חדש בגיבוי איש העסקים הקנדי לארי טננבאום, שעל פי דיווחים הגיש הצעה בסך מיליארד דולר עבור זיכיון בעיר."
+   ],
+   "amounts": [
+    "29 מיליון"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": true,
+   "in_sheet": false
+  },
+  {
+   "id": "12a600941c96",
+   "url": "https://www.gigantes.com/liga-endesa/zona-gigantes-mejor-peor-jornada-13/",
+   "title": "Lo mejor y lo peor de la Jornada 13 en la Liga Endesa: Nuevo episodio de Zona de Gigantes",
+   "site": "Gigantes",
+   "country": "Spain",
+   "published": "2026-12-21",
+   "found": "2026-12-21",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euros",
+    "sum of money"
+   ],
+   "snippets": [
+    "Suscríbete al Plan Baloncesto por tan solo 5,99 euros al mes."
+   ],
+   "amounts": [
+    "5,99 euros"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Bilbao Surne Basket",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 5,400,000 €, salary budget 2,390,000 €",
+      "25/26: budget 5,400,000 €, salary budget 2,392,576 €",
+      "24/25: budget 4,013,347 €, salary budget 2,155,000 €",
+      "player rows: 21/22 (1), 12/13 (1)"
+     ]
+    },
+    {
+     "name": "CB Girona",
+     "country": "Spain",
+     "sheet": [
+      "07/08: budget 7,500,000 €",
+      "04/05: budget 3,600,000 €",
+      "player rows: 05/06 (1)"
+     ]
+    },
+    {
+     "name": "CB Tenerife",
+     "country": "Spain",
+     "sheet": [
+      "04/05: budget 3,350,000 €"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "1e8b4b74c5cb",
+   "url": "https://www.gigantes.com/mas-basket/dia-mundial-del-baloncesto/",
+   "title": "Día Mundial del Baloncesto: por qué se celebra el 21 de diciembre",
+   "site": "Gigantes",
+   "country": "Spain",
+   "published": "2026-12-21",
+   "found": "2026-12-21",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "millon",
+    "sum of money"
+   ],
+   "snippets": [
+    "Según anunció FIBA en 2024, un año después de la primera edición del Día Mundial del Baloncesto, más de 610 millones de personas de entre 6 y 54 años juegan al baloncesto al menos dos veces al mes en todo el planeta, una cifra que ilustra el alcance global que ha alcanzado el juego de Naismith 13…",
+    "Solo en China, más de 200 millones de personas participan en este deporte, convirtiéndose en uno de los tres mercados más importantes del mundo, junto a India y Estados Unidos.",
+    "Los impresionantes niveles de participación van de la mano con un estudio de consumidores realizado por la reconocida Nielsen Sports, que confirmó que existen más de 3.3 mil millones de aficionados al baloncesto en todo el mundo, entre los 16 y 69 años."
+   ],
+   "amounts": [
+    "610 millones",
+    "200 millones",
+    "3.3 mil"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Club Baloncesto Estudiantes",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 3,000,000 €",
+      "22/23: budget 1,300,000 €",
+      "21/22: budget 1,700,000 €, salary budget 1,300,000 €",
+      "player rows: 97/98 (1), 13/14 (1)"
+     ]
+    },
+    {
+     "name": "Fundacion CB Granada",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 3,000,000 €, salary budget 1,500,000 €",
+      "25/26: budget 4,650,000 €, salary budget 2,100,000 €",
+      "24/25: budget 4,350,000 €, salary budget 2,050,000 €"
+     ]
+    },
+    {
+     "name": "Instituto Viver Basquetebol",
+     "country": "Brazil",
+     "sheet": [
+      "13/14: budget 2,015,858 €"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Victor Wembanyama",
+     "sheet": [
+      "22/23 Metropolitans Basketball Club: 250,000 €",
+      "21/22 ASVEL Basket: 180,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "cf16097d80c8",
    "url": "https://www.gazzetta.gr/basketball/eurocup/2597107/aris-i-anamoni-gia-tais-kai-i-piesi-sti-makampi-gi-allages",
