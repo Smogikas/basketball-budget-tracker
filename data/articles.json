@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T02:51+00:00",
+ "updated": "2026-12-21T03:34+00:00",
  "warnings": [],
  "run": [
   {
@@ -22,8 +22,8 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 3,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-20",
@@ -78,10 +78,10 @@
    "site": "Basketfaul",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketfaul.com.tr', port=443): Read timed out. (read timeout=10)",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketfaul.com.tr', port=443): Read timed out. (read t"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-19",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket Dergisi",
@@ -103,10 +103,10 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-19",
    "stop": "reached articles checked before"
   },
@@ -229,12 +229,12 @@
   },
   {
    "site": "Bild Basketball",
-   "checked": 2,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball Sphere",
@@ -490,6 +490,44 @@
   }
  ],
  "items": [
+  {
+   "id": "88858f523b53",
+   "url": "https://basketnews.com/news-261644-kevin-durant-calls-out-reporter-after-another-passive-shooting-in-rockets-loss.html#utm_medium=rss&utm_content=news",
+   "title": "Kevin Durant calls out reporter after another passive shooting in Rockets loss",
+   "site": "BasketNews.com",
+   "country": "USA",
+   "published": "2026-12-21",
+   "found": "2026-12-21",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Or a 50€ PS Store card or a jersey of your choice!",
+    "or a 50€ PS Store card or a jersey!"
+   ],
+   "amounts": [
+    "50€"
+   ],
+   "seasons": [
+    "07/08"
+   ],
+   "teams": [
+    {
+     "name": "Washington Wizards",
+     "country": "USA",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 08/09 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "654e66606310",
    "url": "https://www.bild.de/sport/mehr-sport/donald-trump-vor-mega-umbau-im-us-sport-6b287826b95cbfb855ace020",
