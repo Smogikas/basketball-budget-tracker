@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-21T16:51+00:00",
+ "updated": "2026-12-21T17:50+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 5,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -13,16 +13,16 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "BasketNews.com",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -41,8 +41,8 @@
   },
   {
    "site": "15min 24sek",
-   "checked": 2,
-   "found": 1,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-20",
@@ -51,7 +51,7 @@
   {
    "site": "PianetaBasket",
    "checked": 5,
-   "found": 2,
+   "found": 3,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-09",
@@ -68,7 +68,7 @@
   },
   {
    "site": "Sport5",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -77,21 +77,21 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7f9a94804590>, 'C",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-20",
+   "stop": "reached articles checked before"
   },
   {
    "site": "TrendBasket",
@@ -113,7 +113,7 @@
   },
   {
    "site": "Eurohoops GR",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -122,17 +122,17 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-20",
    "stop": "reached articles checked before"
   },
   {
    "site": "Athletiko",
-   "checked": 12,
-   "found": 2,
+   "checked": 9,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-21",
@@ -140,8 +140,8 @@
   },
   {
    "site": "SDNA",
-   "checked": 3,
-   "found": 0,
+   "checked": 4,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-20",
@@ -149,8 +149,8 @@
   },
   {
    "site": "Sport24",
-   "checked": 3,
-   "found": 1,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
@@ -158,17 +158,17 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 6,
-   "found": 1,
+   "checked": 1,
+   "found": 0,
    "error": "",
-   "pages": 3,
+   "pages": 2,
    "oldest": "2026-12-21",
    "stop": "reached articles checked before"
   },
   {
    "site": "Telesport",
-   "checked": 2,
-   "found": 1,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-21",
@@ -176,19 +176,19 @@
   },
   {
    "site": "Mozzart Sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-21",
+   "stop": "no older pages"
   },
   {
    "site": "Meridian Sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-20",
    "stop": "reached articles checked before"
   },
@@ -203,12 +203,12 @@
   },
   {
    "site": "Marca",
-   "checked": 0,
-   "found": 0,
+   "checked": 4,
+   "found": 2,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Mundo Deportivo",
@@ -221,13 +221,12 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-16",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "Bild Basketball",
@@ -240,12 +239,13 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-21",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_gambling": 2
   },
   {
    "site": "Basket.zoznam.sk",
@@ -267,12 +267,12 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-21",
+   "stop": "no older pages"
   },
   {
    "site": "Basketball.hr",
@@ -312,7 +312,7 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 2,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -384,12 +384,12 @@
   },
   {
    "site": "Basket Europe",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-20",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Palco23",
@@ -420,7 +420,7 @@
   },
   {
    "site": "Cronica Global Palco",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -447,7 +447,7 @@
   },
   {
    "site": "ONE",
-   "checked": 2,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -476,10 +476,10 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7f9a94858e90>, 'Conn",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-09",
+   "stop": "reached start date"
   },
   {
    "site": "Sportime",
@@ -492,6 +492,366 @@
   }
  ],
  "items": [
+  {
+   "id": "53d3332189bf",
+   "url": "https://www.pianetabasket.com/serie-a2/crisi-vl-pesaro-la-societa-scrive-ai-tifosi-e-fa-il-punto-sul-mercato-stiamo-lavorando-senza-sosta-per-rafforzare-lorganico",
+   "title": "Crisi VL Pesaro, la società scrive ai tifosi e fa il punto sul mercato. «Stiamo lavorando senza sosta per rafforzare l’organico»",
+   "site": "PianetaBasket",
+   "country": "Italy",
+   "published": "2026-12-21",
+   "found": "2026-12-21",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euro",
+    "sum of money"
+   ],
+   "snippets": [
+    "Il Giudice Sportivo ha inflitto sette ammende a sei società, per un totale di 8.166 euro, dopo le gare del 19 e 20 dicembre."
+   ],
+   "amounts": [
+    "8.166 euro",
+    "2.833 euro"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Victoria Libertas Pesaro",
+     "country": "Italy",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: row exists, no amounts",
+      "24/25: budget 3,449,000 €, salary budget 1,750,000 €",
+      "player rows: 97/98 (2), 96/97 (1), 93/94 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "2f7a52f59d87",
+   "url": "https://www.pianetabasket.com/legabasket-serie-a/serie-a-alessandro-cappelletti-mvp-della-12a-giornata-octavio-maretto-e-lo-spotlight-ita",
+   "title": "Serie A, Alessandro Cappelletti MVP della 12a giornata. Octavio Maretto è lo Spotlight ITA",
+   "site": "PianetaBasket",
+   "country": "Italy",
+   "published": "2026-12-21",
+   "found": "2026-12-21",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euro",
+    "sum of money"
+   ],
+   "snippets": [
+    "Il Giudice Sportivo ha inflitto cinque ammende per un totale di 8.332 euro dopo le gare del 19 e 20 dicembre.",
+    "La sanzione più alta è quella da 2.666 euro alla Reyer Venezia per offese agli arbitri e a..."
+   ],
+   "amounts": [
+    "8.332 euro",
+    "2.666 euro"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Umana Reyer Venezia",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 11,000,000 €, salary budget 7,500,000 €",
+      "25/26: row exists, no amounts",
+      "24/25: budget 11,840,000 €, salary budget 8,160,000 €",
+      "player rows: 25/26 (2), 21/22 (1), 17/18 (2)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "812045d985bd",
+   "url": "https://www.pianetabasket.com/mercato/jared-butler-allhapoel-tel-aviv-le-cifre-dellaffare-un-milione-alla-stella-rossa-e-25-milioni-a-stagione",
+   "title": "Jared Butler all’Hapoel Tel Aviv, le cifre dell’affare. Un milione alla Stella Rossa e 2,5 milioni a stagione",
+   "site": "PianetaBasket",
+   "country": "Israel",
+   "published": "2026-12-21",
+   "found": "2026-12-21",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "milion",
+    "sum of money"
+   ],
+   "snippets": [],
+   "amounts": [
+    "2,5 milioni"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Hapoel Tel Aviv",
+     "country": "Israel",
+     "sheet": [
+      "26/27: budget 70,000,000 €, salary budget 43,700,000 €",
+      "25/26: budget 49,400,000 €, salary budget 31,400,000 €",
+      "24/25: budget 25,000,000 €, salary budget 15,700,000 €",
+      "player rows: 27/28 (1), 26/27 (23), 25/26 (23)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Jared Butler",
+     "sheet": [
+      "27/28 KK Crvena zvezda: 2,500,000 €",
+      "26/27 KK Crvena zvezda: 2,500,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "3593002ef121",
+   "url": "https://www.sdna.gr/mpasket/1499068_de-ginesai-etsi-eykola-panathinaikos-kai-olympiakos",
+   "title": "Δε γίνεσαι έτσι εύκολα Παναθηναϊκός και Ολυμπιακός…",
+   "site": "SDNA",
+   "country": "Greece",
+   "published": "2026-12-21",
+   "found": "2026-12-21",
+   "type": [
+    "Budget",
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "εκατομμυρ",
+    "μπατζετ"
+   ],
+   "snippets": [
+    "Πώς να περιορίσεις τον άκρατο ενθουσιασμό όταν έχεις Οσμάν, Καλάθη, Ταϊρί ή Ρόμπισον-Ερλ, Ντιμιτρίεβιτς, Τολιόπουλο στο ρόστερ σου και τα μεταγραφικά σενάρια κάνουν λόγο για Ντόρσεϊ ή Τάις; Όταν η Ευρωλίγκα σας βλέπει και τους δύο όπως έβλεπε ο Αγαμέμνων Πορφυρογέννητος την Φαίη Σκορδά; Όταν αποτ…"
+   ],
+   "amounts": [
+    "20 εκατομμύρια"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "7dfdd4750cde",
+   "url": "https://www.marca.com/baloncesto/2026/12/21/baloncesto-cumple-135-anos-gracias-mal-genialidad-jugador-futbol-americano.html",
+   "title": "El baloncesto cumple 135 años... gracias al mal tiempo y la genialidad de un jugador de fútbol americano",
+   "site": "Marca",
+   "country": "Germany",
+   "published": "2026-12-21",
+   "found": "2026-12-21",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "millon",
+    "sum of money"
+   ],
+   "snippets": [
+    "las Naciones Unidas celebran el Día Mundial del Baloncesto cada 21 de diciembre, fecha en la que James Naismith inventó un deporte que hoy en día practican más de 600 millones de personas en todo el mundo."
+   ],
+   "amounts": [
+    "600 millones"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Alba Berlin",
+     "country": "Germany",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 11,420,000 €, salary budget 4,690,000 €",
+      "24/25: budget 12,830,000 €, salary budget 6,790,000 €",
+      "player rows: 25/26 (1), 23/24 (1), 22/23 (2)"
+     ]
+    },
+    {
+     "name": "Club Baloncesto Estudiantes",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 3,000,000 €",
+      "22/23: budget 1,300,000 €",
+      "21/22: budget 1,700,000 €, salary budget 1,300,000 €",
+      "player rows: 97/98 (1), 13/14 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "57bdc99f9b75",
+   "url": "https://www.marca.com/baloncesto/euroliga/2026/12/21/nuevo-hapoel-scariolo-toma-forma-incorporacion-jared-butler-2029.html",
+   "title": "El nuevo Hapoel de Scariolo toma forma con la incorporación de Jared Butler hasta 2029",
+   "site": "Marca",
+   "country": "Israel",
+   "published": "2026-12-21",
+   "found": "2026-12-21",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "contrat",
+    "euros",
+    "millon"
+   ],
+   "snippets": [
+    "El jugador procede del Estrella Roja, club también de la Euroliga y entrenado por el español Ibon Navarro, que según distintos medios, habría recibido una cifra por encima del millón de euros por el traspaso de Butler (1,91 metros y 26 años), cuyo contrato expiraba en junio de 2028.",
+    "El exNBA cambia el Estrella Roja de Belgrado por el ambicioso proyecto del equipo israelí, que pagará por él más de un millón de euros"
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Hapoel Tel Aviv",
+     "country": "Israel",
+     "sheet": [
+      "26/27: budget 70,000,000 €, salary budget 43,700,000 €",
+      "25/26: budget 49,400,000 €, salary budget 31,400,000 €",
+      "24/25: budget 25,000,000 €, salary budget 15,700,000 €",
+      "player rows: 27/28 (1), 26/27 (23), 25/26 (23)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Jared Butler",
+     "sheet": [
+      "27/28 KK Crvena zvezda: 2,500,000 €",
+      "26/27 KK Crvena zvezda: 2,500,000 €"
+     ]
+    },
+    {
+     "name": "Sergio Scariolo",
+     "sheet": [
+      "27/28 Hapoel Tel Aviv: 3,125,000 €",
+      "26/27 Hapoel Tel Aviv: 1,875,000 €",
+      "25/26 Real Madrid Baloncesto: 1,500,000 €",
+      "10/11 BC Khimki Moscow: 800,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "4793e0a6c310",
+   "url": "https://ekipa.svet24.si/sport/kosarka/slovenci-v-tujini-kosarka/luka-doncic-fundacija-35-otrok-1949431",
+   "title": "Dončić za Slovenca Lamina in Uroša storil nekaj norega - dobila bosta kar …",
+   "site": "Ekipa Svet24",
+   "country": "Slovenia",
+   "published": "2026-12-21",
+   "found": "2026-12-21",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "dolar",
+    "sum of money",
+    "tisoc"
+   ],
+   "snippets": [
+    "Zmagovalci, ki prihajajo iz desetih držav ter se ukvarjajo z 20 različnimi športi, bodo dobili do 25 tisoč dolarjev financiranja s strani Dončićeve fundacije, s čimer jim bodo pomagali pri lovu na svoje sanje.",
+    "Chosen from 1,000+ applicants across 10 countries, each of them is receiving up to $25,000 to help them keep playing the sports they love."
+   ],
+   "amounts": [
+    "$25,000"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "11696479de18",
+   "url": "https://www.basketeurope.com/darius-songaila-nouvel-entraineur-zalgiris-kaunas/",
+   "title": "Darius Songaila, nouvel entraîneur du Zalgiris Kaunas",
+   "site": "Basket Europe",
+   "country": "Australia",
+   "published": "2026-12-21",
+   "found": "2026-12-21",
+   "type": [
+    "Budget",
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "euro",
+    "euros",
+    "masse salariale",
+    "million",
+    "salar",
+    "sum of money"
+   ],
+   "snippets": [
+    "Le Zalgiris compte désormais dix victoires pour huit défaites après 18 journées, malgré une masse salariale record de 19,7 millions d'euros .",
+    "Joueur, l'ancien intérieur a remporté avec la Lituanie le bronze olympique à Sydney en 2000, l'Euro 2003 en Suède et le bronze à l'Euro 2007 en Espagne."
+   ],
+   "amounts": [
+    "19,7 millions"
+   ],
+   "seasons": [
+    "14/15"
+   ],
+   "teams": [
+    {
+     "name": "Sydney Kings",
+     "country": "Australia",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 5,800,000 €, salary budget 2,545,209 €",
+      "24/25: budget 4,500,000 €, salary budget 2,119,721 €",
+      "player rows: 25/26 (2)"
+     ]
+    },
+    {
+     "name": "Žalgiris Kaunas",
+     "country": "Lithuania",
+     "sheet": [
+      "98/99: budget 910,747 €",
+      "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
+      "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
+      "player rows: 98/99 (9), 93/94 (1), 27/28 (1)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Dainius Adomaitis",
+     "sheet": [
+      "98/99 Žalgiris Kaunas: 40,950 €",
+      "22/23 Alvark Tokyo: 280,000 €",
+      "19/20 Rytas Vilnius: 150,000 €",
+      "07/08 BK Barons: 180,000 €"
+     ]
+    },
+    {
+     "name": "Darius Songaila",
+     "sheet": [
+      "14/15 Žalgiris Kaunas: 100,000 €",
+      "11/12 Galatasaray S.K.: 1,050,000 €",
+      "08/09 Washington Wizards: 1,430,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "4f2f95374130",
    "url": "https://www.15min.lt/24sek/naujiena/eurolyga/kaledinese-rungtynese-ispudingas-zalgirio-jubiliejus-1362-2833970?utm_source=rssfeed_24sek&utm_medium=rss&utm_campaign=rssfeed",
