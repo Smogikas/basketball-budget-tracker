@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T13:31+00:00",
+ "updated": "2026-12-22T14:30+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 0,
+   "checked": 7,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-22",
    "stop": "reached articles checked before"
   },
   {
    "site": "BasketNews.lt",
-   "checked": 3,
-   "found": 1,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
@@ -22,12 +22,13 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 1,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Krepsinis.net",
@@ -40,17 +41,17 @@
   },
   {
    "site": "15min 24sek",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-20",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "PianetaBasket",
    "checked": 4,
-   "found": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-10",
@@ -67,21 +68,21 @@
   },
   {
    "site": "Sport5",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-22",
+   "stop": "no older pages"
   },
   {
    "site": "Basketfaul",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basket Dergisi",
@@ -113,7 +114,7 @@
   {
    "site": "Eurohoops GR",
    "checked": 2,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-21",
@@ -121,16 +122,16 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-21",
    "stop": "reached articles checked before"
   },
   {
    "site": "Athletiko",
-   "checked": 5,
+   "checked": 9,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -139,7 +140,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -148,7 +149,7 @@
   },
   {
    "site": "Sport24",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -157,7 +158,7 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 3,
+   "checked": 7,
    "found": 1,
    "error": "",
    "pages": 2,
@@ -166,25 +167,25 @@
   },
   {
    "site": "Telesport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-21",
    "stop": "reached articles checked before"
   },
   {
    "site": "Mozzart Sport",
-   "checked": 2,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-22",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Meridian Sport",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -220,16 +221,16 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 7,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-16",
    "stop": "reached start date"
   },
   {
    "site": "Bild Basketball",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -238,12 +239,13 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 1,
-   "found": 0,
+   "checked": 9,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-22",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_gambling": 8
   },
   {
    "site": "Basket.zoznam.sk",
@@ -256,21 +258,21 @@
   },
   {
    "site": "Dnevnik.si",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-22",
+   "stop": "no older pages"
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-22",
+   "stop": "no older pages"
   },
   {
    "site": "Basketball.hr",
@@ -301,17 +303,17 @@
   },
   {
    "site": "Sporx",
-   "checked": 4,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-22",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Walla Sport",
-   "checked": 3,
-   "found": 1,
+   "checked": 2,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
@@ -382,12 +384,13 @@
   },
   {
    "site": "Basket Europe",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
-   "stop": "reached articles checked before"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Palco23",
@@ -418,7 +421,7 @@
   },
   {
    "site": "Cronica Global Palco",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -427,26 +430,26 @@
   },
   {
    "site": "Real Olimpia Milano",
+   "checked": 1,
+   "found": 1,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-21",
+   "stop": "no older pages"
+  },
+  {
+   "site": "LRT sportas",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-21",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "LRT sportas",
-   "checked": 4,
-   "found": 0,
-   "error": "",
-   "pages": 1,
    "oldest": "2026-12-18",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "ONE",
    "checked": 4,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-07",
@@ -454,7 +457,7 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -472,21 +475,21 @@
   },
   {
    "site": "Super Basket",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-09",
+   "oldest": "2026-12-15",
    "stop": "reached start date"
   },
   {
    "site": "Sportime",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "oldest": "2026-12-22",
+   "stop": "no older pages"
   },
   {
    "site": "ICE sport business",
@@ -517,25 +520,25 @@
   },
   {
    "site": "Delfi krepšinis",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-20",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketbolazinas",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-20",
-   "stop": "no older pages"
+   "oldest": "2026-12-21",
+   "stop": "reached articles checked before"
   },
   {
    "site": "ERR sport",
-   "checked": 1,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -544,7 +547,7 @@
   },
   {
    "site": "Postimees sport",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -580,44 +583,43 @@
   },
   {
    "site": "Backdoor Podcast",
-   "checked": 3,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "Bolognabasket",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Sport e Finanza",
-   "checked": 2,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-21",
    "stop": "no older pages"
   },
   {
-   "site": "Kurir košarka",
+   "site": "Sport e Finanza",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-22",
+   "oldest": "2026-12-21",
    "stop": "reached articles checked before"
   },
   {
-   "site": "Telegraf sport",
+   "site": "Kurir košarka",
    "checked": 2,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-22",
+   "stop": "no older pages"
+  },
+  {
+   "site": "Telegraf sport",
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -626,17 +628,16 @@
   },
   {
    "site": "Sportklub",
-   "checked": 5,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
-   "stop": "no older pages",
-   "skipped_gambling": 1
+   "stop": "no older pages"
   },
   {
    "site": "Vijesti sport",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -655,7 +656,7 @@
   {
    "site": "Sportal.gr basket",
    "checked": 5,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
@@ -672,6 +673,280 @@
   }
  ],
  "items": [
+  {
+   "id": "af25e83bdd2b",
+   "url": "https://basketnews.com/news-261714-steve-kerr-considering-coaching-europe.html#utm_medium=rss&utm_content=news",
+   "title": "Steve Kerr considers coaching outside NBA",
+   "site": "BasketNews.com",
+   "country": "Spain",
+   "published": "2026-12-22",
+   "found": "2026-12-22",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "The highly regarded Italian tactician won the NBA with the Toronto Raptors in 2019 as an assistant coach under Nick Nurse and lost the 2026 EuroLeague final with Real Madrid."
+   ],
+   "amounts": [
+    "2026 EuroLeague"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Real Madrid Baloncesto",
+     "country": "Spain",
+     "sheet": [
+      "97/98: budget 6,825,000 €",
+      "92/93: budget 7,545,689 €",
+      "26/27: budget 67,200,000 €, salary budget 44,400,000 €",
+      "player rows: 97/98 (2), 96/97 (1), 94/95 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "946982823569",
+   "url": "https://www.pianetabasket.com/legabasket-serie-a/mirza-alibegovic-la-chiamata-di-banchi-lapice-della-mia-carriera",
+   "title": "Mirza Alibegovic: «La chiamata di Banchi l'apice della mia carriera»",
+   "site": "PianetaBasket",
+   "country": "Italy",
+   "published": "2026-12-22",
+   "found": "2026-12-22",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euro",
+    "milion",
+    "sum of money"
+   ],
+   "snippets": [
+    "La Pallacanestro Reggiana archivia Casa Biancorossa, il progetto da quasi 20 milioni di euro per il nuovo quartier generale del club alle ex Reggiane."
+   ],
+   "amounts": [
+    "20 milioni"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Pallacanestro Reggiana",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 9,000,000 €, salary budget 5,000,000 €",
+      "25/26: row exists, no amounts",
+      "24/25: budget 8,400,000 €, salary budget 3,820,000 €",
+      "player rows: 23/24 (1), 22/23 (2), 21/22 (2)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "dea3899a601e",
+   "url": "https://www.gazzetta.gr/basketball/basket-league/2597388/kolossos-prostimo-apo-ti-deab-se-lykogianni-kai-omada-gia-ti",
+   "title": "Πρόστιμο από τη ΔΕΑΒ στον Λυκογιάννη για τη συμπεριφορά του μετά το Κολοσσός - Άρης",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-12-22",
+   "found": "2026-12-22",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "ευρω",
+    "χιλιαδ"
+   ],
+   "snippets": [
+    "Τόσο η ομάδα, όσο και ο σύλλογος καλούνται να πληρώσουν από 10 χιλιάδες ευρώ."
+   ],
+   "amounts": [
+    "10 χιλιάδες"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "0d47e0e349c7",
+   "url": "https://basketballsphere.com/en/jared-butler-hapoel-tel-aviv-euroleague-debut/",
+   "title": "Jared Butler ruled out of Sergio Scariolo's EuroLeague debut with Hapoel Tel Aviv",
+   "site": "Basketball Sphere",
+   "country": "Turkey",
+   "published": "2026-12-22",
+   "found": "2026-12-22",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "So far this season, he has appeared in 14 EuroLeague games, averaging 10.9 points and 2.7 assists while shooting 37.7% from three-point range."
+   ],
+   "amounts": [
+    "14 EuroLeague"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Fenerbahce Istanbul",
+     "country": "Turkey",
+     "sheet": [
+      "98/99: budget 9,080,000 €",
+      "26/27: budget 47,700,000 €, salary budget 30,000,000 €",
+      "25/26: budget 39,800,000 €, salary budget 27,000,000 €",
+      "player rows: 27/28 (1), 26/27 (10), 25/26 (16)"
+     ]
+    },
+    {
+     "name": "Hapoel Tel Aviv",
+     "country": "Israel",
+     "sheet": [
+      "26/27: budget 70,000,000 €, salary budget 43,700,000 €",
+      "25/26: budget 49,400,000 €, salary budget 31,400,000 €",
+      "24/25: budget 25,000,000 €, salary budget 15,700,000 €",
+      "player rows: 28/29 (2), 27/28 (4), 26/27 (24)"
+     ]
+    },
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 26/27 (7), 25/26 (7), 24/25 (15)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Jared Butler",
+     "sheet": [
+      "28/29 Hapoel Tel Aviv: 2,200,000 €",
+      "27/28 Hapoel Tel Aviv: 2,200,000 €",
+      "26/27 KK Crvena zvezda: 2,500,000 €",
+      "26/27 Hapoel Tel Aviv: 1,380,000 €"
+     ]
+    },
+    {
+     "name": "Sergio Scariolo",
+     "sheet": [
+      "27/28 Hapoel Tel Aviv: 3,125,000 €",
+      "26/27 Hapoel Tel Aviv: 1,875,000 €",
+      "25/26 Real Madrid Baloncesto: 1,500,000 €",
+      "10/11 BC Khimki Moscow: 800,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "17ccf897849d",
+   "url": "https://realolimpiamilano.com/2026/12/22/marko-guduric-olimpia-milano-contratto-opzione-futuro-2027/",
+   "title": "Marko Guduric può lasciare l'Olimpia Milano a fine stagione: lo scenario che avevamo anticipato ad agosto - RealOlimpiaMilano",
+   "site": "Real Olimpia Milano",
+   "country": "Italy",
+   "published": "2026-12-22",
+   "found": "2026-12-22",
+   "type": [
+    "Budget",
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "euro",
+    "ingaggi",
+    "ingaggio",
+    "milion",
+    "monte ingaggi",
+    "sum of money"
+   ],
+   "snippets": [
+    "Guduric ha un ingaggio elevatissimo, ma resta un giocatore di valore assoluto per il mercato europeo.",
+    "È anche per questo che la situazione appare potenzialmente gestibile per entrambe le parti: Milano potrebbe liberare una quota consistente del proprio monte ingaggi senza costi di uscita, mentre Guduric avrebbe l’opportunità di trovare un nuovo progetto tecnico con un ruolo centrale.",
+    "Un dettaglio tutt’altro che secondario, considerando l’ingaggio del serbo, stimato attorno ai 2,5 milioni di euro netti a stagione."
+   ],
+   "amounts": [
+    "2,5 milioni"
+   ],
+   "seasons": [
+    "27/28"
+   ],
+   "teams": [
+    {
+     "name": "Olimpia Milano",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 40,000,000 €, salary budget 25,000,000 €",
+      "25/26: budget 40,511,000 €, salary budget 26,000,000 €",
+      "24/25: budget 41,507,000 €, salary budget 25,230,000 €",
+      "player rows: 91/92 (1), 27/28 (1), 26/27 (7)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Marko Gudurič",
+     "sheet": [
+      "27/28 Olimpia Milano: 2,700,000 €",
+      "26/27 Olimpia Milano: 2,700,000 €",
+      "25/26 Olimpia Milano: 2,700,000 €",
+      "18/19 Fenerbahce Istanbul: 400,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "ac0fe8e04315",
+   "url": "https://www.one.co.il/Article/542473.html?ref=rss",
+   "title": "גיא גודס: שחקנים לא עולים למגרש עם חשבון הבנק",
+   "site": "ONE",
+   "country": "Israel",
+   "published": "2026-12-22",
+   "found": "2026-12-22",
+   "type": [
+    "Budget",
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "אלף",
+    "יורו",
+    "מיליון",
+    "רוויח",
+    "שקל",
+    "תקציב"
+   ],
+   "snippets": [
+    "הראית בשבוע האחרון שלמרות התקציבים הגבוהים של מכבי והפועל ת”א, אתם אמנם לא הכי נמוך בליגה אבל השוואה אליהם, רק מה שמיציץ’ מרוויח זה התקציב שלכם והראית שלא הכל זה כסף.",
+    "אתה משחק נגד שחקן שמרוויח שלושה מיליון יורו אבל אתה 200 אלף יורו.",
+    "היית מנהל מקצועי באליצור אשקלון, ועכשיו אתה חוזר לאמן בקדמת הבמה."
+   ],
+   "amounts": [
+    "200 אלף"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "41a117b3d7d9",
    "url": "https://www.basketnews.lt/news-261727-leksas-songaila-viena-didziausiu-avansu-zalgirio-istorijoje-gaves-treneris.html#utm_medium=rss&utm_content=news",
