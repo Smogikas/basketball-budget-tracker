@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-22T16:28+00:00",
+ "updated": "2026-12-22T17:27+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 4,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -13,21 +13,22 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "BasketNews.com",
-   "checked": 1,
-   "found": 1,
+   "checked": 2,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Krepsinis.net",
@@ -35,7 +36,7 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-21",
+   "oldest": "2026-12-22",
    "stop": "no older pages"
   },
   {
@@ -112,8 +113,8 @@
   },
   {
    "site": "Eurohoops GR",
-   "checked": 2,
-   "found": 1,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-22",
@@ -121,10 +122,10 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-21",
    "stop": "reached articles checked before"
   },
@@ -139,7 +140,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 3,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -149,7 +150,7 @@
   {
    "site": "Sport24",
    "checked": 3,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
@@ -157,17 +158,17 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 8,
+   "checked": 5,
    "found": 1,
    "error": "",
    "pages": 3,
-   "oldest": "2026-12-21",
+   "oldest": "2026-12-22",
    "stop": "reached articles checked before"
   },
   {
    "site": "Telesport",
-   "checked": 2,
-   "found": 1,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-21",
@@ -175,16 +176,16 @@
   },
   {
    "site": "Mozzart Sport",
-   "checked": 5,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-22",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Meridian Sport",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -220,7 +221,7 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -229,17 +230,17 @@
   },
   {
    "site": "Bild Basketball",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basketball Sphere",
    "checked": 1,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-22",
@@ -265,12 +266,12 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-22",
+   "stop": "no older pages"
   },
   {
    "site": "Basketball.hr",
@@ -301,7 +302,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 10,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -310,7 +311,7 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -418,7 +419,7 @@
   },
   {
    "site": "Cronica Global Palco",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -427,8 +428,8 @@
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 1,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
@@ -436,16 +437,16 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "ONE",
-   "checked": 4,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -454,7 +455,7 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -481,12 +482,12 @@
   },
   {
    "site": "Sportime",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "ICE sport business",
@@ -503,12 +504,12 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-22",
-   "stop": "reached articles checked before"
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "TV3 sportas",
-   "checked": 4,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -517,12 +518,12 @@
   },
   {
    "site": "Delfi krepšinis",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-20",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketbolazinas",
@@ -535,16 +536,16 @@
   },
   {
    "site": "ERR sport",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
-   "error": "HTTP 403 for https://sport.err.ee/rss",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://sport.err.ee/rss"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-20",
+   "stop": "no older pages"
   },
   {
    "site": "Postimees sport",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -557,7 +558,7 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-21",
+   "oldest": "2026-12-22",
    "stop": "no older pages"
   },
   {
@@ -571,17 +572,17 @@
   },
   {
    "site": "Malaga Hoy Unicaja",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Backdoor Podcast",
-   "checked": 3,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
@@ -589,25 +590,25 @@
   },
   {
    "site": "Bolognabasket",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Sport e Finanza",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Kurir košarka",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -616,7 +617,7 @@
   },
   {
    "site": "Telegraf sport",
-   "checked": 3,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -625,21 +626,21 @@
   },
   {
    "site": "Sportklub",
-   "checked": 4,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-21",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Vijesti sport",
-   "checked": 3,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
    "stop": "no older pages"
+  },
+  {
+   "site": "Vijesti sport",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Antena Zadar",
@@ -670,6 +671,145 @@
   }
  ],
  "items": [
+  {
+   "id": "17ef4d274db1",
+   "url": "https://www.sport24.gr/basket/to-minima-tis-ipourgou-paideias-thriskevmaton-kai-athlitismou-pros-ton-panagioti-fasoula/",
+   "title": "Το μήνυμα της Υπουργού Παιδείας, Θρησκευμάτων και Αθλητισμού προς τον Παναγιώτη Φασούλα",
+   "site": "Sport24",
+   "country": "Greece",
+   "published": "2026-12-22",
+   "found": "2026-12-22",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "χιλιαδ"
+   ],
+   "snippets": [
+    "Ανήκει στα σωματεία, στους αθλητές, στους προπονητές, στους βετεράνους, στα παιδιά των ακαδημιών και στους εκατοντάδες χιλιάδες ανθρώπους που το αγαπούν."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "e9ea681501b3",
+   "url": "https://www.gazzetta.gr/basketball/euroleague/2597458/euroleague-nba-europe-oi-isorropies-allazoyn-kai-eyropaiko-mpasket",
+   "title": "Euroleague-NBA Europe: Οι ισορροπίες αλλάζουν και το ευρωπαϊκό μπάσκετ μπαίνει σε νέα εποχή",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-12-22",
+   "found": "2026-12-22",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "εκατομμυρ",
+    "ευρω"
+   ],
+   "snippets": [
+    "Τι ακριβώς αγοράζει μια ομάδα όταν πληρώνει δεκάδες ή εκατοντάδες εκατομμύρια ευρώ; Ένα πραγματικό μερίδιο σε μια εταιρεία ή απλώς το δικαίωμα να συμμετέχει σε μια διοργάνωση; Η ανάπτυξη δεν είναι απλώς η μεταφορά χρημάτων από τη μία τσέπη στην άλλη",
+    "Διαφορετικά, το οικονομικό σχέδιο των 1.2 δισεκατομμυρίων ευρώ που έχει συνδεθεί με τη διαδικασία προσέλκυσης νέων επενδυτών θα χρειαστεί επανεξέταση."
+   ],
+   "amounts": [],
+   "seasons": [
+    "27/28"
+   ],
+   "teams": [],
+   "players": [],
+   "nba": true,
+   "in_sheet": false
+  },
+  {
+   "id": "d4ed88021846",
+   "url": "https://realolimpiamilano.com/2026/12/22/lbatv-holidays-promo-abbonamento-5-euro-codice-sconto/",
+   "title": "LBATV, abbonamento a 5 euro per un mese: arriva la Holidays Promo con il 70% di sconto - RealOlimpiaMilano",
+   "site": "Real Olimpia Milano",
+   "country": "Italy",
+   "published": "2026-12-22",
+   "found": "2026-12-22",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euro",
+    "sum of money"
+   ],
+   "snippets": [
+    "LBATV lancia la Holidays Promo: un mese di basket a 5 euro anziché 17."
+   ],
+   "amounts": [
+    "5 euro"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Olimpia Milano",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 40,000,000 €, salary budget 25,000,000 €",
+      "25/26: budget 40,511,000 €, salary budget 26,000,000 €",
+      "24/25: budget 41,507,000 €, salary budget 25,230,000 €",
+      "player rows: 91/92 (1), 27/28 (1), 26/27 (7)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "4398aa98602a",
+   "url": "https://backdoorpodcast.com/cantu-arena-apertura-marzo/",
+   "title": "Cantù Arena, apertura a marzo: investimento da 40 milioni | Backdoorpodcast.com",
+   "site": "Backdoor Podcast",
+   "country": "Italy",
+   "published": "2026-12-22",
+   "found": "2026-12-22",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euro",
+    "milion",
+    "sum of money"
+   ],
+   "snippets": [
+    "Il palazzetto, che metterà a disposizione una capienza di 5.235 posti per le partite di pallacanestro, nasce grazie a un investimento complessivo stimato intorno ai 40 milioni di euro."
+   ],
+   "amounts": [
+    "40 milioni"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Pallacanestro Cantu",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 7,000,000 €, salary budget 3,500,000 €",
+      "25/26: budget 6,000,000 €, salary budget 3,000,000 €",
+      "24/25: budget 4,681,000 €",
+      "player rows: 16/17 (1)"
+     ]
+    },
+    {
+     "name": "Scafati Basket",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 3,700,000 €, salary budget 2,000,000 €",
+      "25/26: row exists, no amounts",
+      "24/25: budget 2,170,000 €, salary budget 1,240,000 €",
+      "player rows: 22/23 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "2b0a91b4f47c",
    "url": "https://basketnews.com/news-261737-nike-kevin-durant-ultimatum-lebron-james-paolo-banchero-future-revealed.html#utm_medium=rss&utm_content=news",
