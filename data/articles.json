@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-22T09:35+00:00",
+ "updated": "2026-12-22T10:34+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 4,
+   "checked": 5,
    "found": 1,
    "error": "",
    "pages": 2,
@@ -13,7 +13,7 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -22,16 +22,16 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Krepsinis.net",
-   "checked": 3,
+   "checked": 1,
    "found": 1,
    "error": "",
    "pages": 1,
@@ -40,16 +40,16 @@
   },
   {
    "site": "15min 24sek",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-20",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "PianetaBasket",
-   "checked": 6,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -76,20 +76,20 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket Dergisi",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-12-07",
+   "pages": 1,
+   "oldest": "2026-12-20",
    "stop": "reached articles checked before"
   },
   {
@@ -103,6 +103,24 @@
   },
   {
    "site": "Eurohoops EN",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-21",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Eurohoops GR",
+   "checked": 2,
+   "found": 1,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-21",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Eurohoops TR",
    "checked": 1,
    "found": 0,
    "error": "",
@@ -111,26 +129,8 @@
    "stop": "reached articles checked before"
   },
   {
-   "site": "Eurohoops GR",
-   "checked": 2,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-21",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Eurohoops TR",
-   "checked": 2,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-21",
-   "stop": "reached articles checked before"
-  },
-  {
    "site": "Athletiko",
-   "checked": 50,
+   "checked": 10,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -158,37 +158,37 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 3,
+   "checked": 5,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 3,
    "oldest": "2026-12-21",
    "stop": "reached articles checked before"
   },
   {
    "site": "Telesport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-21",
    "stop": "reached articles checked before"
   },
   {
    "site": "Mozzart Sport",
-   "checked": 1,
-   "found": 1,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-22",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Meridian Sport",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
+   "oldest": "",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Meridian Sport",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 2,
    "oldest": "2026-12-20",
    "stop": "reached articles checked before"
   },
@@ -203,8 +203,8 @@
   },
   {
    "site": "Marca",
-   "checked": 1,
-   "found": 1,
+   "checked": 3,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
@@ -212,22 +212,21 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-17",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sportacentrs",
-   "checked": 4,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 3,
+   "pages": 1,
    "oldest": "2026-12-16",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
+   "stop": "reached start date"
   },
   {
    "site": "Bild Basketball",
@@ -240,12 +239,13 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 1,
-   "found": 0,
+   "checked": 3,
+   "found": 1,
    "error": "",
    "pages": 2,
-   "oldest": "2026-12-21",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-22",
+   "stop": "reached articles checked before",
+   "skipped_gambling": 2
   },
   {
    "site": "Basket.zoznam.sk",
@@ -303,7 +303,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 8,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -312,12 +312,12 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 4,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-22",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "El Correo",
@@ -393,12 +393,13 @@
   },
   {
    "site": "Palco23",
-   "checked": 2,
-   "found": 0,
+   "checked": 3,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "MaxiBasket",
@@ -430,7 +431,7 @@
   {
    "site": "Real Olimpia Milano",
    "checked": 1,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
@@ -438,7 +439,7 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -447,7 +448,7 @@
   },
   {
    "site": "ONE",
-   "checked": 6,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -456,12 +457,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Lucentum Blogging",
@@ -501,16 +502,16 @@
   },
   {
    "site": "Jauns.lv sports",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "TV3 sportas",
-   "checked": 7,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -519,17 +520,17 @@
   },
   {
    "site": "Delfi krepšinis",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-20",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketbolazinas",
-   "checked": 1,
-   "found": 1,
+   "checked": 3,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-20",
@@ -546,7 +547,7 @@
   },
   {
    "site": "Postimees sport",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -582,8 +583,8 @@
   },
   {
    "site": "Backdoor Podcast",
-   "checked": 3,
-   "found": 1,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
@@ -618,7 +619,7 @@
   },
   {
    "site": "Telegraf sport",
-   "checked": 1,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -654,12 +655,13 @@
   },
   {
    "site": "Sportal.gr basket",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_gambling": 1
   },
   {
    "site": "Interia koszykówka",
@@ -672,6 +674,319 @@
   }
  ],
  "items": [
+  {
+   "id": "e31de43fb0c9",
+   "url": "https://sportando.basketball/come-luca-banchi-ha-salvato-la-stagione-di-olimpia-milano-lanalisi-di-bn-che-torna-sulladdio-di-guduric/",
+   "title": "Come Luca Banchi ha salvato la stagione di Olimpia Milano. L'analisi di BN che torna sull'addio di Guduric - Sportando",
+   "site": "Sportando",
+   "country": "Italy",
+   "published": "2026-12-22",
+   "found": "2026-12-22",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "euro",
+    "ingaggio",
+    "milion",
+    "sum of money"
+   ],
+   "snippets": [
+    "Secondo le fonti di BasketNews, Olimpia e Leandro Bolmaro sarebbero vicini a un accordo per il rinnovo fino al 2029, con un ingaggio destinato ad avvicinarsi ai 2 milioni di euro netti a stagione.",
+    "Una scelta che libererebbe circa 2,5 milioni di euro netti di ingaggio."
+   ],
+   "amounts": [
+    "2 milioni",
+    "2,5 milioni"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Olimpia Milano",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 40,000,000 €, salary budget 25,000,000 €",
+      "25/26: budget 40,511,000 €, salary budget 26,000,000 €",
+      "24/25: budget 41,507,000 €, salary budget 25,230,000 €",
+      "player rows: 91/92 (1), 27/28 (1), 26/27 (7)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Leandro Bolmaro",
+     "sheet": [
+      "25/26 Olimpia Milano: 875,000 €"
+     ]
+    },
+    {
+     "name": "Luca Banchi",
+     "sheet": [
+      "18/19 AEK B.C.: 175,000 €"
+     ]
+    },
+    {
+     "name": "Marko Gudurič",
+     "sheet": [
+      "27/28 Olimpia Milano: 2,700,000 €",
+      "26/27 Olimpia Milano: 2,700,000 €",
+      "25/26 Olimpia Milano: 2,700,000 €",
+      "18/19 Fenerbahce Istanbul: 400,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false,
+   "relay": "BasketNews"
+  },
+  {
+   "id": "4596925878f4",
+   "url": "https://www.krepsinis.net/naujiena/paaiskejo-kas-sustabde-barcelona-kluba-nuo-a-sekuliciaus-atleidimo/355378",
+   "title": "Paaiškėjo, kas sustabdė „Barcelona“ klubą nuo A.Sekuličiaus atleidimo | Krepsinis.net",
+   "site": "Krepsinis.net",
+   "country": "Spain",
+   "published": "2026-12-22",
+   "found": "2026-12-22",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "algos",
+    "atlyginim"
+   ],
+   "snippets": [
+    "Antradienį pranešta, kad A.Sekuličiaus atleidimą vetavo J.Laporta, kadangi klubas nenori dengti slovėno algos ir dar mokėti atlyginimą naujam strategui."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "FC Barcelona Basquet",
+     "country": "Spain",
+     "sheet": [
+      "99/00: budget 11,738,710 €, salary budget 5,899,913 €",
+      "98/99: budget 11,282,710 €, salary budget 5,258,081 €",
+      "97/98: budget 10,180,592 €, salary budget 6,364,616 €",
+      "player rows: 97/98 (2), 93/94 (1), 92/93 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "61ec7de4d5c8",
+   "url": "https://www.eurohoops.net/el/nba-news-el/2053576/kevin-ntourant-i-nike-espase-to-isovio-simvoleo-tous-meta-apo-19-chronia-sinergasias/",
+   "title": "Κέβιν Ντουράντ: Η Nike έσπασε το “ισόβιο συμβόλαιο” τους μετά από 19 χρόνια συνεργασίας",
+   "site": "Eurohoops GR",
+   "country": "Greece",
+   "published": "2026-12-22",
+   "found": "2026-12-22",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "εκατομμυρ"
+   ],
+   "snippets": [
+    "για την εταιρεία και 400 εκατομμύρια για τον “KD”."
+   ],
+   "amounts": [
+    "400 εκατομμύρια"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "be67bc2ce18c",
+   "url": "https://basketballsphere.com/en/euroleague-round-19-preview/",
+   "title": "EuroLeague Round 19 Preview: Panathinaikos face Dubai without some key stars",
+   "site": "Basketball Sphere",
+   "country": "United Arab Emirates",
+   "published": "2026-12-22",
+   "found": "2026-12-22",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euro"
+   ],
+   "snippets": [
+    "One euro is the smallest deposit that qualifies for a welcome offer at the books I cover for the UAE."
+   ],
+   "amounts": [],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "Dubai Basketball",
+     "country": "United Arab Emirates",
+     "sheet": [
+      "26/27: budget 32,000,000 €, salary budget 21,000,000 €",
+      "25/26: budget 27,000,000 €, salary budget 18,500,000 €",
+      "24/25: budget 9,000,000 €, salary budget 4,500,000 €",
+      "player rows: 26/27 (8), 25/26 (3), 24/25 (1)"
+     ]
+    },
+    {
+     "name": "Panathinaikos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "99/00: salary budget 9,225,943 €",
+      "98/99: budget 10,114,389 €",
+      "96/97: budget 10,013,351 €",
+      "player rows: 99/00 (14), 98/99 (6), 97/98 (2)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "e457ad32b48f",
+   "url": "https://palco23.mundodeportivo.com/media/cataluna-destinara-51-millones-de-euros-en-2027-a-emitir-deporte-en-abierto-a-traves-de-tv3",
+   "title": "Cataluña destinará 5,1 millones de euros en 2027 a emitir deporte en abierto a través de TV3",
+   "site": "Palco23",
+   "country": "Spain",
+   "published": "2026-12-22",
+   "found": "2026-12-22",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euros",
+    "millon",
+    "sum of money"
+   ],
+   "snippets": [
+    "La Generalitat destinará 5,1 millones de euros en 2027 a financiar la emisión en abierto de eventos deportivos a través de la CCMA.",
+    "La Generalitat mantendrá en 2027 su aportación de 5,1 millones de euros a la Corporació Catalana de Mitjans Audiovisuals (CCMA) para financiar la adquisición y difusión de derechos audiovisuales deportivos.",
+    "La cifra iguala la inversión realizada en 2026 y sitúa en 10,2 millones de euros el desembolso público acumulado en dos años ."
+   ],
+   "amounts": [
+    "5,1 millones",
+    "10,2 millones"
+   ],
+   "seasons": [
+    "25/26"
+   ],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "80d198e84062",
+   "url": "https://realolimpiamilano.com/2026/12/22/olimpia-milano-basketnews-bolmaro-rinnovo-guduric-addio-banchi/",
+   "title": "Come Luca Banchi ha salvato la stagione di Olimpia Milano? L'analisi di BN che torna sull'addio di Guduric - RealOlimpiaMilano",
+   "site": "Real Olimpia Milano",
+   "country": "Italy",
+   "published": "2026-12-22",
+   "found": "2026-12-22",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "euro",
+    "ingaggio",
+    "milion",
+    "sum of money"
+   ],
+   "snippets": [
+    "Secondo le fonti di BasketNews, Olimpia e Leandro Bolmaro sarebbero vicini a un accordo per il rinnovo fino al 2029, con un ingaggio destinato ad avvicinarsi ai 2 milioni di euro netti a stagione.",
+    "Una scelta che libererebbe circa 2,5 milioni di euro netti di ingaggio."
+   ],
+   "amounts": [
+    "2 milioni",
+    "2,5 milioni"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Olimpia Milano",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 40,000,000 €, salary budget 25,000,000 €",
+      "25/26: budget 40,511,000 €, salary budget 26,000,000 €",
+      "24/25: budget 41,507,000 €, salary budget 25,230,000 €",
+      "player rows: 91/92 (1), 27/28 (1), 26/27 (7)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Leandro Bolmaro",
+     "sheet": [
+      "25/26 Olimpia Milano: 875,000 €"
+     ]
+    },
+    {
+     "name": "Luca Banchi",
+     "sheet": [
+      "18/19 AEK B.C.: 175,000 €"
+     ]
+    },
+    {
+     "name": "Marko Gudurič",
+     "sheet": [
+      "27/28 Olimpia Milano: 2,700,000 €",
+      "26/27 Olimpia Milano: 2,700,000 €",
+      "25/26 Olimpia Milano: 2,700,000 €",
+      "18/19 Fenerbahce Istanbul: 400,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false,
+   "relay": "BasketNews"
+  },
+  {
+   "id": "40e652e71f59",
+   "url": "https://www.solobasket.com/primera-feb/gran-canaria-abonados-baloncesto-tv-feb-suscriptores",
+   "title": "El Gran Canaria supera por sí solo a BalONcesto TV: 5.341 abonados frente a unos 5.000 suscriptores",
+   "site": "Solobasket",
+   "country": "Spain",
+   "published": "2026-12-22",
+   "found": "2026-12-22",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euros",
+    "sum of money"
+   ],
+   "snippets": [
+    "El precio, 10,99 y 16,99 euros al mes, está en el centro de las quejas."
+   ],
+   "amounts": [
+    "16,99 euros"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "CB Gran Canaria",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 9,200,000 €, salary budget 5,244,000 €",
+      "25/26: budget 10,800,000 €, salary budget 6,200,000 €",
+      "24/25: budget 10,400,000 €, salary budget 7,086,294 €",
+      "player rows: 16/17 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "d9ee1e5e57b4",
    "url": "https://sportando.basketball/maccabi-tel-aviv-sotto-esame-le-posizioni-di-kattash-e-coldebella-la-situazione/",
