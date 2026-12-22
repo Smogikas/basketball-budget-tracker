@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-22T08:36+00:00",
+ "updated": "2026-12-22T09:35+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 6,
+   "checked": 4,
    "found": 1,
    "error": "",
    "pages": 2,
@@ -13,7 +13,7 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 4,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -22,18 +22,17 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 2,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "Krepsinis.net",
-   "checked": 1,
-   "found": 0,
+   "checked": 3,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
@@ -68,12 +67,12 @@
   },
   {
    "site": "Sport5",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-22",
+   "stop": "no older pages"
   },
   {
    "site": "Basketfaul",
@@ -86,11 +85,11 @@
   },
   {
    "site": "Basket Dergisi",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-12-20",
+   "pages": 2,
+   "oldest": "2026-12-07",
    "stop": "reached articles checked before"
   },
   {
@@ -104,8 +103,8 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 2,
-   "found": 2,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-21",
@@ -114,7 +113,7 @@
   {
    "site": "Eurohoops GR",
    "checked": 2,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-21",
@@ -122,16 +121,7 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-21",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Athletiko",
-   "checked": 7,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -139,8 +129,18 @@
    "stop": "reached articles checked before"
   },
   {
+   "site": "Athletiko",
+   "checked": 50,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-22",
+   "stop": "reached articles checked before",
+   "skipped_gambling": 1
+  },
+  {
    "site": "SDNA",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -149,7 +149,7 @@
   },
   {
    "site": "Sport24",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -176,25 +176,25 @@
   },
   {
    "site": "Mozzart Sport",
+   "checked": 1,
+   "found": 1,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-22",
+   "stop": "no older pages"
+  },
+  {
+   "site": "Meridian Sport",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Meridian Sport",
-   "checked": 3,
-   "found": 1,
-   "error": "",
-   "pages": 2,
    "oldest": "2026-12-20",
    "stop": "reached articles checked before"
   },
   {
    "site": "Encestando",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -203,8 +203,8 @@
   },
   {
    "site": "Marca",
-   "checked": 3,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
@@ -212,7 +212,7 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -221,12 +221,13 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 0,
+   "checked": 4,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 3,
    "oldest": "2026-12-16",
-   "stop": "reached start date"
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
    "site": "Bild Basketball",
@@ -239,8 +240,8 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 2,
-   "found": 1,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-21",
@@ -266,12 +267,12 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-22",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball.hr",
@@ -284,40 +285,39 @@
   },
   {
    "site": "Z Krainy NBA",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-20",
    "stop": "reached articles checked before"
   },
   {
    "site": "SportoweFakty",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-17",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sporx",
+   "checked": 8,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-22",
+   "stop": "no older pages"
+  },
+  {
+   "site": "Walla Sport",
    "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "no older pages",
-   "skipped_nba": 1
-  },
-  {
-   "site": "Walla Sport",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "El Correo",
@@ -384,21 +384,21 @@
   },
   {
    "site": "Basket Europe",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-21",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Palco23",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-18",
+   "oldest": "2026-12-21",
    "stop": "reached articles checked before"
+  },
+  {
+   "site": "Palco23",
+   "checked": 2,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-18",
+   "stop": "no older pages"
   },
   {
    "site": "MaxiBasket",
@@ -438,16 +438,16 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "ONE",
-   "checked": 7,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -497,11 +497,11 @@
    "error": "",
    "pages": 1,
    "oldest": "",
-   "stop": "reached articles checked before"
+   "stop": "no more pages"
   },
   {
    "site": "Jauns.lv sports",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -510,7 +510,7 @@
   },
   {
    "site": "TV3 sportas",
-   "checked": 4,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -519,7 +519,7 @@
   },
   {
    "site": "Delfi krepšinis",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -528,16 +528,16 @@
   },
   {
    "site": "Basketbolazinas",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-20",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "ERR sport",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -555,8 +555,8 @@
   },
   {
    "site": "Solobasket",
-   "checked": 2,
-   "found": 2,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
@@ -582,25 +582,7 @@
   },
   {
    "site": "Backdoor Podcast",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-21",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Bolognabasket",
-   "checked": 2,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-18",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Sport e Finanza",
-   "checked": 2,
+   "checked": 3,
    "found": 1,
    "error": "",
    "pages": 1,
@@ -608,8 +590,26 @@
    "stop": "no older pages"
   },
   {
+   "site": "Bolognabasket",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-18",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Sport e Finanza",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-21",
+   "stop": "reached articles checked before"
+  },
+  {
    "site": "Kurir košarka",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -618,7 +618,7 @@
   },
   {
    "site": "Telegraf sport",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -628,7 +628,7 @@
   {
    "site": "Sportklub",
    "checked": 3,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
@@ -636,7 +636,7 @@
   },
   {
    "site": "Vijesti sport",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -645,7 +645,7 @@
   },
   {
    "site": "Antena Zadar",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -654,8 +654,8 @@
   },
   {
    "site": "Sportal.gr basket",
-   "checked": 5,
-   "found": 1,
+   "checked": 3,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
@@ -672,6 +672,330 @@
   }
  ],
  "items": [
+  {
+   "id": "d9ee1e5e57b4",
+   "url": "https://sportando.basketball/maccabi-tel-aviv-sotto-esame-le-posizioni-di-kattash-e-coldebella-la-situazione/",
+   "title": "Maccabi Tel Aviv, sotto esame le posizioni di Kattash e Coldebella: la situazione - Sportando",
+   "site": "Sportando",
+   "country": "Israel",
+   "published": "2026-12-22",
+   "found": "2026-12-22",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "budget"
+   ],
+   "snippets": [
+    "Il budget dipenderà dalle risorse liberate attraverso le uscite dei giocatori sotto contratto."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Hapoel Tel Aviv",
+     "country": "Israel",
+     "sheet": [
+      "26/27: budget 70,000,000 €, salary budget 43,700,000 €",
+      "25/26: budget 49,400,000 €, salary budget 31,400,000 €",
+      "24/25: budget 25,000,000 €, salary budget 15,700,000 €",
+      "player rows: 28/29 (2), 27/28 (4), 26/27 (24)"
+     ]
+    },
+    {
+     "name": "Maccabi Rishon Lezion",
+     "country": "Israel",
+     "sheet": [
+      "26/27: budget 3,352,443 €, salary budget 1,843,844 €",
+      "25/26: budget 3,106,123 €, salary budget 1,700,000 €",
+      "24/25: row exists, no amounts",
+      "player rows: 26/27 (1), 22/23 (1), 21/22 (1)"
+     ]
+    },
+    {
+     "name": "Maccabi Tel Aviv",
+     "country": "Israel",
+     "sheet": [
+      "26/27: budget 44,602,070 €, salary budget 25,400,000 €",
+      "25/26: budget 26,000,000 €, salary budget 14,600,000 €",
+      "24/25: budget 19,000,000 €, salary budget 11,800,000 €",
+      "player rows: 97/98 (5), 28/29 (1), 27/28 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "6168b8ca339e",
+   "url": "https://www.krepsinis.net/naujiena/maccabi-svarsto-o-kattasho-likima-bei-planuoja-pokycius-sudetyje/355398",
+   "title": "„Maccabi“ svarsto O.Kattasho likimą bei planuoja pokyčius sudėtyje | Krepsinis.net",
+   "site": "Krepsinis.net",
+   "country": "Turkey",
+   "published": "2026-12-22",
+   "found": "2026-12-22",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "biudzet"
+   ],
+   "snippets": [
+    "Turimas biudžetas iš dalies priklausys nuo sutaupytų lėšų, gautų atleidus sutartis turinčius žaidėjus."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Anadolu Efes S.K.",
+     "country": "Turkey",
+     "sheet": [
+      "97/98: budget 9,100,000 €",
+      "26/27: row exists, no amounts",
+      "25/26: budget 46,000,000 €, salary budget 31,000,000 €",
+      "player rows: 99/00 (1), 98/99 (1), 97/98 (4)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "e56b27cb7d10",
+   "url": "https://www.mozzartsport.com/kosarka/vesti/razvod-o-kom-bruji-amerika-durant-odbio-ultimatum-najki-ga-se-odrekao-posle-19-godina/561934",
+   "title": "Razvod o kom bruji Amerika: Durant odbio ultimatum, Najki ga se odrekao posle 19 godina | Mozzart Sport",
+   "site": "Mozzart Sport",
+   "country": "Serbia",
+   "published": "2026-12-22",
+   "found": "2026-12-22",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "dolar",
+    "milion",
+    "ugovor"
+   ],
+   "snippets": [
+    "godine, pre nego što je odigrao ijednu utakmicu u najjačoj ligi sveta, pred njega stavila ugovor vredan 90.000.000 dolara.",
+    "Čitavoj priči posebnu dimenziju daje činjenica da je upravo Durant godinama ulagao milione dolara u sopstvenu omladinsku organizaciju koja se takmiči pod okriljem Najkija.",
+    "Ulagao sam u košarku na svim nivoima, milione dolara u svoju organizaciju Tim Durent kako bi se takmičila u EYBL ligi."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "547f732e7bd0",
+   "url": "https://www.marca.com/baloncesto/nba/2026/12/22/nba-rinde-unicornio-espanol-planto-madrid-cielo-limite-baba-miller.html",
+   "title": "La NBA se rinde al unicornio español que plantó al Madrid: \"El cielo es el límite para Baba Miller\"",
+   "site": "Marca",
+   "country": "Spain",
+   "published": "2026-12-22",
+   "found": "2026-12-22",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "contrat",
+    "dolar",
+    "millon",
+    "sum of money"
+   ],
+   "snippets": [
+    "Los Clippers le firmaron un contrato a Baba Miller de 4 temporadas por 9,6 millones de dólares.",
+    "Baba Miller voló del Madrid en 2022 y ahora juega por 9,6 millones con los Clippers"
+   ],
+   "amounts": [
+    "9,6 millones"
+   ],
+   "seasons": [
+    "24/25",
+    "25/26"
+   ],
+   "teams": [
+    {
+     "name": "Real Madrid Baloncesto",
+     "country": "Spain",
+     "sheet": [
+      "97/98: budget 6,825,000 €",
+      "92/93: budget 7,545,689 €",
+      "26/27: budget 67,200,000 €, salary budget 44,400,000 €",
+      "player rows: 97/98 (2), 96/97 (1), 94/95 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "45574808e99f",
+   "url": "https://basketbolazinas.com/nba/nike-negaiditi-partrauc-muza-ligumu-ar-durentu/",
+   "title": "\"Nike\" negaidīti pārtrauc mūža līgumu ar Durentu - Basketbola ziņas",
+   "site": "Basketbolazinas",
+   "country": "Latvia",
+   "published": "2026-12-22",
+   "found": "2026-12-22",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "miljon"
+   ],
+   "snippets": [
+    "Esmu atbalstījis basketbola kopienu visos līmeņos un ieguldījis miljonus savā \"Team Durant\" organizācijā, lai tā varētu piedalīties EYBL.\""
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "d42d48cc1210",
+   "url": "https://www.solobasket.com/liga-endesa/la-laguna-tenerife-cuentas-beneficio-deuda-heredada",
+   "title": "La Laguna Tenerife gana un millón y aleja la disolución, pero su deuda heredada sigue ‘mayor de lo deseado’",
+   "site": "Solobasket",
+   "country": "Spain",
+   "published": "2026-12-22",
+   "found": "2026-12-22",
+   "type": [
+    "Budget",
+    "Amount"
+   ],
+   "keywords": [
+    "euros",
+    "millon",
+    "presupuest",
+    "sum of money"
+   ],
+   "snippets": [
+    "El presidente fijó cuatro líneas de gestión: “Un control presupuestario riguroso; incrementar y diversificar recursos propios, sobre todo intentando realizar eventos; reestructurar nuestra deuda financiera y priorizando lo que más gastos genera para la entidad; y mejorar la gestión de nuestra tes…",
+    "El CB Canarias ganó 1.024.029 euros en 2025/26 y aleja la causa de disolución, pero La Laguna Tenerife arrastra una deuda heredada de 6.430.280 euros.",
+    "El CB Canarias, la sociedad que gestiona La Laguna Tenerife , cerró el ejercicio 2025/26 con un beneficio de 1.024.029 euros, presentado este lunes 21 de diciembre en su Junta General de Accionistas."
+   ],
+   "amounts": [
+    "1.024.029 euros",
+    "6.430.280 euros",
+    "6,5 millones",
+    "12.539.124 euros",
+    "1.038.818 euros",
+    "204.000 euros"
+   ],
+   "seasons": [
+    "25/26",
+    "24/25"
+   ],
+   "teams": [
+    {
+     "name": "CB Canarias Tenerife",
+     "country": "Spain",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 10,700,000 €, salary budget 7,800,000 €",
+      "24/25: budget 11,181,692 €, salary budget 6,917,672 €",
+      "player rows: 88/89 (1), 23/24 (1), 22/23 (1)"
+     ]
+    },
+    {
+     "name": "CB Tenerife",
+     "country": "Spain",
+     "sheet": [
+      "04/05: budget 3,350,000 €"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "b27031c28a5a",
+   "url": "https://backdoorpodcast.com/olimpia-milano-marko-guduric-separazione/",
+   "title": "Olimpia Milano e Marko Guduric, strade verso la separazione in estate | Backdoorpodcast.com",
+   "site": "Backdoor Podcast",
+   "country": "Italy",
+   "published": "2026-12-22",
+   "found": "2026-12-22",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "euro",
+    "ingaggio",
+    "milion",
+    "salar",
+    "sum of money"
+   ],
+   "snippets": [
+    "Il club potrebbe non esercitare l'opzione per il terzo anno del serbo: l'ingaggio da 2,5 milioni verrebbe reinvestito sul reparto esterni.",
+    "Un affollamento sul perimetro che riduce sensibilmente i margini di permanenza per il serbo, permettendo al contempo a Milano di liberare uno spazio salariale considerevole: l’ingaggio di Guduric, stimato in circa 2,5 milioni di euro netti a stagione, potrebbe essere così reinvestito per assicura…",
+    "L’esplosione di Leandro Bolmaro — già blindato con un accordo di rinnovo fino al 2029 intorno ai due milioni di euro — si somma infatti alla solidità garantita da Devon Hall e al probabile ritorno di Quinn Ellis una volta conclusa la stagione NCAA."
+   ],
+   "amounts": [
+    "2,5 milioni"
+   ],
+   "seasons": [
+    "27/28",
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "Olimpia Milano",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 40,000,000 €, salary budget 25,000,000 €",
+      "25/26: budget 40,511,000 €, salary budget 26,000,000 €",
+      "24/25: budget 41,507,000 €, salary budget 25,230,000 €",
+      "player rows: 91/92 (1), 27/28 (1), 26/27 (7)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Devon Hall",
+     "sheet": [
+      "26/27 Olimpia Milano: 1,760,000 €",
+      "25/26 Fenerbahce Istanbul: 950,000 €",
+      "24/25 Fenerbahce Istanbul: 950,000 €",
+      "23/24 Olimpia Milano: 900,000 €"
+     ]
+    },
+    {
+     "name": "Leandro Bolmaro",
+     "sheet": [
+      "25/26 Olimpia Milano: 875,000 €"
+     ]
+    },
+    {
+     "name": "Luca Banchi",
+     "sheet": [
+      "18/19 AEK B.C.: 175,000 €"
+     ]
+    },
+    {
+     "name": "Marko Gudurič",
+     "sheet": [
+      "27/28 Olimpia Milano: 2,700,000 €",
+      "26/27 Olimpia Milano: 2,700,000 €",
+      "25/26 Olimpia Milano: 2,700,000 €",
+      "18/19 Fenerbahce Istanbul: 400,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "6568cddb7f27",
    "url": "https://sportando.basketball/cantu-arena-obiettivo-apertura-il-7-marzo-5-235-posti-e-oltre-80-eventi-nel-primo-anno/",
@@ -1046,8 +1370,8 @@
      "country": "Spain",
      "sheet": [
       "97/98: budget 6,825,000 €",
+      "92/93: budget 7,545,689 €",
       "26/27: budget 67,200,000 €, salary budget 44,400,000 €",
-      "25/26: budget 61,600,000 €, salary budget 40,500,000 €",
       "player rows: 97/98 (2), 96/97 (1), 94/95 (1)"
      ]
     },
