@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T01:42+00:00",
+ "updated": "2026-12-22T02:41+00:00",
  "warnings": [],
  "run": [
   {
@@ -23,7 +23,7 @@
   {
    "site": "BasketNews.com",
    "checked": 2,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
@@ -140,7 +140,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -239,13 +239,12 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-21",
-   "stop": "reached articles checked before",
-   "skipped_gambling": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket.zoznam.sk",
@@ -420,7 +419,7 @@
   },
   {
    "site": "Cronica Global Palco",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -609,21 +608,21 @@
   },
   {
    "site": "Kurir košarka",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-21",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Telegraf sport",
    "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
    "stop": "no older pages"
+  },
+  {
+   "site": "Telegraf sport",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-21",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sportklub",
@@ -672,6 +671,46 @@
   }
  ],
  "items": [
+  {
+   "id": "383ae73412eb",
+   "url": "https://basketnews.com/news-261696-kevin-durant-ends-silence-on-end-of-lifetime-contract-with-nike.html#utm_medium=rss&utm_content=news",
+   "title": "Kevin Durant ends silence on Nike terminating their lifetime contract",
+   "site": "BasketNews.com",
+   "country": "Croatia",
+   "published": "2026-12-22",
+   "found": "2026-12-22",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "million",
+    "sum of money"
+   ],
+   "snippets": [
+    "I have poured into the hoops community at every level and have invested millions in my Team Durant organization to compete in EYBL.",
+    "Or a 50€ PS Store card or a jersey of your choice!",
+    "or a 50€ PS Store card or a jersey!"
+   ],
+   "amounts": [
+    "50€"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Split",
+     "country": "Croatia",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 2,737,831 €, salary budget 1,700,000 €",
+      "24/25: budget 2,274,226 €",
+      "player rows: 10/11 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "9e1b60bdbc03",
    "url": "https://www.sdna.gr/mpasket/1499148_goyilkins-terastio-gia-mena-tropaio-me-ton-panathinaiko-vid",
