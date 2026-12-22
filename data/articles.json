@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:27+00:00",
+ "updated": "2026-12-22T18:26+00:00",
  "warnings": [],
  "run": [
   {
@@ -41,16 +41,16 @@
   },
   {
    "site": "15min 24sek",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "PianetaBasket",
-   "checked": 4,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -77,21 +77,21 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-21",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-22",
+   "stop": "no older pages"
   },
   {
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-20",
-   "stop": "reached articles checked before"
+   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7f3685d2cef0>, 'C",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
   },
   {
    "site": "TrendBasket",
@@ -104,16 +104,16 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-21",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -122,16 +122,16 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-21",
    "stop": "reached articles checked before"
   },
   {
    "site": "Athletiko",
-   "checked": 12,
+   "checked": 15,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -140,7 +140,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 7,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -149,8 +149,8 @@
   },
   {
    "site": "Sport24",
-   "checked": 3,
-   "found": 1,
+   "checked": 4,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
@@ -158,8 +158,8 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 5,
-   "found": 1,
+   "checked": 9,
+   "found": 0,
    "error": "",
    "pages": 3,
    "oldest": "2026-12-22",
@@ -176,16 +176,16 @@
   },
   {
    "site": "Mozzart Sport",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-22",
+   "stop": "no older pages"
   },
   {
    "site": "Meridian Sport",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -194,7 +194,7 @@
   },
   {
    "site": "Encestando",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -212,7 +212,7 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -221,7 +221,7 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -230,12 +230,12 @@
   },
   {
    "site": "Bild Basketball",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball Sphere",
@@ -266,12 +266,12 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-22",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball.hr",
@@ -302,7 +302,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 5,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -311,12 +311,12 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-22",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "El Correo",
@@ -428,25 +428,25 @@
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 2,
-   "found": 1,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-22",
-   "stop": "no older pages"
-  },
-  {
-   "site": "LRT sportas",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-18",
+   "oldest": "2026-12-22",
    "stop": "reached articles checked before"
   },
   {
+   "site": "LRT sportas",
+   "checked": 4,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-18",
+   "stop": "no older pages"
+  },
+  {
    "site": "ONE",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -455,12 +455,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Lucentum Blogging",
@@ -475,10 +475,10 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-15",
-   "stop": "reached start date"
+   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7f3680e55310>, 'Conn",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
   },
   {
    "site": "Sportime",
@@ -502,14 +502,14 @@
    "site": "Jauns.lv sports",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
+   "error": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='jauns.lv', port=443) at 0x7f3680a31c70>, 'Connection to jauns.",
+   "pages": 0,
    "oldest": "",
-   "stop": "no more pages"
+   "stop": "page 1 failed: HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /"
   },
   {
    "site": "TV3 sportas",
-   "checked": 5,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -536,16 +536,16 @@
   },
   {
    "site": "ERR sport",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-20",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Postimees sport",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -554,7 +554,7 @@
   },
   {
    "site": "Solobasket",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -572,42 +572,15 @@
   },
   {
    "site": "Malaga Hoy Unicaja",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Backdoor Podcast",
-   "checked": 2,
-   "found": 1,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-22",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Bolognabasket",
-   "checked": 3,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-18",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Sport e Finanza",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-21",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Kurir košarka",
    "checked": 1,
    "found": 0,
    "error": "",
@@ -616,8 +589,35 @@
    "stop": "no older pages"
   },
   {
+   "site": "Bolognabasket",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-18",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Sport e Finanza",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-21",
+   "stop": "no older pages"
+  },
+  {
+   "site": "Kurir košarka",
+   "checked": 6,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-22",
+   "stop": "no older pages"
+  },
+  {
    "site": "Telegraf sport",
-   "checked": 5,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -626,8 +626,8 @@
   },
   {
    "site": "Sportklub",
-   "checked": 7,
-   "found": 0,
+   "checked": 4,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
@@ -635,12 +635,12 @@
   },
   {
    "site": "Vijesti sport",
-   "checked": 0,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "oldest": "2026-12-22",
+   "stop": "no older pages"
   },
   {
    "site": "Antena Zadar",
@@ -653,7 +653,7 @@
   },
   {
    "site": "Sportal.gr basket",
-   "checked": 3,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -671,6 +671,45 @@
   }
  ],
  "items": [
+  {
+   "id": "85bf527f67de",
+   "url": "https://sportklub.rs/kosarka/euroleague/partizan-se-oglasio-povodom-zeljka-obradovica/",
+   "title": "Partizan se oglasio povodom Željka Obradovića",
+   "site": "Sportklub",
+   "country": "Serbia",
+   "published": "2026-12-22",
+   "found": "2026-12-22",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "dec 2026 27 Euroleague 21.",
+    "dec 2026 0 Euroleague 20."
+   ],
+   "amounts": [
+    "27 Euroleague",
+    "0 Euroleague"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Partizan",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 28,000,000 €, salary budget 18,000,000 €",
+      "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
+      "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
+      "player rows: 97/98 (1), 27/28 (3), 26/27 (8)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "17ef4d274db1",
    "url": "https://www.sport24.gr/basket/to-minima-tis-ipourgou-paideias-thriskevmaton-kai-athlitismou-pros-ton-panagioti-fasoula/",
@@ -1219,7 +1258,7 @@
       "98/99: budget 910,747 €",
       "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 98/99 (9), 93/94 (1), 27/28 (1)"
+      "player rows: 98/99 (9), 93/94 (1), 27/28 (2)"
      ]
     }
    ],
@@ -1343,7 +1382,7 @@
       "97/98: budget 6,825,000 €",
       "92/93: budget 7,545,689 €",
       "26/27: budget 67,200,000 €, salary budget 44,400,000 €",
-      "player rows: 97/98 (2), 96/97 (1), 94/95 (1)"
+      "player rows: 99/00 (1), 97/98 (2), 96/97 (1)"
      ]
     }
    ],
@@ -1380,7 +1419,7 @@
       "97/98: budget 6,825,000 €",
       "92/93: budget 7,545,689 €",
       "26/27: budget 67,200,000 €, salary budget 44,400,000 €",
-      "player rows: 97/98 (2), 96/97 (1), 94/95 (1)"
+      "player rows: 99/00 (1), 97/98 (2), 96/97 (1)"
      ]
     }
    ],
@@ -2200,7 +2239,7 @@
       "97/98: budget 6,825,000 €",
       "92/93: budget 7,545,689 €",
       "26/27: budget 67,200,000 €, salary budget 44,400,000 €",
-      "player rows: 97/98 (2), 96/97 (1), 94/95 (1)"
+      "player rows: 99/00 (1), 97/98 (2), 96/97 (1)"
      ]
     },
     {
@@ -2210,7 +2249,7 @@
       "98/99: budget 910,747 €",
       "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 98/99 (9), 93/94 (1), 27/28 (1)"
+      "player rows: 98/99 (9), 93/94 (1), 27/28 (2)"
      ]
     }
    ],
@@ -2775,7 +2814,7 @@
       "97/98: budget 6,825,000 €",
       "92/93: budget 7,545,689 €",
       "26/27: budget 67,200,000 €, salary budget 44,400,000 €",
-      "player rows: 97/98 (2), 96/97 (1), 94/95 (1)"
+      "player rows: 99/00 (1), 97/98 (2), 96/97 (1)"
      ]
     }
    ],
@@ -2912,7 +2951,7 @@
       "99/00: budget 11,738,710 €, salary budget 5,899,913 €",
       "98/99: budget 11,282,710 €, salary budget 5,258,081 €",
       "97/98: budget 10,180,592 €, salary budget 6,364,616 €",
-      "player rows: 97/98 (2), 93/94 (1), 92/93 (1)"
+      "player rows: 97/98 (2), 95/96 (1), 93/94 (1)"
      ]
     }
    ],
@@ -3287,7 +3326,7 @@
       "97/98: budget 6,825,000 €",
       "92/93: budget 7,545,689 €",
       "26/27: budget 67,200,000 €, salary budget 44,400,000 €",
-      "player rows: 97/98 (2), 96/97 (1), 94/95 (1)"
+      "player rows: 99/00 (1), 97/98 (2), 96/97 (1)"
      ]
     }
    ],
@@ -3831,7 +3870,7 @@
       "97/98: budget 6,825,000 €",
       "92/93: budget 7,545,689 €",
       "26/27: budget 67,200,000 €, salary budget 44,400,000 €",
-      "player rows: 97/98 (2), 96/97 (1), 94/95 (1)"
+      "player rows: 99/00 (1), 97/98 (2), 96/97 (1)"
      ]
     },
     {
@@ -4824,7 +4863,7 @@
       "99/00: budget 11,738,710 €, salary budget 5,899,913 €",
       "98/99: budget 11,282,710 €, salary budget 5,258,081 €",
       "97/98: budget 10,180,592 €, salary budget 6,364,616 €",
-      "player rows: 97/98 (2), 93/94 (1), 92/93 (1)"
+      "player rows: 97/98 (2), 95/96 (1), 93/94 (1)"
      ]
     },
     {
@@ -5251,7 +5290,7 @@
       "98/99: budget 910,747 €",
       "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 98/99 (9), 93/94 (1), 27/28 (1)"
+      "player rows: 98/99 (9), 93/94 (1), 27/28 (2)"
      ]
     }
    ],
@@ -5461,7 +5500,7 @@
       "98/99: budget 910,747 €",
       "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 98/99 (9), 93/94 (1), 27/28 (1)"
+      "player rows: 98/99 (9), 93/94 (1), 27/28 (2)"
      ]
     }
    ],
@@ -5783,7 +5822,7 @@
       "98/99: budget 910,747 €",
       "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
       "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
-      "player rows: 98/99 (9), 93/94 (1), 27/28 (1)"
+      "player rows: 98/99 (9), 93/94 (1), 27/28 (2)"
      ]
     }
    ],
