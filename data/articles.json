@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-22T07:37+00:00",
+ "updated": "2026-12-22T08:36+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 5,
+   "checked": 6,
    "found": 1,
    "error": "",
    "pages": 2,
@@ -13,7 +13,7 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 2,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -23,7 +23,7 @@
   {
    "site": "BasketNews.com",
    "checked": 2,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
@@ -32,7 +32,7 @@
   },
   {
    "site": "Krepsinis.net",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -50,7 +50,7 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 7,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -77,21 +77,21 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7fc9e831bce0>, 'C",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-20",
+   "stop": "reached articles checked before"
   },
   {
    "site": "TrendBasket",
@@ -105,15 +105,15 @@
   {
    "site": "Eurohoops EN",
    "checked": 2,
-   "found": 0,
+   "found": 2,
    "error": "",
    "pages": 2,
-   "oldest": "2026-12-20",
+   "oldest": "2026-12-21",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
-   "checked": 4,
+   "checked": 2,
    "found": 1,
    "error": "",
    "pages": 2,
@@ -131,8 +131,8 @@
   },
   {
    "site": "Athletiko",
-   "checked": 11,
-   "found": 1,
+   "checked": 7,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-21",
@@ -149,8 +149,8 @@
   },
   {
    "site": "Sport24",
-   "checked": 3,
-   "found": 1,
+   "checked": 2,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
@@ -158,35 +158,35 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 7,
+   "checked": 3,
    "found": 0,
    "error": "",
-   "pages": 3,
+   "pages": 2,
    "oldest": "2026-12-21",
    "stop": "reached articles checked before"
   },
   {
    "site": "Telesport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-21",
    "stop": "reached articles checked before"
   },
   {
    "site": "Mozzart Sport",
-   "checked": 3,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-22",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Meridian Sport",
-   "checked": 1,
-   "found": 0,
+   "checked": 3,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-20",
@@ -194,7 +194,7 @@
   },
   {
    "site": "Encestando",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -212,25 +212,25 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-17",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Sportacentrs",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-16",
-   "stop": "reached articles checked before"
+   "stop": "reached start date"
   },
   {
    "site": "Bild Basketball",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -239,13 +239,12 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 3,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-21",
-   "stop": "reached articles checked before",
-   "skipped_gambling": 2
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket.zoznam.sk",
@@ -267,7 +266,7 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -285,17 +284,17 @@
   },
   {
    "site": "Z Krainy NBA",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-20",
    "stop": "reached articles checked before"
   },
   {
    "site": "SportoweFakty",
-   "checked": 2,
-   "found": 1,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-17",
@@ -303,21 +302,22 @@
   },
   {
    "site": "Sporx",
-   "checked": 9,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Walla Sport",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-22",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "El Correo",
@@ -384,7 +384,7 @@
   },
   {
    "site": "Basket Europe",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -438,16 +438,16 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "ONE",
-   "checked": 5,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -456,12 +456,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Lucentum Blogging",
@@ -476,10 +476,10 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7fc9d89a3620>, 'Conn",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-09",
+   "stop": "reached start date"
   },
   {
    "site": "Sportime",
@@ -492,7 +492,16 @@
   },
   {
    "site": "ICE sport business",
-   "checked": 1,
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Jauns.lv sports",
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -500,17 +509,8 @@
    "stop": "no older pages"
   },
   {
-   "site": "Jauns.lv sports",
-   "checked": 0,
-   "found": 0,
-   "error": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='jauns.lv', port=443) at 0x7fc9ecf97ad0>, 'Connection to jauns.",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /"
-  },
-  {
    "site": "TV3 sportas",
-   "checked": 2,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -537,7 +537,7 @@
   },
   {
    "site": "ERR sport",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -555,8 +555,8 @@
   },
   {
    "site": "Solobasket",
-   "checked": 1,
-   "found": 0,
+   "checked": 2,
+   "found": 2,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
@@ -583,7 +583,7 @@
   {
    "site": "Backdoor Podcast",
    "checked": 1,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
@@ -591,17 +591,16 @@
   },
   {
    "site": "Bolognabasket",
-   "checked": 3,
-   "found": 1,
+   "checked": 2,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
-   "stop": "no older pages",
-   "skipped_gambling": 1
+   "stop": "no older pages"
   },
   {
    "site": "Sport e Finanza",
-   "checked": 5,
+   "checked": 2,
    "found": 1,
    "error": "",
    "pages": 1,
@@ -610,11 +609,11 @@
   },
   {
    "site": "Kurir košarka",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-21",
+   "oldest": "2026-12-22",
    "stop": "no older pages"
   },
   {
@@ -624,13 +623,12 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "no older pages"
   },
   {
    "site": "Sportklub",
-   "checked": 2,
-   "found": 0,
+   "checked": 3,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
@@ -642,12 +640,12 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-21",
+   "oldest": "2026-12-22",
    "stop": "no older pages"
   },
   {
    "site": "Antena Zadar",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -656,13 +654,12 @@
   },
   {
    "site": "Sportal.gr basket",
-   "checked": 2,
-   "found": 0,
+   "checked": 5,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
-   "stop": "no older pages",
-   "skipped_gambling": 1
+   "stop": "no older pages"
   },
   {
    "site": "Interia koszykówka",
@@ -675,6 +672,488 @@
   }
  ],
  "items": [
+  {
+   "id": "6568cddb7f27",
+   "url": "https://sportando.basketball/cantu-arena-obiettivo-apertura-il-7-marzo-5-235-posti-e-oltre-80-eventi-nel-primo-anno/",
+   "title": "Cantù Arena, obiettivo apertura il 7 marzo: 5.235 posti e oltre 80 eventi nel primo anno - Sportando",
+   "site": "Sportando",
+   "country": "Italy",
+   "published": "2026-12-22",
+   "found": "2026-12-22",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euro",
+    "milion",
+    "sum of money"
+   ],
+   "snippets": [
+    "I lavori sono entrati nella fase finale per un impianto da 5.235 posti per il basket , frutto di un investimento di circa 40 milioni di euro ."
+   ],
+   "amounts": [
+    "40 milioni"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Pallacanestro Cantu",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 7,000,000 €, salary budget 3,500,000 €",
+      "25/26: budget 6,000,000 €, salary budget 3,000,000 €",
+      "24/25: budget 4,681,000 €",
+      "player rows: 16/17 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "cfae8910c948",
+   "url": "https://basketnews.com/news-261678-seven-straight-how-luca-banchi-rescued-olimpia-milans-season.html#utm_medium=rss&utm_content=news",
+   "title": "Seven straight: How Luca Banchi rescued Olimpia Milan's season",
+   "site": "BasketNews.com",
+   "country": "Italy",
+   "published": "2026-12-22",
+   "found": "2026-12-22",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "earn",
+    "million",
+    "salar",
+    "sum of money"
+   ],
+   "snippets": [
+    "Bolmaro is expected to sign a new deal with Olimpia through 2029, with his salary rising substantially to nearly €2 million net per season, sources told BasketNews.",
+    "Such a move would save a substantial amount on salary – Guduric earns roughly €2.5 million net – allowing Milan to redirect those funds toward a more versatile player better suited to Banchi's system."
+   ],
+   "amounts": [
+    "€2 million",
+    "€2.5 million"
+   ],
+   "seasons": [
+    "13/14"
+   ],
+   "teams": [
+    {
+     "name": "Olimpia Milano",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 40,000,000 €, salary budget 25,000,000 €",
+      "25/26: budget 40,511,000 €, salary budget 26,000,000 €",
+      "24/25: budget 41,507,000 €, salary budget 25,230,000 €",
+      "player rows: 91/92 (1), 27/28 (1), 26/27 (7)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Luca Banchi",
+     "sheet": [
+      "18/19 AEK B.C.: 175,000 €"
+     ]
+    },
+    {
+     "name": "Marko Gudurič",
+     "sheet": [
+      "27/28 Olimpia Milano: 2,700,000 €",
+      "26/27 Olimpia Milano: 2,700,000 €",
+      "25/26 Olimpia Milano: 2,700,000 €",
+      "18/19 Fenerbahce Istanbul: 400,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "d8c6c8728962",
+   "url": "https://www.eurohoops.net/en/nba-news/2053579/kevin-durant-nike-update-houston-rockets-nba/",
+   "title": "Kevin Durant ‘shocked and saddened’ as Nike terminates partnership",
+   "site": "Eurohoops EN",
+   "country": "Croatia",
+   "published": "2026-12-22",
+   "found": "2026-12-22",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "million"
+   ],
+   "snippets": [
+    "I have poured into the hoops community at every level and have invested millions in my Team Durant organization to compete in EYBL.",
+    "I have poured into the hoops community at every level and have invested millions in my Team Durant organization to compete in EYBL."
+   ],
+   "amounts": [],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "KK Split",
+     "country": "Croatia",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 2,737,831 €, salary budget 1,700,000 €",
+      "24/25: budget 2,274,226 €",
+      "player rows: 10/11 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "84368f860289",
+   "url": "https://www.eurohoops.net/en/voices/2053502/barkas-breakdown-a-new-cross-town-rival-same-old-fenerbahce/",
+   "title": "Barkas Breakdown: A new cross-town rival, same old Fenerbahce",
+   "site": "Eurohoops EN",
+   "country": "Turkey",
+   "published": "2026-12-22",
+   "found": "2026-12-22",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Fenerbahce , the 2024 EuroLeague champion and a 2025 Final Four participant, is facing Besiktas, and you have to go back to April 22, 1921, more than a century ago, for the first scheduled game between the two clubs."
+   ],
+   "amounts": [
+    "2024 EuroLeague"
+   ],
+   "seasons": [
+    "12/13"
+   ],
+   "teams": [
+    {
+     "name": "Besiktas J.K.",
+     "country": "Turkey",
+     "sheet": [
+      "99/00: budget 1,913,800 €",
+      "26/27: budget 30,000,000 €, salary budget 19,500,000 €",
+      "25/26: budget 15,000,000 €, salary budget 9,371,345 €",
+      "player rows: 26/27 (1), 25/26 (3), 24/25 (1)"
+     ]
+    },
+    {
+     "name": "Fenerbahce Istanbul",
+     "country": "Turkey",
+     "sheet": [
+      "98/99: budget 9,080,000 €",
+      "26/27: budget 47,700,000 €, salary budget 30,000,000 €",
+      "25/26: budget 39,800,000 €, salary budget 27,000,000 €",
+      "player rows: 27/28 (1), 26/27 (10), 25/26 (16)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "79457cff9a8c",
+   "url": "https://www.eurohoops.net/el/euroleague-el-2/2053566/ntominik-o-pavlos-to-parisi-ke-i-simvouli-tou-stous-torinous-pektes-tou-panathinaikou/",
+   "title": "Ντομινίκ: Ο Παύλος, το Παρίσι και η συμβουλή του στους τωρινούς παίκτες του Παναθηναϊκού",
+   "site": "Eurohoops GR",
+   "country": "Greece",
+   "published": "2026-12-22",
+   "found": "2026-12-22",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "χιλιαδ"
+   ],
+   "snippets": [
+    "Ήταν χιλιάδες και χιλιάδες."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "80dbf41bca1d",
+   "url": "https://meridiansport.rs/kosarka/isti-grad-druga-vremena-partizan-u-sofiji-zatvara-krug/",
+   "title": "Isti grad, druga vremena: Partizan u Sofiji zatvara krug | Meridian Sport",
+   "site": "Meridian Sport",
+   "country": "Serbia",
+   "published": "2026-12-22",
+   "found": "2026-12-22",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "hiljad"
+   ],
+   "snippets": [
+    "Nekoliko hiljada navijača pružalo je podršku beogradskom timu na prvom okršaju dva kluba u elitnom takmičenju."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Partizan",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 28,000,000 €, salary budget 18,000,000 €",
+      "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
+      "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
+      "player rows: 97/98 (1), 27/28 (3), 26/27 (8)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Željko Obradovič",
+     "sheet": [
+      "28/29 Panathinaikos B.C.: 4,000,000 €",
+      "27/28 Panathinaikos B.C.: 4,000,000 €",
+      "26/27 Panathinaikos B.C.: 4,000,000 €",
+      "24/25 KK Partizan: 2,174,600 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "a0536c2d5a81",
+   "url": "https://basketballsphere.com/en/zoran-cvjetkovic-roanne-interview/",
+   "title": "INTERVIEW - Zoran Cvjetkovic: Shabazz Napier turned down EuroLeague offer to join Roanne, knowing T.J. Parker played big part",
+   "site": "Basketball Sphere",
+   "country": "France",
+   "published": "2026-12-22",
+   "found": "2026-12-22",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "budget"
+   ],
+   "snippets": [
+    "Today, having a budget isn’t enough.",
+    "The gap in budgets and resources compared to EuroLeague sides like Paris and Asvel looks out of reach at this stage.",
+    "The budget gap is too big, and I think you have to be realistic there."
+   ],
+   "amounts": [],
+   "seasons": [
+    "18/19"
+   ],
+   "teams": [
+    {
+     "name": "ASVEL Basket",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 24,778,000 €, salary budget 7,884,000 €",
+      "25/26: budget 18,689,000 €, salary budget 4,546,000 €",
+      "24/25: budget 16,223,000 €, salary budget 5,584,000 €",
+      "player rows: 27/28 (1), 26/27 (17), 25/26 (15)"
+     ]
+    },
+    {
+     "name": "Chorale Roanne Basket",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 5,546,000 €, salary budget 2,040,000 €",
+      "25/26: budget 4,397,000 €, salary budget 1,396,000 €",
+      "24/25: budget 4,331,000 €, salary budget 1,374,000 €",
+      "player rows: 26/27 (14), 25/26 (12), 24/25 (12)"
+     ]
+    },
+    {
+     "name": "Paris Basketball",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 30,858,000 €, salary budget 8,177,000 €",
+      "25/26: budget 28,883,000 €, salary budget 7,970,000 €",
+      "24/25: budget 18,885,000 €, salary budget 5,625,000 €",
+      "player rows: 26/27 (17), 25/26 (17), 24/25 (16)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Shabazz Napier",
+     "sheet": [
+      "23/24 KK Crvena zvezda: 1,900,000 €"
+     ]
+    },
+    {
+     "name": "T.J. Parker",
+     "sheet": [
+      "26/27 Chorale Roanne Basket: 115,000 €",
+      "25/26 Chorale Roanne Basket: 100,000 €",
+      "22/23 ASVEL Basket: 250,000 €",
+      "21/22 ASVEL Basket: 150,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "db112e47a0d5",
+   "url": "https://www.solobasket.com/internacional/ncaa-ley-limite-20-extranjeros-canteras-espanolas",
+   "title": "NCAA: la ley del 20 % que deja tres extranjeros por plantilla y puede frenar la fuga de canteranos españoles",
+   "site": "Solobasket",
+   "country": "Spain",
+   "published": "2026-12-22",
+   "found": "2026-12-22",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "dolar",
+    "millon",
+    "sum of money"
+   ],
+   "snippets": [
+    "Una reforma de 50 millones por universidad que no corta el grifo",
+    "La misma ley permitirá a cada universidad destinar cerca de 50 millones de dólares anuales a sus deportistas, según ESPN y Marca, y, como advierte Sport, menos plazas no implica menos dinero para los talentos más cotizados."
+   ],
+   "amounts": [
+    "50 millones"
+   ],
+   "seasons": [
+    "29/30",
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "Club Baloncesto Estudiantes",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 3,000,000 €",
+      "22/23: budget 1,300,000 €",
+      "21/22: budget 1,700,000 €, salary budget 1,300,000 €",
+      "player rows: 97/98 (1), 13/14 (1)"
+     ]
+    },
+    {
+     "name": "Real Madrid Baloncesto",
+     "country": "Spain",
+     "sheet": [
+      "97/98: budget 6,825,000 €",
+      "26/27: budget 67,200,000 €, salary budget 44,400,000 €",
+      "25/26: budget 61,600,000 €, salary budget 40,500,000 €",
+      "player rows: 97/98 (2), 96/97 (1), 94/95 (1)"
+     ]
+    },
+    {
+     "name": "Washington Wizards",
+     "country": "USA",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 08/09 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false,
+   "relay": "ESPN"
+  },
+  {
+   "id": "e877a4dd9cc1",
+   "url": "https://www.solobasket.com/liga-endesa/leyma-coruna-sin-fichajes-rotacion-ocho-jugadores",
+   "title": "El Leyma Coruña, uno de los tres equipos de la ACB sin fichar: lo que el derbi revela de su rotación",
+   "site": "Solobasket",
+   "country": "Spain",
+   "published": "2026-12-22",
+   "found": "2026-12-22",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "presupuest"
+   ],
+   "snippets": [
+    "“Siempre estamos atentos al mercado, pero hay que ajustarse al presupuesto y la situación deportiva de encontrar al jugador que encaje.",
+    "La prudencia de Uzal tiene fundamento, porque un fichaje equivocado a mitad de curso consume presupuesto y no arregla nada."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Basquet Coruna",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 5,870,000 €, salary budget 3,250,000 €",
+      "25/26: budget 3,300,000 €, salary budget 1,800,000 €",
+      "24/25: budget 5,200,000 €"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "18b8831fe23d",
+   "url": "https://sportklub.rs/ostali-sportovi/odbojka/pitsburg-sampion-ncaa-na-tribinama-30694-gledalaca/",
+   "title": "Pitsburg šampion NCAA, rekordna poseta u finalu",
+   "site": "Sportklub",
+   "country": "Serbia",
+   "published": "2026-12-22",
+   "found": "2026-12-22",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "hiljad",
+    "sum of money"
+   ],
+   "snippets": [
+    "Sa finalom, Alamodom je tokom NCAA završnice ugostio 57,792 gledaoca, što je za skoro 15 hiljada više od završnog turnira u Lujvilu 2024."
+   ],
+   "amounts": [
+    "15 hiljada"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "5b0037c05e2f",
+   "url": "https://www.sportal.gr/basket/article/o-aris-tha-dimiourgisei-to-diko-tou-sports-hub",
+   "title": "Ο Άρης θα δημιουργήσει το δικό του Sports Hub",
+   "site": "Sportal.gr basket",
+   "country": "Greece",
+   "published": "2026-12-22",
+   "found": "2026-12-22",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "ευρω"
+   ],
+   "snippets": [
+    "Επιπλέον, ο Άρης αναλαμβάνει τη συντήρηση του δημοτικού πάρκου και των ελεύθερων χώρων πρασίνου, καθώς και την καταβολή ετήσιου οικονομικού ανταλλάγματος προς την ΕΤΑΔ, το οποίο αρχικά ορίζεται στις 18.000 ευρώ."
+   ],
+   "amounts": [
+    "18.000 ευρώ"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "96e4ddd2c8be",
    "url": "https://sportando.basketball/kevin-durant-nike-fine-accordo-vita-reazione-social/",
@@ -824,7 +1303,7 @@
       "26/27: budget 28,000,000 €, salary budget 18,000,000 €",
       "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
       "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
-      "player rows: 97/98 (1), 27/28 (2), 26/27 (8)"
+      "player rows: 97/98 (1), 27/28 (3), 26/27 (8)"
      ]
     }
    ],
@@ -1044,7 +1523,8 @@
     {
      "name": "Berk Ugurlu",
      "sheet": [
-      "16/17 Fenerbahce Istanbul: 200,000 €"
+      "16/17 Fenerbahce Istanbul: 200,000 €",
+      "15/16 Fenerbahce Istanbul: 179,680 €"
      ]
     },
     {
@@ -1422,6 +1902,59 @@
    "in_sheet": false
   },
   {
+   "id": "515af8fbf257",
+   "url": "https://www.sportefinanza.it/2026/12/22/venice-arena-reyer-venezia-apertura-costi-concerti/",
+   "title": "Venice Arena, la Reyer entra nella nuova casa: il piano tra basket e concerti",
+   "site": "Sport e Finanza",
+   "country": "Croatia",
+   "published": "2026-12-21",
+   "found": "2026-12-22",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "contrat",
+    "euro",
+    "milion",
+    "sum of money"
+   ],
+   "snippets": [
+    "Al Comune spetta un canone annuo di 600 mila euro più IVA e, se il risultato operativo supera la soglia prevista dal contratto, il 42% della sola eccedenza .",
+    "Una concessione da 154 milioni in quarant’anni",
+    "La concessione firmata il 16 novembre con il Comune di Venezia dura 40 anni e comporta per la Reyer un impegno di circa 154 milioni di euro ."
+   ],
+   "amounts": [
+    "154 milioni",
+    "1,46 miliardi"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Bosco",
+     "country": "Croatia",
+     "sheet": [
+      "25/26: row exists, no amounts",
+      "24/25: budget 123,988 €",
+      "23/24: budget 156,861 €"
+     ]
+    },
+    {
+     "name": "Umana Reyer Venezia",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 11,000,000 €, salary budget 7,500,000 €",
+      "25/26: row exists, no amounts",
+      "24/25: budget 11,840,000 €, salary budget 8,160,000 €",
+      "player rows: 25/26 (2), 21/22 (1), 17/18 (2)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
    "id": "545180bb7c84",
    "url": "https://basketnews.com/news-261690-lebron-james-future-with-nike-emerges-after-kevin-durant-contract-ends.html#utm_medium=rss&utm_content=news",
    "title": "LeBron James future with Nike emerges after Kevin Durant contract ends",
@@ -1508,7 +2041,7 @@
       "99/00: budget 11,738,710 €, salary budget 5,899,913 €",
       "98/99: budget 11,282,710 €, salary budget 5,258,081 €",
       "97/98: budget 10,180,592 €, salary budget 6,364,616 €",
-      "player rows: 97/98 (2), 26/27 (5), 25/26 (2)"
+      "player rows: 97/98 (2), 93/94 (1), 92/93 (1)"
      ]
     },
     {
@@ -2049,7 +2582,7 @@
       "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
       "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
       "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
-      "player rows: 26/27 (6), 25/26 (7), 24/25 (15)"
+      "player rows: 26/27 (7), 25/26 (7), 24/25 (15)"
      ]
     }
    ],
@@ -2087,7 +2620,7 @@
       "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
       "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
       "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
-      "player rows: 26/27 (6), 25/26 (7), 24/25 (15)"
+      "player rows: 26/27 (7), 25/26 (7), 24/25 (15)"
      ]
     },
     {
@@ -2097,7 +2630,7 @@
       "26/27: budget 28,000,000 €, salary budget 18,000,000 €",
       "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
       "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
-      "player rows: 97/98 (1), 27/28 (2), 26/27 (8)"
+      "player rows: 97/98 (1), 27/28 (3), 26/27 (8)"
      ]
     }
    ],
@@ -2193,7 +2726,7 @@
       "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
       "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
       "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
-      "player rows: 26/27 (6), 25/26 (7), 24/25 (15)"
+      "player rows: 26/27 (7), 25/26 (7), 24/25 (15)"
      ]
     },
     {
@@ -2203,7 +2736,7 @@
       "26/27: budget 28,000,000 €, salary budget 18,000,000 €",
       "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
       "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
-      "player rows: 97/98 (1), 27/28 (2), 26/27 (8)"
+      "player rows: 97/98 (1), 27/28 (3), 26/27 (8)"
      ]
     }
    ],
@@ -2251,7 +2784,7 @@
       "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
       "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
       "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
-      "player rows: 26/27 (6), 25/26 (7), 24/25 (15)"
+      "player rows: 26/27 (7), 25/26 (7), 24/25 (15)"
      ]
     },
     {
@@ -2261,7 +2794,7 @@
       "26/27: budget 28,000,000 €, salary budget 18,000,000 €",
       "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
       "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
-      "player rows: 97/98 (1), 27/28 (2), 26/27 (8)"
+      "player rows: 97/98 (1), 27/28 (3), 26/27 (8)"
      ]
     }
    ],
@@ -2353,7 +2886,7 @@
       "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
       "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
       "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
-      "player rows: 26/27 (6), 25/26 (7), 24/25 (15)"
+      "player rows: 26/27 (7), 25/26 (7), 24/25 (15)"
      ]
     }
    ],
