@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T02:41+00:00",
+ "updated": "2026-12-22T03:41+00:00",
  "warnings": [],
  "run": [
   {
@@ -22,13 +22,12 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 2,
-   "found": 1,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "no older pages"
   },
   {
    "site": "Krepsinis.net",
@@ -68,21 +67,21 @@
   },
   {
    "site": "Sport5",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-22",
+   "stop": "no older pages"
   },
   {
    "site": "Basketfaul",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-20",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-21",
+   "stop": "no older pages"
   },
   {
    "site": "Basket Dergisi",
@@ -140,7 +139,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 2,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -203,21 +202,21 @@
   },
   {
    "site": "Marca",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-17",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Sportacentrs",
@@ -419,7 +418,7 @@
   },
   {
    "site": "Cronica Global Palco",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -545,12 +544,12 @@
   },
   {
    "site": "Postimees sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Solobasket",
@@ -608,21 +607,21 @@
   },
   {
    "site": "Kurir košarka",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-21",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Telegraf sport",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
    "stop": "reached articles checked before"
+  },
+  {
+   "site": "Telegraf sport",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-21",
+   "stop": "no older pages"
   },
   {
    "site": "Sportklub",
@@ -671,6 +670,94 @@
   }
  ],
  "items": [
+  {
+   "id": "6266aaea09d8",
+   "url": "https://www.marca.com/baloncesto/nba/2026/12/22/catarata-anuncios-nba-europa-madrid-zalgiris-psg-bayern-milan-asvel-panathinaikos-estambul-inglaterra-meritocracia-deportiva.html",
+   "title": "Catarata de anuncios NBA Europa: Madrid, Zalgiris, PSG, Bayern, Milan, Asvel, Panathinaikos, Estambul, Inglaterra y meritocracia deportiva",
+   "site": "Marca",
+   "country": "France",
+   "published": "2026-12-22",
+   "found": "2026-12-22",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "millon",
+    "sum of money"
+   ],
+   "snippets": [
+    "En el extenso artículo se apuntan mercados que podrían ser estratégicos: Londres (con un proyecto liderado por Larry Tanenbaum ex dueño de los Toronto Raptors con una oferta de 1.000 millones), Roma (con el proyecto liderado por Luka Doncic y Donnie Nelson además de Bryan Colangelo), Berlín (con …"
+   ],
+   "amounts": [
+    "1.000 millones"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "ASVEL Basket",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 24,778,000 €, salary budget 7,884,000 €",
+      "25/26: budget 18,689,000 €, salary budget 4,546,000 €",
+      "24/25: budget 16,223,000 €, salary budget 5,584,000 €",
+      "player rows: 27/28 (1), 26/27 (17), 25/26 (15)"
+     ]
+    },
+    {
+     "name": "Alba Berlin",
+     "country": "Germany",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 11,420,000 €, salary budget 4,690,000 €",
+      "24/25: budget 12,830,000 €, salary budget 6,790,000 €",
+      "player rows: 25/26 (1), 23/24 (1), 22/23 (2)"
+     ]
+    },
+    {
+     "name": "Bayern Munich",
+     "country": "Germany",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 48,420,000 €, salary budget 18,030,000 €",
+      "24/25: budget 46,266,939 €, salary budget 22,915,705 €",
+      "player rows: 26/27 (1), 25/26 (5), 24/25 (2)"
+     ]
+    },
+    {
+     "name": "Fenerbahce Istanbul",
+     "country": "Turkey",
+     "sheet": [
+      "98/99: budget 9,080,000 €",
+      "26/27: budget 47,700,000 €, salary budget 30,000,000 €",
+      "25/26: budget 39,800,000 €, salary budget 27,000,000 €",
+      "player rows: 27/28 (1), 26/27 (10), 25/26 (16)"
+     ]
+    },
+    {
+     "name": "Galatasaray S.K.",
+     "country": "Turkey",
+     "sheet": [
+      "99/00: budget 1,913,800 €",
+      "97/98: budget 5,455,800 €",
+      "26/27: budget 12,099,291 €, salary budget 7,864,539 €",
+      "player rows: 26/27 (6), 25/26 (1), 24/25 (3)"
+     ]
+    },
+    {
+     "name": "Maccabi Tel Aviv",
+     "country": "Israel",
+     "sheet": [
+      "26/27: budget 44,602,070 €, salary budget 25,400,000 €",
+      "25/26: budget 26,000,000 €, salary budget 14,600,000 €",
+      "24/25: budget 19,000,000 €, salary budget 11,800,000 €",
+      "player rows: 97/98 (5), 28/29 (1), 27/28 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "383ae73412eb",
    "url": "https://basketnews.com/news-261696-kevin-durant-ends-silence-on-end-of-lifetime-contract-with-nike.html#utm_medium=rss&utm_content=news",
