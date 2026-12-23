@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-23T14:08+00:00",
+ "updated": "2026-12-23T15:07+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 2,
+   "checked": 10,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -13,7 +13,7 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -23,39 +23,39 @@
   {
    "site": "BasketNews.com",
    "checked": 1,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "no older pages"
   },
   {
    "site": "Krepsinis.net",
-   "checked": 0,
-   "found": 0,
+   "checked": 5,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "15min 24sek",
-   "checked": 0,
-   "found": 0,
+   "checked": 4,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "PianetaBasket",
-   "checked": 0,
+   "checked": 5,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='www.pianetabasket.com', port=443): Read timed out. (read timeout=10)",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='www.pianetabasket.com', port=443): Read timed out. (re"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-11",
+   "stop": "reached start date",
+   "skipped_nba": 1
   },
   {
    "site": "Israel Hayom",
@@ -68,70 +68,70 @@
   },
   {
    "site": "Sport5",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-23",
+   "stop": "no older pages"
   },
   {
    "site": "Basketfaul",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketfaul.com.tr', port=443): Read timed out. (read timeout=10)",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketfaul.com.tr', port=443): Read timed out. (read t"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-23",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket Dergisi",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7f4f88ccbd70>, 'C",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-07",
+   "stop": "reached articles checked before"
   },
   {
    "site": "TrendBasket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='trendbasket.net', port=443): Read timed out. (read timeout=10)",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='trendbasket.net', port=443): Read timed out. (read tim"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-11-29",
+   "stop": "reached start date"
   },
   {
    "site": "Eurohoops EN",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-22",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-22",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops TR",
-   "checked": 0,
+   "checked": 4,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-22",
    "stop": "reached articles checked before"
   },
   {
    "site": "Athletiko",
-   "checked": 6,
+   "checked": 10,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -140,7 +140,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 1,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -149,47 +149,47 @@
   },
   {
    "site": "Sport24",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-23",
+   "stop": "no older pages"
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 3,
    "oldest": "2026-12-22",
    "stop": "reached articles checked before"
   },
   {
    "site": "Telesport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-22",
    "stop": "reached articles checked before"
   },
   {
    "site": "Mozzart Sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-23",
+   "stop": "no older pages"
   },
   {
    "site": "Meridian Sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-12-21",
+   "pages": 2,
+   "oldest": "2026-12-22",
    "stop": "reached articles checked before"
   },
   {
@@ -212,12 +212,12 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sportacentrs",
@@ -226,11 +226,11 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
-   "stop": "reached articles checked before"
+   "stop": "reached start date"
   },
   {
    "site": "Bild Basketball",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -275,21 +275,21 @@
   },
   {
    "site": "Basketball.hr",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "",
+   "pages": 2,
+   "oldest": "2026-12-23",
    "stop": "reached articles checked before"
   },
   {
    "site": "Z Krainy NBA",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='zkrainynba.com', port=443): Read timed out. (read timeout=10)",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='zkrainynba.com', port=443): Read timed out. (read time"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-21",
+   "stop": "reached articles checked before"
   },
   {
    "site": "SportoweFakty",
@@ -302,7 +302,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 3,
+   "checked": 10,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -312,7 +312,7 @@
   {
    "site": "Walla Sport",
    "checked": 2,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
@@ -428,25 +428,25 @@
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "LRT sportas",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "ONE",
-   "checked": 2,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -473,12 +473,12 @@
   },
   {
    "site": "Super Basket",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7f4f888d20c0>, 'Conn",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-15",
+   "stop": "reached start date"
   },
   {
    "site": "Sportime",
@@ -496,34 +496,34 @@
    "error": "",
    "pages": 1,
    "oldest": "",
-   "stop": "reached articles checked before"
+   "stop": "no more pages"
   },
   {
    "site": "Jauns.lv sports",
-   "checked": 0,
-   "found": 0,
-   "error": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='jauns.lv', port=443) at 0x7f4f8e588560>, 'Connection to jauns.",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /"
-  },
-  {
-   "site": "TV3 sportas",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
+   "oldest": "2026-12-23",
+   "stop": "no older pages"
+  },
+  {
+   "site": "TV3 sportas",
+   "checked": 5,
+   "found": 1,
+   "error": "",
+   "pages": 1,
    "oldest": "2026-12-20",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Delfi krepšinis",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basketbolazinas",
@@ -536,21 +536,21 @@
   },
   {
    "site": "ERR sport",
-   "checked": 1,
-   "found": 1,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-21",
-   "stop": "no older pages"
+   "checked": 0,
+   "found": 0,
+   "error": "HTTP 403 for https://sport.err.ee/rss",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTP 403 for https://sport.err.ee/rss"
   },
   {
    "site": "Postimees sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Solobasket",
@@ -581,30 +581,31 @@
   },
   {
    "site": "Backdoor Podcast",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Bolognabasket",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Sport e Finanza",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "reached articles checked before"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Kurir košarka",
@@ -626,7 +627,7 @@
   },
   {
    "site": "Sportklub",
-   "checked": 1,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -644,21 +645,21 @@
   },
   {
    "site": "Antena Zadar",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-23",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Sportal.gr basket",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
    "stop": "reached articles checked before"
+  },
+  {
+   "site": "Sportal.gr basket",
+   "checked": 5,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-23",
+   "stop": "no older pages"
   },
   {
    "site": "Interia koszykówka",
@@ -671,6 +672,154 @@
   }
  ],
  "items": [
+  {
+   "id": "494fe22535dc",
+   "url": "https://basketnews.com/news-261805-zalgiris-officially-announce-darius-songaila-as-their-new-head-coach.html#utm_medium=rss&utm_content=news",
+   "title": "Zalgiris officially announce their new head coach",
+   "site": "BasketNews.com",
+   "country": "Lithuania",
+   "published": "2026-12-23",
+   "found": "2026-12-23",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Or a 50€ PS Store card or a jersey of your choice!",
+    "or a 50€ PS Store card or a jersey!"
+   ],
+   "amounts": [
+    "50€"
+   ],
+   "seasons": [
+    "14/15"
+   ],
+   "teams": [
+    {
+     "name": "Žalgiris Kaunas",
+     "country": "Lithuania",
+     "sheet": [
+      "98/99: budget 1,287,500 €",
+      "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
+      "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
+      "player rows: 98/99 (9), 93/94 (1), 27/28 (2)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "526d3f82eef6",
+   "url": "https://www.krepsinis.net/naujiena/alk-telkia-verslo-lyderius-veikla-pradeda-verslo-taryba/355425",
+   "title": "ALK telkia verslo lyderius – veiklą pradeda Verslo taryba | Krepsinis.net",
+   "site": "Krepsinis.net",
+   "country": "Lithuania",
+   "published": "2026-12-23",
+   "found": "2026-12-23",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "biudzet"
+   ],
+   "snippets": [
+    "Darbą pradėjo devynis verslo atstovus vienijanti Verslo taryba, kurios kompetencijai priskirti asociacijos biudžeto, investicijų, komercinių sutarčių ir naujų verslo projektų klausimai.",
+    "Taryba vertins asociacijos biudžetus ir jų vykdymą, paramos bei reklamos sutartis, investicijas, naujų produktų verslo planus ir jų įgyvendinimo rezultatus.",
+    "Posėdyje pristatytas renginio biudžetas, aptarta bilietų pardavimo strategija, taip pat įvertinti pastarųjų Lietuvos vyrų ir moterų rinktinių atrankos langų finansiniai rezultatai."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "da6b9fa32595",
+   "url": "https://www.15min.lt/24sek/naujiena/lietuva/lietuvos-krepsinio-biudzetu-ir-investicijomis-rupinsis-devyniu-verslininku-taryba-875-2835774?utm_source=rssfeed_24sek&utm_medium=rss&utm_campaign=rssfeed",
+   "title": "„Lietuvos krepšinio“ biudžetu ir investicijomis rūpinsis devynių verslininkų taryba",
+   "site": "15min 24sek",
+   "country": "Lithuania",
+   "published": "2026-12-23",
+   "found": "2026-12-23",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "biudzet"
+   ],
+   "snippets": [
+    "Taryba vertins asociacijos biudžetus ir jų vykdymą, paramos bei reklamos sutartis, investicijas, naujų produktų verslo planus ir jų įgyvendinimo rezultatus.",
+    "Posėdyje pristatytas renginio biudžetas, aptarta bilietų pardavimo strategija, taip pat įvertinti pastarųjų Lietuvos vyrų ir moterų rinktinių atrankos langų finansiniai rezultatai."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "a99332c9f5fe",
+   "url": "https://sports.walla.co.il/item/3880473",
+   "title": "מהכפר במאלי לצמרת אירופה: הסנסציה המבוקשת ביורוליג - וואלה ספורט",
+   "site": "Walla Sport",
+   "country": "Israel",
+   "published": "2026-12-23",
+   "found": "2026-12-23",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "אלף",
+    "חוזה",
+    "יורו",
+    "שכר"
+   ],
+   "snippets": [
+    "לפי \"באסקטניוז\", שכרו הנוכחי עומד על כ-400 אלף יורו בלבד, וחוזהו מסתיים בתום העונה."
+   ],
+   "amounts": [
+    "400 אלף"
+   ],
+   "seasons": [
+    "22/23"
+   ],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "f5b04a332e0c",
+   "url": "https://www.tv3.lt/naujiena/sportas/lietuvos-krepsinio-verslo-tarybai-vadovaus-kvietkauskas-n1579617",
+   "title": "Lietuvos krepšinio verslo tarybai vadovaus Kvietkauskas",
+   "site": "TV3 sportas",
+   "country": "Lithuania",
+   "published": "2026-12-23",
+   "found": "2026-12-23",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "biudzet"
+   ],
+   "snippets": [
+    "Darbą pradėjo devynis verslo atstovus vienijanti Verslo taryba, kurios kompetencijai priskirti asociacijos biudžeto, investicijų, komercinių sutarčių ir naujų verslo projektų klausimai."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "ac54d69de744",
    "url": "https://sport.err.ee/1610232793/las-vegase-klubi-alustab-nba-s-hooajast-2029-2030",
