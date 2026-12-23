@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T05:16+00:00",
+ "updated": "2026-12-23T05:57+00:00",
  "warnings": [],
  "run": [
   {
@@ -31,21 +31,22 @@
   },
   {
    "site": "Krepsinis.net",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-22",
-   "stop": "no older pages"
-  },
-  {
-   "site": "15min 24sek",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
    "stop": "reached articles checked before"
+  },
+  {
+   "site": "15min 24sek",
+   "checked": 2,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-22",
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "PianetaBasket",
@@ -67,12 +68,12 @@
   },
   {
    "site": "Sport5",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-23",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketfaul",
@@ -103,13 +104,12 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
@@ -122,10 +122,10 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-22",
    "stop": "reached articles checked before"
   },
@@ -149,12 +149,12 @@
   },
   {
    "site": "Sport24",
-   "checked": 0,
-   "found": 0,
+   "checked": 2,
+   "found": 2,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-23",
+   "stop": "no older pages"
   },
   {
    "site": "Gazzetta.gr",
@@ -176,8 +176,8 @@
   },
   {
    "site": "Mozzart Sport",
-   "checked": 1,
-   "found": 1,
+   "checked": 2,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
@@ -203,22 +203,21 @@
   },
   {
    "site": "Marca",
-   "checked": 4,
-   "found": 1,
-   "error": "",
-   "pages": 1,
-   "oldest": "2020-12-18",
-   "stop": "no older pages",
-   "skipped_nba": 3
-  },
-  {
-   "site": "Mundo Deportivo",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-18",
+   "oldest": "2020-12-18",
    "stop": "reached articles checked before"
+  },
+  {
+   "site": "Mundo Deportivo",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-18",
+   "stop": "no older pages"
   },
   {
    "site": "Sportacentrs",
@@ -241,12 +240,13 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 0,
+   "checked": 4,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-22",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_gambling": 3
   },
   {
    "site": "Basket.zoznam.sk",
@@ -268,12 +268,12 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-23",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball.hr",
@@ -304,7 +304,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 2,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -313,12 +313,12 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 0,
-   "found": 0,
+   "checked": 6,
+   "found": 1,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-23",
+   "stop": "no older pages"
   },
   {
    "site": "El Correo",
@@ -331,20 +331,20 @@
   },
   {
    "site": "Gigantes",
-   "checked": 0,
+   "checked": 7,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-12-21",
+   "pages": 2,
+   "oldest": "2026-12-22",
    "stop": "reached articles checked before"
   },
   {
    "site": "2Playbook ACB",
-   "checked": 0,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
-   "pages": 1,
-   "oldest": "",
+   "pages": 2,
+   "oldest": "2026-10-26",
    "stop": "reached articles checked before"
   },
   {
@@ -430,25 +430,25 @@
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-22",
-   "stop": "no older pages"
-  },
-  {
-   "site": "LRT sportas",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-19",
+   "oldest": "2026-12-22",
    "stop": "reached articles checked before"
   },
   {
+   "site": "LRT sportas",
+   "checked": 2,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-19",
+   "stop": "no older pages"
+  },
+  {
    "site": "ONE",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -457,7 +457,7 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 6,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -493,40 +493,40 @@
   },
   {
    "site": "ICE sport business",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "oldest": "2026-12-23",
+   "stop": "no older pages"
   },
   {
    "site": "Jauns.lv sports",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-22",
-   "stop": "reached articles checked before"
+   "error": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='jauns.lv', port=443) at 0x7ff147ce6cc0>, 'Connection to jauns.",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /"
   },
   {
    "site": "TV3 sportas",
-   "checked": 6,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-19",
-   "stop": "no older pages",
-   "skipped_nba": 2
-  },
-  {
-   "site": "Delfi krepšinis",
    "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-21",
+   "oldest": "2026-12-19",
    "stop": "no older pages"
+  },
+  {
+   "site": "Delfi krepšinis",
+   "checked": 2,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-21",
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Basketbolazinas",
@@ -575,12 +575,12 @@
   },
   {
    "site": "Malaga Hoy Unicaja",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Backdoor Podcast",
@@ -611,30 +611,30 @@
   },
   {
    "site": "Kurir košarka",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-22",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Telegraf sport",
+   "checked": 2,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-23",
+   "stop": "no older pages"
+  },
+  {
+   "site": "Sportklub",
    "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
    "stop": "no older pages"
-  },
-  {
-   "site": "Telegraf sport",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-23",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Sportklub",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-22",
-   "stop": "reached articles checked before"
   },
   {
    "site": "Vijesti sport",
@@ -656,7 +656,7 @@
   },
   {
    "site": "Sportal.gr basket",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -675,6 +675,204 @@
   }
  ],
  "items": [
+  {
+   "id": "d1e33d02df91",
+   "url": "https://www.basketnews.lt/news-261775-nora-laimeti-akcentaves-saras-galite-sugalvoti-2-tukstancius-taktiniu-sprendimu.html#utm_medium=rss&utm_content=news",
+   "title": "Norą laimėti akcentavęs Šaras: „Galite sugalvoti 2 tūkstančius taktinių sprendimų“",
+   "site": "BasketNews.lt",
+   "country": "Turkey",
+   "published": "2026-12-23",
+   "found": "2026-12-23",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "tukstan"
+   ],
+   "snippets": [
+    "Kai per pirmąjį kėlinį praleidžiate 22 taškus po atkovotų kamuolių puolime, nes nekovojate, galite sugalvoti 2 tūkstančius taktinių sprendimų."
+   ],
+   "amounts": [
+    "2 tūkst"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Besiktas J.K.",
+     "country": "Turkey",
+     "sheet": [
+      "99/00: budget 1,913,800 €",
+      "26/27: budget 30,000,000 €, salary budget 19,500,000 €",
+      "25/26: budget 15,000,000 €, salary budget 9,371,345 €",
+      "player rows: 26/27 (1), 25/26 (3), 24/25 (1)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Šarūnas Jasikevičius",
+     "sheet": [
+      "99/00 KK Olimpija: 120,000 €",
+      "98/99 Rytas Vilnius: 63,700 €",
+      "25/26 Fenerbahce Istanbul: 1,000,000 €",
+      "22/23 FC Barcelona Basquet: 1,200,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "39aeefca8aa7",
+   "url": "https://www.sport24.gr/basket/oi-milgouoki-baks-apelisan-ton-tzon-xorst/",
+   "title": "Οι Μιλγουόκι Μπακς απέλυσαν τον Τζον Χορστ",
+   "site": "Sport24",
+   "country": "Greece",
+   "published": "2026-12-23",
+   "found": "2026-12-23",
+   "type": [
+    "Budget",
+    "Salary"
+   ],
+   "keywords": [
+    "salar",
+    "salary cap"
+   ],
+   "snippets": [
+    "Το NBA τιμώρησε προ ολίγων ημερών τόσο την ομάδα , όσο και τον Χορστ για παραβίαση του salary cap, γεγονός το οποίο επέφερε μεγάλο πρόστιμο στα ελάφια, αφαίρεση επιλογών πρώτου γύρου στο Draft, αλλά και αποκλεισμό μηνών στον μέχρι πρότινος GM των Μπακς."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": true,
+   "in_sheet": false
+  },
+  {
+   "id": "678ce8bdb245",
+   "url": "https://www.sport24.gr/basket/to-nba-anakoinose-tin-eisodo-tou-las-vegkas-sti-ligka/",
+   "title": "Το NBA ανακοίνωσε την είσοδο του Λας Βέγκας στη λίγκα",
+   "site": "Sport24",
+   "country": "France",
+   "published": "2026-12-23",
+   "found": "2026-12-23",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "δολαρι"
+   ],
+   "snippets": [
+    "Πρόκειται για μία μεγάλη συμφωνία με την οικογένεια Λάουρι που θα αναλάβει την ομάδα, η οποία αγόρασε το franchise έναντι 10.5 δισεκατομμυρίων δολαρίων, όπως αναφέρει ο Σαμς Σαράνια του ESPN."
+   ],
+   "amounts": [],
+   "seasons": [
+    "29/30"
+   ],
+   "teams": [
+    {
+     "name": "SLUC Nancy Basket",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 6,136,000 €, salary budget 1,816,000 €",
+      "25/26: budget 5,836,000 €, salary budget 1,733,000 €",
+      "24/25: budget 5,769,000 €, salary budget 1,721,000 €",
+      "player rows: 26/27 (11), 25/26 (13), 24/25 (12)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": true,
+   "in_sheet": false,
+   "relay": "ESPN"
+  },
+  {
+   "id": "3072ab69fbe0",
+   "url": "https://sports.walla.co.il/item/3880412",
+   "title": "כבר נגמר? תומאש סטורנסקי והפועל תל אביב מתקרבים לפרידה - וואלה ספורט",
+   "site": "Walla Sport",
+   "country": "Israel",
+   "published": "2026-12-23",
+   "found": "2026-12-23",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "שקל"
+   ],
+   "snippets": [
+    "לרכז בן ה-35 שקלע העונה 3.8 נקודות בממוצע למשחק בלבד, יש פחות משבוע למצוא קבוצה חדשה ביורוליג, אחרת יוכל לעבור רק לקבוצות מחוץ למפעל."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "3adab933477a",
+   "url": "https://www.2playbook.com/competiciones/irreverente-joven-con-voz-propia-ha-irrumpido-liga-en-deporte-espanol_24686_102.html",
+   "title": "Irreverente, joven y con voz propia: así ha irrumpido la Liga U en el deporte español",
+   "site": "2Playbook ACB",
+   "country": "Spain",
+   "published": "2026-12-23",
+   "found": "2026-12-23",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euros",
+    "millon",
+    "sum of money"
+   ],
+   "snippets": [
+    "En su temporada de debut, la Liga U superó los 23 millones de visualizaciones digitales , de las que 3,6 millones correspondieron a las retransmisiones de la Final a Seis.",
+    "En televisión, las emisiones en Teledeporte registraron más de 1,6 millones de audiencia media acumulada .",
+    "Para impulsar su lanzamiento y consolidación, el CSD ha comprometido 15 millones de euros en tres años."
+   ],
+   "amounts": [
+    "23 millones",
+    "3,6 millones",
+    "1,6 millones",
+    "15 millones"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "CB San Pablo Burgos",
+     "country": "Spain",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 5,000,000 €, salary budget 3,000,000 €",
+      "23/24: budget 2,880,000 €"
+     ]
+    },
+    {
+     "name": "Club Deportivo Estela",
+     "country": "Spain",
+     "sheet": [
+      "22/23: budget 700,000 €"
+     ]
+    },
+    {
+     "name": "Obradoiro CAB",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 4,800,000 €, salary budget 2,800,000 €",
+      "25/26: budget 3,300,000 €, salary budget 1,900,000 €",
+      "24/25: budget 1,900,000 €, salary budget 1,211,970 €",
+      "player rows: 21/22 (2), 17/18 (1), 16/17 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "3955c9903e4c",
    "url": "https://www.basketnews.lt/news-261774-apie-pasikeitusi-vaidmeni-zalgiryje-prabiles-lo-reikia-priprasti.html#utm_medium=rss&utm_content=news",
