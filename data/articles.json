@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:18+00:00",
+ "updated": "2026-12-23T04:17+00:00",
  "warnings": [],
  "run": [
   {
@@ -22,22 +22,21 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "no older pages",
-   "skipped_nba": 2
+   "stop": "no older pages"
   },
   {
    "site": "Krepsinis.net",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "15min 24sek",
@@ -77,7 +76,7 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -140,7 +139,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -392,12 +391,12 @@
   },
   {
    "site": "Palco23",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-19",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-20",
+   "stop": "no older pages"
   },
   {
    "site": "MaxiBasket",
@@ -446,12 +445,12 @@
   },
   {
    "site": "ONE",
-   "checked": 0,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-07",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Ynet sport",
@@ -509,12 +508,12 @@
   },
   {
    "site": "TV3 sportas",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Delfi krepšinis",
@@ -545,12 +544,12 @@
   },
   {
    "site": "Postimees sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Solobasket",
@@ -608,21 +607,21 @@
   },
   {
    "site": "Kurir košarka",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Telegraf sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sportklub",
@@ -671,6 +670,50 @@
   }
  ],
  "items": [
+  {
+   "id": "48973d19ec86",
+   "url": "https://www.krepsinis.net/naujiena/nekeisk-kas-veikia-kaip-valencia-issilaike-elite/355293",
+   "title": "„Nekeisk, kas veikia“: kaip „Valencia“ išsilaikė elite? | Krepsinis.net",
+   "site": "Krepsinis.net",
+   "country": "Spain",
+   "published": "2026-12-23",
+   "found": "2026-12-23",
+   "type": [
+    "Budget",
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "atlyginim",
+    "biudzet",
+    "euru",
+    "sum of money"
+   ],
+   "snippets": [
+    "„Valencia“ biudžetas žaidėjų algoms yra 14 mln.",
+    "eurų, o tokie pinigai yra praktiškai identiški „Žalgiriui“ – kauniečiai prieš mokesčius atlyginimams šį sezoną išleidžia apie 20 mln."
+   ],
+   "amounts": [
+    "14 mln",
+    "20 mln"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Valencia Basket",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 48,000,000 €, salary budget 28,000,000 €",
+      "25/26: budget 44,300,000 €, salary budget 19,000,000 €",
+      "24/25: budget 26,950,000 €, salary budget 17,000,000 €",
+      "player rows: 26/27 (4), 25/26 (3), 24/25 (4)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "1ff2ff3c7267",
    "url": "https://www.marca.com/baloncesto/euroliga/2026/12/23/jugar-ruanda-destrozo-real-madrid-jugador-quiere-toda-europa.html",
