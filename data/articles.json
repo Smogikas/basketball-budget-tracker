@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:13+00:00",
+ "updated": "2026-12-23T10:12+00:00",
  "warnings": [],
  "run": [
   {
@@ -13,8 +13,8 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 2,
-   "found": 0,
+   "checked": 3,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
@@ -22,12 +22,13 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
-   "stop": "reached articles checked before"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Krepsinis.net",
@@ -40,16 +41,16 @@
   },
   {
    "site": "15min 24sek",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "PianetaBasket",
-   "checked": 10,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -76,20 +77,20 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket Dergisi",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-12-07",
+   "pages": 1,
+   "oldest": "2026-12-22",
    "stop": "reached articles checked before"
   },
   {
@@ -103,16 +104,16 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-22",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -121,8 +122,8 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 3,
-   "found": 2,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-22",
@@ -130,7 +131,7 @@
   },
   {
    "site": "Athletiko",
-   "checked": 7,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -140,7 +141,7 @@
   {
    "site": "SDNA",
    "checked": 2,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-22",
@@ -148,17 +149,17 @@
   },
   {
    "site": "Sport24",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-23",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 8,
-   "found": 2,
+   "checked": 3,
+   "found": 1,
    "error": "",
    "pages": 3,
    "oldest": "2026-12-22",
@@ -166,10 +167,10 @@
   },
   {
    "site": "Telesport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-22",
    "stop": "reached articles checked before"
   },
@@ -180,15 +181,14 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "no older pages"
   },
   {
    "site": "Meridian Sport",
-   "checked": 0,
-   "found": 0,
+   "checked": 3,
+   "found": 1,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-21",
    "stop": "reached articles checked before"
   },
@@ -212,20 +212,19 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-18",
-   "stop": "no older pages",
-   "skipped_nba": 1
-  },
-  {
-   "site": "Sportacentrs",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
+   "oldest": "2026-12-18",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Sportacentrs",
+   "checked": 3,
+   "found": 0,
+   "error": "",
+   "pages": 3,
    "oldest": "2026-12-17",
    "stop": "reached articles checked before"
   },
@@ -240,30 +239,33 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-23",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_gambling": 2
   },
   {
    "site": "Basket.zoznam.sk",
-   "checked": 0,
+   "checked": 4,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-17",
-   "stop": "reached start date"
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
    "site": "Dnevnik.si",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-23",
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Ekipa Svet24",
@@ -294,16 +296,16 @@
   },
   {
    "site": "SportoweFakty",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Sporx",
-   "checked": 8,
+   "checked": 14,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -312,8 +314,8 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 1,
-   "found": 0,
+   "checked": 3,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
@@ -330,7 +332,7 @@
   },
   {
    "site": "Gigantes",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -384,17 +386,17 @@
   },
   {
    "site": "Basket Europe",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Palco23",
-   "checked": 2,
-   "found": 0,
+   "checked": 3,
+   "found": 2,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
@@ -429,25 +431,26 @@
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "LRT sportas",
-   "checked": 0,
-   "found": 0,
+   "checked": 4,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
-   "stop": "reached articles checked before"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "ONE",
-   "checked": 5,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -456,12 +459,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Lucentum Blogging",
@@ -501,16 +504,16 @@
   },
   {
    "site": "Jauns.lv sports",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "TV3 sportas",
-   "checked": 5,
+   "checked": 3,
    "found": 1,
    "error": "",
    "pages": 1,
@@ -519,15 +522,6 @@
   },
   {
    "site": "Delfi krepšinis",
-   "checked": 1,
-   "found": 1,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-21",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Basketbolazinas",
    "checked": 0,
    "found": 0,
    "error": "",
@@ -536,9 +530,19 @@
    "stop": "reached articles checked before"
   },
   {
+   "site": "Basketbolazinas",
+   "checked": 2,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-21",
+   "stop": "no older pages",
+   "skipped_nba": 2
+  },
+  {
    "site": "ERR sport",
-   "checked": 3,
-   "found": 1,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
@@ -546,7 +550,7 @@
   },
   {
    "site": "Postimees sport",
-   "checked": 1,
+   "checked": 3,
    "found": 1,
    "error": "",
    "pages": 1,
@@ -555,7 +559,7 @@
   },
   {
    "site": "Solobasket",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -587,39 +591,38 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "no older pages"
   },
   {
    "site": "Bolognabasket",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Sport e Finanza",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Kurir košarka",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-22",
-   "stop": "no older pages"
+   "oldest": "2026-12-23",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Telegraf sport",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -628,7 +631,7 @@
   },
   {
    "site": "Sportklub",
-   "checked": 3,
+   "checked": 4,
    "found": 1,
    "error": "",
    "pages": 1,
@@ -637,7 +640,7 @@
   },
   {
    "site": "Vijesti sport",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -646,7 +649,7 @@
   },
   {
    "site": "Antena Zadar",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -660,12 +663,11 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "no older pages",
-   "skipped_gambling": 1
+   "stop": "no older pages"
   },
   {
    "site": "Interia koszykówka",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -674,6 +676,461 @@
   }
  ],
  "items": [
+  {
+   "id": "a3cb09b1ff8d",
+   "url": "https://www.basketnews.lt/news-261775-klausimu-nusistebejes-jasikevicius-paaiskino-kas-leme-pergale.html#utm_medium=rss&utm_content=news",
+   "title": "Klausimu nusistebėjęs Jasikevičius paaiškino, kas lėmė pergalę",
+   "site": "BasketNews.lt",
+   "country": "Turkey",
+   "published": "2026-12-23",
+   "found": "2026-12-23",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "tukstan"
+   ],
+   "snippets": [
+    "Kai per pirmąjį kėlinį praleidžiate 22 taškus po atkovotų kamuolių puolime, nes nekovojate, galite sugalvoti 2 tūkstančius taktinių sprendimų."
+   ],
+   "amounts": [
+    "2 tūkst"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Besiktas J.K.",
+     "country": "Turkey",
+     "sheet": [
+      "99/00: budget 1,913,800 €",
+      "26/27: budget 30,000,000 €, salary budget 19,500,000 €",
+      "25/26: budget 15,000,000 €, salary budget 9,371,345 €",
+      "player rows: 26/27 (1), 25/26 (3), 24/25 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "9da203863da9",
+   "url": "https://www.15min.lt/24sek/naujiena/lietuva/buves-zalgirietis-isvenge-kalejimo-bausmes-875-2835364?utm_source=rssfeed_24sek&utm_medium=rss&utm_campaign=rssfeed",
+   "title": "Buvęs žalgirietis išvengė kalėjimo bausmės",
+   "site": "15min 24sek",
+   "country": "Estonia",
+   "published": "2026-12-23",
+   "found": "2026-12-23",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "doleri",
+    "sum of money",
+    "sutart",
+    "uzdirb"
+   ],
+   "snippets": [
+    "JAV dolerių vertės sutartį su gimtojo Tartu miesto komanda.",
+    "JAV žiniasklaidos skaičiavimais, studijų metais iš reklaminių sutarčių krepšininkas galėjo uždirbti mažiausiai 2 mln.",
+    "Tiesa, krepšininkas įpareigotas iki birželio 22-osios nukentėjusiesiems atlyginti 60 tūkst."
+   ],
+   "amounts": [
+    "60 tūkst",
+    "100 tūkst",
+    "2 mln",
+    "2,2 mln"
+   ],
+   "seasons": [
+    "19/20"
+   ],
+   "teams": [
+    {
+     "name": "Tartu Ulikool",
+     "country": "Estonia",
+     "sheet": [
+      "26/27: budget 1,320,000 €",
+      "25/26: budget 1,200,000 €, salary budget 700,000 €",
+      "24/25: budget 800,000 €",
+      "player rows: 08/09 (8), 06/07 (3)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "9ed898cb2e79",
+   "url": "https://www.sdna.gr/mpasket/1499551_milgoyoki-mpaks-apolythike-o-gm-tzon-horst-meta-skandalo-me-ton-gkari-trent",
+   "title": "Μιλγουόκι Μπακς: Απολύθηκε ο GM Τζον Χορστ μετά το σκάνδαλο με τον Γκάρι Τρεντ Τζούνιορ",
+   "site": "SDNA",
+   "country": "Greece",
+   "published": "2026-12-23",
+   "found": "2026-12-23",
+   "type": [
+    "Budget",
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "salar",
+    "salary cap",
+    "sum of money",
+    "δολαρι",
+    "εκατομμυρ",
+    "συμβολαι"
+   ],
+   "snippets": [
+    "Το NBA έκρινε πως οι Μπακς παραβίασαν κανονισμούς του salary cup και επέβαλε στην ομάδα του Μιλγουόκι πρόστιμο 15 εκατομμυρίων δολαρίων, ενώ της αφαίρεσε και δύο επιλογές πρώτου γύρου στο draft, για τα έτη 2031 και 2032.",
+    "Το περασμένο καλοκαίρι, οι Μπακς είχαν προχωρήσει σε συμφωνία με τον Γκάρι Τρεντ Τζούνιορ, ο οποίος έβαλε την υπογραφή του σε συμβόλαιο τεσσάρων ετών, συνολικής αξίας 64 εκατομμυρίων δολαρίων.",
+    "Το συμβόλαιο κρίθηκε από το NBA ως προσπάθεια καταστρατήγησης των κανονισμών του salary cap."
+   ],
+   "amounts": [
+    "15 εκατομμυρίων",
+    "64 εκατομμυρίων"
+   ],
+   "seasons": [
+    "13/14"
+   ],
+   "teams": [],
+   "players": [],
+   "nba": true,
+   "in_sheet": false
+  },
+  {
+   "id": "ea0d376741f8",
+   "url": "https://www.gazzetta.gr/basketball/nba/2597623/nba-las-begkas-mpainei-sti-ligka-me-symfonia-13-dis-dolarion",
+   "title": "Ιστορική απόφαση στο NBA: Το Λας Βέγκας μπαίνει στη λίγκα με συμφωνία 13 δισ. δολαρίων!",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-12-23",
+   "found": "2026-12-23",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "δολαρι"
+   ],
+   "snippets": [],
+   "amounts": [],
+   "seasons": [
+    "29/30",
+    "04/05"
+   ],
+   "teams": [],
+   "players": [],
+   "nba": true,
+   "in_sheet": false
+  },
+  {
+   "id": "9fd7faa3103e",
+   "url": "https://meridiansport.rs/kosarka/zvezda-i-partizan-rok-do-ponedeljka/",
+   "title": "Zvezda i Partizan imaju rok do ponedeljka!",
+   "site": "Meridian Sport",
+   "country": "Serbia",
+   "published": "2026-12-23",
+   "found": "2026-12-23",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "budzet"
+   ],
+   "snippets": [
+    "Samo je pitanje da li je u ovom trenutku realnije rasterećenje budžeta."
+   ],
+   "amounts": [],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 26/27 (7), 25/26 (7), 24/25 (15)"
+     ]
+    },
+    {
+     "name": "KK Partizan",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 28,000,000 €, salary budget 18,000,000 €",
+      "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
+      "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
+      "player rows: 97/98 (1), 27/28 (3), 26/27 (8)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "360bcdf81796",
+   "url": "https://sports.walla.co.il/item/3880386",
+   "title": "ה-NBA תשנה בגללו את החוקים? הנשק הסודי של ויקטור וומבניאמה - וואלה ספורט",
+   "site": "Walla Sport",
+   "country": "Israel",
+   "published": "2026-12-23",
+   "found": "2026-12-23",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "שקל"
+   ],
+   "snippets": [
+    "וומבניאמה שוקל כיום כ-107 ק\"ג, כ-11 ק\"ג יותר ממשקלו לפני כניסתו ל-NBA."
+   ],
+   "amounts": [],
+   "seasons": [
+    "24/25"
+   ],
+   "teams": [],
+   "players": [],
+   "nba": true,
+   "in_sheet": false
+  },
+  {
+   "id": "909f2378ab75",
+   "url": "https://palco23.mundodeportivo.com/competiciones/la-heredera-de-walmart-se-hace-con-la-nueva-franquicia-de-la-nba-en-las-vegas-por-10500-millones-de-dolares",
+   "title": "La heredera de Walmart se hace con la franquicia de la NBA en Las Vegas por 10.500 millones",
+   "site": "Palco23",
+   "country": "USA",
+   "published": "2026-12-23",
+   "found": "2026-12-23",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "dolar",
+    "millon",
+    "sum of money"
+   ],
+   "snippets": [
+    "Según informó Front Office Sports, la familia Laurie pagarán 10.500 millones de dólares por esta nueva expansión .",
+    "Una cifra 35 veces mayor que los 300 millones de dólares que Robert Johnson pagó a finales de 2002 por el último equipo de expansión de la NBA antes de Las Vegas, la franquicia de Charlotte, ahora conocida como los Charlotte Hornets.",
+    "También cabe destacar que de la cuota de expansión de 10.500 millones de dólares, 350 millones de dólares irá destinada para cada uno de los 30 clubes existentes ."
+   ],
+   "amounts": [
+    "10.500 millones",
+    "300 millones",
+    "350 millones",
+    "2.500 millones"
+   ],
+   "seasons": [
+    "29/30"
+   ],
+   "teams": [
+    {
+     "name": "Charlotte Hornets",
+     "country": "USA",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 21/22 (1)"
+     ]
+    },
+    {
+     "name": "SLUC Nancy Basket",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 6,136,000 €, salary budget 1,816,000 €",
+      "25/26: budget 5,836,000 €, salary budget 1,733,000 €",
+      "24/25: budget 5,769,000 €, salary budget 1,721,000 €",
+      "player rows: 26/27 (11), 25/26 (13), 24/25 (12)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Robert Johnson",
+     "sheet": [
+      "22/23 ADA Blois Basket 41: 60,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "690638c25f60",
+   "url": "https://palco23.mundodeportivo.com/competiciones/project-b-debutara-en-enero-con-cuatro-equipos-y-descarta-valencia-de-su-gira-inaugural",
+   "title": "Project B debutará en enero con cuatro equipos y descarta Valencia de su gira inaugural",
+   "site": "Palco23",
+   "country": "Spain",
+   "published": "2026-12-23",
+   "found": "2026-12-23",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "contrat",
+    "millon"
+   ],
+   "snippets": [
+    "El proyecto había anunciado inicialmente plantillas de mayor tamaño y ha utilizado contratos millonarios y participaciones en el capital de la competición para atraer a algunas de las principales figuras del baloncesto femenino."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Valencia Basket",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 48,000,000 €, salary budget 28,000,000 €",
+      "25/26: budget 44,300,000 €, salary budget 19,000,000 €",
+      "24/25: budget 26,950,000 €, salary budget 17,000,000 €",
+      "player rows: 26/27 (4), 25/26 (3), 24/25 (4)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "785cf9955f2c",
+   "url": "https://www.lrt.lt/naujienos/sportas/10/3153127/buves-zalgirietis-kriisa-isvenge-ilgametes-laisves-atemimo-bausmes-jav",
+   "title": "Buvęs žalgirietis Kriisa išvengė ilgametės laisvės atėmimo bausmės JAV",
+   "site": "LRT sportas",
+   "country": "Estonia",
+   "published": "2026-12-23",
+   "found": "2026-12-23",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "doleri",
+    "euru",
+    "milijon",
+    "sum of money",
+    "sutart"
+   ],
+   "snippets": [
+    "eurų vertės sutartį su gimtojo Tartu miesto klubu, iš šių pinigų jis iki sezono pabaigos, birželio 22 d., turės sumokėti nukentėjusiesiems 60 tūkst.",
+    "nukentėjusiesiems turi atlyginti 60 tūkst.",
+    "JAV dolerių (kiek daugiau nei 53 tūkst."
+   ],
+   "amounts": [
+    "60 tūkst",
+    "53 tūkst",
+    "100 tūkst",
+    "2,2 mln",
+    "9 tūkst"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Tartu Ulikool",
+     "country": "Estonia",
+     "sheet": [
+      "26/27: budget 1,320,000 €",
+      "25/26: budget 1,200,000 €, salary budget 700,000 €",
+      "24/25: budget 800,000 €",
+      "player rows: 08/09 (8), 06/07 (3)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "0f2f37d8a20d",
+   "url": "https://www.tv3.lt/naujiena/sportas/beveik-42-eju-jamesas-efektyvumu-lenkia-brangiausius-komandos-draugus-n1579469",
+   "title": "Beveik 42-ejų Jamesas efektyvumu lenkia brangiausius komandos draugus",
+   "site": "TV3 sportas",
+   "country": "Lithuania",
+   "published": "2026-12-23",
+   "found": "2026-12-23",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "atlyginim",
+    "doleri",
+    "sum of money",
+    "uzdirb"
+   ],
+   "snippets": [
+    "Jamesas vidutiniškai pelno 17,8 taško, o jo metinis atlyginimas siekia vos 3,9 mln.",
+    "Palyginimui, Joelis Embiidas vidutiniškai renka 20,1 taško ir uždirba 58 mln.",
+    "Rezultatyviausias Filadelfijos ekipos krepšininkas Tyrese’as Maxey vidutiniškai pelno 24,3 taško ir uždirba 40,8 mln."
+   ],
+   "amounts": [
+    "3,9 mln",
+    "58 mln",
+    "57,1 mln",
+    "40,8 mln",
+    "11,7 mln"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "dcfe4a0fbeb2",
+   "url": "https://sport.postimees.ee/8606520/raige-hasartmangusoltuvuse-tunnused-paastsid-pisarais-kriisa-vanglast-vahemalt-esialgu",
+   "title": "Räige hasartmängusõltuvuse tunnused päästsid pisarais Kriisa vanglast. Vähemalt esialgu",
+   "site": "Postimees sport",
+   "country": "Estonia",
+   "published": "2026-12-23",
+   "found": "2026-12-23",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "dollar"
+   ],
+   "snippets": [
+    "juunini aega, et kannatanutele tagasi maksta sadadest tuhandetest esimesed 60 000 dollarit."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "58c04c1065de",
+   "url": "https://sportklub.rs/kosarka/euroleague/tomas-satoranski-hapoel-tel-aviv-odlazak-izrael/",
+   "title": "Ne želi selidbu u Izrael i na izlaznim je vratima Hapoela",
+   "site": "Sportklub",
+   "country": "Serbia",
+   "published": "2026-12-23",
+   "found": "2026-12-23",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "evra",
+    "sum of money"
+   ],
+   "snippets": [
+    "Emre o 2.000.000 evra Zvezdi: Klub me nije obavestio…"
+   ],
+   "amounts": [
+    "2.000.000 evra"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "7ca514766acf",
    "url": "https://www.eurohoops.net/tr/euroleague-tr/2054239/iddia-kizilyildizin-bir-oyuncusuna-daha-israilden-talip-var/",
