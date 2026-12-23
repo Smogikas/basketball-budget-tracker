@@ -1,24 +1,25 @@
 {
- "updated": "2026-12-23T07:14+00:00",
+ "updated": "2026-12-23T08:13+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 3,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 2,
-   "oldest": "2026-12-22",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-23",
+   "stop": "reached articles checked before",
+   "skipped_nba": 2
   },
   {
    "site": "BasketNews.lt",
-   "checked": 0,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "BasketNews.com",
@@ -27,34 +28,37 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Krepsinis.net",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-22",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "15min 24sek",
    "checked": 2,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
    "stop": "no older pages"
+  },
+  {
+   "site": "15min 24sek",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-22",
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "PianetaBasket",
    "checked": 6,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-11",
-   "stop": "reached start date"
+   "stop": "reached start date",
+   "skipped_gambling": 1
   },
   {
    "site": "Israel Hayom",
@@ -67,7 +71,7 @@
   },
   {
    "site": "Sport5",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -76,7 +80,7 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -85,12 +89,12 @@
   },
   {
    "site": "Basket Dergisi",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7fb72c279640>, 'C",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-07",
+   "stop": "reached articles checked before"
   },
   {
    "site": "TrendBasket",
@@ -103,15 +107,6 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 2,
-   "found": 1,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-22",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Eurohoops GR",
    "checked": 0,
    "found": 0,
    "error": "",
@@ -120,18 +115,27 @@
    "stop": "reached articles checked before"
   },
   {
-   "site": "Eurohoops TR",
-   "checked": 1,
-   "found": 0,
+   "site": "Eurohoops GR",
+   "checked": 3,
+   "found": 2,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-22",
    "stop": "reached articles checked before"
   },
   {
+   "site": "Eurohoops TR",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-22",
+   "stop": "reached articles checked before"
+  },
+  {
    "site": "Athletiko",
    "checked": 12,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-22",
@@ -140,7 +144,7 @@
   {
    "site": "SDNA",
    "checked": 3,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-22",
@@ -157,35 +161,35 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 10,
+   "checked": 2,
    "found": 1,
    "error": "",
-   "pages": 3,
+   "pages": 2,
    "oldest": "2026-12-22",
    "stop": "reached articles checked before"
   },
   {
    "site": "Telesport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-22",
    "stop": "reached articles checked before"
   },
   {
    "site": "Mozzart Sport",
-   "checked": 0,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-23",
+   "stop": "no older pages"
   },
   {
    "site": "Meridian Sport",
-   "checked": 1,
-   "found": 0,
+   "checked": 3,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-21",
@@ -202,50 +206,50 @@
   },
   {
    "site": "Marca",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 4,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "no older pages"
   },
   {
    "site": "Sportacentrs",
-   "checked": 5,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 3,
+   "pages": 2,
    "oldest": "2026-12-17",
    "stop": "reached articles checked before"
   },
   {
    "site": "Bild Basketball",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball Sphere",
-   "checked": 6,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-23",
    "stop": "reached articles checked before",
-   "skipped_gambling": 6
+   "skipped_gambling": 1,
+   "skipped_nba": 1
   },
   {
    "site": "Basket.zoznam.sk",
@@ -267,7 +271,7 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -299,11 +303,12 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Sporx",
-   "checked": 8,
+   "checked": 9,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -330,10 +335,10 @@
   },
   {
    "site": "Gigantes",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-22",
    "stop": "reached articles checked before"
   },
@@ -384,8 +389,8 @@
   },
   {
    "site": "Basket Europe",
-   "checked": 3,
-   "found": 1,
+   "checked": 2,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
@@ -438,16 +443,16 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 1,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-19",
-   "stop": "no older pages"
+   "oldest": "2026-12-18",
+   "stop": "reached articles checked before"
   },
   {
    "site": "ONE",
-   "checked": 4,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -456,12 +461,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Lucentum Blogging",
@@ -476,10 +481,10 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7fb71c85e570>, 'Conn",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-15",
+   "stop": "reached start date"
   },
   {
    "site": "Sportime",
@@ -497,20 +502,20 @@
    "error": "",
    "pages": 1,
    "oldest": "",
-   "stop": "reached articles checked before"
+   "stop": "no more pages"
   },
   {
    "site": "Jauns.lv sports",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='jauns.lv', port=443) at 0x7fb72f9779b0>, 'Connection to jauns.",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-23",
+   "stop": "no older pages"
   },
   {
    "site": "TV3 sportas",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -519,12 +524,12 @@
   },
   {
    "site": "Delfi krepšinis",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketbolazinas",
@@ -537,7 +542,7 @@
   },
   {
    "site": "ERR sport",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -546,7 +551,7 @@
   },
   {
    "site": "Postimees sport",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -555,12 +560,12 @@
   },
   {
    "site": "Solobasket",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Diario Sur Unicaja",
@@ -573,12 +578,12 @@
   },
   {
    "site": "Malaga Hoy Unicaja",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Backdoor Podcast",
@@ -587,8 +592,7 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "no older pages"
   },
   {
    "site": "Bolognabasket",
@@ -601,8 +605,8 @@
   },
   {
    "site": "Sport e Finanza",
-   "checked": 1,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
@@ -619,7 +623,7 @@
   },
   {
    "site": "Telegraf sport",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -633,16 +637,17 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Vijesti sport",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-22",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-23",
+   "stop": "no older pages"
   },
   {
    "site": "Antena Zadar",
@@ -655,7 +660,7 @@
   },
   {
    "site": "Sportal.gr basket",
-   "checked": 1,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -672,5 +677,491 @@
    "stop": "reached start date"
   }
  ],
- "items": []
+ "items": [
+  {
+   "id": "233e55cea2df",
+   "url": "https://www.basketnews.lt/news-261735-kerras-kriisa-isgirdo-nuosprendi-teisme.html#utm_medium=rss&utm_content=news",
+   "title": "Kerras Kriisa išgirdo nuosprendį teisme",
+   "site": "BasketNews.lt",
+   "country": "Estonia",
+   "published": "2026-12-23",
+   "found": "2026-12-23",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "doleri",
+    "sum of money",
+    "sutart",
+    "uzdirb"
+   ],
+   "snippets": [
+    "JAV dolerių vertės profesionalaus krepšininko sutartį žaisti gimtajame Tartu mieste.",
+    "JAV žiniasklaidoje skaičiuojama, kad per studijų metus iš vardo, atvaizdo ir panašumo (NIL) sutarčių Kriisa galėjo uždirbti mažiausiai 2 mln.",
+    "Vietoje to krepšininkui nurodyta iki birželio 22 dienos nukentėjusiesiems grąžinti 60 tūkst."
+   ],
+   "amounts": [
+    "60 tūkst",
+    "100 tūkst",
+    "2 mln",
+    "2,2 mln",
+    "9 tūkst"
+   ],
+   "seasons": [
+    "19/20"
+   ],
+   "teams": [
+    {
+     "name": "Tartu Ulikool",
+     "country": "Estonia",
+     "sheet": [
+      "26/27: budget 1,320,000 €",
+      "25/26: budget 1,200,000 €, salary budget 700,000 €",
+      "24/25: budget 800,000 €",
+      "player rows: 08/09 (8), 06/07 (3)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "27e69410332f",
+   "url": "https://www.krepsinis.net/naujiena/k-kriisa-isvenge-laisves-atemimo-bausmes/355419",
+   "title": "K.Kriisa išvengė laisvės atėmimo bausmės | Krepsinis.net",
+   "site": "Krepsinis.net",
+   "country": "Estonia",
+   "published": "2026-12-23",
+   "found": "2026-12-23",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "doleri",
+    "kontrakt",
+    "sum of money"
+   ],
+   "snippets": [
+    "JAV dolerių kontraktą gimtajame Tartu mieste.",
+    "turės nukentėjusiems atlyginti 60 tūkst.",
+    "JAV dolerių padarytą žalą, o tai jis žada padaryti po to, kai pasirašys apie 100 tūkst."
+   ],
+   "amounts": [
+    "60 tūkst",
+    "100 tūkst",
+    "2 mln",
+    "9 tūkst"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Tartu Ulikool",
+     "country": "Estonia",
+     "sheet": [
+      "26/27: budget 1,320,000 €",
+      "25/26: budget 1,200,000 €, salary budget 700,000 €",
+      "24/25: budget 800,000 €",
+      "player rows: 08/09 (8), 06/07 (3)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "23c04ac18c62",
+   "url": "https://www.pianetabasket.com/nba/lebron-james-da-nike-tra-i-40-e-i-50-milioni-di-dollari-allanno",
+   "title": "LeBron James, da Nike tra i 40 e i 50 milioni di dollari all'anno",
+   "site": "PianetaBasket",
+   "country": "USA",
+   "published": "2026-12-23",
+   "found": "2026-12-23",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "dollar",
+    "milion",
+    "sum of money"
+   ],
+   "snippets": [],
+   "amounts": [
+    "50 milioni"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Dallas Mavericks",
+     "country": "USA",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 26/27 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "0887ab182fdb",
+   "url": "https://www.eurohoops.net/el/nba-news-el/2054221/baks-apelisan-ton-gm-tzon-chorst-epita-apo-18-chronia-sinergasias/",
+   "title": "Μπακς: Απέλυσαν τον GM, Τζον Χορστ, έπειτα από 18 χρόνια συνεργασίας",
+   "site": "Eurohoops GR",
+   "country": "Greece",
+   "published": "2026-12-23",
+   "found": "2026-12-23",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "δολαρι",
+    "εκατομμυρ",
+    "συμβολαι"
+   ],
+   "snippets": [
+    "Οι Μπακς τιμωρήθηκαν από το ΝΒΑ για παράβαση κανονισμών σχετικά με το συμβόλαιο του Γκάρι Τρεντ τζ., αξίας 64 εκατομμυρίων δολαρίων!!!"
+   ],
+   "amounts": [
+    "64 εκατομμυρίων",
+    "15 εκατομμυρίων"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": true,
+   "in_sheet": false
+  },
+  {
+   "id": "36ab70bbfd75",
+   "url": "https://www.eurohoops.net/el/nba-news-el/2054217/nba-egkrithike-omofona-o-neos-organismos-sto-las-vegkas/",
+   "title": "NBA: Εγκρίθηκε ομόφωνα ο νέος οργανισμός στο Λας Βέγκας",
+   "site": "Eurohoops GR",
+   "country": "Greece",
+   "published": "2026-12-23",
+   "found": "2026-12-23",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "δολαρι"
+   ],
+   "snippets": [
+    "Η οικογένεια της Νάνσι και Μπιλ Λάουρι είναι οι ιδιοκτήτες του νέου οργανισμού, με κόστος το ιλιγγιώδες ποσό των 10.5 δισεκατομμυρίων δολαρίων (!) , ενώ οι ίδιοι δεσμεύτηκαν για επένδυση ακόμα 2.5 δισ., ώστε να χτιστεί νέα αρένα στην πόλη.",
+    "Η σχετική ψηφοφορία προβλέπεται να γίνει στις αρχές του 2027 και ο νέος οργανισμός θα στοιχίσει περί τα 8 δισεκατομμύρια δολάρια."
+   ],
+   "amounts": [],
+   "seasons": [
+    "29/30"
+   ],
+   "teams": [],
+   "players": [],
+   "nba": true,
+   "in_sheet": false
+  },
+  {
+   "id": "1821f607919b",
+   "url": "https://www.athletiko.gr/i-amfisvitisi-tis-anaghkis-toy-to-petradi-sto-stemma-toy-124422",
+   "title": "Η αμφισβήτηση της ανάγκης του το πετράδι στο στέμμα του… | Athletiko",
+   "site": "Athletiko",
+   "country": "Greece",
+   "published": "2026-12-23",
+   "found": "2026-12-23",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "ευρω"
+   ],
+   "snippets": [
+    "Η αλήθεια είναι ότι ο Ολυμπιακός στο διάστημα που προηγήθηκε έκανε μία προσθήκη… Αυτή που περίμεναν όλοι, αλλά στην οποία δεν έβαζε κανείς ούτε ένα ευρώ ότι θα αποτελέσει στρατηγική κίνηση εκ μέρους των ερυθρόλευκων."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "a06e74c7d564",
+   "url": "https://www.sdna.gr/mpasket/1499524_egkrithike-i-nea-omada-me-edra-las-begkas",
+   "title": "Εγκρίθηκε η νέα ομάδα με έδρα το Λας Βέγκας",
+   "site": "SDNA",
+   "country": "Greece",
+   "published": "2026-12-23",
+   "found": "2026-12-23",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "δολαρι",
+    "ευρω"
+   ],
+   "snippets": [
+    "Οι ιδιοκτήτες ομάδων του NBA δέχθηκαν μια προσφορά 13 δισεκατομμυρίων δολαρίων (σ.σ.",
+    "περίπου 12 δισεκατομμύρια ευρώ), σύμφωνα με σχετικά δημοσιεύματα, που υποβλήθηκε από μια ομάδα με επικεφαλής την Νάνσι Λόρι, κληρονόμο της αυτοκρατορίας λιανικής Walmart, και τον σύζυγό της, Μπιλ Λόρι, για την ίδρυση ενός νέου franchise στο Λας Βέγκας."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": true,
+   "in_sheet": false
+  },
+  {
+   "id": "83abe47dc28b",
+   "url": "https://www.gazzetta.gr/basketball/euroleague/2597589/o-mitsits-einai-pano-apo-ti-hapoel-minyma-poy-ekpempei-i-omada-toy",
+   "title": "Ο Μίτσιτς είναι πάνω από τη Χάποελ; Το μήνυμα που εκπέμπει η ομάδα του Τελ Αβίβ",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-12-23",
+   "found": "2026-12-23",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "μπατζετ"
+   ],
+   "snippets": [
+    "Γιατί μια ομάδα δεν γίνεται μεγάλη μόνο επειδή διαθέτει μεγάλο μπάτζετ και ακριβούς παίκτες."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "6ddac0862be4",
+   "url": "https://www.mozzartsport.com/kosarka/vesti/cus-bueno-iz-reala-mi-nisu-rekli-da-odlaze-evroliga-ce-postojati-i-ako-neko-ode/561997",
+   "title": "Ćus Bueno: Iz Reala mi nisu rekli da odlaze; Evroliga će postojati i ako neko ode | Mozzart Sport",
+   "site": "Mozzart Sport",
+   "country": "United Arab Emirates",
+   "published": "2026-12-23",
+   "found": "2026-12-23",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "evra",
+    "placa",
+    "sum of money"
+   ],
+   "snippets": [
+    "Sa druge strane, u Barseloni je, prema rečima Buena , prepoznata prednost toga što je klub jedan od vlasnika takmičenja i što će, ukoliko se realizuju planirane investicije, imati mogućnost da prihoduje značajne sume novca, a da pritom ne mora dodatno da plaća za status franšize.",
+    "Ako uđe 400.000.000 ili 500.000.000 evra, ili ako od onih 1.200.000.000 evra sada dođe 600.000.000, a za dve godine još toliko, govorimo o veoma značajnim iznosima koje klubovi mogu da privuku u projekat koji im pripada i u kojem sami odlučuju o svojoj budućnosti."
+   ],
+   "amounts": [
+    "500.000.000 evra",
+    "1.200.000.000 evra"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Dubai Basketball",
+     "country": "United Arab Emirates",
+     "sheet": [
+      "26/27: budget 32,000,000 €, salary budget 21,000,000 €",
+      "25/26: budget 27,000,000 €, salary budget 18,500,000 €",
+      "24/25: budget 9,000,000 €, salary budget 4,500,000 €",
+      "player rows: 26/27 (8), 25/26 (3), 24/25 (1)"
+     ]
+    },
+    {
+     "name": "KK Buducnost",
+     "country": "Montenegro",
+     "sheet": [
+      "26/27: budget 7,000,000 €, salary budget 5,400,000 €",
+      "25/26: budget 5,670,000 €, salary budget 4,200,000 €",
+      "24/25: budget 5,200,000 €, salary budget 3,800,000 €",
+      "player rows: 25/26 (1), 24/25 (1), 19/20 (1)"
+     ]
+    },
+    {
+     "name": "Real Madrid Baloncesto",
+     "country": "Spain",
+     "sheet": [
+      "97/98: budget 6,825,000 €",
+      "92/93: budget 7,545,689 €",
+      "26/27: budget 67,200,000 €, salary budget 44,400,000 €",
+      "player rows: 99/00 (1), 97/98 (2), 96/97 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "40e0b9d38915",
+   "url": "https://meridiansport.rs/kosarka/otpusten-covek-birao-markovica/",
+   "title": "Otpušten čovek koji je birao Markovića",
+   "site": "Meridian Sport",
+   "country": "Serbia",
+   "published": "2026-12-23",
+   "found": "2026-12-23",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "dolar",
+    "milion",
+    "sum of money",
+    "ugovor"
+   ],
+   "snippets": [
+    "Među njima je i potpisivanje četvorogodišnjeg ugovora vrednog 64 miliona dolara sa Trentom."
+   ],
+   "amounts": [
+    "64 miliona",
+    "15 miliona"
+   ],
+   "seasons": [
+    "13/14"
+   ],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "db33e877a476",
+   "url": "https://www.marca.com/baloncesto/nba/2026/12/23/impacto-nike-despido-kevin-durant-situacion-queda-lebron-james.html",
+   "title": "El impacto en Nike del despido de Kevin Durant y la situación en la que se queda LeBron James",
+   "site": "Marca",
+   "country": "Spain",
+   "published": "2026-12-23",
+   "found": "2026-12-23",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "contrat",
+    "dolar",
+    "millon",
+    "sum of money"
+   ],
+   "snippets": [
+    "Kevin Durant ganaba aproximadamente 20 millones de dólares anuales durante su carrera como jugador gracias a su contrato vitalicio con Nike.",
+    "Kevin Durant pierde 20 millones de dólares anuales tras ser despedido por Nike",
+    "Tras la decisión de despedir a Kevin Durant las acciones de Nike, que llegaron a cotizarse a 179 dólares por acción en 2021, se situaban en torno a los 32,50 dólares; esto representa una caída de aproximadamente el 81 % respecto a aquel máximo de 2021 y un descenso de cerca del 49 % en comparació…"
+   ],
+   "amounts": [
+    "20 millones"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "6052aafa7ba0",
+   "url": "https://www.malagahoy.es/unicaja/horario-donde-ver-tv-unicaja-juventus-utena-bcl_0_2008800455.html",
+   "title": "Horario y dónde ver en TV el Unicaja-Juventus Utena de BCL",
+   "site": "Malaga Hoy Unicaja",
+   "country": "Spain",
+   "published": "2026-12-23",
+   "found": "2026-12-23",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euros",
+    "sum of money"
+   ],
+   "snippets": [
+    "Será un encuentro que se disputará en vísperas de la Navidad, motivo por el cual hay precios especiales desde 10 euros para disfrutarlo en familia."
+   ],
+   "amounts": [
+    "10 euros"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Unicaja Malaga",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 19,000,000 €, salary budget 13,000,000 €",
+      "25/26: budget 17,000,000 €, salary budget 11,500,000 €",
+      "24/25: budget 15,200,000 €, salary budget 10,600,000 €",
+      "player rows: 26/27 (1), 25/26 (1), 19/20 (2)"
+     ]
+    },
+    {
+     "name": "Utena Juventus",
+     "country": "Lithuania",
+     "sheet": [
+      "26/27: budget 2,200,000 €, salary budget 1,300,000 €",
+      "25/26: budget 1,600,000 €, salary budget 950,000 €",
+      "24/25: budget 1,500,000 €",
+      "player rows: 27/28 (1), 26/27 (1), 24/25 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "f83d44e9684a",
+   "url": "https://www.sportefinanza.it/2026/12/23/ricavi-federazioni-sportive-italiane-2025/",
+   "title": "Federazioni sportive, ricavi a 1,15 miliardi: il tennis davanti al calcio grazie ai grandi eventi",
+   "site": "Sport e Finanza",
+   "country": "Italy",
+   "published": "2026-12-23",
+   "found": "2026-12-23",
+   "type": [
+    "Budget",
+    "Amount"
+   ],
+   "keywords": [
+    "bilanc",
+    "euro",
+    "milion",
+    "sum of money"
+   ],
+   "snippets": [
+    "Nel precedente report, relativo ai bilanci 2024, il dato si attestava a 1.109 milioni.",
+    "Dal bilancio 2025 della FITP emerge che i ricavi da manifestazioni internazionali sono saliti da 156,9 a 182,3 milioni di euro, arrivando a rappresentare il 76% del valore della produzione.",
+    "I contributi Sport e Salute contabilizzati nei bilanci sono passati da 245,5 a 340,3 milioni tra il 2018 e il 2025."
+   ],
+   "amounts": [
+    "1,15 miliardi",
+    "1.150,3 milioni",
+    "718,3 milioni",
+    "1.109 milioni",
+    "515,4 milioni",
+    "876,7 milioni",
+    "240,1 milioni",
+    "214,3 milioni"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Basket Torino",
+     "country": "Italy",
+     "sheet": [
+      "25/26: row exists, no amounts",
+      "24/25: budget 1,988,000 €",
+      "23/24: budget 1,751,000 €"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  }
+ ]
 }
