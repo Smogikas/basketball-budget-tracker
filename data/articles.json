@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-23T10:12+00:00",
+ "updated": "2026-12-23T11:11+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 6,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -13,17 +13,17 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 3,
+   "checked": 4,
    "found": 1,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-22",
+   "oldest": "2026-12-23",
    "stop": "no older pages"
   },
   {
    "site": "BasketNews.com",
-   "checked": 1,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
@@ -41,16 +41,16 @@
   },
   {
    "site": "15min 24sek",
-   "checked": 1,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "PianetaBasket",
-   "checked": 4,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -105,7 +105,7 @@
   {
    "site": "Eurohoops EN",
    "checked": 1,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-22",
@@ -113,7 +113,7 @@
   },
   {
    "site": "Eurohoops GR",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -127,21 +127,23 @@
    "error": "",
    "pages": 2,
    "oldest": "2026-12-22",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
    "site": "Athletiko",
-   "checked": 5,
+   "checked": 14,
    "found": 0,
    "error": "",
    "pages": 2,
-   "oldest": "2026-12-22",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-23",
+   "stop": "reached articles checked before",
+   "skipped_gambling": 1
   },
   {
    "site": "SDNA",
-   "checked": 2,
-   "found": 1,
+   "checked": 3,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-22",
@@ -149,17 +151,17 @@
   },
   {
    "site": "Sport24",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-23",
+   "stop": "no older pages"
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 3,
-   "found": 1,
+   "checked": 2,
+   "found": 0,
    "error": "",
    "pages": 3,
    "oldest": "2026-12-22",
@@ -176,7 +178,7 @@
   },
   {
    "site": "Mozzart Sport",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -185,10 +187,10 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 3,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-21",
    "stop": "reached articles checked before"
   },
@@ -203,7 +205,7 @@
   },
   {
    "site": "Marca",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -212,17 +214,17 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Sportacentrs",
-   "checked": 3,
-   "found": 0,
+   "checked": 5,
+   "found": 1,
    "error": "",
    "pages": 3,
    "oldest": "2026-12-17",
@@ -230,11 +232,11 @@
   },
   {
    "site": "Bild Basketball",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-21",
+   "oldest": "2026-04-14",
    "stop": "no older pages"
   },
   {
@@ -245,27 +247,25 @@
    "pages": 2,
    "oldest": "2026-12-23",
    "stop": "reached articles checked before",
-   "skipped_gambling": 2
+   "skipped_gambling": 3
   },
   {
    "site": "Basket.zoznam.sk",
-   "checked": 4,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-17",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
-  },
-  {
-   "site": "Dnevnik.si",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-23",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "oldest": "2026-12-17",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Dnevnik.si",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Ekipa Svet24",
@@ -287,17 +287,17 @@
   },
   {
    "site": "Z Krainy NBA",
-   "checked": 0,
+   "checked": 4,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-21",
    "stop": "reached articles checked before"
   },
   {
    "site": "SportoweFakty",
    "checked": 1,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
@@ -305,7 +305,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 14,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -314,12 +314,12 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 3,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-23",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "El Correo",
@@ -332,10 +332,10 @@
   },
   {
    "site": "Gigantes",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-22",
    "stop": "reached articles checked before"
   },
@@ -395,8 +395,8 @@
   },
   {
    "site": "Palco23",
-   "checked": 3,
-   "found": 2,
+   "checked": 2,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
@@ -431,7 +431,7 @@
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -440,13 +440,12 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 4,
-   "found": 1,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "no older pages"
   },
   {
    "site": "ONE",
@@ -459,12 +458,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Lucentum Blogging",
@@ -477,7 +476,7 @@
   },
   {
    "site": "Super Basket",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -495,12 +494,12 @@
   },
   {
    "site": "ICE sport business",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-23",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Jauns.lv sports",
@@ -513,8 +512,8 @@
   },
   {
    "site": "TV3 sportas",
-   "checked": 3,
-   "found": 1,
+   "checked": 7,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
@@ -522,25 +521,6 @@
   },
   {
    "site": "Delfi krepšinis",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-21",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Basketbolazinas",
-   "checked": 2,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-21",
-   "stop": "no older pages",
-   "skipped_nba": 2
-  },
-  {
-   "site": "ERR sport",
    "checked": 1,
    "found": 0,
    "error": "",
@@ -549,17 +529,26 @@
    "stop": "no older pages"
   },
   {
-   "site": "Postimees sport",
-   "checked": 3,
-   "found": 1,
+   "site": "Basketbolazinas",
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-22",
+   "oldest": "2026-12-21",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "ERR sport",
+   "checked": 2,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-21",
    "stop": "no older pages"
   },
   {
-   "site": "Solobasket",
-   "checked": 2,
+   "site": "Postimees sport",
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -567,8 +556,17 @@
    "stop": "no older pages"
   },
   {
-   "site": "Diario Sur Unicaja",
+   "site": "Solobasket",
    "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-22",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Diario Sur Unicaja",
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -595,12 +593,12 @@
   },
   {
    "site": "Bolognabasket",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sport e Finanza",
@@ -613,16 +611,16 @@
   },
   {
    "site": "Kurir košarka",
-   "checked": 0,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Telegraf sport",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -631,8 +629,8 @@
   },
   {
    "site": "Sportklub",
-   "checked": 4,
-   "found": 1,
+   "checked": 5,
+   "found": 2,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
@@ -640,7 +638,7 @@
   },
   {
    "site": "Vijesti sport",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -649,11 +647,11 @@
   },
   {
    "site": "Antena Zadar",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-22",
+   "oldest": "2026-12-23",
    "stop": "no older pages"
   },
   {
@@ -663,11 +661,12 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_gambling": 1
   },
   {
    "site": "Interia koszykówka",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -676,6 +675,256 @@
   }
  ],
  "items": [
+  {
+   "id": "33f6e12ed46c",
+   "url": "https://www.basketnews.lt/news-261790-jakucionio-ekipa-atsisveikino-su-ilgameciu-vadovu.html#utm_medium=rss&utm_content=news",
+   "title": "Jakučionio ekipa atsisveikino su ilgamečiu vadovu",
+   "site": "BasketNews.lt",
+   "country": "Italy",
+   "published": "2026-12-23",
+   "found": "2026-12-23",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "algu",
+    "doleri",
+    "kontrakt",
+    "sum of money"
+   ],
+   "snippets": [
+    "JAV dolerių vertės kontraktą išskirstė per penkerius metus.",
+    "JAV dolerių vertės kontraktas buvo sudarytas siekiant apeiti algų kepurės taisykles.",
+    "Praėjusią vasarą „Bucks“ išmainė Giannį Antetokounmpo į Majamio „ Heat “, atsisveikino su Lillardu ir jo 113 mln."
+   ],
+   "amounts": [
+    "113 mln",
+    "64 mln",
+    "15 mln"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Aquila Trento",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 7,000,000 €, salary budget 3,000,000 €",
+      "25/26: budget 6,222,222 €, salary budget 2,900,000 €",
+      "24/25: budget 5,910,000 €, salary budget 2,870,000 €",
+      "player rows: 25/26 (1), 24/25 (2), 22/23 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "18dc730bc3c8",
+   "url": "https://basketnews.com/news-261789-lebron-james-nike-contract-salary-earnings-kevin-durant.html#utm_medium=rss&utm_content=news",
+   "title": "LeBron James Nike contract: Earns at least twice as much as Kevin Durant did",
+   "site": "BasketNews.com",
+   "country": "USA",
+   "published": "2026-12-23",
+   "found": "2026-12-23",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "contract",
+    "earn",
+    "million",
+    "sum of money"
+   ],
+   "snippets": [
+    "Philadelphia 76ers superstar LeBron James is reportedly earning at least between $40 million and $50 million annually from his lifetime endorsement deal with Nike.",
+    "Philadelphia 76ers superstar LeBron James is reportedly earning at least between $40 million and $50 million annually from his lifetime endorsement deal with Nike.",
+    "According to Charania, Durant was earning approximately $20 million annually from his Nike contract before its termination."
+   ],
+   "amounts": [
+    "$40 million",
+    "$50 million",
+    "50 million",
+    "$20 million"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Orlando Magic",
+     "country": "USA",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 21/22 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "2068af2db83d",
+   "url": "https://www.eurohoops.net/en/euroleague/2054268/tomas-satoransky-departure-rumors-hapoel-tel-aviv-euroleague/",
+   "title": "Tomas Satoransky reportedly pushes for Hapoel Tel Aviv exit",
+   "site": "Eurohoops EN",
+   "country": "Israel",
+   "published": "2026-12-23",
+   "found": "2026-12-23",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Through the 2026–27 EuroLeague Regular Season so far, he has averaged 4.8 points, 3.4 rebounds, and 4.3 assists in roughly 22 minutes a night."
+   ],
+   "amounts": [
+    "27 EuroLeague"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "Hapoel Tel Aviv",
+     "country": "Israel",
+     "sheet": [
+      "26/27: budget 70,000,000 €, salary budget 43,700,000 €",
+      "25/26: budget 49,400,000 €, salary budget 31,400,000 €",
+      "24/25: budget 25,000,000 €, salary budget 15,700,000 €",
+      "player rows: 28/29 (2), 27/28 (4), 26/27 (24)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Tomaš Satoransky",
+     "sheet": [
+      "26/27 Hapoel Tel Aviv: 1,320,000 €",
+      "24/25 FC Barcelona Basquet: 1,820,000 €",
+      "23/24 FC Barcelona Basquet: 1,820,000 €",
+      "22/23 FC Barcelona Basquet: 1,850,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "44014cb85621",
+   "url": "https://sportowefakty.wp.pl/inne/1290754/trump-dopial-swego-zmiany-w-sporcie",
+   "title": "Trump dopiął swego. Zmiany w sporcie",
+   "site": "SportoweFakty",
+   "country": "Poland",
+   "published": "2026-12-23",
+   "found": "2026-12-23",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "wynagrodzen"
+   ],
+   "snippets": [
+    "Nowa ustawa ma wprowadzić ogólnokrajowe zasady dotyczące wynagrodzeń, transferów i uprawnień do startów."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "9c706831b54c",
+   "url": "https://www.kurir.rs/sport/kosarka/10200309/advokat-kevina-durenta-najavio-tuzbu-protiv-kompanije-najki",
+   "title": "ADVOKAT KEVINA DURENTA NAJAVIO HAOS! Legendarni Amerikanac ostao bez DOŽIVOTNOG UGOVORA, ali se priča neće tu završiti: \"Moraće da odgovaraju!\"",
+   "site": "Kurir košarka",
+   "country": "Serbia",
+   "published": "2026-12-23",
+   "found": "2026-12-23",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "milion"
+   ],
+   "snippets": [
+    "Ulagao sam u košarkašku zajednicu na svim nivoima i potrošio milione na svoju organizaciju 'Team Durant', koja se takmiči u EYBL programu."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "f1984192ffa9",
+   "url": "https://sportklub.rs/kosarka/euroleague/brat-sterling-brown-nestao-posle-uznemirujuceg-obracanja/",
+   "title": "Brat Sterlinga Brauna nestao posle uznemirujućeg obraćanja",
+   "site": "Sportklub",
+   "country": "Serbia",
+   "published": "2026-12-23",
+   "found": "2026-12-23",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "evra",
+    "sum of money"
+   ],
+   "snippets": [
+    "United Grupa donira 500.000 evra pomoći za Barič"
+   ],
+   "amounts": [
+    "500.000 evra"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "abe610fc5a79",
+   "url": "https://sportklub.rs/kosarka/srbija-kls/nasledio-grujina-i-kaze-problem-je-uvek-ljudski-faktor/",
+   "title": "Nasledio Grujina i kaže: Problem je uvek ljudski faktor...",
+   "site": "Sportklub",
+   "country": "Serbia",
+   "published": "2026-12-23",
+   "found": "2026-12-23",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "evra",
+    "sum of money"
+   ],
+   "snippets": [
+    "Emre o 2.000.000 evra Zvezdi: Klub me nije obavestio…"
+   ],
+   "amounts": [
+    "2.000.000 evra"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Vojvodina",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 1,000,000 €",
+      "25/26: budget 1,292,313 €, salary budget 1,000,000 €",
+      "24/25: budget 1,679,187 €"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "a3cb09b1ff8d",
    "url": "https://www.basketnews.lt/news-261775-klausimu-nusistebejes-jasikevicius-paaiskino-kas-leme-pergale.html#utm_medium=rss&utm_content=news",
@@ -1979,6 +2228,58 @@
       "25/26: row exists, no amounts",
       "24/25: budget 1,988,000 €",
       "23/24: budget 1,751,000 €"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "793ae153069d",
+   "url": "https://sportacentrs.com/basketbols/damas/20122026-senats_ierobezo_arzemnieku_skaitu_ncaa_no",
+   "title": "Senāts ierobežo ārzemnieku skaitu NCAA, nosakot 20% limitu",
+   "site": "Sportacentrs",
+   "country": "USA",
+   "published": "2026-12-20",
+   "found": "2026-12-23",
+   "type": [
+    "Budget",
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "budget",
+    "contract",
+    "dolar",
+    "miljon",
+    "million",
+    "salar",
+    "sum of money"
+   ],
+   "snippets": [
+    "Unlikely to be retroactive)- 5-year eligibility is codified- NCAA has limited antitrust protection to enforce eligibility rules, pre-empts state laws that conflict w/ this- Conferences capped at 22 members (moving from one P4 league to another requires one year of independence)- Prevents an outsi…",
+    "Jaunie grozījumi atļaus skolām katru gadu tērēt vēl 27.5 miljonus ASV dolāru sportistu noturēšanai, tai skaitā 5.0 miljonus dolāru sieviešu un olimpiskajiem sportiem.",
+    "In 2009, the University of Phoenix paid $67.5 million to settle one such lawsuit."
+   ],
+   "amounts": [
+    "27.5 miljonus",
+    "5.0 miljonus",
+    "$80m",
+    "$49 million",
+    "$22m",
+    "$67.5 million"
+   ],
+   "seasons": [
+    "27/28"
+   ],
+   "teams": [
+    {
+     "name": "New Mexico Thunderbirds",
+     "country": "USA",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 10/11 (1)"
      ]
     }
    ],
