@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T04:17+00:00",
+ "updated": "2026-12-23T05:16+00:00",
  "warnings": [],
  "run": [
   {
@@ -13,12 +13,12 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "BasketNews.com",
@@ -32,7 +32,7 @@
   {
    "site": "Krepsinis.net",
    "checked": 1,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
@@ -67,21 +67,21 @@
   },
   {
    "site": "Sport5",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-23",
+   "stop": "no older pages"
+  },
+  {
+   "site": "Basketfaul",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Basketfaul",
-   "checked": 3,
-   "found": 0,
-   "error": "",
-   "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket Dergisi",
@@ -103,12 +103,13 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
-   "oldest": "2026-12-21",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-22",
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
    "site": "Eurohoops GR",
@@ -130,19 +131,19 @@
   },
   {
    "site": "Athletiko",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-22",
    "stop": "reached articles checked before"
   },
   {
    "site": "SDNA",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-21",
    "stop": "reached articles checked before"
   },
@@ -175,12 +176,12 @@
   },
   {
    "site": "Mozzart Sport",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-23",
+   "stop": "no older pages"
   },
   {
    "site": "Meridian Sport",
@@ -202,12 +203,13 @@
   },
   {
    "site": "Marca",
-   "checked": 0,
-   "found": 0,
+   "checked": 4,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "reached articles checked before"
+   "stop": "no older pages",
+   "skipped_nba": 3
   },
   {
    "site": "Mundo Deportivo",
@@ -220,12 +222,13 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-17",
-   "stop": "reached articles checked before"
+   "stop": "reached start date",
+   "skipped_nba": 1
   },
   {
    "site": "Bild Basketball",
@@ -265,12 +268,12 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-23",
+   "stop": "no older pages"
   },
   {
    "site": "Basketball.hr",
@@ -301,12 +304,12 @@
   },
   {
    "site": "Sporx",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-23",
+   "stop": "no older pages"
   },
   {
    "site": "Walla Sport",
@@ -391,12 +394,12 @@
   },
   {
    "site": "Palco23",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-20",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "MaxiBasket",
@@ -427,12 +430,12 @@
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "LRT sportas",
@@ -445,7 +448,7 @@
   },
   {
    "site": "ONE",
-   "checked": 5,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -454,12 +457,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 0,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Lucentum Blogging",
@@ -495,7 +498,7 @@
    "error": "",
    "pages": 1,
    "oldest": "",
-   "stop": "reached articles checked before"
+   "stop": "no more pages"
   },
   {
    "site": "Jauns.lv sports",
@@ -508,21 +511,22 @@
   },
   {
    "site": "TV3 sportas",
-   "checked": 1,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 2
   },
   {
    "site": "Delfi krepšinis",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basketbolazinas",
@@ -544,21 +548,21 @@
   },
   {
    "site": "Postimees sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Solobasket",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Diario Sur Unicaja",
@@ -607,12 +611,12 @@
   },
   {
    "site": "Kurir košarka",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Telegraf sport",
@@ -652,12 +656,13 @@
   },
   {
    "site": "Sportal.gr basket",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "reached articles checked before"
+   "stop": "no older pages",
+   "skipped_gambling": 1
   },
   {
    "site": "Interia koszykówka",
@@ -670,6 +675,146 @@
   }
  ],
  "items": [
+  {
+   "id": "3955c9903e4c",
+   "url": "https://www.basketnews.lt/news-261774-apie-pasikeitusi-vaidmeni-zalgiryje-prabiles-lo-reikia-priprasti.html#utm_medium=rss&utm_content=news",
+   "title": "Apie pasikeitusį vaidmenį „Žalgiryje“ prabilęs Lo: „Reikia priprasti“",
+   "site": "BasketNews.lt",
+   "country": "Germany",
+   "published": "2026-12-23",
+   "found": "2026-12-23",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Šį sezoną vokietis kauniečių gretose iki šiol sužaidė 10 Eurolygos rungtynių, per kurias vidutiniškai aikštėje praleidžia 11,5 minutės, pelno 2,5 taško, atkovoja 1,6 kamuolio ir renka 2,2 efektyvumo balo."
+   ],
+   "amounts": [
+    "10 Eurolygos"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Bayern Munich",
+     "country": "Germany",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 48,420,000 €, salary budget 18,030,000 €",
+      "24/25: budget 46,266,939 €, salary budget 22,915,705 €",
+      "player rows: 26/27 (1), 25/26 (5), 24/25 (2)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Maodo Lo",
+     "sheet": [
+      "26/27 Žalgiris Kaunas: 500,000 €",
+      "25/26 Žalgiris Kaunas: 550,000 €",
+      "24/25 Paris Basketball: 450,000 €",
+      "23/24 Olimpia Milano: 500,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "3c218107423b",
+   "url": "https://www.mozzartsport.com/kosarka/vesti/milvoki-u-ozbiljnoj-krizi-otpustio-arhitektu-sampionskog-tima/561992",
+   "title": "Milvoki u ozbiljnoj krizi, otpustio arhitektu šampionskog tima | Mozzart Sport",
+   "site": "Mozzart Sport",
+   "country": "Montenegro",
+   "published": "2026-12-23",
+   "found": "2026-12-23",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "dolar",
+    "ugovor"
+   ],
+   "snippets": [
+    "To se i dogodilo kada je Trent letos potpisao četvorogodišnji ugovor vredan 64.000.000 dolara."
+   ],
+   "amounts": [],
+   "seasons": [
+    "29/30"
+   ],
+   "teams": [
+    {
+     "name": "KK Buducnost",
+     "country": "Montenegro",
+     "sheet": [
+      "26/27: budget 7,000,000 €, salary budget 5,400,000 €",
+      "25/26: budget 5,670,000 €, salary budget 4,200,000 €",
+      "24/25: budget 5,200,000 €, salary budget 3,800,000 €",
+      "player rows: 25/26 (1), 24/25 (1), 19/20 (1)"
+     ]
+    },
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 26/27 (7), 25/26 (7), 24/25 (15)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "f106bbe5df75",
+   "url": "https://www.marca.com/baloncesto/nba/2026/12/23/anthony-davis-sigue-poniendose-escaparate-posible-traspaso.html",
+   "title": "Anthony Davis sigue poniéndose en el escaparate para un posible traspaso",
+   "site": "Marca",
+   "country": "USA",
+   "published": "2026-12-23",
+   "found": "2026-12-23",
+   "type": [
+    "Budget",
+    "Salary"
+   ],
+   "keywords": [
+    "masa salarial",
+    "salar"
+   ],
+   "snippets": [
+    "En l as oficinas de los Thunder podrían estar cuestionándose algunas de las operaciones de este verano , cuando dieron salida a piezas importantes de la rotación como Isaiah Joe hacia Detroit o Lu Dort, traspasado a los Atlanta Hawks, para aligerar la masa salarial."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Detroit Pistons",
+     "country": "USA",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 21/22 (1), 20/21 (1)"
+     ]
+    },
+    {
+     "name": "Illawarra Hawks",
+     "country": "Australia",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 3,700,000 €, salary budget 1,732,994 €",
+      "24/25: budget 3,600,000 €, salary budget 1,695,651 €"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "48973d19ec86",
    "url": "https://www.krepsinis.net/naujiena/nekeisk-kas-veikia-kaip-valencia-issilaike-elite/355293",
