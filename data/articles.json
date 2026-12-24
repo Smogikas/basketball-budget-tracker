@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-24T16:43+00:00",
+ "updated": "2026-12-24T17:42+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 4,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -22,16 +22,24 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 1,
-   "found": 0,
+   "checked": 2,
+   "found": 2,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "no older pages"
   },
   {
    "site": "Krepsinis.net",
+   "checked": 1,
+   "found": 1,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-24",
+   "stop": "no older pages"
+  },
+  {
+   "site": "15min 24sek",
    "checked": 0,
    "found": 0,
    "error": "",
@@ -40,17 +48,8 @@
    "stop": "reached articles checked before"
   },
   {
-   "site": "15min 24sek",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-23",
-   "stop": "no older pages"
-  },
-  {
    "site": "PianetaBasket",
-   "checked": 5,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -68,12 +67,12 @@
   },
   {
    "site": "Sport5",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-24",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketfaul",
@@ -88,7 +87,7 @@
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7f083c223890>, 'C",
+   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7fc5f466fb90>, 'C",
    "pages": 0,
    "oldest": "",
    "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
@@ -104,19 +103,19 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-23",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-24",
    "stop": "reached articles checked before"
   },
@@ -131,8 +130,8 @@
   },
   {
    "site": "Athletiko",
-   "checked": 4,
-   "found": 0,
+   "checked": 9,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-24",
@@ -140,51 +139,6 @@
   },
   {
    "site": "SDNA",
-   "checked": 3,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-23",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Sport24",
-   "checked": 4,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-24",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Gazzetta.gr",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-23",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Telesport",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-23",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Mozzart Sport",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Meridian Sport",
    "checked": 2,
    "found": 0,
    "error": "",
@@ -193,9 +147,55 @@
    "stop": "reached articles checked before"
   },
   {
-   "site": "Encestando",
-   "checked": 0,
+   "site": "Sport24",
+   "checked": 2,
    "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-24",
+   "stop": "no older pages"
+  },
+  {
+   "site": "Gazzetta.gr",
+   "checked": 2,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-23",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Telesport",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-24",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Mozzart Sport",
+   "checked": 5,
+   "found": 2,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-24",
+   "stop": "no older pages",
+   "skipped_nba": 1
+  },
+  {
+   "site": "Meridian Sport",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-23",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Encestando",
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-15",
@@ -212,12 +212,12 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 0,
-   "found": 0,
+   "checked": 2,
+   "found": 2,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-20",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Sportacentrs",
@@ -239,10 +239,10 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-24",
    "stop": "reached articles checked before"
   },
@@ -302,7 +302,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -311,7 +311,7 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -428,12 +428,12 @@
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-23",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-24",
+   "stop": "no older pages"
   },
   {
    "site": "LRT sportas",
@@ -455,12 +455,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Lucentum Blogging",
@@ -475,7 +475,7 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7f08417d3b30>, 'Conn",
+   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7fc5f48bc350>, 'Conn",
    "pages": 0,
    "oldest": "",
    "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
@@ -502,14 +502,14 @@
    "site": "Jauns.lv sports",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='jauns.lv', port=443) at 0x7f08417d37d0>, 'Connection to jauns.",
+   "error": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='jauns.lv', port=443) at 0x7fc5f48bc440>, 'Connection to jauns.",
    "pages": 0,
    "oldest": "",
    "stop": "page 1 failed: HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /"
   },
   {
    "site": "TV3 sportas",
-   "checked": 1,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -536,12 +536,12 @@
   },
   {
    "site": "ERR sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Postimees sport",
@@ -554,12 +554,12 @@
   },
   {
    "site": "Solobasket",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Diario Sur Unicaja",
@@ -581,22 +581,21 @@
   },
   {
    "site": "Backdoor Podcast",
-   "checked": 2,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-24",
-   "stop": "no older pages",
-   "skipped_nba": 1
-  },
-  {
-   "site": "Bolognabasket",
    "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-20",
+   "oldest": "2026-12-24",
    "stop": "no older pages"
+  },
+  {
+   "site": "Bolognabasket",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-20",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sport e Finanza",
@@ -610,7 +609,7 @@
   {
    "site": "Kurir košarka",
    "checked": 2,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
@@ -618,8 +617,8 @@
   },
   {
    "site": "Telegraf sport",
-   "checked": 2,
-   "found": 0,
+   "checked": 4,
+   "found": 2,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
@@ -627,17 +626,18 @@
   },
   {
    "site": "Sportklub",
-   "checked": 5,
-   "found": 0,
+   "checked": 7,
+   "found": 2,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Vijesti sport",
-   "checked": 3,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
@@ -645,16 +645,16 @@
   },
   {
    "site": "Antena Zadar",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Sportal.gr basket",
-   "checked": 4,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -672,6 +672,620 @@
   }
  ],
  "items": [
+  {
+   "id": "52103b0c126a",
+   "url": "https://basketnews.com/news-261874-jaylen-brown-signs-multiyear-partnership-with-anta.html#utm_medium=rss&utm_content=news",
+   "title": "Jaylen Brown signs multiyear partnership with ANTA",
+   "site": "BasketNews.com",
+   "country": "",
+   "published": "2026-12-24",
+   "found": "2026-12-24",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Or a 50€ PS Store card or a jersey of your choice!",
+    "or a 50€ PS Store card or a jersey!"
+   ],
+   "amounts": [
+    "50€"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "9a86df86cd44",
+   "url": "https://basketnews.com/news-261873-jordan-loyd-nearing-a-move-to-olympiacos.html#utm_medium=rss&utm_content=news",
+   "title": "Olympiacos have found a solution for their guard problems",
+   "site": "BasketNews.com",
+   "country": "Greece",
+   "published": "2026-12-24",
+   "found": "2026-12-24",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "This season, he is averaging 11.4 points, 3.3 rebounds, and 2.1 assists in 20 EuroLeague games with the Turkish club, shooting 45.2% from the field and 41.5% from three-point range."
+   ],
+   "amounts": [
+    "20 EuroLeague"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Olympiacos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "96/97: budget 10,013,351 €",
+      "26/27: budget 48,000,000 €, salary budget 35,060,000 €",
+      "25/26: budget 44,000,000 €, salary budget 32,600,000 €",
+      "player rows: 99/00 (4), 98/99 (9), 97/98 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "b796366098fb",
+   "url": "https://www.krepsinis.net/naujiena/j-loydas-kelsis-i-olympiacos-ekipa/355460",
+   "title": "J.Loydas kelsis į „Olympiacos“ ekipą | Krepsinis.net",
+   "site": "Krepsinis.net",
+   "country": "Greece",
+   "published": "2026-12-24",
+   "found": "2026-12-24",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "euru",
+    "sum of money",
+    "tukstan",
+    "uzdirb"
+   ],
+   "snippets": [
+    "Už J.Loydą bus sumokėta 500 tūkstančių eurų išpirka, o amerikietis per 1,5 metų uždirbs 2 mln."
+   ],
+   "amounts": [
+    "500 tūkst",
+    "2 mln"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Olympiacos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "96/97: budget 10,013,351 €",
+      "26/27: budget 48,000,000 €, salary budget 35,060,000 €",
+      "25/26: budget 44,000,000 €, salary budget 32,600,000 €",
+      "player rows: 99/00 (4), 98/99 (9), 97/98 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "05f850a1d3f6",
+   "url": "https://www.eurohoops.net/en/euroleague/2055074/olympiacos-in-advanced-talks-with-efes-for-jordan-loyd/",
+   "title": "Olympiacos in advanced talks with Efes for Jordan Loyd",
+   "site": "Eurohoops EN",
+   "country": "Greece",
+   "published": "2026-12-24",
+   "found": "2026-12-24",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "The 33-year-old guard is averaging 10.9 points (61% from two-point range, 35.9% from three-point range, 90% from the free-throw line), 3.2 rebounds, and 2.2 assists over 26 minutes of action per game, across 19 EuroLeague appearances this season."
+   ],
+   "amounts": [
+    "19 EuroLeague"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Olympiacos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "96/97: budget 10,013,351 €",
+      "26/27: budget 48,000,000 €, salary budget 35,060,000 €",
+      "25/26: budget 44,000,000 €, salary budget 32,600,000 €",
+      "player rows: 99/00 (4), 98/99 (9), 97/98 (1)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Jordan Loyd",
+     "sheet": [
+      "24/25 Maccabi Tel Aviv: 1,104,000 €",
+      "24/25 AS Monaco Basket: 920,000 €",
+      "23/24 AS Monaco Basket: 1,200,000 €",
+      "22/23 AS Monaco Basket: 1,100,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "a4fab44ba38c",
+   "url": "https://www.athletiko.gr/o-tzorntan-loint-o-eklektos-toy-olympiakoy-se-syzitiseis-me-paikti-kai-efes-gia-tin-agora-toy-124699",
+   "title": "Ο Τζόρνταν Λόιντ ο εκλεκτός του Ολυμπιακού - Σε συζητήσεις με παίκτη και Εφές για την αγορά του | Athletiko",
+   "site": "Athletiko",
+   "country": "Greece",
+   "published": "2026-12-24",
+   "found": "2026-12-24",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "δολαρι"
+   ],
+   "snippets": [
+    "Σύμφωνα με τις πληροφορίες του Athletiko ο Ολυμπιακός έχει σύμμαχο τον παίκτη για να έρθει στο Λιμάνι και βρίσκεται σε τελικές συζητήσεις μαζί του, ώστε να βρεθεί η άκρη με την Εφές για την αγορά του μέσω πληρωμής out στα επίπεδα των 450.000 δολαρίων."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "4f92ba03c705",
+   "url": "https://www.mozzartsport.com/kosarka/vesti/derozan-odbio-da-igra-blizi-se-rastanak-sa-denverom/562118",
+   "title": "Derozan odbio da igra: Bliži se rastanak sa Denverom | Mozzart Sport",
+   "site": "Mozzart Sport",
+   "country": "USA",
+   "published": "2026-12-24",
+   "found": "2026-12-24",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "dolar",
+    "platu",
+    "ugovor"
+   ],
+   "snippets": [
+    "Jeste Derozan na jednogodišnjem ugovoru od 3.900.000 dolara, igra za malu platu i može da bude koristan, ali Denveru za sada nije bio."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Denver Nuggets",
+     "country": "USA",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 26/27 (1), 08/09 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "99baf75cc21d",
+   "url": "https://www.mozzartsport.com/kosarka/vesti/janaj-se-izvinio-karliku-pa-otkrio-ako-je-pravo-pojacanje-u-kavsima-ili-denveru-reagovacemo/562114",
+   "title": "Janaj se izvinio Karliku, pa otkrio: Ako je pravo pojačanje u Kavsima ili Denveru - reagovaćemo | Mozzart Sport",
+   "site": "Mozzart Sport",
+   "country": "Serbia",
+   "published": "2026-12-24",
+   "found": "2026-12-24",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "budzet"
+   ],
+   "snippets": [
+    "Vlasnik Hapoela reagovao je i na objavljivanje podataka o budžetu kluba u izraelskim medijima, osporivši njihovu tačnost."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [
+    {
+     "name": "Ergin Ataman",
+     "sheet": [
+      "24/25 Panathinaikos B.C.: 1,300,000 €",
+      "23/24 Panathinaikos B.C.: 1,080,000 €",
+      "20/21 Anadolu Efes S.K.: 1,000,000 €",
+      "16/17 Galatasaray S.K.: 500,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "18423cb700c4",
+   "url": "https://encestando.es/el-olympiacos-jordan-loyd/",
+   "title": "El Olympiacos negocia el traspaso de Jordan Loyd y el Real Madrid sigue sin moverse",
+   "site": "Encestando",
+   "country": "Greece",
+   "published": "2026-12-24",
+   "found": "2026-12-24",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euros",
+    "sum of money"
+   ],
+   "snippets": [
+    "El traspaso ascenderá a unos 500.000 euros más o menos."
+   ],
+   "amounts": [
+    "500.000 euros"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Olympiacos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "96/97: budget 10,013,351 €",
+      "26/27: budget 48,000,000 €, salary budget 35,060,000 €",
+      "25/26: budget 44,000,000 €, salary budget 32,600,000 €",
+      "player rows: 99/00 (4), 98/99 (9), 97/98 (1)"
+     ]
+    },
+    {
+     "name": "Real Madrid Baloncesto",
+     "country": "Spain",
+     "sheet": [
+      "97/98: budget 6,825,000 €",
+      "92/93: budget 7,545,689 €",
+      "26/27: budget 67,200,000 €, salary budget 44,400,000 €",
+      "player rows: 99/00 (1), 97/98 (2), 96/97 (1)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Jordan Loyd",
+     "sheet": [
+      "24/25 Maccabi Tel Aviv: 1,104,000 €",
+      "24/25 AS Monaco Basket: 920,000 €",
+      "23/24 AS Monaco Basket: 1,200,000 €",
+      "22/23 AS Monaco Basket: 1,100,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "00e41a27471a",
+   "url": "https://www.mundodeportivo.com/baloncesto/euroliga/20261224/1004266708/leandro-bolmaro-ex-barca-momento-aterrador-afortunadamente.html",
+   "title": "Leandro Bolmaro, ex del Barça: \"Fue un momento aterrador, pero afortunadamente estoy bien\"",
+   "site": "Mundo Deportivo",
+   "country": "Spain",
+   "published": "2026-12-24",
+   "found": "2026-12-24",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "contrat",
+    "euros",
+    "millon",
+    "sum of money"
+   ],
+   "snippets": [
+    "La Euroliga firma el mayor contrato comercial de su historia por 230 millones de euros"
+   ],
+   "amounts": [
+    "230 millones"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [
+    {
+     "name": "Leandro Bolmaro",
+     "sheet": [
+      "25/26 Olimpia Milano: 875,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "14f43991fbb5",
+   "url": "https://www.mundodeportivo.com/baloncesto/euroliga/20261224/1004266700/euroliga-firma-mayor-contrato-comercial-historia-230-millones-euros.html",
+   "title": "La Euroliga firma el mayor contrato comercial de su historia por 230 millones de euros",
+   "site": "Mundo Deportivo",
+   "country": "Israel",
+   "published": "2026-12-24",
+   "found": "2026-12-24",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "contrat",
+    "euros",
+    "millon",
+    "por temporada",
+    "sum of money"
+   ],
+   "snippets": [
+    "Según publicó el medio griego 'To Pontiki', SKAI Media Group desembolsará algo más de 230 millones de euros durante los cinco años de contrato, unos 46 millones por temporada ."
+   ],
+   "amounts": [
+    "230 millones",
+    "46 millones"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Hapoel Tel Aviv",
+     "country": "Israel",
+     "sheet": [
+      "26/27: budget 70,000,000 €, salary budget 43,700,000 €",
+      "25/26: budget 49,400,000 €, salary budget 31,400,000 €",
+      "24/25: budget 25,000,000 €, salary budget 15,700,000 €",
+      "player rows: 28/29 (2), 27/28 (4), 26/27 (24)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Carlik Jones",
+     "sheet": [
+      "26/27 KK Partizan: 1,750,000 €",
+      "25/26 KK Partizan: 1,300,000 €",
+      "24/25 KK Partizan: 1,400,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "4c05ee9babaf",
+   "url": "https://www.kurir.rs/sport/kosarka/10201405/objavljena-imovinska-karta-zeljka-rebrace",
+   "title": "IMOVINSKA KARTA ŽELJKA REBRAČE: Ima dva primanja iz budžeta i zgradu od 10.000 kvadrata",
+   "site": "Kurir košarka",
+   "country": "Serbia",
+   "published": "2026-12-24",
+   "found": "2026-12-24",
+   "type": [
+    "Budget",
+    "Salary"
+   ],
+   "keywords": [
+    "budzet",
+    "zarade"
+   ],
+   "snippets": [
+    "U imovinskoj karti Željka Rebrače navedeno je da ima dva primanja iz budžeta Republike Srbije.",
+    "Radi se o nacionalnoj sportskoj penziji, koja odgovara kategoriji od dve prosečne neto zarade u Srbiji, jer je Željko Rebrača bio svetski (1998) i evropski šampion (1995, 1997), kao i olimpijski vicešampion (1996)."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [
+    {
+     "name": "Željko Rebrača",
+     "sheet": [
+      "99/00 Panathinaikos B.C.: 1,968,201 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "a04c6a498bda",
+   "url": "https://www.telegraf.rs/sport/kosarka/4457849-objavljena-imovinaska-karta-zeljka-rebrace-nacionalna-penzija-stan-garaza-nema-automobil",
+   "title": "Objavljena imovinaska karta Željka Rebrače: Nacionalna penzija, stan, garaža, nema automobil",
+   "site": "Telegraf sport",
+   "country": "Serbia",
+   "published": "2026-12-24",
+   "found": "2026-12-24",
+   "type": [
+    "Budget",
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "budzet",
+    "milion",
+    "sum of money",
+    "zaradu"
+   ],
+   "snippets": [
+    "Nekadašnji proslavljeni košarkaš, a danas narodni poslanik u Skupštini Srbije, Željko Rebrača , u svojoj imovinskoj karti prijavio je dva izvora prihoda iz državnog budžeta, kao i vrednu nekretninu čiji je stopostotni vlasnik.",
+    "Za taj posao prijavio je mesečnu zaradu od 46.087 dinara, što na godišnjem nivou iznosi 553.048 dinara.",
+    "Kada se saberu oba primanja, Rebračini godišnji prihodi iz budžeta dostižu približno 2,71 milion dinara."
+   ],
+   "amounts": [
+    "2,71 milion"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [
+    {
+     "name": "Željko Rebrača",
+     "sheet": [
+      "99/00 Panathinaikos B.C.: 1,968,201 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "8c6d31798d9c",
+   "url": "https://www.telegraf.rs/sport/evroliga-kosarka/vesti-evroliga/4457822-ni-kris-dzons-ni-karlik-olimpijakos-krenuo-po-bivseg-igraca-zvezde",
+   "title": "Ni Kris Džons, ni Karlik, Olimpijakos krenuo po bivšeg igrača Zvezde",
+   "site": "Telegraf sport",
+   "country": "Turkey",
+   "published": "2026-12-24",
+   "found": "2026-12-24",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "evra",
+    "milion",
+    "sum of money",
+    "ugovor"
+   ],
+   "snippets": [
+    "Olimpijakos je, navodno, već pripremio i konkretnu ponudu za samog igrača, ugovor na godinu i po dana, vredan ukupno dva miliona evra.",
+    "Prema istim informacijama, Efes traži 500.000 evra za njegovu slobodu."
+   ],
+   "amounts": [
+    "500.000 evra"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Anadolu Efes S.K.",
+     "country": "Turkey",
+     "sheet": [
+      "97/98: budget 9,100,000 €",
+      "26/27: row exists, no amounts",
+      "25/26: budget 46,000,000 €, salary budget 31,000,000 €",
+      "player rows: 99/00 (1), 98/99 (1), 97/98 (4)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "c173e62d8427",
+   "url": "https://sportklub.rs/kosarka/euroleague/novajlija-u-evroligi-ukrao-titulu-karliku-i-cimi/",
+   "title": "Novajlija u Evroligi ukrao titulu Džonsu i Monekeu",
+   "site": "Sportklub",
+   "country": "Serbia",
+   "published": "2026-12-24",
+   "found": "2026-12-24",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Povezane vesti Euroleague pre 23 min 0 Euroleague pre 50 min 0 Euroleague 15:59 0"
+   ],
+   "amounts": [
+    "0 Euroleague"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "718ddf48a6b3",
+   "url": "https://sportklub.rs/kosarka/nba/novi-lom-u-denveru-jokicev-novi-saigrac-odbio-da-igra/",
+   "title": "Novi lom u Denveru: Jokićev novi saigrač napustio tim usred meča",
+   "site": "Sportklub",
+   "country": "Serbia",
+   "published": "2026-12-24",
+   "found": "2026-12-24",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "dolar",
+    "evra",
+    "milion",
+    "sum of money"
+   ],
+   "snippets": [
+    "Pristao je na veteranski minimum od 3,9 miliona dolara, nakon što mu je sportski menadžment, u dogovoru sa trenerom Dejvidom Adelmanom, predstavio plan uigravanja sa ostacima šampionske postave iz 2023.",
+    "Zvezda šalje OFK Beogradu igrača od 3.000.000 evra"
+   ],
+   "amounts": [
+    "3,9 miliona",
+    "3.000.000 evra"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 26/27 (7), 25/26 (7), 24/25 (15)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "57b7dd3eb585",
+   "url": "https://www.vijesti.me/sport/ostali-sportovi/843101/vlada-pomaze-12-klubova-iz-sest-prvorangiranih-sportova-sa-190000-eura",
+   "title": "Vlada pomaže 12 klubova iz šest prvorangiranih sportova sa 190.000 eura",
+   "site": "Vijesti sport",
+   "country": "Montenegro",
+   "published": "2026-12-24",
+   "found": "2026-12-24",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "eura"
+   ],
+   "snippets": [
+    "Vlada Crne Gore pomoći će 12 klubova, po dva iz šest olimpijskih sportova prve kategorije, ukupnim iznosom od 190.000 eura",
+    "Vlada Crne Gore pomoći će 12 klubova, po dva iz šest olimpijskih sportova iznosom od 190.000 eura.",
+    "U skladu sa tim, Ministarstvo sporta i mladih je obezbijedilo 190.000 eura, koja će biti dodijeljena sljedećim sportskim klubovima:"
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Podgorica",
+     "country": "Montenegro",
+     "sheet": [
+      "25/26: row exists, no amounts",
+      "24/25: budget 1,046,406 €",
+      "23/24: budget 845,743 €"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "1446c2cbefc8",
    "url": "https://www.pianetabasket.com/euroleague/euroleague-skai-l-accordo-tv-in-grecia-vale-15-allanno-per-panathinaikos-e-olympiacos",
