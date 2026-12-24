@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-24T09:49+00:00",
+ "updated": "2026-12-24T10:49+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 9,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -22,21 +22,21 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 1,
-   "found": 1,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-24",
-   "stop": "no older pages"
+   "checked": 0,
+   "found": 0,
+   "error": "HTTP 403 for https://basketnews.com/news/rss",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTP 403 for https://basketnews.com/news/rss"
   },
   {
    "site": "Krepsinis.net",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "15min 24sek",
@@ -67,7 +67,7 @@
   },
   {
    "site": "Sport5",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -76,21 +76,21 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-23",
-   "stop": "reached articles checked before"
+   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7f88c4c30830>, 'C",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
   },
   {
    "site": "TrendBasket",
@@ -103,16 +103,16 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 0,
-   "found": 0,
+   "checked": 2,
+   "found": 2,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-23",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
-   "checked": 3,
+   "checked": 2,
    "found": 1,
    "error": "",
    "pages": 2,
@@ -130,8 +130,8 @@
   },
   {
    "site": "Athletiko",
-   "checked": 11,
-   "found": 0,
+   "checked": 6,
+   "found": 2,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-23",
@@ -140,7 +140,7 @@
   {
    "site": "SDNA",
    "checked": 3,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-23",
@@ -148,8 +148,8 @@
   },
   {
    "site": "Sport24",
-   "checked": 2,
-   "found": 0,
+   "checked": 5,
+   "found": 4,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
@@ -157,8 +157,8 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 3,
-   "found": 0,
+   "checked": 4,
+   "found": 1,
    "error": "",
    "pages": 3,
    "oldest": "2026-12-23",
@@ -166,12 +166,12 @@
   },
   {
    "site": "Telesport",
-   "checked": 1,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-12-23",
-   "stop": "reached articles checked before"
+   "pages": 1,
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Mozzart Sport",
@@ -184,12 +184,12 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-12-22",
-   "stop": "reached articles checked before"
+   "pages": 1,
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Encestando",
@@ -202,8 +202,8 @@
   },
   {
    "site": "Marca",
-   "checked": 4,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
@@ -220,10 +220,10 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 0,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
-   "pages": 1,
+   "pages": 3,
    "oldest": "2026-12-18",
    "stop": "reached articles checked before"
   },
@@ -238,12 +238,12 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-12-23",
-   "stop": "reached articles checked before"
+   "pages": 1,
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Basket.zoznam.sk",
@@ -265,8 +265,8 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 2,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
@@ -301,7 +301,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 2,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -310,7 +310,7 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 4,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -328,10 +328,10 @@
   },
   {
    "site": "Gigantes",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-23",
    "stop": "reached articles checked before"
   },
@@ -346,11 +346,11 @@
   },
   {
    "site": "2Playbook Euroliga",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
-   "pages": 1,
-   "oldest": "",
+   "pages": 2,
+   "oldest": "2026-12-24",
    "stop": "reached articles checked before"
   },
   {
@@ -391,7 +391,7 @@
   },
   {
    "site": "Palco23",
-   "checked": 4,
+   "checked": 2,
    "found": 1,
    "error": "",
    "pages": 1,
@@ -402,10 +402,10 @@
    "site": "MaxiBasket",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-11-30",
-   "stop": "reached start date"
+   "error": "HTTP 503 for https://maxibasket.fr/feed/",
+   "pages": 0,
+   "oldest": "",
+   "stop": "site asked to slow down on page 1 (continues next run)"
   },
   {
    "site": "Cronica Vasca",
@@ -436,16 +436,16 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-20",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "ONE",
-   "checked": 5,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -474,10 +474,10 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-15",
-   "stop": "reached start date"
+   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7f88c4cc7920>, 'Conn",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
   },
   {
    "site": "Sportime",
@@ -490,25 +490,25 @@
   },
   {
    "site": "ICE sport business",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "oldest": "2026-12-24",
+   "stop": "no older pages"
   },
   {
    "site": "Jauns.lv sports",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-23",
-   "stop": "reached articles checked before"
+   "error": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='jauns.lv', port=443) at 0x7f88d9ea5280>, 'Connection to jauns.",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /"
   },
   {
    "site": "TV3 sportas",
-   "checked": 1,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -535,8 +535,8 @@
   },
   {
    "site": "ERR sport",
-   "checked": 3,
-   "found": 1,
+   "checked": 2,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
@@ -553,12 +553,12 @@
   },
   {
    "site": "Solobasket",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Diario Sur Unicaja",
@@ -571,51 +571,42 @@
   },
   {
    "site": "Malaga Hoy Unicaja",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-21",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Backdoor Podcast",
-   "checked": 2,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-23",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Bolognabasket",
    "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-20",
+   "oldest": "2026-12-22",
    "stop": "no older pages"
+  },
+  {
+   "site": "Backdoor Podcast",
+   "checked": 0,
+   "found": 0,
+   "error": "HTTPSConnectionPool(host='backdoorpodcast.com', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='backdoorpodcast.com', port=443): Failed to establi",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='backdoorpodcast.com', port=443): Max retries exceeded "
+  },
+  {
+   "site": "Bolognabasket",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-20",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sport e Finanza",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-23",
-   "stop": "reached articles checked before"
+   "error": "HTTPSConnectionPool(host='www.sportefinanza.it', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.sportefinanza.it', port=443) at 0x7f88d41bf5",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='www.sportefinanza.it', port=443): Max retries exceeded"
   },
   {
    "site": "Kurir košarka",
-   "checked": 2,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-24",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Telegraf sport",
    "checked": 3,
    "found": 0,
    "error": "",
@@ -624,8 +615,17 @@
    "stop": "no older pages"
   },
   {
+   "site": "Telegraf sport",
+   "checked": 2,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-24",
+   "stop": "no older pages"
+  },
+  {
    "site": "Sportklub",
-   "checked": 6,
+   "checked": 4,
    "found": 1,
    "error": "",
    "pages": 1,
@@ -643,17 +643,17 @@
   },
   {
    "site": "Antena Zadar",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Sportal.gr basket",
-   "checked": 3,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
@@ -670,6 +670,704 @@
   }
  ],
  "items": [
+  {
+   "id": "e86bfb531711",
+   "url": "https://www.eurohoops.net/en/euroleague/2054921/leandro-bolmaro-injury-update-milan-italy/",
+   "title": "Leandro Bolmaro cleared for hospital discharge after negative concussion tests",
+   "site": "Eurohoops EN",
+   "country": "",
+   "published": "2026-12-24",
+   "found": "2026-12-24",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "The scary incident occurred Wednesday night during Round 19 of the 2026–27 EuroLeague Regular Season."
+   ],
+   "amounts": [
+    "27 EuroLeague"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [],
+   "players": [
+    {
+     "name": "Leandro Bolmaro",
+     "sheet": [
+      "25/26 Olimpia Milano: 875,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "7cf5662f98cc",
+   "url": "https://www.eurohoops.net/en/euroleague/2054865/euroleague-confirms-greek-tv-rights-deal-testament-to-the-unprecedented-momentum/",
+   "title": "Euroleague confirms Greek TV rights deal: “Testament to the unprecedented momentum”",
+   "site": "Eurohoops EN",
+   "country": "Greece",
+   "published": "2026-12-24",
+   "found": "2026-12-24",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "million",
+    "sum of money"
+   ],
+   "snippets": [
+    "As Eurohoops previously reported, the agreement is worth €230 million in total.",
+    "Through Sport FM TV and SKAI TV, we have an extraordinary opportunity to bring the very best of European basketball into more Greek homes and inspire millions to fall in love with the game, just as so many of us did.”"
+   ],
+   "amounts": [
+    "€230 million"
+   ],
+   "seasons": [
+    "28/29",
+    "32/33"
+   ],
+   "teams": [
+    {
+     "name": "Sporting Athens B.C.",
+     "country": "Greece",
+     "sheet": [
+      "99/00: budget 1,230,126 €"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "8f703b5dfe2b",
+   "url": "https://www.eurohoops.net/el/euroleague-el-2/2054908/episimo-i-evroligka-ston-skai-apo-to-2028-mechri-to-2033/",
+   "title": "ΕΠΙΣΗΜΟ: Η Ευρωλίγκα στον ΣΚΑΪ από το 2028 μέχρι το 2033",
+   "site": "Eurohoops GR",
+   "country": "Greece",
+   "published": "2026-12-24",
+   "found": "2026-12-24",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "εκατομμυρ",
+    "ευρω"
+   ],
+   "snippets": [
+    "Το αντίτιμο για τη συμφωνία με τον τηλεοπτικό σταθμό του Γιάννη Αλαφούζου φτάνει στα 230 εκατομμύρια ευρώ (!), δηλαδή 46 εκατομμύρια ευρώ τη σεζόν (!) με τη Nova που έχει τα δικαιώματα αυτή τη στιγμή να πληρώνει 15 εκατομμύρια για την τρέχουσα σεζόν."
+   ],
+   "amounts": [
+    "230 εκατομμύρια",
+    "46 εκατομμύρια",
+    "15 εκατομμύρια"
+   ],
+   "seasons": [
+    "28/29",
+    "32/33"
+   ],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "4c7ff150ff08",
+   "url": "https://www.athletiko.gr/ayta-einai-ola-ta-tileoptika-dikaiomata-poy-echei-apoktisei-o-giannis-alafoyzos-kai-to-mythiko-kostos-toys-124644",
+   "title": "Αυτά είναι όλα τα τηλεοπτικά δικαιώματα που έχει αποκτήσει ο Γιάννης Αλαφούζος και το μυθικό κόστος τους | Athletiko",
+   "site": "Athletiko",
+   "country": "Greece",
+   "published": "2026-12-24",
+   "found": "2026-12-24",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "εκατομμυρ",
+    "ευρω"
+   ],
+   "snippets": [
+    "Ο Αλαφούζος, κατέθεσε πρόταση ύψους 230 εκατομμυρίων ευρώ η οποία έγινε και δεκτή, ξεπερνώντας κατά 20 εκατομμύρια την αντίστοιχη πρόταση της Percapita και κατά 27 εκατομμύρια την πρόταση που ο ίδιος είχε ξεκινήσει τις διαπραγματεύσεις.",
+    "Στο συγκεκριμένο πακέτο  περιλαμβάνονται επίσης το EuroCup και το Super Cup της EuroLeague , με το ετήσιο κόστος της συμφωνίας να διαμορφώνεται στα 46 εκατομμύρια ευρώ.",
+    "Από τη σεζόν 2027/28 και για τέσσερα χρόνια, το Champions League , το Europa League και το Conference League περνάνε στον όμιλο του Γιάννη Αλαφούζου, με το κόστος της συμφωνίας να υπολογίζεται σε τουλάχιστον 300 εκατομμύρια ευρώ."
+   ],
+   "amounts": [
+    "230 εκατομμυρίων",
+    "20 εκατομμύρια",
+    "27 εκατομμύρια",
+    "46 εκατομμύρια",
+    "300 εκατομμύρια",
+    "650 εκατομμύρια",
+    "658,1 εκατομμύρια"
+   ],
+   "seasons": [
+    "27/28"
+   ],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "0e3692d9f257",
+   "url": "https://www.athletiko.gr/episimo-i-euroleague-ston-skai-kai-ton-spor-fm-tv-apo-to-2028-124642",
+   "title": "Επίσημο: Η EuroLeague στον ΣΚΑΪ και τον ΣΠΟΡ FM TV από το 2028 | Athletiko",
+   "site": "Athletiko",
+   "country": "Greece",
+   "published": "2026-12-24",
+   "found": "2026-12-24",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "εκατομμυρ"
+   ],
+   "snippets": [
+    "Μέσα από το Sport FM TV και το ΣΚΑΪ TV, έχουμε μια μοναδική ευκαιρία να φέρουμε το κορυφαίο ευρωπαϊκό μπάσκετ σε ακόμη περισσότερα ελληνικά σπίτια και να εμπνεύσουμε εκατομμύρια ανθρώπους να αγαπήσουν το άθλημα, όπως ακριβώς συνέβη με πολλούς από εμάς»."
+   ],
+   "amounts": [],
+   "seasons": [
+    "28/29",
+    "32/33"
+   ],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "1dc199c4e322",
+   "url": "https://www.sdna.gr/mpasket/1499929_anakoinose-episima-ti-symfonia-me-ton-omilo-alafoyzoy-i-euroleague",
+   "title": "Ανακοίνωσε επίσημα τη συμφωνία με τον όμιλο Αλαφούζου η Εuroleague!",
+   "site": "SDNA",
+   "country": "Greece",
+   "published": "2026-12-24",
+   "found": "2026-12-24",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "εκατομμυρ",
+    "ευρω"
+   ],
+   "snippets": [
+    "Πρόκειται για τη μεγαλύτερη συμφωνία στην ιστορία της Euroleague, αφού ο Αλαφούζος έδωσε 230 εκατ.",
+    "ευρώ για πάρει τα τηλεοπτικά δικαιώματα της διοργάνωσης, του Eurocup και του Super Cup.",
+    "Μέσα από το Sport FM TV και το ΣΚΑΪ TV, έχουμε μια εξαιρετική ευκαιρία να φέρουμε την αφρόκρεμα του ευρωπαϊκού μπάσκετ σε περισσότερα ελληνικά σπίτια και να εμπνεύσουμε εκατομμύρια ανθρώπους να αγαπήσουν το άθλημα, όπως τόσα πολλά από εμάς»."
+   ],
+   "amounts": [
+    "230 εκατ"
+   ],
+   "seasons": [
+    "28/29",
+    "32/33"
+   ],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "d99adc375ef0",
+   "url": "https://www.sport24.gr/basket/euroleague-basketball/nea-epoxi-sta-tileoptika-tis-euroleague-ti-isxiei-me-tis-eleftheres-metadoseis-tin-pentaetia-2028-2033/",
+   "title": "Νέα εποχή στα τηλεοπτικά της EuroLeague: Τι ισχύει με τις ελεύθερες μεταδόσεις την πενταετία 2028-2033",
+   "site": "Sport24",
+   "country": "Greece",
+   "published": "2026-12-24",
+   "found": "2026-12-24",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "εκατομμυρ",
+    "ευρω"
+   ],
+   "snippets": [
+    "Η συμφωνία ανέρχεται στα 230 εκατομμυρίων ευρώ για 5 χρόνια, ενώ το 65% των 230.000.000 θα πάει σε Ολυμπιακό και Παναθηναϊκό, δηλαδή ο καθένας 15.000.000 ευρώ ετησίως .",
+    "Μέσω του Sport FM TV και του ΣΚΑΪ TV, έχουμε μια εξαιρετική ευκαιρία να φέρουμε ό,τι καλύτερο έχει να επιδείξει το ευρωπαϊκό μπάσκετ σε περισσότερα ελληνικά σπίτια και να εμπνεύσουμε εκατομμύρια ανθρώπους να αγαπήσουν το άθλημα, όπως ακριβώς συνέβη και με πολλούς από εμάς»."
+   ],
+   "amounts": [
+    "230 εκατομμυρίων",
+    "15.000.000 ευρώ"
+   ],
+   "seasons": [
+    "28/29",
+    "32/33"
+   ],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "a162362bafa5",
+   "url": "https://www.sport24.gr/basket/euroleague-basketball/ti-eipe-o-tsous-boueno-gia-tin-paraxorisi-ton-tileoptikon-dikaiomaton-ston-skai-stin-anakoinosi-tis-euroleague/",
+   "title": "Τι είπε ο Τσους Μπουένο για την παραχώρηση των τηλεοπτικών δικαιωμάτων στον ΣΚΑΪ",
+   "site": "Sport24",
+   "country": "Greece",
+   "published": "2026-12-24",
+   "found": "2026-12-24",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "εκατομμυρ",
+    "ευρω"
+   ],
+   "snippets": [
+    "Νέα βόμβα μεγατόνων στα τηλεοπτικά: Η EuroLeague στην πλατφόρμα του Αλαφούζου με 230 εκατομμύρια ευρώ"
+   ],
+   "amounts": [
+    "230 εκατομμύρια"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "6c3d16c07b83",
+   "url": "https://www.sport24.gr/basket/euroleague-basketball/i-euroleague-anakoinose-ti-simfonia-me-ton-skai/",
+   "title": "Η EuroLeague ανακοίνωσε τη σούπερ συμφωνία με τον ΣΚΑΪ",
+   "site": "Sport24",
+   "country": "Greece",
+   "published": "2026-12-24",
+   "found": "2026-12-24",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "εκατομμυρ"
+   ],
+   "snippets": [
+    "Μέσω του Sport FM TV και του ΣΚΑΪ TV, έχουμε μια εξαιρετική ευκαιρία να φέρουμε ό,τι καλύτερο έχει να επιδείξει το ευρωπαϊκό μπάσκετ σε περισσότερα ελληνικά σπίτια και να εμπνεύσουμε εκατομμύρια ανθρώπους να αγαπήσουν το άθλημα, όπως ακριβώς συνέβη και με πολλούς από εμάς»."
+   ],
+   "amounts": [],
+   "seasons": [
+    "28/29",
+    "32/33"
+   ],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "2ebcb4c4600a",
+   "url": "https://www.sport24.gr/basket/euroleague-basketball/euroleague-ta-exofrenika-posa-pou-tha-paroun-apo-ta-tileoptika-olimpiakos-kai-panathinaikos-aktor/",
+   "title": "EuroLeague: Τα εξωφρενικά ποσά που θα πάρουν από τα τηλεοπτικά Ολυμπιακός και Παναθηναϊκός",
+   "site": "Sport24",
+   "country": "Greece",
+   "published": "2026-12-24",
+   "found": "2026-12-24",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "εκατομμυρ",
+    "ευρω"
+   ],
+   "snippets": [
+    "Ο ΣΚΑΪ πήρε τα τηλεοπτικά δικαιώματα της EuroLeague έναντι 230 εκατομμυρίων ευρώ για 5 χρόνια (από το 2028 έως το 2033).",
+    "Το 65% των 230.000.000 θα πάει σε Ολυμπιακό και Παναθηναϊκό, δηλαδή ο καθένας 15.000.000 ευρώ ετησίως ."
+   ],
+   "amounts": [
+    "230 εκατομμυρίων",
+    "15.000.000 ευρώ"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "5083370c2630",
+   "url": "https://www.gazzetta.gr/basketball/euroleague/2597962/euroleague-episima-ston-skai-gia-pente-hronia",
+   "title": "Επίσημο: Στον ΣΚΑΪ η Euroleague για πέντε χρόνια!",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-12-24",
+   "found": "2026-12-24",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "εκατομμυρ",
+    "ευρω"
+   ],
+   "snippets": [
+    "Όπως έγινε γνωστό η συμφωνία ανέρχεται στα 230 εκατομμύρια ευρώ , με τα οποία ο όμιλος ΣΚΑΪ εξασφάλισε τα τηλεοπτικά δικαιώματα από το 2028 έως και το 2033.",
+    "Μέσω του Sport FM TV και του ΣΚΑΪ TV, έχουμε μια εξαιρετική ευκαιρία να φέρουμε ό,τι καλύτερο έχει να επιδείξει το ευρωπαϊκό μπάσκετ σε περισσότερα ελληνικά σπίτια και να εμπνεύσουμε εκατομμύρια ανθρώπους να αγαπήσουν το παιχνίδι, όπως ακριβώς το αγαπήσαμε πολλοί από εμάς »."
+   ],
+   "amounts": [
+    "230 εκατομμύρια"
+   ],
+   "seasons": [
+    "28/29",
+    "32/33"
+   ],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "c3e68f283007",
+   "url": "https://www.marca.com/baloncesto/euroliga/2026/12/24/euroliga-firma-mayor-contrato-televisivo-historia-230-millones.html",
+   "title": "La Euroliga firma el mayor contrato televisivo de su historia por ¡230 millones!",
+   "site": "Marca",
+   "country": "France",
+   "published": "2026-12-24",
+   "found": "2026-12-24",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "contrat",
+    "euros",
+    "millon",
+    "por temporada",
+    "sum of money"
+   ],
+   "snippets": [
+    "Según la información publicada por el medio heleno, SKAI Media Group desembolsará algo más de 230 millones de euros durante los cinco años de contrato.",
+    "Las cuentas hablan por sí solas: aproximadamente 46 millones de euros por temporada .",
+    "Ambos percibirán alrededor de 15 millones de euros por temporada, correspondientes al 60% de los derechos televisivos que acaba de adquirir SKAI Media Group."
+   ],
+   "amounts": [
+    "230 millones",
+    "46 millones",
+    "15 millones",
+    "18,5 millones"
+   ],
+   "seasons": [
+    "28/29",
+    "32/33",
+    "27/28"
+   ],
+   "teams": [
+    {
+     "name": "ASVEL Basket",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 24,778,000 €, salary budget 7,884,000 €",
+      "25/26: budget 18,689,000 €, salary budget 4,546,000 €",
+      "24/25: budget 16,223,000 €, salary budget 5,584,000 €",
+      "player rows: 27/28 (1), 26/27 (17), 25/26 (15)"
+     ]
+    },
+    {
+     "name": "Anadolu Efes S.K.",
+     "country": "Turkey",
+     "sheet": [
+      "97/98: budget 9,100,000 €",
+      "26/27: row exists, no amounts",
+      "25/26: budget 46,000,000 €, salary budget 31,000,000 €",
+      "player rows: 99/00 (1), 98/99 (1), 97/98 (4)"
+     ]
+    },
+    {
+     "name": "Bayern Munich",
+     "country": "Germany",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 48,420,000 €, salary budget 18,030,000 €",
+      "24/25: budget 46,266,939 €, salary budget 22,915,705 €",
+      "player rows: 26/27 (1), 25/26 (5), 24/25 (2)"
+     ]
+    },
+    {
+     "name": "FC Barcelona Basquet",
+     "country": "Spain",
+     "sheet": [
+      "99/00: budget 11,738,710 €, salary budget 5,899,913 €",
+      "98/99: budget 11,282,710 €, salary budget 5,258,081 €",
+      "97/98: budget 10,180,592 €, salary budget 6,364,616 €",
+      "player rows: 97/98 (2), 95/96 (1), 93/94 (1)"
+     ]
+    },
+    {
+     "name": "Fenerbahce Istanbul",
+     "country": "Turkey",
+     "sheet": [
+      "98/99: budget 9,080,000 €",
+      "26/27: budget 47,700,000 €, salary budget 30,000,000 €",
+      "25/26: budget 39,800,000 €, salary budget 27,000,000 €",
+      "player rows: 27/28 (1), 26/27 (10), 25/26 (16)"
+     ]
+    },
+    {
+     "name": "Maccabi Tel Aviv",
+     "country": "Israel",
+     "sheet": [
+      "26/27: budget 44,602,070 €, salary budget 25,400,000 €",
+      "25/26: budget 26,000,000 €, salary budget 14,600,000 €",
+      "24/25: budget 19,000,000 €, salary budget 11,800,000 €",
+      "player rows: 97/98 (5), 28/29 (1), 27/28 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "376fa30527eb",
+   "url": "http://sportacentrs.com/basketbols/nba/24122026-i_goliats_uztraucies_i_lebrons_dzeimss_iz",
+   "title": "Goliāts uztraucies: Lebrons Džeimss izstājas no \"Futures\" līgas",
+   "site": "Sportacentrs",
+   "country": "Latvia",
+   "published": "2026-12-24",
+   "found": "2026-12-24",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "dolar",
+    "miljon",
+    "million",
+    "sum of money"
+   ],
+   "snippets": [
+    "Esam jau savākuši 48 miljonus ASV dolāru – 2027.",
+    "We've already raised $48 million and will take the court with 12 teams in April, with additional team sales, high-profile investors and player announcements continuing in the weeks ahead.",
+    "• Nike's business team was initially interested (because EYBL loses tens of millions each year), but Nike's sports marketing team said no (because it views EYBL as a marketing asset)."
+   ],
+   "amounts": [
+    "48 miljonus",
+    "$48 million",
+    "$6 million",
+    "$20 million"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "7414cd9bec63",
+   "url": "https://ekipa.svet24.si/sport/kosarka/slovenci-v-tujini-kosarka/nika-prevc-domen-prevc-novoletna-turneja-slovenija-vstopnice-cene-1950160",
+   "title": "Domen na pomoč Niki, tako ji rešuje novoletno turnejo: neverjetno dogajanje",
+   "site": "Ekipa Svet24",
+   "country": "Slovenia",
+   "published": "2026-12-24",
+   "found": "2026-12-24",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "evrov"
+   ],
+   "snippets": [
+    "decembra za 40 evrov dobite moško tekmo z dvema serijama, vam lahko 25 evrov 28."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "18db4734878e",
+   "url": "https://www.2playbook.com/media/euroliga-triplica-valor-sus-derechos-tv-en-grecia-skai-pagara-46-millones-ano_24713_102.html",
+   "title": "La Euroliga triplica el valor de sus derechos de TV en Grecia: SKAI pagará 46 millones al año",
+   "site": "2Playbook Euroliga",
+   "country": "Greece",
+   "published": "2026-12-24",
+   "found": "2026-12-24",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "contrat",
+    "euros",
+    "millon",
+    "por temporada",
+    "sum of money"
+   ],
+   "snippets": [
+    "Esto equivale a unos 46 millones de euros por temporada , una cifra récord para el baloncesto europeo.",
+    "El contrato actual, en manos de Nova TV , supone unos 15 millones de euros por temporada .",
+    "Según las estimaciones recogidas por la prensa griega, cada uno podría recibir entre 10 y 15 millones de euros por temporada ."
+   ],
+   "amounts": [
+    "46 millones",
+    "15 millones",
+    "230 millones",
+    "211 millones",
+    "30 millones",
+    "300 millones",
+    "75 millones",
+    "29 millones"
+   ],
+   "seasons": [
+    "32/33",
+    "28/29"
+   ],
+   "teams": [
+    {
+     "name": "Olympiacos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "96/97: budget 10,013,351 €",
+      "26/27: budget 48,000,000 €, salary budget 35,060,000 €",
+      "25/26: budget 44,000,000 €, salary budget 32,600,000 €",
+      "player rows: 99/00 (4), 98/99 (9), 97/98 (1)"
+     ]
+    },
+    {
+     "name": "Panathinaikos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "99/00: salary budget 9,225,943 €",
+      "98/99: budget 10,114,389 €",
+      "96/97: budget 10,013,351 €",
+      "player rows: 99/00 (14), 98/99 (6), 97/98 (2)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "1d9794f50b59",
+   "url": "https://palco23.mundodeportivo.com/competiciones/la-liga-u-supera-los-23-millones-de-visualizaciones-en-su-primera-temporada",
+   "title": "La Liga U supera los 23 millones de visualizaciones en su primera temporada",
+   "site": "Palco23",
+   "country": "Spain",
+   "published": "2026-12-24",
+   "found": "2026-12-24",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euros",
+    "millon",
+    "sum of money"
+   ],
+   "snippets": [
+    "La Liga U superó los 23 millones de visualizaciones digitales en su debut.",
+    "La competición sub-2 2, impulsada por la ACB, la Federación Española de Baloncesto (FEB) y el Consejo Superior de Deportes (CSD), cerró su primera temporada con más de 23 millones de visualizaciones digitales .",
+    "De los más de 23 millones de visualizaciones digitales, 3,6 millones correspondieron a las retransmisiones de la Final a Seis ."
+   ],
+   "amounts": [
+    "23 millones",
+    "3,6 millones",
+    "1,6 millones",
+    "15 millones"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "CB San Pablo Burgos",
+     "country": "Spain",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 5,000,000 €, salary budget 3,000,000 €",
+      "23/24: budget 2,880,000 €"
+     ]
+    },
+    {
+     "name": "Club Deportivo Estela",
+     "country": "Spain",
+     "sheet": [
+      "22/23: budget 700,000 €"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "c15bc3eb3413",
+   "url": "https://sportklub.rs/kosarka/aba-league/lep-gest-dubai-pomaze-baricu/",
+   "title": "Lep gest: Dubai pomaže Bariču",
+   "site": "Sportklub",
+   "country": "United Arab Emirates",
+   "published": "2026-12-24",
+   "found": "2026-12-24",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "dolar"
+   ],
+   "snippets": [
+    "Uplate iz inostranstva (u evrima, dolarima i švajcarskim francima)"
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Dubai Basketball",
+     "country": "United Arab Emirates",
+     "sheet": [
+      "26/27: budget 32,000,000 €, salary budget 21,000,000 €",
+      "25/26: budget 27,000,000 €, salary budget 18,500,000 €",
+      "24/25: budget 9,000,000 €, salary budget 4,500,000 €",
+      "player rows: 26/27 (8), 25/26 (3), 24/25 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "f3a5b7eea263",
+   "url": "https://www.sportal.gr/basket/article/episimo-i-euroleague-anakoinose-ti-symfonia-me-ton-skai-gia-ta-tileoptika-dikaiomata-eos-to-2033",
+   "title": "ΣΚΑΪ: Πήρε τα δικαιώματα της EuroLeague το 2028-2033",
+   "site": "Sportal.gr basket",
+   "country": "Greece",
+   "published": "2026-12-24",
+   "found": "2026-12-24",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "εκατομμυρ",
+    "ευρω"
+   ],
+   "snippets": [
+    "Η Euroleague Basketball ανακοίνωσε επίσημα τη συνεργασία της με τον όμιλο ΣΚΑΪ , ο οποίος αποκτά τα δικαιώματα τηλεοπτικής μετάδοσης της κορυφαίας ευρωπαϊκής διασυλλογικής διοργάνωσης στην Ελλάδα για πέντε αγωνιστικές περιόδους (2028-2033), μέσω του ΣΠΟΡ ΦΜ TV , με το συνολικό αντίτιμο της συμφων…",
+    "Μέσα από το ΣΠΟΡ ΦΜ TV και το SKAI TV, έχουμε μια μοναδική ευκαιρία να φέρουμε το κορυφαίο ευρωπαϊκό μπάσκετ σε ακόμη περισσότερα ελληνικά νοικοκυριά και να εμπνεύσουμε εκατομμύρια ανθρώπους να αγαπήσουν το άθλημα, όπως συνέβη και με πολλούς από εμάς»."
+   ],
+   "amounts": [
+    "230 εκατομμύρια"
+   ],
+   "seasons": [
+    "27/28",
+    "28/29",
+    "32/33"
+   ],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "515ed9533ad0",
    "url": "https://basketnews.com/news-261855-leandro-bolmaro-shares-encouraging-message-after-horrific-fall-vs-paris.html#utm_medium=rss&utm_content=news",
