@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T21:38+00:00",
+ "updated": "2026-12-24T22:37+00:00",
  "warnings": [],
  "run": [
   {
@@ -22,12 +22,13 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
-   "stop": "reached articles checked before"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Krepsinis.net",
@@ -49,7 +50,7 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -103,10 +104,10 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-23",
    "stop": "reached articles checked before"
   },
@@ -130,7 +131,7 @@
   },
   {
    "site": "Athletiko",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -139,21 +140,21 @@
   },
   {
    "site": "SDNA",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-23",
    "stop": "reached articles checked before"
   },
   {
    "site": "Sport24",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-24",
+   "stop": "no older pages"
   },
   {
    "site": "Gazzetta.gr",
@@ -166,10 +167,10 @@
   },
   {
    "site": "Telesport",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-24",
    "stop": "reached articles checked before"
   },
@@ -238,10 +239,10 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-24",
    "stop": "reached articles checked before"
   },
@@ -310,12 +311,12 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-24",
+   "stop": "no older pages"
   },
   {
    "site": "El Correo",
@@ -526,12 +527,12 @@
   },
   {
    "site": "Basketbolazinas",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "ERR sport",
@@ -607,12 +608,12 @@
   },
   {
    "site": "Kurir košarka",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Telegraf sport",
@@ -625,7 +626,7 @@
   },
   {
    "site": "Sportklub",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -652,12 +653,12 @@
   },
   {
    "site": "Sportal.gr basket",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Interia koszykówka",
@@ -670,6 +671,130 @@
   }
  ],
  "items": [
+  {
+   "id": "2f2e7901fd2b",
+   "url": "https://www.sport24.gr/basket/euroleague-basketball/olimpiakos-metagrafes-afta-borei-na-prosferei-o-tzorntan-loint/",
+   "title": "Ολυμπιακός, μεταγραφές: Αυτά μπορεί να προσφέρει ο Τζόρνταν Λόιντ",
+   "site": "Sport24",
+   "country": "Italy",
+   "published": "2026-12-24",
+   "found": "2026-12-24",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "αποδοχ"
+   ],
+   "snippets": [
+    "Ολυμπιακός, μεταγραφές: Το συμβόλαιο που δίνουν οι ερυθρόλευκοι στον Λόιντ, οι συνολικές αποδοχές του"
+   ],
+   "amounts": [],
+   "seasons": [
+    "24/25"
+   ],
+   "teams": [
+    {
+     "name": "Eurobasket Roma",
+     "country": "Italy",
+     "sheet": [
+      "19/20: budget 1,200,000 €",
+      "18/19: budget 1,428,000 €",
+      "17/18: budget 1,492,000 €"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "4e721cc07263",
+   "url": "https://telesport.rs/2026/12/24/zvezda-i-partizan-prolaze-dalje-kazu-nove-predikcije/",
+   "title": "Zvezda i Partizan prolaze dalje, kažu nove predikcije! - Telesport",
+   "site": "Telesport",
+   "country": "Serbia",
+   "published": "2026-12-24",
+   "found": "2026-12-24",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "hiljad",
+    "sum of money"
+   ],
+   "snippets": [
+    "Sada, na polovini regularnog dela Evrolige ljudi sa profila GN Basketball Intelligence su ih uradili 10 hiljada."
+   ],
+   "amounts": [
+    "10 hiljada"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 26/27 (7), 25/26 (7), 24/25 (15)"
+     ]
+    },
+    {
+     "name": "KK Partizan",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 28,000,000 €, salary budget 18,000,000 €",
+      "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
+      "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
+      "player rows: 97/98 (1), 27/28 (3), 26/27 (8)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "834129c46188",
+   "url": "https://basketballsphere.com/en/euroleague-players-most-fouls-chris-silva-wenyen-gabriel/",
+   "title": "EuroLeague players who commit the most fouls: Top 5 in two categories",
+   "site": "Basketball Sphere",
+   "country": "",
+   "published": "2026-12-24",
+   "found": "2026-12-24",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Only players who have appeared in at least 10 EuroLeague games this season are included in the ranking.",
+    "Only players who have appeared in at least 10 EuroLeague games this season are included in the ranking.",
+    "Chris Silva has committed 23 fouls in 10 EuroLeague appearances this season, despite playing just 62:43 minutes in total."
+   ],
+   "amounts": [
+    "10 EuroLeague"
+   ],
+   "seasons": [
+    "26/27",
+    "20/21"
+   ],
+   "teams": [],
+   "players": [
+    {
+     "name": "Chris Silva",
+     "sheet": [
+      "26/27 KK Partizan: 616,000 €",
+      "25/26 AEK B.C.: 354,000 €",
+      "25/26 Fenerbahce Istanbul: 235,703 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "052927574f30",
    "url": "https://www.sport24.gr/basket/euroleague-basketball/olimpiakos-metagrafes-to-simvolaio-pou-dinoun-oi-erithrolefkoi-ston-loint-oi-sinolikes-apodoxes-tou/",
