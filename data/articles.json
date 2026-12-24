@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T01:57+00:00",
+ "updated": "2026-12-24T02:56+00:00",
  "warnings": [],
  "run": [
   {
@@ -22,13 +22,12 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 2,
-   "found": 0,
+   "checked": 3,
+   "found": 2,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "no older pages"
   },
   {
    "site": "Krepsinis.net",
@@ -77,12 +76,12 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket Dergisi",
@@ -140,10 +139,10 @@
   },
   {
    "site": "SDNA",
-   "checked": 0,
+   "checked": 4,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-23",
    "stop": "reached articles checked before"
   },
@@ -167,21 +166,21 @@
   },
   {
    "site": "Telesport",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-23",
    "stop": "reached articles checked before"
   },
   {
    "site": "Mozzart Sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-23",
+   "stop": "no older pages"
   },
   {
    "site": "Meridian Sport",
@@ -419,7 +418,7 @@
   },
   {
    "site": "Cronica Global Palco",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -617,12 +616,12 @@
   },
   {
    "site": "Telegraf sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sportklub",
@@ -671,6 +670,71 @@
   }
  ],
  "items": [
+  {
+   "id": "9f29121f9936",
+   "url": "https://basketnews.com/news-261842-lebron-james-drops-bold-statement-amid-nike-kevin-durant-drama.html#utm_medium=rss&utm_content=news",
+   "title": "LeBron James drops bold statement amid Nike, Kevin Durant drama",
+   "site": "BasketNews.com",
+   "country": "",
+   "published": "2026-12-24",
+   "found": "2026-12-24",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "He landed a lifetime deal with the brand back in 2015 in a staggering $1 billion deal."
+   ],
+   "amounts": [
+    "$1"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "abe36698729c",
+   "url": "https://basketnews.com/news-261841-rising-east-team-expressed-trade-interest-in-anthony-davis-per-insider.html#utm_medium=rss&utm_content=news",
+   "title": "Rising East team expressed trade interest in Anthony Davis, per Insider",
+   "site": "BasketNews.com",
+   "country": "Japan",
+   "published": "2026-12-24",
+   "found": "2026-12-24",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "million",
+    "sum of money"
+   ],
+   "snippets": [
+    "Davis, who holds a $62.7 million player option for the 2027-28 season, is currently averaging 24.3 points, 11.3 rebounds, 2.5 assists, 1.6 blocks, and 1.2 steals per game through 26 appearances."
+   ],
+   "amounts": [
+    "$62.7 million"
+   ],
+   "seasons": [
+    "27/28"
+   ],
+   "teams": [
+    {
+     "name": "Fukuoka Rising Zephyr",
+     "country": "Japan",
+     "sheet": [
+      "26/27: salary budget 1,765,250 €",
+      "25/26: budget 10,361,809 €, salary budget 4,293,587 €",
+      "24/25: budget 6,760,480 €, salary budget 3,206,919 €"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "7c8e227af38b",
    "url": "https://basketnews.com/news-261838-miami-heat-gain-disappointing-news-on-zach-lavine-pursuit.html#utm_medium=rss&utm_content=news",
