@@ -1,15 +1,16 @@
 {
- "updated": "2026-12-24T07:25+00:00",
+ "updated": "2026-12-24T07:51+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 17,
+   "checked": 3,
    "found": 0,
    "error": "",
-   "pages": 3,
-   "oldest": "2026-12-23",
-   "stop": "reached articles checked before"
+   "pages": 2,
+   "oldest": "2026-12-24",
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
    "site": "BasketNews.lt",
@@ -22,24 +23,15 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 0,
-   "found": 0,
-   "error": "HTTP 403 for https://basketnews.com/news/rss",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://basketnews.com/news/rss"
-  },
-  {
-   "site": "Krepsinis.net",
    "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-23",
+   "oldest": "2026-12-24",
    "stop": "no older pages"
   },
   {
-   "site": "15min 24sek",
+   "site": "Krepsinis.net",
    "checked": 1,
    "found": 0,
    "error": "",
@@ -48,12 +40,21 @@
    "stop": "no older pages"
   },
   {
-   "site": "PianetaBasket",
-   "checked": 5,
+   "site": "15min 24sek",
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-11",
+   "oldest": "2026-12-23",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "PianetaBasket",
+   "checked": 6,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-12",
    "stop": "reached start date"
   },
   {
@@ -87,10 +88,10 @@
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7f3190390110>, 'C",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-23",
+   "stop": "reached articles checked before"
   },
   {
    "site": "TrendBasket",
@@ -103,6 +104,15 @@
   },
   {
    "site": "Eurohoops EN",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-23",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Eurohoops GR",
    "checked": 0,
    "found": 0,
    "error": "",
@@ -111,17 +121,8 @@
    "stop": "reached articles checked before"
   },
   {
-   "site": "Eurohoops GR",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-23",
-   "stop": "reached articles checked before"
-  },
-  {
    "site": "Eurohoops TR",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -130,7 +131,7 @@
   },
   {
    "site": "Athletiko",
-   "checked": 2,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -148,19 +149,19 @@
   },
   {
    "site": "Sport24",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-24",
+   "stop": "no older pages"
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 6,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 3,
+   "pages": 2,
    "oldest": "2026-12-23",
    "stop": "reached articles checked before"
   },
@@ -170,30 +171,30 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "oldest": "2026-12-23",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Mozzart Sport",
-   "checked": 3,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-24",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Meridian Sport",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "",
-   "stop": "no more pages"
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Meridian Sport",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-22",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Encestando",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -202,12 +203,12 @@
   },
   {
    "site": "Marca",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Mundo Deportivo",
@@ -220,10 +221,10 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-18",
    "stop": "reached articles checked before"
   },
@@ -238,12 +239,12 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "pages": 2,
+   "oldest": "2026-12-23",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket.zoznam.sk",
@@ -265,12 +266,12 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-24",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball.hr",
@@ -310,12 +311,12 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-24",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "El Correo",
@@ -382,12 +383,12 @@
   },
   {
    "site": "Basket Europe",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Palco23",
@@ -427,25 +428,25 @@
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-23",
-   "stop": "no older pages"
-  },
-  {
-   "site": "LRT sportas",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-20",
+   "oldest": "2026-12-23",
    "stop": "reached articles checked before"
   },
   {
-   "site": "ONE",
+   "site": "LRT sportas",
    "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-20",
+   "stop": "no older pages"
+  },
+  {
+   "site": "ONE",
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -454,12 +455,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Lucentum Blogging",
@@ -474,10 +475,10 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7f319336b9b0>, 'Conn",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-15",
+   "stop": "reached start date"
   },
   {
    "site": "Sportime",
@@ -490,21 +491,21 @@
   },
   {
    "site": "ICE sport business",
-   "checked": 1,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-24",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Jauns.lv sports",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='jauns.lv', port=443) at 0x7f319087fbc0>, 'Connection to jauns.",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-23",
+   "stop": "reached articles checked before"
   },
   {
    "site": "TV3 sportas",
@@ -544,21 +545,21 @@
   },
   {
    "site": "Postimees sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Solobasket",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Diario Sur Unicaja",
@@ -582,10 +583,10 @@
    "site": "Backdoor Podcast",
    "checked": 0,
    "found": 0,
-   "error": "HTTP 403 for https://backdoorpodcast.com/feed/",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://backdoorpodcast.com/feed/"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-23",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Bolognabasket",
@@ -607,7 +608,7 @@
   },
   {
    "site": "Kurir košarka",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -616,7 +617,7 @@
   },
   {
    "site": "Telegraf sport",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -625,15 +626,6 @@
   },
   {
    "site": "Sportklub",
-   "checked": 4,
-   "found": 1,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-23",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Vijesti sport",
    "checked": 0,
    "found": 0,
    "error": "",
@@ -642,8 +634,17 @@
    "stop": "reached articles checked before"
   },
   {
+   "site": "Vijesti sport",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-23",
+   "stop": "no older pages"
+  },
+  {
    "site": "Antena Zadar",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -657,7 +658,8 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_gambling": 1
   },
   {
    "site": "Interia koszykówka",
