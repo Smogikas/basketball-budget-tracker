@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T02:56+00:00",
+ "updated": "2026-12-24T03:55+00:00",
  "warnings": [],
  "run": [
   {
@@ -22,12 +22,12 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 3,
-   "found": 2,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Krepsinis.net",
@@ -76,12 +76,12 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 0,
-   "found": 0,
+   "checked": 6,
+   "found": 2,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basket Dergisi",
@@ -175,12 +175,12 @@
   },
   {
    "site": "Mozzart Sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-23",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Meridian Sport",
@@ -544,12 +544,12 @@
   },
   {
    "site": "Postimees sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Solobasket",
@@ -607,21 +607,21 @@
   },
   {
    "site": "Kurir košarka",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-23",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Telegraf sport",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
    "stop": "reached articles checked before"
+  },
+  {
+   "site": "Telegraf sport",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-23",
+   "stop": "no older pages"
   },
   {
    "site": "Sportklub",
@@ -670,6 +670,86 @@
   }
  ],
  "items": [
+  {
+   "id": "eef0d60bdcee",
+   "url": "https://basketfaul.com.tr/turkiye/bgl/roundsphere-ok-yaydan-cikti-mi-naci-ozonay/",
+   "title": "Roundsphere: “Ok Yaydan Çıktı Mı?” (Naci Özonay) - Basketfaul",
+   "site": "Basketfaul",
+   "country": "Turkey",
+   "published": "2026-12-24",
+   "found": "2026-12-24",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "butce"
+   ],
+   "snippets": [
+    "Dün beyaz perdedeki karizmatik aktörlerin eline tutuşturulan sigaralarla, “özgürlük ve prestij” vaatleriyle insanlığın ciğerlerine ve bütçesine sızanlar; bugün aynı stratejiyi “iletişim, sosyalleşme ve bilgiye erişim” maskesiyle akıllı telefonlar ve yapay zekâ üzerinden uyguluyorlar.",
+    "Tütün bedeni ve bütçeyi zehirliyordu; bugünün kontrolsüz ekranları ise doğrudan zihinleri, dikkat süresini ve değer yargılarını uyuşturuyor."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "5e1dd6f78cea",
+   "url": "https://basketfaul.com.tr/gundem/eurolague-yayinlarindan-yunan-devlerine-yillik-15er-milyon-euro/",
+   "title": "Eurolague Yayınlarından Yunan Devlerine Yıllık 15'er Milyon Euro! - Basketfaul",
+   "site": "Basketfaul",
+   "country": "Greece",
+   "published": "2026-12-24",
+   "found": "2026-12-24",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "degerinde",
+    "euro",
+    "milyon",
+    "sum of money"
+   ],
+   "snippets": [
+    "Anlaşma yıllık ortalama 46 milyon Euro değerinde olup, Yunanistan’ın dev kulüpleri Panathinaikos ve Olympiacos’a her sezon 15 milyon Euro’ya varan bir gelir sağlama potansiyeline sahip.",
+    "Skai Group, 2028'den itibaren başlamak üzere beş sezon boyunca Yunanistan'daki EuroLeague yayın haklarını 230 milyon Euro karşılığında aldı.",
+    "Skai Group, 2028’den itibaren başlamak üzere beş sezon boyunca Yunanistan’daki EuroLeague yayın haklarını 230 milyon Euro karşılığında aldı."
+   ],
+   "amounts": [
+    "230 milyon",
+    "46 milyon",
+    "15 milyon"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Olympiacos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "96/97: budget 10,013,351 €",
+      "26/27: budget 48,000,000 €, salary budget 35,060,000 €",
+      "25/26: budget 44,000,000 €, salary budget 32,600,000 €",
+      "player rows: 99/00 (4), 98/99 (9), 97/98 (1)"
+     ]
+    },
+    {
+     "name": "Panathinaikos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "99/00: salary budget 9,225,943 €",
+      "98/99: budget 10,114,389 €",
+      "96/97: budget 10,013,351 €",
+      "player rows: 99/00 (14), 98/99 (6), 97/98 (2)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "9f29121f9936",
    "url": "https://basketnews.com/news-261842-lebron-james-drops-bold-statement-amid-nike-kevin-durant-drama.html#utm_medium=rss&utm_content=news",
