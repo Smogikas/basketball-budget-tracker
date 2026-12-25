@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T14:22+00:00",
+ "updated": "2026-12-25T15:21+00:00",
  "warnings": [],
  "run": [
   {
@@ -9,25 +9,27 @@
    "error": "",
    "pages": 2,
    "oldest": "2026-12-25",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
    "site": "BasketNews.lt",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "BasketNews.com",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-24",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-25",
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Krepsinis.net",
@@ -49,7 +51,7 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -87,32 +89,32 @@
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7f24fc2b7c80>, 'C",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-23",
+   "stop": "reached articles checked before"
   },
   {
    "site": "TrendBasket",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-11-29",
+   "oldest": "2026-12-01",
    "stop": "reached start date"
   },
   {
    "site": "Eurohoops EN",
-   "checked": 2,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-23",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -121,8 +123,8 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 1,
-   "found": 1,
+   "checked": 3,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-24",
@@ -130,6 +132,43 @@
   },
   {
    "site": "Athletiko",
+   "checked": 11,
+   "found": 1,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-25",
+   "stop": "reached articles checked before",
+   "skipped_gambling": 1
+  },
+  {
+   "site": "SDNA",
+   "checked": 2,
+   "found": 1,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-24",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Sport24",
+   "checked": 2,
+   "found": 1,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-25",
+   "stop": "no older pages"
+  },
+  {
+   "site": "Gazzetta.gr",
+   "checked": 2,
+   "found": 1,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-24",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Telesport",
    "checked": 1,
    "found": 0,
    "error": "",
@@ -138,49 +177,14 @@
    "stop": "reached articles checked before"
   },
   {
-   "site": "SDNA",
-   "checked": 2,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-24",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Sport24",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Gazzetta.gr",
-   "checked": 2,
-   "found": 0,
-   "error": "",
-   "pages": 3,
-   "oldest": "2026-12-24",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Telesport",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-24",
-   "stop": "reached articles checked before"
-  },
-  {
    "site": "Mozzart Sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-25",
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Meridian Sport",
@@ -220,10 +224,10 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 4,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 3,
+   "pages": 1,
    "oldest": "2026-12-19",
    "stop": "reached articles checked before"
   },
@@ -242,8 +246,9 @@
    "found": 0,
    "error": "",
    "pages": 2,
-   "oldest": "2026-12-24",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-25",
+   "stop": "reached articles checked before",
+   "skipped_gambling": 1
   },
   {
    "site": "Basket.zoznam.sk",
@@ -382,12 +387,12 @@
   },
   {
    "site": "Basket Europe",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-23",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-24",
+   "stop": "no older pages"
   },
   {
    "site": "Palco23",
@@ -445,7 +450,7 @@
   },
   {
    "site": "ONE",
-   "checked": 3,
+   "checked": 8,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -454,12 +459,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Lucentum Blogging",
@@ -474,10 +479,10 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7f24fc06c6b0>, 'Conn",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-15",
+   "stop": "reached start date"
   },
   {
    "site": "Sportime",
@@ -499,16 +504,16 @@
   },
   {
    "site": "Jauns.lv sports",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='jauns.lv', port=443) at 0x7f24fc36bb00>, 'Connection to jauns.",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-25",
+   "stop": "no older pages"
   },
   {
    "site": "TV3 sportas",
-   "checked": 2,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -535,13 +540,12 @@
   },
   {
    "site": "ERR sport",
-   "checked": 5,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "no older pages"
   },
   {
    "site": "Postimees sport",
@@ -554,12 +558,12 @@
   },
   {
    "site": "Solobasket",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Diario Sur Unicaja",
@@ -572,13 +576,12 @@
   },
   {
    "site": "Malaga Hoy Unicaja",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "Backdoor Podcast",
@@ -609,16 +612,16 @@
   },
   {
    "site": "Kurir košarka",
-   "checked": 0,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-25",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Telegraf sport",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -627,7 +630,7 @@
   },
   {
    "site": "Sportklub",
-   "checked": 5,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -636,7 +639,7 @@
   },
   {
    "site": "Vijesti sport",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -645,17 +648,17 @@
   },
   {
    "site": "Antena Zadar",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Sportal.gr basket",
-   "checked": 1,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
@@ -672,6 +675,193 @@
   }
  ],
  "items": [
+  {
+   "id": "78733743f96a",
+   "url": "https://www.athletiko.gr/gioyl-gia-to-soyt-kontra-ston-olympiako-to-23-to-echo-dei-ena-ekatommyrio-fores-124785",
+   "title": "Γιούλ για το σουτ κόντρα στον Ολυμπιακό το '23: «Το έχω δει ένα εκατομμύριο φορές...» | Athletiko",
+   "site": "Athletiko",
+   "country": "Greece",
+   "published": "2026-12-25",
+   "found": "2026-12-25",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "εκατομμυρ"
+   ],
+   "snippets": [
+    "« Έχω δει το βίντεο ένα εκατομμύριο φορές."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "070284c31cfe",
+   "url": "https://www.sdna.gr/mpasket/1500192_aris-i-marca-ypoklinetai-stoys-kitrinomayroys-afieroma-gia-ti-nea-epohi",
+   "title": "Άρης: Η Marca «υποκλίνεται» στους κιτρινόμαυρους – Το αφιέρωμα για τη νέα εποχή",
+   "site": "SDNA",
+   "country": "Greece",
+   "published": "2026-12-25",
+   "found": "2026-12-25",
+   "type": [
+    "Budget",
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "εκατομμυρ",
+    "ευρω",
+    "προυπολογισμ"
+   ],
+   "snippets": [
+    "Παράλληλα, η Marca υπογραμμίζει ότι ο αγωνιστικός προϋπολογισμός του Άρη αγγίζει τα 10 εκατομμύρια ευρώ, ενώ επισημαίνει την παρουσία παικτών με εμπειρία από το NBA, στοιχεία που καταδεικνύουν τις υψηλές φιλοδοξίες του συλλόγου."
+   ],
+   "amounts": [
+    "10 εκατομμύρια"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": true,
+   "in_sheet": false
+  },
+  {
+   "id": "caab047f69bf",
+   "url": "https://www.sport24.gr/basket/o-atzentis-tou-mario-xezonia-xekinise-epafes-me-omades-tis-euroleague/",
+   "title": "Ο ατζέντης του Μάριο Χεζόνια ξεκίνησε επαφές με ομάδες της EuroLeague",
+   "site": "Sport24",
+   "country": "Greece",
+   "published": "2026-12-25",
+   "found": "2026-12-25",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "δολαρι",
+    "εκατομμυρ",
+    "κασε"
+   ],
+   "snippets": [
+    "Στην καριέρα του στο NBA έχει εισπράξει 24.681.107 δολάρια (μικτά), ενώ σε ενδεχόμενη επιστροφή του στην Ευρώπη, το κασέ του θα ξεκινάει από τα τέσσερα εκατομμύρια (καθαρά) ετησίως.",
+    "Ο έμπειρος σκόρερ είχε υπογράψει για το minimum που στη δική του περίπτωση είναι 2.449.421 δολάρια, με αποτέλεσμα αυτή τη στιγμή να μην έχει έστω ένα από τα δύο ζητούμενα: τα χρήματα ή τον ρόλο."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": true,
+   "in_sheet": false
+  },
+  {
+   "id": "b936d1d9c8a4",
+   "url": "https://www.gazzetta.gr/basketball/euroleague/2598139/tzorntan-loint-pote-erhetai-stin-athina-gia-na-ypograpsei-me-ton",
+   "title": "Πότε έρχεται ο Τζόρνταν Λόιντ στην Αθήνα για να υπογράψει με τον Ολυμπιακό",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-12-25",
+   "found": "2026-12-25",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "εκατομμυρ",
+    "ευρω",
+    "συμβολαι"
+   ],
+   "snippets": [
+    "Ο Ολυμπιακός για να σφραγίσει τη συμφωνία προσέφερε στην Αναντολού Εφές ένα ποσό ύψους 500.000 ευρώ, ενώ το συμβόλαιο του παίκτη με την ελληνική ομάδα θα έχει διάρκεια μέχρι το καλοκαίρι του 2028 θα του αποφέρει συνολικά 1.5 εκατομμύριο ευρώ."
+   ],
+   "amounts": [
+    "500.000 ευρώ",
+    "1.5 εκατομμύριο"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "9f167ef6a56f",
+   "url": "https://www.kurir.rs/sport/kosarka/evroliga/10202661/vasilije-micic-je-jedan-od-vlasnika-kluba-u-kojem-igra",
+   "title": "MICIĆ DEO VLASNIČKE STRUKTURE KLUBA ZA KOJI IGRA! Isplivali podaci, evo koliko je procenat srpskog košarkaš u Hapoelu",
+   "site": "Kurir košarka",
+   "country": "Serbia",
+   "published": "2026-12-25",
+   "found": "2026-12-25",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "evra",
+    "milion",
+    "sum of money"
+   ],
+   "snippets": [
+    "U tom slučaju, vrednost njegovog udela mogla bi da dostigne približno 39 miliona šekela, odnosno oko 11 miliona evra."
+   ],
+   "amounts": [
+    "39 miliona",
+    "11 miliona"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [
+    {
+     "name": "Vasilije Micič",
+     "sheet": [
+      "27/28 Hapoel Tel Aviv: 5,280,000 €",
+      "26/27 Hapoel Tel Aviv: 5,280,000 €",
+      "25/26 Hapoel Tel Aviv: 5,100,000 €",
+      "22/23 Anadolu Efes S.K.: 3,300,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "c1707a8fc143",
+   "url": "https://www.sportal.gr/basket/article/o-aris-kanei-aisthisi-stin-evropi-i-apotheosi-tis-marca-kai-to-orama-tou-siao",
+   "title": "Άρης: Αλλάζει επίπεδο και η Marca εξηγεί το γιατί",
+   "site": "Sportal.gr basket",
+   "country": "Greece",
+   "published": "2026-12-25",
+   "found": "2026-12-25",
+   "type": [
+    "Budget",
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "εκατομμυρ",
+    "ευρω",
+    "μπατζετ",
+    "προυπολογισμ"
+   ],
+   "snippets": [
+    "Η Marca αποθεώνει τον Άρη, αναλύοντας το πρότζεκτ του Ρίτσαρντ Σιάο, το μπάτζετ των 10 εκατ.",
+    "Σύμφωνα με τη Marca, ο προϋπολογισμός του συλλόγου κινείται κοντά στα 10 εκατομμύρια ευρώ , ενώ η στελέχωση του ρόστερ με παίκτες επιπέδου NBA αποτυπώνει την πρόθεση του Άρη να διεκδικήσει άμεσα έναν αναβαθμισμένο ρόλο στην ευρωπαϊκή σκηνή.",
+    "ευρώ και το πλάνο εισόδου στην EuroLeague."
+   ],
+   "amounts": [
+    "10 εκατ",
+    "10 εκατομμύρια"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": true,
+   "in_sheet": false,
+   "relay": "Marca"
+  },
   {
    "id": "b1d52f7013bd",
    "url": "https://www.eurohoops.net/en/nba-news/2055322/euroleague-midseason-leaders-hifi-tops-scoring-vezenkov-leads-in-pir/",
