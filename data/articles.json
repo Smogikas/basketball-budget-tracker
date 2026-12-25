@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T00:36+00:00",
+ "updated": "2026-12-25T01:35+00:00",
  "warnings": [],
  "run": [
   {
@@ -22,12 +22,12 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
-   "error": "HTTP 403 for https://basketnews.com/news/rss",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://basketnews.com/news/rss"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-24",
+   "stop": "no older pages"
   },
   {
    "site": "Krepsinis.net",
@@ -49,12 +49,13 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
-   "stop": "reached start date"
+   "stop": "reached start date",
+   "skipped_nba": 1
   },
   {
    "site": "Israel Hayom",
@@ -87,10 +88,10 @@
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7fda803c3e90>, 'C",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-23",
+   "stop": "reached articles checked before"
   },
   {
    "site": "TrendBasket",
@@ -103,12 +104,13 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-23",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_nba": 2
   },
   {
    "site": "Eurohoops GR",
@@ -166,12 +168,12 @@
   },
   {
    "site": "Telesport",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
-   "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "pages": 2,
+   "oldest": "2026-12-24",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Mozzart Sport",
@@ -188,8 +190,8 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "oldest": "2026-12-23",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Encestando",
@@ -238,12 +240,13 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "pages": 2,
+   "oldest": "2026-12-24",
+   "stop": "reached articles checked before",
+   "skipped_gambling": 1
   },
   {
    "site": "Basket.zoznam.sk",
@@ -474,10 +477,10 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7fda7086eea0>, 'Conn",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-15",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sportime",
@@ -501,20 +504,19 @@
    "site": "Jauns.lv sports",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='jauns.lv', port=443) at 0x7fda807f1250>, 'Connection to jauns.",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-24",
+   "stop": "reached articles checked before"
   },
   {
    "site": "TV3 sportas",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "Delfi krepšinis",
@@ -538,10 +540,10 @@
    "site": "ERR sport",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-22",
-   "stop": "reached articles checked before"
+   "error": "HTTP 403 for https://sport.err.ee/rss",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTP 403 for https://sport.err.ee/rss"
   },
   {
    "site": "Postimees sport",
@@ -617,21 +619,21 @@
   },
   {
    "site": "Telegraf sport",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-24",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Sportklub",
    "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
    "stop": "no older pages"
+  },
+  {
+   "site": "Sportklub",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-24",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Vijesti sport",
@@ -671,6 +673,39 @@
   }
  ],
  "items": [
+  {
+   "id": "0b93511223c9",
+   "url": "https://telesport.rs/2026/12/25/barac-jokic-je-veliki-oslonac-svima/",
+   "title": "Barać: Jokić je veliki oslonac svima! - Telesport",
+   "site": "Telesport",
+   "country": "Slovenia",
+   "published": "2026-12-25",
+   "found": "2026-12-25",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "budzet"
+   ],
+   "snippets": [
+    "Puno je klubova sa ogromnim budžetima, puno je klubova sa velikim ambicijama."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KD Nova Gorica mladi",
+     "country": "Slovenia",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 297,096 €"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "1e981ad9bf7b",
    "url": "https://sportklub.rs/kosarka/nba/entoniedvards-minesotatimbervulvs-povreda-nba-2026-27/",
