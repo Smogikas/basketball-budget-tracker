@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T04:32+00:00",
+ "updated": "2026-12-25T05:31+00:00",
  "warnings": [],
  "run": [
   {
@@ -31,12 +31,12 @@
   },
   {
    "site": "Krepsinis.net",
-   "checked": 0,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "15min 24sek",
@@ -67,21 +67,21 @@
   },
   {
    "site": "Sport5",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-25",
+   "stop": "no older pages"
+  },
+  {
+   "site": "Basketfaul",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Basketfaul",
-   "checked": 1,
-   "found": 1,
-   "error": "",
-   "pages": 1,
    "oldest": "2026-12-24",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket Dergisi",
@@ -121,10 +121,10 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-24",
    "stop": "reached articles checked before"
   },
@@ -175,12 +175,13 @@
   },
   {
    "site": "Mozzart Sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-25",
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Meridian Sport",
@@ -211,12 +212,13 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-20",
-   "stop": "reached articles checked before"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Sportacentrs",
@@ -265,12 +267,12 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-25",
+   "stop": "no older pages"
   },
   {
    "site": "Basketball.hr",
@@ -301,12 +303,12 @@
   },
   {
    "site": "Sporx",
-   "checked": 0,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-25",
+   "stop": "no older pages"
   },
   {
    "site": "Walla Sport",
@@ -409,7 +411,7 @@
   },
   {
    "site": "Cronica Vasca",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -454,12 +456,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 0,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Lucentum Blogging",
@@ -490,12 +492,12 @@
   },
   {
    "site": "ICE sport business",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-25",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Jauns.lv sports",
@@ -508,13 +510,12 @@
   },
   {
    "site": "TV3 sportas",
-   "checked": 3,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
-   "stop": "no older pages",
-   "skipped_nba": 2
+   "stop": "no older pages"
   },
   {
    "site": "Delfi krepšinis",
@@ -554,12 +555,12 @@
   },
   {
    "site": "Solobasket",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Diario Sur Unicaja",
@@ -608,21 +609,21 @@
   },
   {
    "site": "Kurir košarka",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-24",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Telegraf sport",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-25",
+   "oldest": "2026-12-24",
    "stop": "reached articles checked before"
+  },
+  {
+   "site": "Telegraf sport",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-25",
+   "stop": "no older pages"
   },
   {
    "site": "Sportklub",
@@ -662,15 +663,135 @@
   },
   {
    "site": "Interia koszykówka",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-07",
+   "oldest": "2026-12-08",
    "stop": "reached start date"
   }
  ],
  "items": [
+  {
+   "id": "f2d8b306fc6b",
+   "url": "https://www.krepsinis.net/naujiena/kaledines-dovanos-lkl-klubams-nuo-trenerio-ir-zaideju-iki-kantrybes/355423",
+   "title": "Kalėdinės dovanos LKL klubams: nuo trenerio ir žaidėjų iki kantrybės | Krepsinis.net",
+   "site": "Krepsinis.net",
+   "country": "Lithuania",
+   "published": "2026-12-25",
+   "found": "2026-12-25",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "alga"
+   ],
+   "snippets": [
+    "Nors kontraktai nėra atviri ir išvykimas nėra paprastas, bet jeigu atletai sulauks rimtų pasiūlymų su dvigubai ar net dar labiau pakeliama alga, jie pradės galvoti, ką toliau daryti."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "BC Gargždai",
+     "country": "Lithuania",
+     "sheet": [
+      "23/24: budget 600,000 €",
+      "22/23: budget 600,000 €",
+      "21/22: budget 200,000 €"
+     ]
+    },
+    {
+     "name": "BC Tauragė",
+     "country": "Lithuania",
+     "sheet": [
+      "26/27: budget 1,200,000 €, salary budget 750,000 €"
+     ]
+    },
+    {
+     "name": "BC Šiauliai",
+     "country": "Lithuania",
+     "sheet": [
+      "26/27: budget 2,300,000 €, salary budget 1,200,000 €",
+      "25/26: budget 2,000,000 €, salary budget 1,100,000 €",
+      "24/25: budget 1,500,000 €, salary budget 808,539 €",
+      "player rows: 26/27 (1), 25/26 (2), 22/23 (3)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Darius Songaila",
+     "sheet": [
+      "14/15 Žalgiris Kaunas: 100,000 €",
+      "11/12 Galatasaray S.K.: 1,050,000 €",
+      "08/09 Washington Wizards: 1,430,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "c948a7ec4f51",
+   "url": "https://www.tv3.lt/naujiena/sportas/kaledines-dovanos-lkl-klubams-nuo-trenerio-ir-zaideju-iki-kantrybes-n1579614",
+   "title": "Kalėdinės dovanos LKL klubams: nuo trenerio ir žaidėjų iki kantrybės",
+   "site": "TV3 sportas",
+   "country": "Lithuania",
+   "published": "2026-12-25",
+   "found": "2026-12-25",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "alga"
+   ],
+   "snippets": [
+    "Nors kontraktai nėra atviri ir išvykimas nėra paprastas, bet jeigu atletai sulauks rimtų pasiūlymų su dvigubai ar net dar labiau pakeliama alga, jie pradės galvoti, ką toliau daryti."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "BC Gargždai",
+     "country": "Lithuania",
+     "sheet": [
+      "23/24: budget 600,000 €",
+      "22/23: budget 600,000 €",
+      "21/22: budget 200,000 €"
+     ]
+    },
+    {
+     "name": "BC Tauragė",
+     "country": "Lithuania",
+     "sheet": [
+      "26/27: budget 1,200,000 €, salary budget 750,000 €"
+     ]
+    },
+    {
+     "name": "BC Šiauliai",
+     "country": "Lithuania",
+     "sheet": [
+      "26/27: budget 2,300,000 €, salary budget 1,200,000 €",
+      "25/26: budget 2,000,000 €, salary budget 1,100,000 €",
+      "24/25: budget 1,500,000 €, salary budget 808,539 €",
+      "player rows: 26/27 (1), 25/26 (2), 22/23 (3)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Darius Songaila",
+     "sheet": [
+      "14/15 Žalgiris Kaunas: 100,000 €",
+      "11/12 Galatasaray S.K.: 1,050,000 €",
+      "08/09 Washington Wizards: 1,430,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "afba4069d8e6",
    "url": "https://basketfaul.com.tr/gundem/euroleaguede-sahaya-en-yakin-seyirciler-yerli-oyuncular/",
