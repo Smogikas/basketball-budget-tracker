@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:34+00:00",
+ "updated": "2026-12-25T03:33+00:00",
  "warnings": [],
  "run": [
   {
@@ -276,10 +276,10 @@
    "site": "Basketball.hr",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
+   "error": "HTTPSConnectionPool(host='basketball.hr', port=443): Read timed out. (read timeout=10)",
+   "pages": 0,
    "oldest": "",
-   "stop": "reached articles checked before"
+   "stop": "page 1 failed: HTTPSConnectionPool(host='basketball.hr', port=443): Read timed out. (read timeo"
   },
   {
    "site": "Z Krainy NBA",
@@ -328,11 +328,11 @@
   },
   {
    "site": "Gigantes",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-12-23",
+   "pages": 2,
+   "oldest": "2026-12-24",
    "stop": "reached articles checked before"
   },
   {
@@ -537,10 +537,10 @@
    "site": "ERR sport",
    "checked": 0,
    "found": 0,
-   "error": "HTTP 403 for https://sport.err.ee/rss",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://sport.err.ee/rss"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-22",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Postimees sport",
@@ -616,12 +616,12 @@
   },
   {
    "site": "Telegraf sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Sportklub",
