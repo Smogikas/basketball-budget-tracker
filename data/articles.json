@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T03:33+00:00",
+ "updated": "2026-12-25T04:32+00:00",
  "warnings": [],
  "run": [
   {
@@ -76,12 +76,12 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basket Dergisi",
@@ -276,10 +276,10 @@
    "site": "Basketball.hr",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketball.hr', port=443): Read timed out. (read timeout=10)",
-   "pages": 0,
+   "error": "",
+   "pages": 1,
    "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketball.hr', port=443): Read timed out. (read timeo"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Z Krainy NBA",
@@ -328,10 +328,10 @@
   },
   {
    "site": "Gigantes",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-24",
    "stop": "reached articles checked before"
   },
@@ -409,11 +409,11 @@
   },
   {
    "site": "Cronica Vasca",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-08-29",
+   "oldest": "2026-08-30",
    "stop": "reached start date"
   },
   {
@@ -445,12 +445,12 @@
   },
   {
    "site": "ONE",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-07",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Ynet sport",
@@ -490,12 +490,12 @@
   },
   {
    "site": "ICE sport business",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "oldest": "2026-12-25",
+   "stop": "no older pages"
   },
   {
    "site": "Jauns.lv sports",
@@ -508,12 +508,13 @@
   },
   {
    "site": "TV3 sportas",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
-   "stop": "reached articles checked before"
+   "stop": "no older pages",
+   "skipped_nba": 2
   },
   {
    "site": "Delfi krepšinis",
@@ -607,21 +608,21 @@
   },
   {
    "site": "Kurir košarka",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-24",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Telegraf sport",
    "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
    "stop": "no older pages"
+  },
+  {
+   "site": "Telegraf sport",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-25",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sportklub",
@@ -670,6 +671,69 @@
   }
  ],
  "items": [
+  {
+   "id": "afba4069d8e6",
+   "url": "https://basketfaul.com.tr/gundem/euroleaguede-sahaya-en-yakin-seyirciler-yerli-oyuncular/",
+   "title": "Euroleague'de Sahaya En Yakın Seyirciler: Yerli Oyuncular - Basketfaul",
+   "site": "Basketfaul",
+   "country": "Turkey",
+   "published": "2026-12-25",
+   "found": "2026-12-25",
+   "type": [
+    "Budget",
+    "Amount"
+   ],
+   "keywords": [
+    "butce",
+    "euro",
+    "milyon",
+    "sum of money"
+   ],
+   "snippets": [
+    "Yapacağım bu hesaba kendi olanakları dışında diğer kulüpleri katmak da mümkün… Anadolu Efes, Fenerbahçe ve Beşiktaş’ın toplam bütçeleri yaklaşık 120 milyon euro… Bir an için bir bir bölümü yanlış transferlerle sokağa atılan, ya da menajerlerin şişirmeleri ile sahaya yansımayan paranın bütçelerin …"
+   ],
+   "amounts": [
+    "120 milyon",
+    "12 milyon",
+    "90 milyona"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Anadolu Efes S.K.",
+     "country": "Turkey",
+     "sheet": [
+      "97/98: budget 9,100,000 €",
+      "26/27: row exists, no amounts",
+      "25/26: budget 46,000,000 €, salary budget 31,000,000 €",
+      "player rows: 99/00 (1), 98/99 (1), 97/98 (4)"
+     ]
+    },
+    {
+     "name": "Besiktas J.K.",
+     "country": "Turkey",
+     "sheet": [
+      "99/00: budget 1,913,800 €",
+      "26/27: budget 30,000,000 €, salary budget 19,500,000 €",
+      "25/26: budget 15,000,000 €, salary budget 9,371,345 €",
+      "player rows: 26/27 (1), 25/26 (3), 24/25 (1)"
+     ]
+    },
+    {
+     "name": "Fenerbahce Istanbul",
+     "country": "Turkey",
+     "sheet": [
+      "98/99: budget 9,080,000 €",
+      "26/27: budget 47,700,000 €, salary budget 30,000,000 €",
+      "25/26: budget 39,800,000 €, salary budget 27,000,000 €",
+      "player rows: 27/28 (1), 26/27 (10), 25/26 (16)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "0b93511223c9",
    "url": "https://telesport.rs/2026/12/25/barac-jokic-je-veliki-oslonac-svima/",
