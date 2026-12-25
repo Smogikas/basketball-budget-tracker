@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:32+00:00",
+ "updated": "2026-12-25T02:34+00:00",
  "warnings": [],
  "run": [
   {
@@ -537,10 +537,10 @@
    "site": "ERR sport",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-22",
-   "stop": "reached articles checked before"
+   "error": "HTTP 403 for https://sport.err.ee/rss",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTP 403 for https://sport.err.ee/rss"
   },
   {
    "site": "Postimees sport",
