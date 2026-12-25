@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:26+00:00",
+ "updated": "2026-12-25T10:27+00:00",
  "warnings": [],
  "run": [
   {
@@ -22,12 +22,12 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
-   "error": "HTTP 403 for https://basketnews.com/news/rss",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://basketnews.com/news/rss"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-24",
+   "stop": "no older pages"
   },
   {
    "site": "Krepsinis.net",
@@ -87,7 +87,7 @@
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7fe75cbcad80>, 'C",
+   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7fc308d25520>, 'C",
    "pages": 0,
    "oldest": "",
    "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
@@ -148,7 +148,7 @@
   },
   {
    "site": "Sport24",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -475,7 +475,7 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7fe75cc07170>, 'Conn",
+   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7fc30810fc20>, 'Conn",
    "pages": 0,
    "oldest": "",
    "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
@@ -502,7 +502,7 @@
    "site": "Jauns.lv sports",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='jauns.lv', port=443) at 0x7fe75c837ef0>, 'Connection to jauns.",
+   "error": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='jauns.lv', port=443) at 0x7fc308f18b90>, 'Connection to jauns.",
    "pages": 0,
    "oldest": "",
    "stop": "page 1 failed: HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /"
@@ -601,7 +601,7 @@
    "site": "Sport e Finanza",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='www.sportefinanza.it', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.sportefinanza.it', port=443) at 0x7fe75c8fba",
+   "error": "HTTPSConnectionPool(host='www.sportefinanza.it', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.sportefinanza.it', port=443) at 0x7fc31265fd",
    "pages": 0,
    "oldest": "",
    "stop": "page 1 failed: HTTPSConnectionPool(host='www.sportefinanza.it', port=443): Max retries exceeded"
