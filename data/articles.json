@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25T21:16+00:00",
+ "updated": "2026-12-25T22:15+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 5,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -23,21 +23,22 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 0,
-   "found": 0,
-   "error": "HTTP 403 for https://basketnews.com/news/rss",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://basketnews.com/news/rss"
-  },
-  {
-   "site": "Krepsinis.net",
-   "checked": 0,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
+   "oldest": "2026-12-25",
+   "stop": "no older pages",
+   "skipped_nba": 4
+  },
+  {
+   "site": "Krepsinis.net",
+   "checked": 2,
+   "found": 1,
+   "error": "",
+   "pages": 1,
    "oldest": "2026-12-24",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "15min 24sek",
@@ -50,12 +51,13 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
-   "stop": "reached start date"
+   "stop": "reached start date",
+   "skipped_nba": 1
   },
   {
    "site": "Israel Hayom",
@@ -77,21 +79,21 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 1,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket Dergisi",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7fbf894f9760>, 'C",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-07",
+   "stop": "reached articles checked before"
   },
   {
    "site": "TrendBasket",
@@ -113,7 +115,7 @@
   },
   {
    "site": "Eurohoops GR",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -131,7 +133,7 @@
   },
   {
    "site": "Athletiko",
-   "checked": 5,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -149,12 +151,12 @@
   },
   {
    "site": "Sport24",
-   "checked": 0,
-   "found": 0,
+   "checked": 3,
+   "found": 1,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-25",
+   "stop": "no older pages"
   },
   {
    "site": "Gazzetta.gr",
@@ -171,26 +173,26 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
-  },
-  {
-   "site": "Mozzart Sport",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "",
+   "oldest": "2026-12-24",
    "stop": "reached articles checked before"
   },
   {
-   "site": "Meridian Sport",
-   "checked": 0,
+   "site": "Mozzart Sport",
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "oldest": "2026-12-25",
+   "stop": "no older pages"
+  },
+  {
+   "site": "Meridian Sport",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-23",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Encestando",
@@ -203,7 +205,7 @@
   },
   {
    "site": "Marca",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -221,12 +223,13 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-12-19",
-   "stop": "reached articles checked before"
+   "pages": 3,
+   "oldest": "2026-12-20",
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
    "site": "Bild Basketball",
@@ -239,12 +242,12 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "pages": 2,
+   "oldest": "2026-12-25",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket.zoznam.sk",
@@ -266,13 +269,12 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-25",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball.hr",
@@ -294,12 +296,12 @@
   },
   {
    "site": "SportoweFakty",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sporx",
@@ -307,7 +309,7 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-25",
+   "oldest": "2026-12-26",
    "stop": "no older pages"
   },
   {
@@ -420,11 +422,11 @@
   },
   {
    "site": "Cronica Global Palco",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-16",
+   "oldest": "2026-12-17",
    "stop": "reached start date"
   },
   {
@@ -440,19 +442,19 @@
    "site": "LRT sportas",
    "checked": 0,
    "found": 0,
-   "error": "HTTP 403 for https://www.lrt.lt/naujienos/sportas?rss",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://www.lrt.lt/naujienos/sportas?rss"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-21",
+   "stop": "reached articles checked before"
   },
   {
    "site": "ONE",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-07",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Ynet sport",
@@ -476,19 +478,19 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7fbf894073e0>, 'Conn",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-15",
+   "stop": "reached start date"
   },
   {
    "site": "Sportime",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-25",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "ICE sport business",
@@ -503,10 +505,10 @@
    "site": "Jauns.lv sports",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='jauns.lv', port=443) at 0x7fbf8933ffb0>, 'Connection to jauns.",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-25",
+   "stop": "reached articles checked before"
   },
   {
    "site": "TV3 sportas",
@@ -523,17 +525,17 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-23",
+   "oldest": "2026-12-24",
    "stop": "reached articles checked before"
   },
   {
    "site": "Basketbolazinas",
-   "checked": 1,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "ERR sport",
@@ -546,12 +548,12 @@
   },
   {
    "site": "Postimees sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Solobasket",
@@ -596,7 +598,7 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
-   "stop": "reached articles checked before"
+   "stop": "reached start date"
   },
   {
    "site": "Sport e Finanza",
@@ -609,6 +611,24 @@
   },
   {
    "site": "Kurir košarka",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-25",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Telegraf sport",
+   "checked": 4,
+   "found": 1,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-25",
+   "stop": "no older pages"
+  },
+  {
+   "site": "Sportklub",
    "checked": 2,
    "found": 0,
    "error": "",
@@ -617,31 +637,13 @@
    "stop": "no older pages"
   },
   {
-   "site": "Telegraf sport",
-   "checked": 3,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-25",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Sportklub",
-   "checked": 4,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-25",
-   "stop": "no older pages"
-  },
-  {
    "site": "Vijesti sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-25",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Antena Zadar",
@@ -654,7 +656,7 @@
   },
   {
    "site": "Sportal.gr basket",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -663,15 +665,143 @@
   },
   {
    "site": "Interia koszykówka",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   }
  ],
  "items": [
+  {
+   "id": "fe2b1ec5cdd6",
+   "url": "https://www.krepsinis.net/naujiena/k-jakucionio-klubas-atleido-i-skandala-ivelta-gyneja/355470",
+   "title": "K.Jakučionio klubas atleido į skandalą įveltą gynėją | Krepsinis.net",
+   "site": "Krepsinis.net",
+   "country": "Italy",
+   "published": "2026-12-25",
+   "found": "2026-12-25",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "algu",
+    "doleri",
+    "kontrakt",
+    "milijon",
+    "sum of money",
+    "sutart"
+   ],
+   "snippets": [
+    "2025-ųjų vasarą Viskonsino klubas pasirašė 2 metų 7,5 milijono Jungtinių Amerikos Valstijų (JAV) dolerių kontraktą su Gary Trentu .",
+    "Tuomet jo statistika krito, bet gynėjas vos po metų sulaukė gerokai pelningesnės 4 metų 64 milijonų JAV dolerių sutarties.",
+    "Pasirodo, kad ši jam buvo iš anksto pažadėta, siekiant apeiti „algų kepurės“ taisykles ir taip ilgiau išlaikyti Giannį Antetokounmpo."
+   ],
+   "amounts": [
+    "7,5 milijono",
+    "64 milijonų",
+    "15 milijonų",
+    "16 milijonų",
+    "750 tūkst"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Aquila Trento",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 7,000,000 €, salary budget 3,000,000 €",
+      "25/26: budget 6,222,222 €, salary budget 2,900,000 €",
+      "24/25: budget 5,910,000 €, salary budget 2,870,000 €",
+      "player rows: 25/26 (1), 24/25 (2), 22/23 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "0b40a3af5c18",
+   "url": "https://www.sport24.gr/basket/spoudaios-louka-ntontsits-moirase-170-000-dolaria-stous-ergazomenous-tou-gipedou-ton-leikers-os-doro-xristougennon/",
+   "title": "Σπουδαίος Λούκα Ντόντσιτς: Μοίρασε 170.000 δολάρια στους εργαζομένους του γηπέδου των Λέικερς ως δώρο Χριστουγέννων",
+   "site": "Sport24",
+   "country": "Greece",
+   "published": "2026-12-25",
+   "found": "2026-12-25",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "δολαρι"
+   ],
+   "snippets": [
+    "Πώς; Δίνοντας σε καθέναν και καθεμία εξ αυτών μια δωροκάρτα ύψους 100 δολαρίων.",
+    "Μοιράζοντας, δηλαδή, συνολικά 170.000 δολάρια!"
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "ba4dc32b7caf",
+   "url": "https://sportime.gr/basket/olimpiakos-i-28i-dekemvriou-ke-i-skepsi-na-kremasoun-to-deltio-tou-ntorsei?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+   "title": "Ολυμπιακός: Η 28η Δεκεμβρίου και η σκέψη να κρεμάσουν το δελτίο του Ντόρσεϊ",
+   "site": "Sportime",
+   "country": "Greece",
+   "published": "2026-12-25",
+   "found": "2026-12-25",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "ευρω"
+   ],
+   "snippets": [
+    "Η κρίσιμη ημερομηνία της 28ης Δεκεμβρίου για τον Τάιλερ Ντόρσεϊ, η πρόταση του ΠΑΟΚ ύψους 1,5 εκατ.",
+    "ευρώ και η σκέψη του Ολυμπιακού να κρατήσει τον παίκτη ανενεργό μέχρι το καλοκαίρι.",
+    "Η πρόταση που έχει στα χέρια του ο Ολυμπιακός από τον ΠΑΟΚ ανέρχεται στο 1,5 εκατ."
+   ],
+   "amounts": [
+    "1,5 εκατ"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "e75b292f2852",
+   "url": "https://www.telegraf.rs/sport/kosarka/4458526-luka-doncic-pokazao-veliko-srce-podelio-170000-dolara-zaposlenima-u-hali-lejkersa-za-bozic",
+   "title": "Luka Dončić pokazao veliko srce: Podelio 170.000 dolara zaposlenima u hali Lejkersa za Božić",
+   "site": "Telegraf sport",
+   "country": "Serbia",
+   "published": "2026-12-25",
+   "found": "2026-12-25",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "dolar"
+   ],
+   "snippets": [
+    "Slovenački as Los Anđeles Lejkersa odlučio je da praznike ulepša ljudima koji svakodnevno rade u hali njegovog kluba, a za to je izdvojio čak 170.000 dolara!",
+    "Dončić je pripremio poklon za svih 1.700 zaposlenih u „Kripto areni“, pa je svako od njih dobio poklon-karticu u vrednosti od 100 dolara."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "78c14b0037ef",
    "url": "https://basketfaul.com.tr/gundem/kim-tutar-wembanyamayi/",
