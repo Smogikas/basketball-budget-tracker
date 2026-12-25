@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:35+00:00",
+ "updated": "2026-12-25T02:32+00:00",
  "warnings": [],
  "run": [
   {
@@ -22,12 +22,12 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Krepsinis.net",
@@ -49,13 +49,12 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
-   "stop": "reached start date",
-   "skipped_nba": 1
+   "stop": "reached start date"
   },
   {
    "site": "Israel Hayom",
@@ -104,13 +103,12 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-23",
-   "stop": "reached articles checked before",
-   "skipped_nba": 2
+   "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
@@ -168,10 +166,10 @@
   },
   {
    "site": "Telesport",
-   "checked": 1,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-24",
    "stop": "reached articles checked before"
   },
@@ -240,13 +238,12 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-24",
-   "stop": "reached articles checked before",
-   "skipped_gambling": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket.zoznam.sk",
@@ -540,10 +537,10 @@
    "site": "ERR sport",
    "checked": 0,
    "found": 0,
-   "error": "HTTP 403 for https://sport.err.ee/rss",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://sport.err.ee/rss"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-22",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Postimees sport",
@@ -619,12 +616,12 @@
   },
   {
    "site": "Telegraf sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sportklub",
