@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25T09:27+00:00",
+ "updated": "2026-12-25T10:26+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 5,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -13,22 +13,21 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "BasketNews.com",
-   "checked": 2,
-   "found": 1,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-24",
-   "stop": "no older pages"
+   "checked": 0,
+   "found": 0,
+   "error": "HTTP 403 for https://basketnews.com/news/rss",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTP 403 for https://basketnews.com/news/rss"
   },
   {
    "site": "Krepsinis.net",
@@ -41,17 +40,17 @@
   },
   {
    "site": "15min 24sek",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "PianetaBasket",
-   "checked": 4,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-13",
@@ -88,10 +87,10 @@
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-23",
-   "stop": "reached articles checked before"
+   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7fe75cbcad80>, 'C",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
   },
   {
    "site": "TrendBasket",
@@ -104,10 +103,10 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-23",
    "stop": "reached articles checked before"
   },
@@ -122,17 +121,16 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-24",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "Athletiko",
-   "checked": 5,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -142,7 +140,7 @@
   {
    "site": "SDNA",
    "checked": 2,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-23",
@@ -159,7 +157,7 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 4,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 3,
@@ -172,26 +170,26 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-24",
-   "stop": "reached articles checked before"
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Mozzart Sport",
+   "checked": 1,
+   "found": 1,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-25",
+   "stop": "no older pages"
+  },
+  {
+   "site": "Meridian Sport",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Meridian Sport",
-   "checked": 4,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-23",
-   "stop": "reached articles checked before"
+   "stop": "no more pages"
   },
   {
    "site": "Encestando",
@@ -204,27 +202,25 @@
   },
   {
    "site": "Marca",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-20",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sportacentrs",
-   "checked": 3,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 3,
@@ -243,12 +239,12 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 1,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-12-24",
-   "stop": "reached articles checked before"
+   "pages": 1,
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Basket.zoznam.sk",
@@ -297,16 +293,16 @@
   },
   {
    "site": "SportoweFakty",
-   "checked": 1,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sporx",
-   "checked": 8,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -316,7 +312,7 @@
   {
    "site": "Walla Sport",
    "checked": 1,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-25",
@@ -396,21 +392,21 @@
   },
   {
    "site": "Palco23",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='palco23.mundodeportivo.com', port=443): Read timed out. (read timeout=10)",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='palco23.mundodeportivo.com', port=443): Read timed out"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-23",
+   "stop": "no older pages"
   },
   {
    "site": "MaxiBasket",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-11-30",
-   "stop": "reached start date"
+   "error": "HTTP 503 for https://maxibasket.fr/feed/",
+   "pages": 0,
+   "oldest": "",
+   "stop": "site asked to slow down on page 1 (continues next run)"
   },
   {
    "site": "Cronica Vasca",
@@ -423,7 +419,7 @@
   },
   {
    "site": "Cronica Global Palco",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -441,17 +437,17 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "ONE",
-   "checked": 2,
-   "found": 0,
+   "checked": 6,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-07",
@@ -459,7 +455,7 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -479,10 +475,10 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-15",
-   "stop": "reached articles checked before"
+   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7fe75cc07170>, 'Conn",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
   },
   {
    "site": "Sportime",
@@ -506,14 +502,14 @@
    "site": "Jauns.lv sports",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-25",
-   "stop": "reached articles checked before"
+   "error": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='jauns.lv', port=443) at 0x7fe75c837ef0>, 'Connection to jauns.",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /"
   },
   {
    "site": "TV3 sportas",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -531,12 +527,12 @@
   },
   {
    "site": "Basketbolazinas",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "ERR sport",
@@ -569,10 +565,10 @@
    "site": "Diario Sur Unicaja",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-05",
-   "stop": "reached start date"
+   "error": "HTTP 403 for https://www.diariosur.es/rss/2.0/?section=unicaja",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTP 403 for https://www.diariosur.es/rss/2.0/?section=unicaja"
   },
   {
    "site": "Malaga Hoy Unicaja",
@@ -585,13 +581,12 @@
   },
   {
    "site": "Backdoor Podcast",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-24",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "error": "HTTPSConnectionPool(host='backdoorpodcast.com', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='backdoorpodcast.com', port=443): Failed to establi",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='backdoorpodcast.com', port=443): Max retries exceeded "
   },
   {
    "site": "Bolognabasket",
@@ -606,24 +601,24 @@
    "site": "Sport e Finanza",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-23",
-   "stop": "reached articles checked before"
+   "error": "HTTPSConnectionPool(host='www.sportefinanza.it', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.sportefinanza.it', port=443) at 0x7fe75c8fba",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='www.sportefinanza.it', port=443): Max retries exceeded"
   },
   {
    "site": "Kurir košarka",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-25",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Telegraf sport",
-   "checked": 1,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-25",
@@ -631,8 +626,8 @@
   },
   {
    "site": "Sportklub",
-   "checked": 5,
-   "found": 1,
+   "checked": 4,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
@@ -640,26 +635,25 @@
   },
   {
    "site": "Vijesti sport",
-   "checked": 2,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-25",
-   "stop": "no older pages",
-   "skipped_nba": 1
-  },
-  {
-   "site": "Antena Zadar",
    "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-24",
+   "oldest": "2026-12-25",
    "stop": "no older pages"
   },
   {
+   "site": "Antena Zadar",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-24",
+   "stop": "reached articles checked before"
+  },
+  {
    "site": "Sportal.gr basket",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -678,6 +672,180 @@
   }
  ],
  "items": [
+  {
+   "id": "0a9329d4442c",
+   "url": "https://www.pianetabasket.com/euroleague/euroleague-svelato-il-budget-dellhapoel-tel-aviv-75-milioni-di-euro-micic-ha-anche-quote-societarie",
+   "title": "EuroLeague, svelato il budget dell'Hapoel Tel Aviv: 75 milioni di euro. Micic ha anche quote societarie",
+   "site": "PianetaBasket",
+   "country": "Israel",
+   "published": "2026-12-25",
+   "found": "2026-12-25",
+   "type": [
+    "Budget",
+    "Amount"
+   ],
+   "keywords": [
+    "budget",
+    "euro",
+    "milion",
+    "sum of money"
+   ],
+   "snippets": [
+    "75 milioni di euro di budget complessivo e oltre 48 milioni destinati al roster."
+   ],
+   "amounts": [
+    "75 milioni",
+    "48 milioni"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Hapoel Tel Aviv",
+     "country": "Israel",
+     "sheet": [
+      "26/27: budget 70,000,000 €, salary budget 43,700,000 €",
+      "25/26: budget 49,400,000 €, salary budget 31,400,000 €",
+      "24/25: budget 25,000,000 €, salary budget 15,700,000 €",
+      "player rows: 28/29 (2), 27/28 (4), 26/27 (24)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "af47d0d02b9c",
+   "url": "https://www.mozzartsport.com/kosarka/vesti/otvorene-knjige-hapoela-budzet-75000000-evra-za-igrace-preko-48000000-micic-vlasnik-176/562154",
+   "title": "Otvorene knjige Hapoela: Budžet 75.000.000 evra, za igrače preko 48.000.000! Micić vlasnik 1,76% | Mozzart Sport",
+   "site": "Mozzart Sport",
+   "country": "Turkey",
+   "published": "2026-12-25",
+   "found": "2026-12-25",
+   "type": [
+    "Budget",
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "budzet",
+    "dolar",
+    "evra",
+    "plata",
+    "sum of money",
+    "ugovor"
+   ],
+   "snippets": [
+    "Promena trenera, dolazak Džereda Batlera iz Crvene zvezde i rekonstrukcija rukovodećih struktura dodatno su uvećali ionako najveći budžet u istoriji e...",
+    "Pre poslednjeg povećanja budžeta, Ofer Janaj , koji poseduje 40 odsto kompanije koja upravlja klubom, iz sopstvenog džepa izdvojio je 51.000.000 šekela za tekuću sezonu, odnosno oko 14.000.000 evra.",
+    "Srpski reprezentativac, čija godišnja plata prema informacijama izraelskog lista iznosi 6.500.000 dolara, poseduje 1,76 odsto akcija kompanije Janaj Sport , koja drži 81 odsto vlasništva nad klubom."
+   ],
+   "amounts": [
+    "75.000.000 evra",
+    "14.000.000 evra",
+    "7.000.000 evra",
+    "14.300.000 evra",
+    "25.000.000 evra",
+    "9.800.000 evra",
+    "5.400.000 evra",
+    "237.000 evra"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Anadolu Efes S.K.",
+     "country": "Turkey",
+     "sheet": [
+      "97/98: budget 9,100,000 €",
+      "26/27: row exists, no amounts",
+      "25/26: budget 46,000,000 €, salary budget 31,000,000 €",
+      "player rows: 99/00 (1), 98/99 (1), 97/98 (4)"
+     ]
+    },
+    {
+     "name": "Hapoel Ironi Eilat",
+     "country": "Israel",
+     "sheet": [
+      "26/27: budget 3,206,685 €, salary budget 1,763,677 €",
+      "23/24: budget 2,185,000 €",
+      "22/23: budget 2,025,000 €",
+      "player rows: 24/25 (1), 21/22 (1), 18/19 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "520097cf870d",
+   "url": "https://www.one.co.il/Article/542723.html?ref=rss",
+   "title": "רכש נוצץ: ג'ורדן לויד סיכם באולימפיאקוס",
+   "site": "ONE",
+   "country": "Israel",
+   "published": "2026-12-25",
+   "found": "2026-12-25",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "אלף",
+    "מיליון",
+    "שכר"
+   ],
+   "snippets": [
+    "לויד צפוי לנחות ביוון בסוף השבוע ולהשתלב מיד בסגל של יורגוס ברצוקאס, בעסקה שבה תשלם אולימפיאקוס לאנדולו פיצוי של כ-500 אלף אירו ותחתים את השחקן עד קיץ 2028 בשכר המוערך בכשני מיליון אירו.",
+    "תשלם כחצי מיליון אירו לאנדולו אפס כפיצוי"
+   ],
+   "amounts": [
+    "500 אלף"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": true,
+   "in_sheet": false
+  },
+  {
+   "id": "9039e37f7e62",
+   "url": "https://www.telegraf.rs/sport/evroliga-kosarka/vesti-evroliga/4458152-izraelci-otkrili-koliki-je-micicev-udeo-u-hapoelu-uz-platu-ide-i-176-akcija",
+   "title": "Izraelci otkrili koliki je Micićev udeo u Hapoelu: Uz platu ide i 1,76% akcija",
+   "site": "Telegraf sport",
+   "country": "Serbia",
+   "published": "2026-12-25",
+   "found": "2026-12-25",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "dolar",
+    "evra",
+    "milion",
+    "sum of money",
+    "zaraduje"
+   ],
+   "snippets": [
+    "Prema navodima izraelskih medija, Micić godišnje zarađuje 6.500.000 dolara, a ujedno je vlasnik 1,76 odsto akcija kompanije Janaj Sport .",
+    "Vrednost Micićevog udela može se proceniti na osnovu transakcije iz avgusta, kada je Janaj prodao petinu kompanije za 50 miliona dolara.",
+    "Na osnovu te prodaje, ukupna vrednost firme procenjena je na 250 miliona dolara."
+   ],
+   "amounts": [
+    "50 miliona",
+    "250 miliona",
+    "13,5 miliona",
+    "3,7 miliona",
+    "39 miliona",
+    "10,7 miliona"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "dad0de352925",
    "url": "https://basketnews.com/news-261290-christmas-gift-for-every-euroleague-team.html#utm_medium=rss&utm_content=news",
