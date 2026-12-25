@@ -1,20 +1,21 @@
 {
- "updated": "2026-12-25T06:30+00:00",
+ "updated": "2026-12-25T07:29+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-24",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_nba": 2
   },
   {
    "site": "BasketNews.lt",
-   "checked": 1,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
@@ -22,12 +23,13 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
-   "stop": "reached articles checked before"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Krepsinis.net",
@@ -49,11 +51,11 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-12",
+   "oldest": "2026-12-13",
    "stop": "reached start date"
   },
   {
@@ -67,12 +69,12 @@
   },
   {
    "site": "Sport5",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-25",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketfaul",
@@ -87,10 +89,10 @@
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7f9344a0f110>, 'C",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-23",
+   "stop": "reached articles checked before"
   },
   {
    "site": "TrendBasket",
@@ -113,7 +115,7 @@
   {
    "site": "Eurohoops GR",
    "checked": 1,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-24",
@@ -121,36 +123,35 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 3,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-24",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
-  },
-  {
-   "site": "Athletiko",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
+   "oldest": "2026-12-24",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Athletiko",
+   "checked": 6,
+   "found": 0,
+   "error": "",
+   "pages": 2,
    "oldest": "2026-12-24",
    "stop": "reached articles checked before"
   },
   {
    "site": "SDNA",
-   "checked": 0,
-   "found": 0,
+   "checked": 3,
+   "found": 1,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-23",
    "stop": "reached articles checked before"
   },
   {
    "site": "Sport24",
-   "checked": 2,
-   "found": 1,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-25",
@@ -158,10 +159,10 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 1,
-   "found": 0,
+   "checked": 6,
+   "found": 2,
    "error": "",
-   "pages": 2,
+   "pages": 3,
    "oldest": "2026-12-23",
    "stop": "reached articles checked before"
   },
@@ -171,8 +172,8 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "oldest": "2026-12-24",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Mozzart Sport",
@@ -185,12 +186,12 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
-   "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "pages": 2,
+   "oldest": "2026-12-23",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Encestando",
@@ -212,40 +213,41 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-20",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sportacentrs",
-   "checked": 8,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 3,
-   "oldest": "2026-12-18",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
+   "oldest": "2026-12-19",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Bild Basketball",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "reached articles checked before"
+   "stop": "no older pages",
+   "skipped_gambling": 1
   },
   {
    "site": "Basketball Sphere",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "pages": 2,
+   "oldest": "2026-12-24",
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
    "site": "Basket.zoznam.sk",
@@ -258,17 +260,17 @@
   },
   {
    "site": "Dnevnik.si",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-25",
+   "stop": "no older pages"
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 1,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-25",
@@ -278,19 +280,20 @@
    "site": "Basketball.hr",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
+   "error": "HTTPSConnectionPool(host='basketball.hr', port=443): Read timed out. (read timeout=10)",
+   "pages": 0,
    "oldest": "",
-   "stop": "reached articles checked before"
+   "stop": "page 1 failed: HTTPSConnectionPool(host='basketball.hr', port=443): Read timed out. (read timeo"
   },
   {
    "site": "Z Krainy NBA",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-12-22",
-   "stop": "reached articles checked before"
+   "pages": 2,
+   "oldest": "2026-12-23",
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
    "site": "SportoweFakty",
@@ -303,7 +306,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 4,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -312,7 +315,7 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 5,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -384,12 +387,12 @@
   },
   {
    "site": "Basket Europe",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Palco23",
@@ -404,10 +407,10 @@
    "site": "MaxiBasket",
    "checked": 0,
    "found": 0,
-   "error": "HTTP 503 for https://maxibasket.fr/feed/",
-   "pages": 0,
-   "oldest": "",
-   "stop": "site asked to slow down on page 1 (continues next run)"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-11-30",
+   "stop": "reached start date"
   },
   {
    "site": "Cronica Vasca",
@@ -429,31 +432,30 @@
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-24",
-   "stop": "no older pages"
-  },
-  {
-   "site": "LRT sportas",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-21",
+   "oldest": "2026-12-24",
    "stop": "reached articles checked before"
   },
   {
+   "site": "LRT sportas",
+   "checked": 2,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-21",
+   "stop": "no older pages"
+  },
+  {
    "site": "ONE",
-   "checked": 4,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-07",
-   "stop": "no older pages",
-   "skipped_gambling": 1
+   "stop": "no older pages"
   },
   {
    "site": "Ynet sport",
@@ -477,10 +479,10 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7f9344578140>, 'Conn",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-15",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sportime",
@@ -493,21 +495,21 @@
   },
   {
    "site": "ICE sport business",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-25",
+   "stop": "no older pages"
   },
   {
    "site": "Jauns.lv sports",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='jauns.lv', port=443) at 0x7f9344e75d30>, 'Connection to jauns.",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-24",
+   "stop": "no older pages"
   },
   {
    "site": "TV3 sportas",
@@ -529,39 +531,41 @@
   },
   {
    "site": "Basketbolazinas",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-23",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "ERR sport",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-22",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Postimees sport",
    "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
-   "site": "Solobasket",
+   "site": "ERR sport",
+   "checked": 0,
+   "found": 0,
+   "error": "HTTP 520 for https://sport.err.ee/rss",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTP 520 for https://sport.err.ee/rss"
+  },
+  {
+   "site": "Postimees sport",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-24",
+   "oldest": "2026-12-23",
    "stop": "reached articles checked before"
+  },
+  {
+   "site": "Solobasket",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-24",
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Diario Sur Unicaja",
@@ -574,21 +578,21 @@
   },
   {
    "site": "Malaga Hoy Unicaja",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Backdoor Podcast",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='backdoorpodcast.com', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='backdoorpodcast.com', port=443): Failed to establi",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='backdoorpodcast.com', port=443): Max retries exceeded "
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-24",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Bolognabasket",
@@ -603,23 +607,23 @@
    "site": "Sport e Finanza",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='www.sportefinanza.it', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.sportefinanza.it', port=443) at 0x7f9344a708",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='www.sportefinanza.it', port=443): Max retries exceeded"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-23",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Kurir košarka",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Telegraf sport",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -647,17 +651,17 @@
   },
   {
    "site": "Antena Zadar",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Sportal.gr basket",
    "checked": 1,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
@@ -674,6 +678,268 @@
   }
  ],
  "items": [
+  {
+   "id": "14d868f55e07",
+   "url": "https://www.basketnews.lt/news-261882-olympiakos-taikinyje-efes-gynejas.html#utm_medium=rss&utm_content=news",
+   "title": "„Olympiakos“ taikinyje – „Efes“ gynėjas",
+   "site": "BasketNews.lt",
+   "country": "Lithuania",
+   "published": "2026-12-25",
+   "found": "2026-12-25",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Šį sezoną 193 cm ūgio Loydas per 20 Eurolygos rungtynių vidutiniškai renka 11,4 taško, atkovoja po 3,3 kamuolio ir atlieka po 2,1 rezultatyvaus perdavimo."
+   ],
+   "amounts": [
+    "20 Eurolygos"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [
+    {
+     "name": "Georgios Bartzokas",
+     "sheet": [
+      "28/29 Olympiacos B.C.: 2,000,000 €",
+      "27/28 Olympiacos B.C.: 2,000,000 €",
+      "26/27 Olympiacos B.C.: 2,000,000 €",
+      "25/26 Olympiacos B.C.: 1,100,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "0972e09e2255",
+   "url": "https://www.eurohoops.net/el/trademarks-el/2055217/nba-christmas-day-i-megali-asteres-ke-ta-entiposiaka-rekor/",
+   "title": "NBA Christmas Day: Οι αστέρες των Χριστουγέννων & τα εντυπωσιακά ρεκόρ!",
+   "site": "Eurohoops GR",
+   "country": "Greece",
+   "published": "2026-12-25",
+   "found": "2026-12-25",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "εκατομμυρ"
+   ],
+   "snippets": [
+    "Φτάνοντας στα Χριστούγεννα, εκατομμύρια φίλοι της λίγκας ανά τον κόσμο ανυπομονούν όχι μόνο για τις γιορτινές στιγμές και τα οικογενειακά τραπέζια, αλλά και για το καθιερωμένο μπασκετικό ραντεβού της 25ης Δεκεμβρίου."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": true,
+   "in_sheet": false
+  },
+  {
+   "id": "9c9def773727",
+   "url": "https://www.sdna.gr/mpasket/1499901_i-simantikoteri-eidisi-gia-mpasket-2026-i-eyropi-me-anoihto-stoma-gia-ti-symfonia",
+   "title": "«Η σημαντικότερη είδηση για το μπάσκετ το 2026»: Η Ευρώπη με ανοιχτό το στόμα για τη συμφωνία Αλαφούζου - Εuroleague",
+   "site": "SDNA",
+   "country": "Greece",
+   "published": "2026-12-25",
+   "found": "2026-12-25",
+   "type": [
+    "Budget",
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "εκατομμυρ",
+    "ευρω",
+    "μπατζετ"
+   ],
+   "snippets": [
+    "Οι χορηγίες αυξάνονται, με αποτέλεσμα τα μπάτζετ να είναι στο...",
+    "Η είσοδος του ομίλου ΣΚΑΪ στο παιχνίδι, έφερε την πώληση των δικαιωμάτων για πέντε χρόνια, έναντι 230 εκατ.",
+    "Το «Basketnews» έγραψε: «Η Euroleague πούλησε τα τηλεοπτικά δικαιώματα στην Ελλάδα έναντι του πρωτοφανούς ποσού των 230 εκατομμυρίων ευρώ»."
+   ],
+   "amounts": [
+    "230 εκατ",
+    "230 εκατομμυρίων"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "a561288b5750",
+   "url": "https://www.gazzetta.gr/basketball/nba/2598086/karl-antoni-taoyns-tetraeti-epektasi-stoys-niks-me-220-ekatommyria-dolaria",
+   "title": "Έσπασε η μπάνκα: Τετραετή επέκταση ο Άντονι Τάουνς στους Νικς με 220 εκατομμύρια δολάρια",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-12-25",
+   "found": "2026-12-25",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "απολαβ",
+    "δολαρι",
+    "εκατομμυρ",
+    "συμβολαι"
+   ],
+   "snippets": [
+    "Σύμφωνα με τον Σαμς Τσαράνια, τις τελευταίες 18 ώρες είχαν κορυφωθεί οι συζητήσεις μεταξύ των Νικς και του Άντονι Τάουνς προκειμένου να γίνει επέκταση στο συμβόλαιό του και τελικά οι δύο πλευρές έδωσαν τα χέρια έναντι 220 εκατομμυρίων δολαρίων.",
+    "Ο 31χρονος All Star παίκτης είχε συμβόλαιο έως και το τέλος της τρέχουσας σεζόν, με τον ίδιο να διατηρούσε το δικαίωμα του opt-in και για τη σεζόν 2027-28 με απολαβές 61 εκατομμύρια δολάρια.",
+    "Ο Καρλ Άντονι Τάουνς θα βάλει στον τραπεζικό του λογαριασμό άλλα 220 εκατομμύρια δολάρια προκειμένου να συνεχίσει στους Νικς έως και το 2031!"
+   ],
+   "amounts": [
+    "220 εκατομμύρια",
+    "220 εκατομμυρίων",
+    "61 εκατομμύρια"
+   ],
+   "seasons": [
+    "30/31",
+    "27/28"
+   ],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "a2d04859f3e0",
+   "url": "https://www.gazzetta.gr/basketball/nba/2598085/ntemar-nterozan-stin-exodo-ton-nagkets-poies-omades-einai-ypopsifies-na-ton",
+   "title": "Ο ΝτεΡόζαν κοντά στην έξοδο: Ποιες ομάδες είναι υποψήφιες να τον αποκτήσουν",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-12-25",
+   "found": "2026-12-25",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "δολαρι",
+    "εκατομμυρ",
+    "συμβολαι"
+   ],
+   "snippets": [
+    "Να σημειωθεί ότι ο ΝτεΡόζαν είχε υπογράψει minimum συμβόλαιο στους Νάγκετς ύψους 3,8 εκατομμυρίων δολαρίων , έπειτα από δύο σεζόν στους Σακραμέντο Κινγκς."
+   ],
+   "amounts": [
+    "3,8 εκατομμυρίων"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "58c9c9ef11eb",
+   "url": "https://meridiansport.rs/kosarka/nba/tauns-se-odrekao-50-miliona-njujork/",
+   "title": "Tauns se odrekao 50 miliona da bi ostao u Niksima",
+   "site": "Meridian Sport",
+   "country": "Montenegro",
+   "published": "2026-12-25",
+   "found": "2026-12-25",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "dolar",
+    "milion",
+    "sum of money",
+    "ugovor"
+   ],
+   "snippets": [
+    "Tauns je postigao dogovor sa Njujorkom o četvorogodišnjem produžetku ugovora vrednom 220 miliona dolara!",
+    "Jedan od najboljih šutera za tri poena sa pozicije centra pristao je na iznos koji je oko 50 miliona dolara manji od maksimalnog ugovora, kako bi Niksima ostavio finansijsku fleksibilnost za naredni period.",
+    "Ovim produžetkom ugovora uklonjena je i mogućnost njegovog trejda u narednim nedeljama, s obzirom na to da je imao opciju da naredne sezone aktivira igračku opciju vrednu 62 miliona dolara."
+   ],
+   "amounts": [
+    "50 miliona",
+    "220 miliona",
+    "62 miliona"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Studentski centar Derby",
+     "country": "Montenegro",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 1,000,000 €, salary budget 700,000 €",
+      "24/25: row exists, no amounts",
+      "player rows: 21/22 (1), 20/21 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "0dbcc34156f4",
+   "url": "https://ekipa.svet24.si/sport/kosarka/slovenci-v-tujini-kosarka/luka-doncic-bugatti-1950181",
+   "title": "Cena Dončićevega rekordnega vozila? Legendi zaprl usta, pojasnilo odmeva",
+   "site": "Ekipa Svet24",
+   "country": "Slovenia",
+   "published": "2026-12-25",
+   "found": "2026-12-25",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "evrov",
+    "milijon"
+   ],
+   "snippets": [
+    "Bugatti za pet milijonov evrov",
+    "Gre za model Bugatti W16 Mistral, za katerega je potrebno odšteti približno pet milijonov evrov."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "d46cc8427c41",
+   "url": "https://www.sportal.gr/basket/article/olybiakos-h-megali-oikonomiki-ependysi-gia-ton-tzorntan-loint",
+   "title": "Ολυμπιακός: To συμβόλαιο και τα πεπραγμένα του Τζόρνταν Λόιντ",
+   "site": "Sportal.gr basket",
+   "country": "Greece",
+   "published": "2026-12-25",
+   "found": "2026-12-25",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "εκατομμυρ",
+    "ευρω",
+    "συμβολαι"
+   ],
+   "snippets": [
+    "Σε οικονομικό επίπεδο, το συνολικό ύψος του συμβολαίου υπολογίζεται περίπου στα 2,5 εκατομμύρια ευρώ."
+   ],
+   "amounts": [
+    "2,5 εκατομμύρια"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "7903c85d9fc8",
    "url": "https://www.sport24.gr/basket/euroleague-basketball/olimpiakos-metagrafes-i-thisia-tis-oikogeneias-tou-i-kinitirios-dinami-kai-ena-oneiro-pou-den-prolave-na-ginei-pragmatikotita-afti-einai-i-istoria-tou-tzorntan-loint-pou-kleinei-o-olimpiakos/",
