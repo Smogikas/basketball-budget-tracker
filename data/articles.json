@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T00:13+00:00",
+ "updated": "2026-12-26T01:12+00:00",
  "warnings": [],
  "run": [
   {
@@ -49,7 +49,7 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -112,10 +112,10 @@
   },
   {
    "site": "Eurohoops GR",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-25",
    "stop": "reached articles checked before"
   },
@@ -139,7 +139,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -157,10 +157,10 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-24",
    "stop": "reached articles checked before"
   },
@@ -220,31 +220,30 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-12-20",
+   "pages": 2,
+   "oldest": "2026-12-19",
    "stop": "reached start date"
   },
   {
    "site": "Bild Basketball",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basketball Sphere",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-25",
-   "stop": "reached articles checked before",
-   "skipped_gambling": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket.zoznam.sk",
@@ -266,6 +265,16 @@
   },
   {
    "site": "Ekipa Svet24",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-26",
+   "stop": "no older pages",
+   "skipped_nba": 1
+  },
+  {
+   "site": "Basketball.hr",
    "checked": 0,
    "found": 0,
    "error": "",
@@ -274,20 +283,11 @@
    "stop": "reached articles checked before"
   },
   {
-   "site": "Basketball.hr",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-26",
-   "stop": "reached articles checked before"
-  },
-  {
    "site": "Z Krainy NBA",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-23",
    "stop": "reached articles checked before"
   },
@@ -538,10 +538,10 @@
    "site": "ERR sport",
    "checked": 0,
    "found": 0,
-   "error": "HTTP 403 for https://sport.err.ee/rss",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://sport.err.ee/rss"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-23",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Postimees sport",
@@ -626,12 +626,12 @@
   },
   {
    "site": "Sportklub",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-25",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Vijesti sport",
