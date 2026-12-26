@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T03:10+00:00",
+ "updated": "2026-12-26T04:09+00:00",
  "warnings": [],
  "run": [
   {
@@ -139,10 +139,10 @@
   },
   {
    "site": "SDNA",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-24",
    "stop": "reached articles checked before"
   },
@@ -409,8 +409,8 @@
   },
   {
    "site": "Cronica Vasca",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-08-30",
@@ -445,12 +445,12 @@
   },
   {
    "site": "ONE",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-07",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Ynet sport",
@@ -616,12 +616,12 @@
   },
   {
    "site": "Telegraf sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-25",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sportklub",
@@ -670,6 +670,80 @@
   }
  ],
  "items": [
+  {
+   "id": "efb3f16ec901",
+   "url": "https://cronicavasca.elespanol.com/deportes/20261226/equipo-futbol-croata-dinero-generado-baskonia-temporada/1003742823278_0.html",
+   "title": "Un equipo de fútbol croata, entre los que más dinero ha generado al Baskonia en la última temporada",
+   "site": "Cronica Vasca",
+   "country": "Spain",
+   "published": "2026-12-26",
+   "found": "2026-12-26",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euros",
+    "millon",
+    "sum of money"
+   ],
+   "snippets": [
+    "Las cuentas recogen un millón de euros de ingresos para el Baskonia procedentes del NK Istra en la campaña 2025/26, club que el grupo vitoriano compró en 2018 Más información: El Baskonia dispara su coste de plantilla un 41% en tres años y suma otro ejercicio en números rojos",
+    "Hasta 1 millón de euros de ingresos generó para el equipo que encabeza Perasovic , una cifra superior a los 700.000 euros que registró en el anterior curso.",
+    "Casi 2 millones ha generado desde 2024"
+   ],
+   "amounts": [
+    "700.000 euros",
+    "2 millones",
+    "1,7 millones",
+    "4.304.984 euros",
+    "3.687.546 euros"
+   ],
+   "seasons": [
+    "25/26",
+    "24/25"
+   ],
+   "teams": [
+    {
+     "name": "Club Deportivo Estela",
+     "country": "Spain",
+     "sheet": [
+      "22/23: budget 700,000 €"
+     ]
+    },
+    {
+     "name": "KK Dinamo Zagreb",
+     "country": "Croatia",
+     "sheet": [
+      "25/26: row exists, no amounts",
+      "24/25: budget 432,858 €",
+      "23/24: budget 365,681 €"
+     ]
+    },
+    {
+     "name": "KK Split",
+     "country": "Croatia",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 2,737,831 €, salary budget 1,700,000 €",
+      "24/25: budget 2,274,226 €",
+      "player rows: 10/11 (1)"
+     ]
+    },
+    {
+     "name": "Saski Baskonia",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 23,000,000 €, salary budget 13,370,338 €",
+      "25/26: budget 22,093,527 €, salary budget 12,000,000 €",
+      "24/25: budget 18,236,575 €, salary budget 11,300,000 €",
+      "player rows: 26/27 (1), 25/26 (2), 24/25 (3)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "2a8d60b0743a",
    "url": "https://sportklub.rs/kosarka/nba/victor-wembanyama-41-points-msg-christmas-2026/",
