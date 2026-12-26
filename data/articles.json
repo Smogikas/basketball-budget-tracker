@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-26T22:51+00:00",
+ "updated": "2026-12-26T23:50+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-26",
    "stop": "reached articles checked before"
   },
@@ -22,7 +22,7 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -32,12 +32,12 @@
   },
   {
    "site": "Krepsinis.net",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-26",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "15min 24sek",
@@ -50,12 +50,13 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 6,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-13",
-   "stop": "reached start date"
+   "oldest": "2026-12-14",
+   "stop": "reached start date",
+   "skipped_nba": 1
   },
   {
    "site": "Israel Hayom",
@@ -104,10 +105,10 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-24",
    "stop": "reached articles checked before"
   },
@@ -131,10 +132,10 @@
   },
   {
    "site": "Athletiko",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-26",
    "stop": "reached articles checked before"
   },
@@ -158,10 +159,10 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 0,
+   "checked": 7,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-25",
    "stop": "reached articles checked before"
   },
@@ -176,19 +177,19 @@
   },
   {
    "site": "Mozzart Sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-26",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Meridian Sport",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-24",
    "stop": "reached articles checked before"
   },
@@ -302,12 +303,12 @@
   },
   {
    "site": "Sporx",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-27",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Walla Sport",
@@ -437,12 +438,12 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "ONE",
@@ -455,12 +456,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-25",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Lucentum Blogging",
@@ -509,12 +510,12 @@
   },
   {
    "site": "TV3 sportas",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Delfi krepšinis",
@@ -538,10 +539,10 @@
    "site": "ERR sport",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-23",
-   "stop": "reached articles checked before"
+   "error": "HTTP 403 for https://sport.err.ee/rss",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTP 403 for https://sport.err.ee/rss"
   },
   {
    "site": "Postimees sport",
@@ -581,12 +582,12 @@
   },
   {
    "site": "Backdoor Podcast",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-26",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Bolognabasket",
@@ -608,16 +609,16 @@
   },
   {
    "site": "Kurir košarka",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-26",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Telegraf sport",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -626,8 +627,8 @@
   },
   {
    "site": "Sportklub",
-   "checked": 2,
-   "found": 0,
+   "checked": 3,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-26",
@@ -635,12 +636,12 @@
   },
   {
    "site": "Vijesti sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-26",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Antena Zadar",
@@ -653,12 +654,12 @@
   },
   {
    "site": "Sportal.gr basket",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-26",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Interia koszykówka",
@@ -671,6 +672,40 @@
   }
  ],
  "items": [
+  {
+   "id": "d081c3fa51ca",
+   "url": "https://sportklub.rs/kosarka/euroleague/novi-problemi-za-baskoniju-povredio-se-jos-jedan-centar/",
+   "title": "Novi problemi za Baskoniju, povredio se još jedan centar",
+   "site": "Sportklub",
+   "country": "Serbia",
+   "published": "2026-12-26",
+   "found": "2026-12-26",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "dec 2026 2 Euroleague 22.",
+    "dec 2026 2 Euroleague 18."
+   ],
+   "amounts": [
+    "2 Euroleague"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [
+    {
+     "name": "Velimir Perasovič",
+     "sheet": [
+      "10/11 Anadolu Efes S.K.: 1,000,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "4b6a332857e0",
    "url": "https://basketballsphere.com/en/kenneth-faried-baskonia-contract-update/",
