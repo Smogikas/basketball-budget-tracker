@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-26T19:54+00:00",
+ "updated": "2026-12-26T20:51+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 2,
-   "found": 1,
+   "checked": 3,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-26",
@@ -13,6 +13,24 @@
   },
   {
    "site": "BasketNews.lt",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-26",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "BasketNews.com",
+   "checked": 1,
+   "found": 1,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-26",
+   "stop": "no older pages"
+  },
+  {
+   "site": "Krepsinis.net",
    "checked": 1,
    "found": 0,
    "error": "",
@@ -21,36 +39,17 @@
    "stop": "no older pages"
   },
   {
-   "site": "BasketNews.com",
-   "checked": 2,
-   "found": 1,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-26",
-   "stop": "no older pages",
-   "skipped_nba": 1
-  },
-  {
-   "site": "Krepsinis.net",
-   "checked": 3,
-   "found": 1,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-26",
-   "stop": "no older pages"
-  },
-  {
    "site": "15min 24sek",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "PianetaBasket",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -77,21 +76,21 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-26",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket Dergisi",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-07",
-   "stop": "reached articles checked before"
+   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7f4e89a8bd10>, 'C",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
   },
   {
    "site": "TrendBasket",
@@ -104,28 +103,28 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-24",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
-   "checked": 1,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-25",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops TR",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-25",
    "stop": "reached articles checked before"
   },
@@ -144,12 +143,12 @@
    "found": 0,
    "error": "",
    "pages": 2,
-   "oldest": "2026-12-24",
+   "oldest": "2026-12-25",
    "stop": "reached articles checked before"
   },
   {
    "site": "Sport24",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -158,16 +157,7 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 2,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-25",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Telesport",
-   "checked": 2,
+   "checked": 3,
    "found": 1,
    "error": "",
    "pages": 2,
@@ -175,8 +165,17 @@
    "stop": "reached articles checked before"
   },
   {
+   "site": "Telesport",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-25",
+   "stop": "reached articles checked before"
+  },
+  {
    "site": "Mozzart Sport",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -185,12 +184,13 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 3,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-24",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
    "site": "Encestando",
@@ -239,14 +239,12 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-26",
-   "stop": "reached articles checked before",
-   "skipped_gambling": 1,
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket.zoznam.sk",
@@ -304,7 +302,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 4,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -331,10 +329,10 @@
   },
   {
    "site": "Gigantes",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-25",
    "stop": "reached articles checked before"
   },
@@ -385,12 +383,12 @@
   },
   {
    "site": "Basket Europe",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-25",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Palco23",
@@ -439,16 +437,16 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 0,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-21",
-   "stop": "reached start date"
+   "oldest": "2026-12-22",
+   "stop": "no older pages"
   },
   {
    "site": "ONE",
-   "checked": 3,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -457,12 +455,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-25",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Lucentum Blogging",
@@ -477,41 +475,41 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-15",
-   "stop": "reached start date"
+   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7f4e89980350>, 'Conn",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
   },
   {
    "site": "Sportime",
+   "checked": 1,
+   "found": 1,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-26",
+   "stop": "no older pages"
+  },
+  {
+   "site": "ICE sport business",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-26",
+   "oldest": "",
    "stop": "reached articles checked before"
   },
   {
-   "site": "ICE sport business",
-   "checked": 2,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-26",
-   "stop": "no older pages"
-  },
-  {
    "site": "Jauns.lv sports",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-26",
-   "stop": "no older pages"
+   "error": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='jauns.lv', port=443) at 0x7f4e746caf90>, 'Connection to jauns.",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /"
   },
   {
    "site": "TV3 sportas",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -520,12 +518,12 @@
   },
   {
    "site": "Delfi krepšinis",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-25",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketbolazinas",
@@ -574,25 +572,25 @@
   },
   {
    "site": "Malaga Hoy Unicaja",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Backdoor Podcast",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-26",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Bolognabasket",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -619,7 +617,7 @@
   },
   {
    "site": "Telegraf sport",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -628,7 +626,7 @@
   },
   {
    "site": "Sportklub",
-   "checked": 7,
+   "checked": 3,
    "found": 1,
    "error": "",
    "pages": 1,
@@ -637,7 +635,7 @@
   },
   {
    "site": "Vijesti sport",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -656,7 +654,7 @@
   {
    "site": "Sportal.gr basket",
    "checked": 2,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-26",
@@ -673,6 +671,139 @@
   }
  ],
  "items": [
+  {
+   "id": "156b25fd4fab",
+   "url": "https://basketnews.com/news-261929-utah-jazz-provide-concerning-news-on-darryn-petersons-injury-recovery.html#utm_medium=rss&utm_content=news",
+   "title": "Darryn Peterson faces another setback as Jazz reveal latest injury update",
+   "site": "BasketNews.com",
+   "country": "",
+   "published": "2026-12-26",
+   "found": "2026-12-26",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Or a 50€ PS Store card or a jersey of your choice!",
+    "or a 50€ PS Store card or a jersey!"
+   ],
+   "amounts": [
+    "50€"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "2f05caef298b",
+   "url": "https://www.gazzetta.gr/basketball/euroleague/2598334/olympiakos-panathinaikos-se-trohia-back-back-kai-o-zots-poy-krataei",
+   "title": "Ολυμπιακός, Παναθηναϊκός: Σε τροχιά “back to back” και ο «Ζοτς» που κρατάει χαμηλά τα… ντεσιμπέλ της κριτικής!",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-12-26",
+   "found": "2026-12-26",
+   "type": [
+    "Budget",
+    "Amount"
+   ],
+   "keywords": [
+    "budget",
+    "sum of money",
+    "εκατομμυρ"
+   ],
+   "snippets": [
+    "Λογικό με 63 εκατομμύρια (μικτά) budget!"
+   ],
+   "amounts": [
+    "63 εκατομμύρια"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Sporting Athens B.C.",
+     "country": "Greece",
+     "sheet": [
+      "99/00: budget 1,230,126 €"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "24c6f39e25ef",
+   "url": "https://sportime.gr/basket/skoti-pipen-gia-maikl-tzorntan-exi-protathlimata-mazi-alla-pote-fili?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+   "title": "Σκότι Πίπεν για Μάικλ Τζόρνταν: Έξι πρωταθλήματα μαζί, αλλά ποτέ φίλοι!",
+   "site": "Sportime",
+   "country": "Greece",
+   "published": "2026-12-26",
+   "found": "2026-12-26",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "δολαρι",
+    "εκατομμυρ"
+   ],
+   "snippets": [
+    "Ο Σκότι Πίπεν και ο Μάικλ Τζόρνταν δημιούργησαν μία από τις μεγαλύτερες δυναστείες στην ιστορία του NBA, όμως η σχέση τους εκτός παρκέ ήταν εντελώς διαφορετική από εκείνη που φαντάζονταν εκατομμύρια φίλαθλοι.",
+    "Την τελευταία κοινή τους σεζόν στο Σικάγο, ο Τζόρνταν εισέπραξε περίπου 33 εκατ.",
+    "δολάρια και ο Πίπεν μόλις 2,8 εκατ."
+   ],
+   "amounts": [
+    "33 εκατ",
+    "2,8 εκατ"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": true,
+   "in_sheet": false
+  },
+  {
+   "id": "730ca97e377a",
+   "url": "https://sportklub.rs/kosarka/turkey-tbl/dusan-alimpijevic-sest-pobeda-u-turskoj-muka-evroliga/",
+   "title": "Alimpijević se muči u Evroligi, ali ruši redom u Turskoj",
+   "site": "Sportklub",
+   "country": "Turkey",
+   "published": "2026-12-26",
+   "found": "2026-12-26",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "dec 2026 0 Euroleague 20.",
+    "dec 2026 0 Euroleague 18."
+   ],
+   "amounts": [
+    "0 Euroleague"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Besiktas J.K.",
+     "country": "Turkey",
+     "sheet": [
+      "99/00: budget 1,913,800 €",
+      "26/27: budget 30,000,000 €, salary budget 19,500,000 €",
+      "25/26: budget 15,000,000 €, salary budget 9,371,345 €",
+      "player rows: 26/27 (1), 25/26 (3), 24/25 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "841bd0a434dd",
    "url": "https://sportando.basketball/jordan-loyd-ad-atene-manca-solo-lannuncio-per-il-passaggio-allolympiacos/",
