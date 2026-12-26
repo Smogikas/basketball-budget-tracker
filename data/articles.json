@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-26T18:55+00:00",
+ "updated": "2026-12-26T19:54+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 4,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-26",
@@ -13,7 +13,7 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -22,17 +22,18 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 0,
-   "found": 0,
-   "error": "HTTP 403 for https://basketnews.com/news/rss",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://basketnews.com/news/rss"
+   "checked": 2,
+   "found": 1,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-26",
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Krepsinis.net",
-   "checked": 2,
-   "found": 0,
+   "checked": 3,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-26",
@@ -40,7 +41,7 @@
   },
   {
    "site": "15min 24sek",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -49,7 +50,7 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 4,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -67,6 +68,15 @@
   },
   {
    "site": "Sport5",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Basketfaul",
    "checked": 1,
    "found": 0,
    "error": "",
@@ -75,22 +85,13 @@
    "stop": "no older pages"
   },
   {
-   "site": "Basketfaul",
-   "checked": 0,
+   "site": "Basket Dergisi",
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-12-26",
+   "pages": 2,
+   "oldest": "2026-12-07",
    "stop": "reached articles checked before"
-  },
-  {
-   "site": "Basket Dergisi",
-   "checked": 0,
-   "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7f7cd80b2600>, 'C",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
   },
   {
    "site": "TrendBasket",
@@ -112,25 +113,25 @@
   },
   {
    "site": "Eurohoops GR",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-25",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops TR",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-25",
    "stop": "reached articles checked before"
   },
   {
    "site": "Athletiko",
-   "checked": 5,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -139,7 +140,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 3,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -149,7 +150,7 @@
   {
    "site": "Sport24",
    "checked": 2,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-26",
@@ -158,7 +159,7 @@
   {
    "site": "Gazzetta.gr",
    "checked": 2,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-25",
@@ -166,12 +167,12 @@
   },
   {
    "site": "Telesport",
-   "checked": 0,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
-   "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "pages": 2,
+   "oldest": "2026-12-25",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Mozzart Sport",
@@ -184,12 +185,12 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "pages": 2,
+   "oldest": "2026-12-24",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Encestando",
@@ -238,12 +239,14 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "pages": 2,
+   "oldest": "2026-12-26",
+   "stop": "reached articles checked before",
+   "skipped_gambling": 1,
+   "skipped_nba": 1
   },
   {
    "site": "Basket.zoznam.sk",
@@ -274,11 +277,11 @@
   },
   {
    "site": "Basketball.hr",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-12-26",
+   "pages": 1,
+   "oldest": "",
    "stop": "reached articles checked before"
   },
   {
@@ -292,12 +295,12 @@
   },
   {
    "site": "SportoweFakty",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Sporx",
@@ -328,10 +331,10 @@
   },
   {
    "site": "Gigantes",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-25",
    "stop": "reached articles checked before"
   },
@@ -402,10 +405,10 @@
    "site": "MaxiBasket",
    "checked": 0,
    "found": 0,
-   "error": "HTTP 503 for https://maxibasket.fr/feed/",
-   "pages": 0,
-   "oldest": "",
-   "stop": "site asked to slow down on page 1 (continues next run)"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-11-30",
+   "stop": "reached start date"
   },
   {
    "site": "Cronica Vasca",
@@ -440,13 +443,13 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-22",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-21",
+   "stop": "reached start date"
   },
   {
    "site": "ONE",
-   "checked": 8,
-   "found": 2,
+   "checked": 3,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-07",
@@ -474,10 +477,10 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7f7cd81744d0>, 'Conn",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-15",
+   "stop": "reached start date"
   },
   {
    "site": "Sportime",
@@ -490,26 +493,26 @@
   },
   {
    "site": "ICE sport business",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-26",
+   "stop": "no older pages"
   },
   {
    "site": "Jauns.lv sports",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='jauns.lv', port=443) at 0x7f7cd8768fe0>, 'Connection to jauns.",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-26",
+   "stop": "no older pages"
   },
   {
    "site": "TV3 sportas",
-   "checked": 4,
-   "found": 1,
+   "checked": 2,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
@@ -517,11 +520,11 @@
   },
   {
    "site": "Delfi krepšinis",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-24",
+   "oldest": "2026-12-25",
    "stop": "no older pages"
   },
   {
@@ -548,7 +551,7 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-24",
+   "oldest": "2026-12-25",
    "stop": "no older pages"
   },
   {
@@ -562,7 +565,7 @@
   },
   {
    "site": "Diario Sur Unicaja",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -571,25 +574,25 @@
   },
   {
    "site": "Malaga Hoy Unicaja",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Backdoor Podcast",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='backdoorpodcast.com', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='backdoorpodcast.com', port=443): Failed to establi",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='backdoorpodcast.com', port=443): Max retries exceeded "
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-26",
+   "stop": "no older pages"
   },
   {
    "site": "Bolognabasket",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -600,14 +603,14 @@
    "site": "Sport e Finanza",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='www.sportefinanza.it', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.sportefinanza.it', port=443) at 0x7f7cd82b79",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='www.sportefinanza.it', port=443): Max retries exceeded"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-24",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Kurir košarka",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -616,8 +619,8 @@
   },
   {
    "site": "Telegraf sport",
-   "checked": 4,
-   "found": 1,
+   "checked": 3,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-26",
@@ -625,7 +628,7 @@
   },
   {
    "site": "Sportklub",
-   "checked": 4,
+   "checked": 7,
    "found": 1,
    "error": "",
    "pages": 1,
@@ -634,7 +637,7 @@
   },
   {
    "site": "Vijesti sport",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -652,7 +655,7 @@
   },
   {
    "site": "Sportal.gr basket",
-   "checked": 3,
+   "checked": 2,
    "found": 1,
    "error": "",
    "pages": 1,
@@ -670,6 +673,297 @@
   }
  ],
  "items": [
+  {
+   "id": "841bd0a434dd",
+   "url": "https://sportando.basketball/jordan-loyd-ad-atene-manca-solo-lannuncio-per-il-passaggio-allolympiacos/",
+   "title": "Jordan Loyd ad Atene, manca solo l'annuncio per il passaggio all'Olympiacos - Sportando",
+   "site": "Sportando",
+   "country": "Turkey",
+   "published": "2026-12-26",
+   "found": "2026-12-26",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "dollar"
+   ],
+   "snippets": [
+    "L’intesa tra Reds e Anadolu Efes sarebbe stata raggiunta sulla base di circa 500.000 dollari, con il team turco che avrebbe inizialmente richiesto una cifra superiore."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Anadolu Efes S.K.",
+     "country": "Turkey",
+     "sheet": [
+      "97/98: budget 9,100,000 €",
+      "26/27: row exists, no amounts",
+      "25/26: budget 46,000,000 €, salary budget 31,000,000 €",
+      "player rows: 99/00 (1), 98/99 (1), 97/98 (4)"
+     ]
+    },
+    {
+     "name": "Olympiacos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "96/97: budget 10,013,351 €",
+      "26/27: budget 48,000,000 €, salary budget 35,060,000 €",
+      "25/26: budget 44,000,000 €, salary budget 32,600,000 €",
+      "player rows: 99/00 (4), 98/99 (9), 97/98 (1)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Jordan Loyd",
+     "sheet": [
+      "24/25 Maccabi Tel Aviv: 1,104,000 €",
+      "24/25 AS Monaco Basket: 920,000 €",
+      "23/24 AS Monaco Basket: 1,200,000 €",
+      "22/23 AS Monaco Basket: 1,100,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "aebcac48be77",
+   "url": "https://basketnews.com/news-261928-maccabi-tel-aviv-reportedly-at-risk-of-another-star-departure.html#utm_medium=rss&utm_content=news",
+   "title": "Maccabi Tel Aviv star's future in doubt after agent's brutal statement",
+   "site": "BasketNews.com",
+   "country": "Israel",
+   "published": "2026-12-26",
+   "found": "2026-12-26",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "In 15 EuroLeague appearances this season, Leaf has averaged just over 10 minutes on the floor, tallying 3.6 points, 2.1 rebounds, and 0.5 assists per game.",
+    "So far, he has played only 13 EuroLeague games for the Tel Aviv club, averaging 7.2 points, 3.0 rebounds, and 1.5 assists."
+   ],
+   "amounts": [
+    "15 EuroLeague",
+    "13 EuroLeague"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Hapoel Tel Aviv",
+     "country": "Israel",
+     "sheet": [
+      "26/27: budget 70,000,000 €, salary budget 43,700,000 €",
+      "25/26: budget 49,400,000 €, salary budget 31,400,000 €",
+      "24/25: budget 25,000,000 €, salary budget 15,700,000 €",
+      "player rows: 28/29 (2), 27/28 (4), 26/27 (24)"
+     ]
+    },
+    {
+     "name": "Maccabi Tel Aviv",
+     "country": "Israel",
+     "sheet": [
+      "26/27: budget 44,602,070 €, salary budget 25,400,000 €",
+      "25/26: budget 26,000,000 €, salary budget 14,600,000 €",
+      "24/25: budget 19,000,000 €, salary budget 11,800,000 €",
+      "player rows: 97/98 (5), 28/29 (1), 27/28 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "209b33ca06d0",
+   "url": "https://www.krepsinis.net/naujiena/apie-gimusi-sunu-prabiles-m-jogela-dabar-suprantu-kad-yra-svarbesniu-dalyku-uz-krepsini/355490",
+   "title": "Apie gimusį sūnų prabilęs M.Jogėla: dabar suprantu, kad yra svarbesnių dalykų už krepšinį | Krepsinis.net",
+   "site": "Krepsinis.net",
+   "country": "Lithuania",
+   "published": "2026-12-26",
+   "found": "2026-12-26",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "tukstan"
+   ],
+   "snippets": [
+    "Į šventines rungtynes „Rytas“ kviečia susiburti tūkstančius šeimų, kurių arenoje lauks ne tik intriguojanti krepšinio dvikova, bet ir kalėdinės pramogos bei įvairūs žaidimai."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Rytas Vilnius",
+     "country": "Lithuania",
+     "sheet": [
+      "26/27: budget 10,535,000 €, salary budget 5,320,000 €",
+      "25/26: budget 7,078,706 €, salary budget 3,601,701 €",
+      "24/25: budget 5,908,327 €, salary budget 2,952,200 €",
+      "player rows: 98/99 (1), 28/29 (1), 27/28 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "283bb1423e96",
+   "url": "https://www.eurohoops.net/el/euroleague-el-2/2055740/tzorntan-loint-eftase-athina-gia-ton-olimpiako/",
+   "title": "Τζόρνταν Λόιντ: Έφτασε Αθήνα για τον Ολυμπιακό",
+   "site": "Eurohoops GR",
+   "country": "Greece",
+   "published": "2026-12-26",
+   "found": "2026-12-26",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "ευρω"
+   ],
+   "snippets": [
+    "1,5+1 δηλαδή), ενώ το “ buy out” που θα εισπράξει η Αναντολού Εφές είναι στις 500.000 Ευρώ."
+   ],
+   "amounts": [
+    "500.000 Ευρώ"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "8f17491f332b",
+   "url": "https://telesport.rs/2026/12/26/dzons-ostaje-u-zvezdi-ali-ce-biti-kaparisan-za-narednu-sezonu/",
+   "title": "Džons ostaje u Zvezdi, ali će biti kaparisan za narednu sezonu? - Telesport",
+   "site": "Telesport",
+   "country": "Serbia",
+   "published": "2026-12-26",
+   "found": "2026-12-26",
+   "type": [
+    "Budget",
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "budzet",
+    "evra",
+    "milion",
+    "plata",
+    "ugovor"
+   ],
+   "snippets": [
+    "Očekuje se da solunski crno-beli budu siguran učesnik Evrolige naredne sezone, samim tim i povećanje budžeta.",
+    "O tome svedoče i Karmasovi navodi da će Džonsu biti ponuđen trogodišnji ugovor vredan devet miliona evra.",
+    "Tri miliona evra po sezoni je plata kojom PAOK namerava da privoli Džonsa u svoje redove."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 98/99 (1), 26/27 (7), 25/26 (7)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "abda741fffae",
+   "url": "https://sportklub.rs/kosarka/aba-league/kk-buducnost-kk-fmp-aba-liga-andrej-zakelj/",
+   "title": "Budućnost od minus 17 do plus 21 protiv FMP Železnika!",
+   "site": "Sportklub",
+   "country": "Montenegro",
+   "published": "2026-12-26",
+   "found": "2026-12-26",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "ABA liga 18:09 54 ABA liga 18:37 1 Euroleague 17:12 8"
+   ],
+   "amounts": [
+    "1 Euroleague"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Buducnost",
+     "country": "Montenegro",
+     "sheet": [
+      "26/27: budget 7,000,000 €, salary budget 5,400,000 €",
+      "25/26: budget 5,670,000 €, salary budget 4,200,000 €",
+      "24/25: budget 5,200,000 €, salary budget 3,800,000 €",
+      "player rows: 25/26 (1), 24/25 (1), 19/20 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "5f6049663339",
+   "url": "https://www.sportal.gr/basket/article/olympiakos-panathinaikos-mpatzet-symbolaia-meta-ton-loint",
+   "title": "Ολυμπιακός - Παναθηναϊκός: Τα μπάτζετ μετά τον Λόιντ",
+   "site": "Sportal.gr basket",
+   "country": "Greece",
+   "published": "2026-12-26",
+   "found": "2026-12-26",
+   "type": [
+    "Budget",
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "απολαβ",
+    "εκατομμυρ",
+    "ευρω",
+    "μπατζετ",
+    "συμβολαι"
+   ],
+   "snippets": [
+    "Πώς διαμορφώνονται τα μπάτζετ Ολυμπιακού και Παναθηναϊκού μετά την απόκτηση του Τζόρνταν Λόιντ.",
+    "Αναλυτικά τα συμβόλαια και οι απολαβές των παικτών.",
+    "Πόσο έχει ανέβει, όμως, το μπάτζετ των πρωταθλητών Ευρώπης και Ελλάδας μετά και την τελευταία τους μεταγραφική κίνηση και πόσο απέχουν πλέον από τον Παναθηναϊκό AKTOR;"
+   ],
+   "amounts": [
+    "500.000 ευρώ",
+    "1,5 εκατ",
+    "23 εκατομμύρια",
+    "3,7 εκατ",
+    "33 εκατομμύρια",
+    "13,1 εκατομμύρια",
+    "4,5 εκατ",
+    "22,9 εκατομμύρια"
+   ],
+   "seasons": [
+    "27/28",
+    "26/27"
+   ],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "36deb3308b45",
    "url": "https://www.sport24.gr/basket/olimpiakos-o-tzorntan-loint-eftase-stin-athina-gia-tous-erithrolefkous/",
