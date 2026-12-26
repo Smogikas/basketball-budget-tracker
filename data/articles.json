@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-26T09:05+00:00",
+ "updated": "2026-12-26T09:53+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 4,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -27,17 +27,16 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-12-25",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "no older pages"
   },
   {
    "site": "Krepsinis.net",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "15min 24sek",
@@ -50,7 +49,7 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 7,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -77,20 +76,20 @@
   },
   {
    "site": "Basketfaul",
+   "checked": 1,
+   "found": 1,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-25",
+   "stop": "no older pages"
+  },
+  {
+   "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-25",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Basket Dergisi",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-07",
+   "oldest": "2026-12-24",
    "stop": "reached articles checked before"
   },
   {
@@ -113,8 +112,8 @@
   },
   {
    "site": "Eurohoops GR",
-   "checked": 2,
-   "found": 1,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-25",
@@ -122,7 +121,7 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -131,8 +130,8 @@
   },
   {
    "site": "Athletiko",
-   "checked": 6,
-   "found": 0,
+   "checked": 3,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-25",
@@ -141,7 +140,7 @@
   {
    "site": "SDNA",
    "checked": 2,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-24",
@@ -149,6 +148,33 @@
   },
   {
    "site": "Sport24",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-26",
+   "stop": "no older pages"
+  },
+  {
+   "site": "Gazzetta.gr",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-24",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Telesport",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-25",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Mozzart Sport",
    "checked": 0,
    "found": 0,
    "error": "",
@@ -157,62 +183,36 @@
    "stop": "reached articles checked before"
   },
   {
-   "site": "Gazzetta.gr",
-   "checked": 1,
-   "found": 1,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-24",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Telesport",
-   "checked": 1,
-   "found": 1,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-24",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Mozzart Sport",
-   "checked": 2,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-26",
-   "stop": "no older pages"
-  },
-  {
    "site": "Meridian Sport",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-23",
    "stop": "reached articles checked before"
   },
   {
    "site": "Encestando",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-17",
+   "stop": "reached start date",
+   "skipped_nba": 1
+  },
+  {
+   "site": "Marca",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-16",
-   "stop": "reached start date"
-  },
-  {
-   "site": "Marca",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -239,13 +239,13 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 8,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-26",
    "stop": "reached articles checked before",
-   "skipped_gambling": 8
+   "skipped_gambling": 2
   },
   {
    "site": "Basket.zoznam.sk",
@@ -267,12 +267,12 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-26",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball.hr",
@@ -294,16 +294,16 @@
   },
   {
    "site": "SportoweFakty",
-   "checked": 2,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sporx",
-   "checked": 7,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -321,7 +321,7 @@
   },
   {
    "site": "El Correo",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -330,12 +330,13 @@
   },
   {
    "site": "Gigantes",
-   "checked": 0,
-   "found": 0,
+   "checked": 5,
+   "found": 1,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-24",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
    "site": "2Playbook ACB",
@@ -384,12 +385,12 @@
   },
   {
    "site": "Basket Europe",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-25",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Palco23",
@@ -429,12 +430,12 @@
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "LRT sportas",
@@ -442,12 +443,12 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-22",
+   "oldest": "2026-12-21",
    "stop": "reached articles checked before"
   },
   {
    "site": "ONE",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -456,11 +457,11 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-24",
+   "oldest": "2026-12-25",
    "stop": "no older pages"
   },
   {
@@ -510,13 +511,12 @@
   },
   {
    "site": "TV3 sportas",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "no older pages",
-   "skipped_nba": 2
+   "stop": "no older pages"
   },
   {
    "site": "Delfi krepšinis",
@@ -538,7 +538,7 @@
   },
   {
    "site": "ERR sport",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -547,12 +547,12 @@
   },
   {
    "site": "Postimees sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Solobasket",
@@ -583,7 +583,7 @@
   },
   {
    "site": "Backdoor Podcast",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -601,13 +601,12 @@
   },
   {
    "site": "Sport e Finanza",
-   "checked": 3,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "Kurir košarka",
@@ -615,12 +614,12 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-25",
+   "oldest": "2026-12-26",
    "stop": "no older pages"
   },
   {
    "site": "Telegraf sport",
-   "checked": 5,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -629,8 +628,8 @@
   },
   {
    "site": "Sportklub",
-   "checked": 4,
-   "found": 0,
+   "checked": 3,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-25",
@@ -638,7 +637,7 @@
   },
   {
    "site": "Vijesti sport",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -647,7 +646,7 @@
   },
   {
    "site": "Antena Zadar",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -656,13 +655,13 @@
   },
   {
    "site": "Sportal.gr basket",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-25",
    "stop": "no older pages",
-   "skipped_gambling": 2
+   "skipped_gambling": 1
   },
   {
    "site": "Interia koszykówka",
@@ -671,10 +670,220 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
-   "stop": "reached articles checked before"
+   "stop": "reached start date"
   }
  ],
  "items": [
+  {
+   "id": "ab6446613930",
+   "url": "https://basketfaul.com.tr/gundem/bogdanovic-kocu-udokayi-sasa-djordjevice-benzetti/",
+   "title": "Bogdanovic, Koçu Udoka'yı Sasa Djordjevic'e Benzetti - Basketfaul",
+   "site": "Basketfaul",
+   "country": "Turkey",
+   "published": "2026-12-26",
+   "found": "2026-12-26",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "dolar",
+    "milyon",
+    "sozlesme",
+    "sum of money"
+   ],
+   "snippets": [
+    "Sırp oyuncu geçtiğimiz yaz, serbest oyuncu döneminde EuroLeague takımlarından gelen teklifleri reddettiği iddia edildikten sonra Rockets ile bir yıllık, 3,5 milyon dolarlık bir sözleşme imzaladı."
+   ],
+   "amounts": [
+    "3,5 milyon"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Fenerbahce Istanbul",
+     "country": "Turkey",
+     "sheet": [
+      "98/99: budget 9,080,000 €",
+      "26/27: budget 47,700,000 €, salary budget 30,000,000 €",
+      "25/26: budget 39,800,000 €, salary budget 27,000,000 €",
+      "player rows: 27/28 (1), 26/27 (10), 25/26 (16)"
+     ]
+    },
+    {
+     "name": "Illawarra Hawks",
+     "country": "Australia",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 3,700,000 €, salary budget 1,732,994 €",
+      "24/25: budget 3,600,000 €, salary budget 1,695,651 €"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Bogdan Bogdanovič",
+     "sheet": [
+      "16/17 Fenerbahce Istanbul: 1,300,000 €",
+      "15/16 Fenerbahce Istanbul: 1,300,000 €"
+     ]
+    },
+    {
+     "name": "Željko Obradovič",
+     "sheet": [
+      "28/29 Panathinaikos B.C.: 4,000,000 €",
+      "27/28 Panathinaikos B.C.: 4,000,000 €",
+      "26/27 Panathinaikos B.C.: 4,000,000 €",
+      "24/25 KK Partizan: 2,174,600 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "e89834cddcf4",
+   "url": "https://www.athletiko.gr/imera-loint-gia-ton-olympiako-i-ora-afixis-ta-dedomena-tis-metagrafis-kai-i-synecheia-124853",
+   "title": "Ημέρα Λόιντ για τον Ολυμπιακό - Η ώρα άφιξης, τα δεδομένα της μεταγραφής και η... συνέχεια | Athletiko",
+   "site": "Athletiko",
+   "country": "Greece",
+   "published": "2026-12-26",
+   "found": "2026-12-26",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "δολαρι"
+   ],
+   "snippets": [
+    "Το συνολικό κόστος της μεταγραφής θα ξεπεράσει τα 2.000.000 δολάρια για τον Ολυμπιακό ."
+   ],
+   "amounts": [],
+   "seasons": [
+    "28/29",
+    "26/27"
+   ],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "89a1e6cf19bf",
+   "url": "https://meridiansport.rs/kosarka/nba/bogdanovic-udoka-lici-na-dordevica-razmisljao-sam-o-povratku-u-evropu-i-pre-deset-godina/",
+   "title": "Bogdanović: Udoka liči na Đorđevića, razmišljao sam o povratku u Evropu i pre deset godina",
+   "site": "Meridian Sport",
+   "country": "Serbia",
+   "published": "2026-12-26",
+   "found": "2026-12-26",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "dolar",
+    "milion",
+    "sum of money",
+    "ugovor"
+   ],
+   "snippets": [
+    "Prošlog leta srpski as je potpisao jednogodišnji ugovor sa Hjustonom vredan 3,5 miliona dolara, nakon što je odbio ponude evroligaških klubova."
+   ],
+   "amounts": [
+    "3,5 miliona"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Partizan",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 28,000,000 €, salary budget 18,000,000 €",
+      "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
+      "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
+      "player rows: 97/98 (1), 27/28 (3), 26/27 (8)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Bogdan Bogdanovič",
+     "sheet": [
+      "16/17 Fenerbahce Istanbul: 1,300,000 €",
+      "15/16 Fenerbahce Istanbul: 1,300,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "c3943b1f9fd4",
+   "url": "https://www.gigantes.com/euroliga/estrellas-euroliga-fracasan-nba-maxime-lefevre/",
+   "title": "Por qué las estrellas de la Euroliga fracasan en la NBA: La explicación de Maxime Lefèvre, entrenador del Paris Basketball",
+   "site": "Gigantes",
+   "country": "France",
+   "published": "2026-12-26",
+   "found": "2026-12-26",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euro"
+   ],
+   "snippets": [
+    "El entrenador del Paris Basketball , con siete años de experiencia en el cuerpo técnico de los Minnesota Timberwolves, ha explicado en Euro Insiders por qué muchas estrellas de la Euroliga no tienen experiencias fructíferas en la NBA."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Paris Basketball",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 30,858,000 €, salary budget 8,177,000 €",
+      "25/26: budget 28,883,000 €, salary budget 7,970,000 €",
+      "24/25: budget 18,885,000 €, salary budget 5,625,000 €",
+      "player rows: 26/27 (17), 25/26 (17), 24/25 (16)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Maxime Lefevre",
+     "sheet": [
+      "26/27 Paris Basketball: 300,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "31aaf4c2691c",
+   "url": "https://sportklub.rs/kosarka/nba/luka-doncic-pokloni-za-zaposlene-u-areni-bozic-170000-dolara/",
+   "title": "Dončić oduševio zaposlene u Crypto.com Areni božićnim poklonima",
+   "site": "Sportklub",
+   "country": "Serbia",
+   "published": "2026-12-26",
+   "found": "2026-12-26",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "dolar"
+   ],
+   "snippets": [
+    "Dončić zaposlenima u dvorani poklonio vaučere u vrednosti od 170.000 dolara",
+    "Svi zaposleni u dvorani Lejkersa, njih oko 1.700, dobili su od Luke Dončića vaučere u vrednosti od 100 dolara."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "0d274002f1cb",
    "url": "https://www.eurohoops.net/el/euroleague-el-2/2055572/loint-enas-tzorntan-me-poloniko-diavatirio-ke-dachtilidi-protathliti-nba/",
