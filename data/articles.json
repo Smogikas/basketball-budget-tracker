@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T04:09+00:00",
+ "updated": "2026-12-26T05:08+00:00",
  "warnings": [],
  "run": [
   {
@@ -13,12 +13,12 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "BasketNews.com",
@@ -31,12 +31,12 @@
   },
   {
    "site": "Krepsinis.net",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "15min 24sek",
@@ -139,10 +139,10 @@
   },
   {
    "site": "SDNA",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-24",
    "stop": "reached articles checked before"
   },
@@ -225,16 +225,16 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-12-20",
-   "stop": "reached articles checked before"
+   "stop": "reached start date"
   },
   {
    "site": "Bild Basketball",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basketball Sphere",
@@ -409,8 +409,8 @@
   },
   {
    "site": "Cronica Vasca",
-   "checked": 1,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-08-30",
@@ -454,12 +454,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Lucentum Blogging",
@@ -508,12 +508,13 @@
   },
   {
    "site": "TV3 sportas",
-   "checked": 0,
-   "found": 0,
+   "checked": 5,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "reached articles checked before"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Delfi krepšinis",
@@ -553,12 +554,13 @@
   },
   {
    "site": "Solobasket",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-25",
-   "stop": "reached articles checked before"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Diario Sur Unicaja",
@@ -620,7 +622,7 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-25",
+   "oldest": "2026-12-26",
    "stop": "reached articles checked before"
   },
   {
@@ -670,6 +672,30 @@
   }
  ],
  "items": [
+  {
+   "id": "e69fdf79face",
+   "url": "https://www.tv3.lt/naujiena/sportas/i-los-andzela-sugrizes-jamesas-iveike-buvusia-komanda-n1579933",
+   "title": "Į Los Andželą sugrįžęs Jamesas įveikė buvusią komandą",
+   "site": "TV3 sportas",
+   "country": "Lithuania",
+   "published": "2026-12-26",
+   "found": "2026-12-26",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "doleri"
+   ],
+   "snippets": [
+    "Nors slovėnas per Kalėdas rungtyniauti negalėjo, jis pasirūpino maždaug 1700 arenoje per šventes dirbusių darbuotojų – kiekvienam įteikė 100 JAV dolerių vertės dovanų kuponą ir padėkos laiškelį."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "efb3f16ec901",
    "url": "https://cronicavasca.elespanol.com/deportes/20261226/equipo-futbol-croata-dinero-generado-baskonia-temporada/1003742823278_0.html",
