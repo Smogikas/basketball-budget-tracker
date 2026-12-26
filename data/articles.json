@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T05:08+00:00",
+ "updated": "2026-12-26T06:08+00:00",
  "warnings": [],
  "run": [
   {
@@ -13,7 +13,7 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -22,21 +22,21 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-25",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Krepsinis.net",
    "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-24",
+   "oldest": "2026-12-25",
    "stop": "no older pages"
+  },
+  {
+   "site": "Krepsinis.net",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-24",
+   "stop": "reached articles checked before"
   },
   {
    "site": "15min 24sek",
@@ -103,11 +103,11 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-12-23",
+   "pages": 2,
+   "oldest": "2026-12-24",
    "stop": "reached articles checked before"
   },
   {
@@ -121,19 +121,20 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-24",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
    "site": "Athletiko",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-25",
    "stop": "reached articles checked before"
   },
@@ -175,12 +176,12 @@
   },
   {
    "site": "Mozzart Sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-26",
+   "stop": "no older pages"
   },
   {
    "site": "Meridian Sport",
@@ -193,7 +194,7 @@
   },
   {
    "site": "Encestando",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -211,7 +212,7 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -229,7 +230,7 @@
   },
   {
    "site": "Bild Basketball",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -283,10 +284,10 @@
   },
   {
    "site": "Z Krainy NBA",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-23",
    "stop": "reached articles checked before"
   },
@@ -310,12 +311,12 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-26",
+   "stop": "no older pages"
   },
   {
    "site": "El Correo",
@@ -382,12 +383,12 @@
   },
   {
    "site": "Basket Europe",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Palco23",
@@ -427,12 +428,12 @@
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "LRT sportas",
@@ -445,7 +446,7 @@
   },
   {
    "site": "ONE",
-   "checked": 3,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -454,7 +455,7 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -501,20 +502,19 @@
    "site": "Jauns.lv sports",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-25",
-   "stop": "reached articles checked before"
+   "error": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='jauns.lv', port=443) at 0x7f4fde6d5940>, 'Connection to jauns.",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /"
   },
   {
    "site": "TV3 sportas",
-   "checked": 5,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "Delfi krepšinis",
@@ -559,8 +559,7 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-12-25",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "no older pages"
   },
   {
    "site": "Diario Sur Unicaja",
@@ -573,12 +572,12 @@
   },
   {
    "site": "Malaga Hoy Unicaja",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Backdoor Podcast",
@@ -609,30 +608,30 @@
   },
   {
    "site": "Kurir košarka",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-25",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Telegraf sport",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-26",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Sportklub",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-25",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Vijesti sport",
@@ -672,6 +671,55 @@
   }
  ],
  "items": [
+  {
+   "id": "2204482aadb5",
+   "url": "https://www.basketeurope.com/euroleague-un-contrat-tv-record-en-grece/",
+   "title": "Euroleague : Un contrat TV record en Grèce",
+   "site": "Basket Europe",
+   "country": "Greece",
+   "published": "2026-12-26",
+   "found": "2026-12-26",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "contrat",
+    "euros",
+    "million",
+    "sum of money"
+   ],
+   "snippets": [
+    "Selon les médias grecs, l'Olympiakos et le Panathinaïkos pourraient ainsi percevoir près de 15 millions d'euros par an grâce au nouveau contrat, si la répartition actuelle est maintenue.",
+    "L'Euroleague n'a pas divulgué le montant, mais la presse grecque l'estime à environ 240 millions d'euros pour cinq ans.",
+    "Ce chiffre est trois fois supérieur au montant que paye Nova, la plateforme de télévision payante d'United Media qui détient les droits jusqu'à la fin de la saison 2027-2028, pour entre 14 et 15 millions d'euros par an."
+   ],
+   "amounts": [
+    "240 millions",
+    "15 millions",
+    "200 millions"
+   ],
+   "seasons": [
+    "28/29",
+    "32/33",
+    "27/28"
+   ],
+   "teams": [
+    {
+     "name": "Panathinaikos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "99/00: salary budget 9,225,943 €",
+      "98/99: budget 10,114,389 €",
+      "96/97: budget 10,013,351 €",
+      "player rows: 99/00 (14), 98/99 (6), 97/98 (2)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "e69fdf79face",
    "url": "https://www.tv3.lt/naujiena/sportas/i-los-andzela-sugrizes-jamesas-iveike-buvusia-komanda-n1579933",
