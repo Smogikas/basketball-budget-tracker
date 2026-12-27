@@ -1,51 +1,52 @@
 {
- "updated": "2026-12-27T11:39+00:00",
+ "updated": "2026-12-27T12:39+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-27",
    "stop": "reached articles checked before"
   },
   {
    "site": "BasketNews.lt",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-26",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "BasketNews.com",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-27",
-   "stop": "reached articles checked before"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Krepsinis.net",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-26",
-   "stop": "no older pages"
-  },
-  {
-   "site": "15min 24sek",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-25",
+   "oldest": "2026-12-26",
    "stop": "reached articles checked before"
+  },
+  {
+   "site": "15min 24sek",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-25",
+   "stop": "no older pages"
   },
   {
    "site": "PianetaBasket",
@@ -85,11 +86,11 @@
   },
   {
    "site": "Basket Dergisi",
-   "checked": 4,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-12-07",
+   "pages": 1,
+   "oldest": "2026-12-26",
    "stop": "reached articles checked before"
   },
   {
@@ -103,16 +104,16 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-25",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -122,15 +123,6 @@
   {
    "site": "Eurohoops TR",
    "checked": 2,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-26",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Athletiko",
-   "checked": 5,
    "found": 1,
    "error": "",
    "pages": 2,
@@ -138,17 +130,26 @@
    "stop": "reached articles checked before"
   },
   {
-   "site": "SDNA",
-   "checked": 4,
-   "found": 0,
+   "site": "Athletiko",
+   "checked": 6,
+   "found": 1,
    "error": "",
    "pages": 2,
-   "oldest": "2026-12-25",
+   "oldest": "2026-12-27",
    "stop": "reached articles checked before"
   },
   {
+   "site": "SDNA",
+   "checked": 0,
+   "found": 0,
+   "error": "HTTP 403 for https://www.sdna.gr/googlenews.xml",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTP 403 for https://www.sdna.gr/googlenews.xml"
+  },
+  {
    "site": "Sport24",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -157,7 +158,7 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -175,12 +176,12 @@
   },
   {
    "site": "Mozzart Sport",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-27",
+   "stop": "no older pages"
   },
   {
    "site": "Meridian Sport",
@@ -211,7 +212,7 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -238,13 +239,12 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 6,
-   "found": 1,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-27",
-   "stop": "reached articles checked before",
-   "skipped_gambling": 4
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket.zoznam.sk",
@@ -275,11 +275,11 @@
   },
   {
    "site": "Basketball.hr",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "",
+   "pages": 2,
+   "oldest": "2026-12-27",
    "stop": "reached articles checked before"
   },
   {
@@ -293,16 +293,16 @@
   },
   {
    "site": "SportoweFakty",
-   "checked": 2,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sporx",
-   "checked": 10,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -311,8 +311,8 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 1,
-   "found": 0,
+   "checked": 3,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-27",
@@ -383,12 +383,12 @@
   },
   {
    "site": "Basket Europe",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-26",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Palco23",
@@ -419,7 +419,7 @@
   },
   {
    "site": "Cronica Global Palco",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -429,7 +429,7 @@
   {
    "site": "Real Olimpia Milano",
    "checked": 1,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-26",
@@ -437,16 +437,16 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "ONE",
-   "checked": 2,
+   "checked": 8,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -455,12 +455,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-25",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Lucentum Blogging",
@@ -500,30 +500,31 @@
   },
   {
    "site": "Jauns.lv sports",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-27",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "TV3 sportas",
-   "checked": 1,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "reached start date"
+   "stop": "no older pages",
+   "skipped_nba": 2
   },
   {
    "site": "Delfi krepšinis",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-25",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketbolazinas",
@@ -536,7 +537,7 @@
   },
   {
    "site": "ERR sport",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -546,7 +547,7 @@
   {
    "site": "Postimees sport",
    "checked": 1,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-25",
@@ -581,8 +582,8 @@
   },
   {
    "site": "Backdoor Podcast",
-   "checked": 4,
-   "found": 1,
+   "checked": 2,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-26",
@@ -592,24 +593,24 @@
    "site": "Bolognabasket",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-21",
-   "stop": "reached start date"
+   "error": "HTTP 503 for https://www.bolognabasket.org/feed",
+   "pages": 0,
+   "oldest": "",
+   "stop": "site asked to slow down on page 1 (continues next run)"
   },
   {
    "site": "Sport e Finanza",
-   "checked": 6,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-26",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Kurir košarka",
-   "checked": 1,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-27",
@@ -617,7 +618,7 @@
   },
   {
    "site": "Telegraf sport",
-   "checked": 9,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -626,8 +627,8 @@
   },
   {
    "site": "Sportklub",
-   "checked": 2,
-   "found": 0,
+   "checked": 5,
+   "found": 2,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-26",
@@ -648,12 +649,12 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-26",
+   "oldest": "2026-12-27",
    "stop": "no older pages"
   },
   {
    "site": "Sportal.gr basket",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -671,6 +672,315 @@
   }
  ],
  "items": [
+  {
+   "id": "7b7dec47fb82",
+   "url": "https://www.eurohoops.net/tr/nba-news-tr/2055920/draymond-green-yanitladi-emeklilik-dusuncesi-var-mi/",
+   "title": "Draymond Green Yanıtladı: Emeklilik Düşüncesi Var mı?",
+   "site": "Eurohoops TR",
+   "country": "Turkey",
+   "published": "2026-12-27",
+   "found": "2026-12-27",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "degerinde",
+    "dolar",
+    "milyon",
+    "sum of money"
+   ],
+   "snippets": [
+    "Ancak bu hamle büyük bir transferle sonuçlanmadı ve Green’e bir yıllık, 27.7 milyon dolar değerinde yeniden imza atma fırsatı doğdu.",
+    "2026 yazında, Golden State Warriors ’ın serbest oyuncu hamlelerine yardımcı olabilmek adına 27.5 milyon dolarlık oyuncu opsiyonunu reddetmişti."
+   ],
+   "amounts": [
+    "27.5 milyon",
+    "27.7 milyon"
+   ],
+   "seasons": [
+    "15/16"
+   ],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "40d189edf061",
+   "url": "https://www.athletiko.gr/o-star-toy-nba-poy-echei-perissoteroys-ai-agents-apo-pontoys-ana-agona-124988",
+   "title": "Ο σταρ του NBA που έχει περισσότερους AI agents από πόντους ανά αγώνα | Athletiko",
+   "site": "Athletiko",
+   "country": "Greece",
+   "published": "2026-12-27",
+   "found": "2026-12-27",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "εκατομμυρ"
+   ],
+   "snippets": [
+    "Αρκετοί εκατομμυριούχοι σούπερ σταρ του πρωταθλήματος έχουν επενδύσει χρήματα σε εταιρείες του κλάδου, αλλά ο Κάιλ Κούζμα επέλεξε να εκμεταλλευτεί διαφορετικά τη νέα τεχνολογία."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": true,
+   "in_sheet": false
+  },
+  {
+   "id": "242c5d16b2f3",
+   "url": "https://www.mozzartsport.com/kosarka/vesti/otkucavaju-poslednji-sati-za-promene-u-evroligi-veciti-zatvorili-sva-vrata/562273",
+   "title": "Otkucavaju poslednji sati za promene u Evroligi: Večiti zatvorili sva vrata | Mozzart Sport",
+   "site": "Mozzart Sport",
+   "country": "Serbia",
+   "published": "2026-12-27",
+   "found": "2026-12-27",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "evra",
+    "sum of money"
+   ],
+   "snippets": [
+    "Jedini koji je napustio redove večitih rivala u ovom talasu jeste Džered Batler , koji je crveno-beli dres zamenio opremom Hapoela u transferu vrednom čak 1.000.000 evra."
+   ],
+   "amounts": [
+    "1.000.000 evra"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 98/99 (1), 26/27 (7), 25/26 (7)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "1c39312bb05a",
+   "url": "https://sports.walla.co.il/item/3880772",
+   "title": "בצרפת מרימים גבה: \"התקציבים המפלצתיים\" של הפועל ת\"א - וואלה ספורט",
+   "site": "Walla Sport",
+   "country": "Israel",
+   "published": "2026-12-27",
+   "found": "2026-12-27",
+   "type": [
+    "Budget",
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "יורו",
+    "מיליון",
+    "שכר",
+    "תקציב"
+   ],
+   "snippets": [
+    "בצרפת השוו את תקציב השיא של האדומים לזה של אימפריות היורוליג.",
+    "בצרפת הזכירו שחילופי המאמנים וצירופו של ג'ארד באטלר הקפיצו את תקציב האדומים לכ-77.5 מיליון יורו, הגבוה ביותר בתולדות הספורט הישראלי והיורוליג, והוסיפו: \"וייתכן שהמועדון הישראלי עדיין לא סיים את פעילותו בשוק ההעברות\".",
+    "בעוד הפועל תל אביב מוציאה יותר מ-48 מיליון יורו על שכר שחקניה, פנאתינייקוס מוציאה כ-34 מיליון יורו, ריאל מדריד כ-24 מיליון יורו וברצלונה ופנרבחצ'ה כ-18 מיליון יורו כל אחת."
+   ],
+   "amounts": [
+    "77.5 מיליון",
+    "48 מיליון",
+    "34 מיליון",
+    "24 מיליון",
+    "18 מיליון"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "6a7da965f3d2",
+   "url": "https://sport.postimees.ee/8607876/jouluvana-rolli-asunud-doncic-tegi-1700-inimesele-helde-kingituse",
+   "title": "Jõuluvana rolli asunud Doncic tegi 1700 inimesele helde kingituse",
+   "site": "Postimees sport",
+   "country": "Estonia",
+   "published": "2026-12-27",
+   "found": "2026-12-27",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "dollar"
+   ],
+   "snippets": [
+    "Kõik Lakersi ja Philadelphia 76ersi jõulupühal peetud kohtumisel ametis olnud Crypto.com Arena töötajad said Doncicilt 100 dollari väärtuses kinkekaardi ja tänukirja.",
+    "Ühtekokku jagas sloveen kingitusi ligikaudu 170 000 dollari eest."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "c6a1a194d191",
+   "url": "https://www.kurir.rs/sport/kosarka/evroliga/10204098/zeljko-drcelic-o-budzetu-zvezde-drzava-nam-daje-10-miliona-evra",
+   "title": "\"DRŽAVA DAJE 10.000.000 EVRA ZA BUDŽET ZVEZDE\" Željko Drčelić otkrio sve: Sami obezbeđujemo 19,5 miliona evra! Zvezda je jedna od najvećih vrednosti države",
+   "site": "Kurir košarka",
+   "country": "Serbia",
+   "published": "2026-12-27",
+   "found": "2026-12-27",
+   "type": [
+    "Budget",
+    "Amount"
+   ],
+   "keywords": [
+    "budzet",
+    "evra",
+    "milion",
+    "sum of money"
+   ],
+   "snippets": [
+    "Željko Drčelić otkriva kako Crvena zvezda obezbeđuje 19,5 miliona evra budžeta, dok država pokriva preostalih 10 miliona evra.",
+    "Čak i nagrada za osvojenu Evroligu od 2,4 miliona evra pokrila bi tek oko osam odsto našeg planiranog budžeta."
+   ],
+   "amounts": [
+    "10.000.000 EVRA",
+    "19,5 miliona",
+    "10 miliona",
+    "2,4 miliona"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 98/99 (1), 26/27 (7), 25/26 (7)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "8142a40300dc",
+   "url": "https://sportklub.rs/kosarka/euroleague/drcelic-otkrio-koliko-tacno-novca-zvezda-dobija-od-drzave/",
+   "title": "Drčelić otkrio koliko Zvezda dobija od države: Nije bacanje novca",
+   "site": "Sportklub",
+   "country": "Serbia",
+   "published": "2026-12-27",
+   "found": "2026-12-27",
+   "type": [
+    "Budget",
+    "Amount"
+   ],
+   "keywords": [
+    "budzet",
+    "evra",
+    "evro",
+    "milion",
+    "sum of money"
+   ],
+   "snippets": [
+    "Predsednik Košarkaškog kluba Crvena zvezda Željko Drčelić kaže da klub samostalno obezbeđuje dve trećine budžeta.",
+    "Predsednik Košarkaškog kluba Crvena zvezda Željko Drčelić kaže da klub samostalno obezbeđuje dve trećine budžeta.",
+    "Od 29,5 miliona evra, koliko je iznosio prvobitni plan budžeta za sezonu 2026/27, predvideli smo da klub sam obezbedi 19,5 miliona."
+   ],
+   "amounts": [
+    "29,5 miliona",
+    "19,5 miliona",
+    "10 miliona",
+    "5,35 miliona",
+    "2,4 miliona"
+   ],
+   "seasons": [
+    "26/27",
+    "25/26"
+   ],
+   "teams": [
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 98/99 (1), 26/27 (7), 25/26 (7)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "f60f8e1ea783",
+   "url": "https://sportklub.rs/vaterpolo/inicijativa-oduzimanje-nacionalnih-penzija-sapic-rebraca-gurovic-tomasevic-mandic-radjen/",
+   "title": "Inicijativa za oduzimanje nacionalnih penzija Šapiću, Rebrači...",
+   "site": "Sportklub",
+   "country": "Serbia",
+   "published": "2026-12-27",
+   "found": "2026-12-27",
+   "type": [
+    "Budget",
+    "Amount"
+   ],
+   "keywords": [
+    "budzet",
+    "evra",
+    "milion",
+    "sum of money"
+   ],
+   "snippets": [
+    "Gavrilović smatra da su pomenuti sportisti svojim ponašanjem i aktivnostima narušili ugled srpskog sporta i Republike Srbije, zbog čega bi trebalo preispitati njihovo pravo na doživotna mesečna primanja iz državnog budžeta, u javnosti poznatija kao nacionalne penzije.",
+    "Podnositeljka smatra da je višegodišnje neizmirivanje obaveza prema državi i drugim poveriocima, uz istovremeno primanje novca iz državnog budžeta, u suprotnosti sa vrednostima koje bi nosioci nacionalnih sportskih priznanja trebalo da predstavljaju.",
+    "Gavrilović se poziva na podatke Agencije za privredne registre, katastra nepokretnosti i medijske izveštaje, u kojima se pominju postupci naplate potraživanja u iznosima od 2,8 miliona i 650.000 evra, kao i neizmirene poreske obaveze."
+   ],
+   "amounts": [
+    "2,8 miliona",
+    "650.000 evra"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [
+    {
+     "name": "Dejan Tomaševič",
+     "sheet": [
+      "07/08 Panathinaikos B.C.: 600,000 €",
+      "06/07 Panathinaikos B.C.: 850,000 €",
+      "05/06 Panathinaikos B.C.: 700,000 €"
+     ]
+    },
+    {
+     "name": "Milan Gurovič",
+     "sheet": [
+      "07/08 Arka Gdynia: 760,000 €"
+     ]
+    },
+    {
+     "name": "Željko Rebrača",
+     "sheet": [
+      "99/00 Panathinaikos B.C.: 1,968,201 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "12ee34145572",
    "url": "https://www.athletiko.gr/o-loint-vrethike-sta-apodytiria-me-toys-neoys-toy-sympaiktes-prin-to-olympiakos-mykonos-video-124980",
