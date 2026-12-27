@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T01:49+00:00",
+ "updated": "2026-12-27T02:48+00:00",
  "warnings": [],
  "run": [
   {
@@ -22,12 +22,13 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 2,
-   "found": 1,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-26",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Krepsinis.net",
@@ -112,10 +113,10 @@
   },
   {
    "site": "Eurohoops GR",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-25",
    "stop": "reached articles checked before"
   },
@@ -139,10 +140,10 @@
   },
   {
    "site": "SDNA",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-25",
    "stop": "reached articles checked before"
   },
@@ -166,12 +167,12 @@
   },
   {
    "site": "Telesport",
-   "checked": 0,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
-   "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "pages": 2,
+   "oldest": "2026-12-26",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Mozzart Sport",
@@ -188,8 +189,8 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "oldest": "2026-12-24",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Encestando",
@@ -229,12 +230,12 @@
   },
   {
    "site": "Bild Basketball",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basketball Sphere",
@@ -242,8 +243,8 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "oldest": "2026-12-26",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket.zoznam.sk",
@@ -276,10 +277,10 @@
    "site": "Basketball.hr",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
+   "error": "HTTPSConnectionPool(host='basketball.hr', port=443): Read timed out. (read timeout=10)",
+   "pages": 0,
    "oldest": "",
-   "stop": "reached articles checked before"
+   "stop": "page 1 failed: HTTPSConnectionPool(host='basketball.hr', port=443): Read timed out. (read timeo"
   },
   {
    "site": "Z Krainy NBA",
@@ -474,10 +475,10 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7f27c8dfbc80>, 'Conn",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-15",
+   "stop": "reached start date"
   },
   {
    "site": "Sportime",
@@ -537,10 +538,10 @@
    "site": "ERR sport",
    "checked": 0,
    "found": 0,
-   "error": "HTTP 403 for https://sport.err.ee/rss",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://sport.err.ee/rss"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-23",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Postimees sport",
@@ -582,10 +583,10 @@
    "site": "Backdoor Podcast",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='backdoorpodcast.com', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='backdoorpodcast.com', port=443): Failed to establi",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='backdoorpodcast.com', port=443): Max retries exceeded "
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-26",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Bolognabasket",
@@ -607,21 +608,21 @@
   },
   {
    "site": "Kurir košarka",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-26",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Telegraf sport",
    "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-26",
    "stop": "no older pages"
+  },
+  {
+   "site": "Telegraf sport",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-26",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sportklub",
@@ -670,6 +671,37 @@
   }
  ],
  "items": [
+  {
+   "id": "b386f556d779",
+   "url": "https://telesport.rs/2026/12/27/panatinaikos-ceka-odgovor-na-sedmocifrenu-ponudu/",
+   "title": "Panatinaikos čeka odgovor na sedmocifrenu ponudu? - Telesport",
+   "site": "Telesport",
+   "country": "Serbia",
+   "published": "2026-12-27",
+   "found": "2026-12-27",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "evra",
+    "hiljad",
+    "milion",
+    "sum of money"
+   ],
+   "snippets": [
+    "Tada je iz zelenog dela grčke prestonice stigla ponuda od 400 hiljada evra.",
+    "Naime, Sifakis navodi da je u Bolonju poslata nova ponuda, od milion evra.",
+    "Dijara je njihov veliki adut i treba se razmisliti da li je milion evra vredno toga da se osakati tim koji potencijalno zaista može da ima sjajnu sezonu?"
+   ],
+   "amounts": [
+    "400 hiljada"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "55990fa38a86",
    "url": "https://basketnews.com/news-261934-michael-porter-jr-calls-out-brooklyn-nets-after-trade-decision.html#utm_medium=rss&utm_content=news",
