@@ -1,43 +1,42 @@
 {
- "updated": "2026-12-27T12:39+00:00",
+ "updated": "2026-12-27T13:38+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-27",
    "stop": "reached articles checked before"
   },
   {
    "site": "BasketNews.lt",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-26",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "BasketNews.com",
    "checked": 1,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-27",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "no older pages"
   },
   {
    "site": "Krepsinis.net",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-26",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "15min 24sek",
@@ -50,7 +49,7 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 2,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -68,7 +67,7 @@
   },
   {
    "site": "Sport5",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -88,10 +87,10 @@
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-26",
-   "stop": "reached articles checked before"
+   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7fc132c544a0>, 'C",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
   },
   {
    "site": "TrendBasket",
@@ -104,16 +103,16 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-25",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
-   "checked": 1,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -122,8 +121,8 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 2,
-   "found": 1,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-26",
@@ -131,8 +130,8 @@
   },
   {
    "site": "Athletiko",
-   "checked": 6,
-   "found": 1,
+   "checked": 16,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-27",
@@ -140,16 +139,16 @@
   },
   {
    "site": "SDNA",
-   "checked": 0,
+   "checked": 13,
    "found": 0,
-   "error": "HTTP 403 for https://www.sdna.gr/googlenews.xml",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://www.sdna.gr/googlenews.xml"
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-25",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sport24",
-   "checked": 2,
+   "checked": 9,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -158,7 +157,7 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 2,
+   "checked": 12,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -176,8 +175,8 @@
   },
   {
    "site": "Mozzart Sport",
-   "checked": 1,
-   "found": 1,
+   "checked": 3,
+   "found": 2,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-27",
@@ -185,8 +184,8 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 1,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-25",
@@ -203,7 +202,7 @@
   },
   {
    "site": "Marca",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -212,11 +211,11 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-20",
+   "oldest": "2026-12-21",
    "stop": "reached start date"
   },
   {
@@ -240,7 +239,7 @@
   {
    "site": "Basketball Sphere",
    "checked": 1,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-27",
@@ -275,11 +274,11 @@
   },
   {
    "site": "Basketball.hr",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-12-27",
+   "pages": 1,
+   "oldest": "",
    "stop": "reached articles checked before"
   },
   {
@@ -302,7 +301,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 6,
+   "checked": 8,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -311,8 +310,8 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 3,
-   "found": 1,
+   "checked": 4,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-27",
@@ -383,12 +382,12 @@
   },
   {
    "site": "Basket Europe",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-26",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Palco23",
@@ -437,20 +436,20 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "ONE",
-   "checked": 8,
-   "found": 0,
+   "checked": 9,
+   "found": 1,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-07",
+   "oldest": "2026-12-12",
    "stop": "no older pages"
   },
   {
@@ -459,7 +458,7 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-25",
+   "oldest": "2026-12-26",
    "stop": "no older pages"
   },
   {
@@ -475,14 +474,14 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-15",
-   "stop": "reached start date"
+   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7fc133640d70>, 'Conn",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
   },
   {
    "site": "Sportime",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -502,29 +501,29 @@
    "site": "Jauns.lv sports",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-27",
-   "stop": "reached articles checked before"
+   "error": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='jauns.lv', port=443) at 0x7fc130450380>, 'Connection to jauns.",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /"
   },
   {
    "site": "TV3 sportas",
-   "checked": 6,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
    "stop": "no older pages",
-   "skipped_nba": 2
+   "skipped_nba": 1
   },
   {
    "site": "Delfi krepšinis",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-25",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basketbolazinas",
@@ -537,17 +536,17 @@
   },
   {
    "site": "ERR sport",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-23",
-   "stop": "no older pages"
+   "error": "HTTP 403 for https://sport.err.ee/rss",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTP 403 for https://sport.err.ee/rss"
   },
   {
    "site": "Postimees sport",
    "checked": 1,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-25",
@@ -573,30 +572,30 @@
   },
   {
    "site": "Malaga Hoy Unicaja",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Backdoor Podcast",
    "checked": 2,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-26",
+   "oldest": "2026-12-27",
    "stop": "no older pages"
   },
   {
    "site": "Bolognabasket",
    "checked": 0,
    "found": 0,
-   "error": "HTTP 503 for https://www.bolognabasket.org/feed",
-   "pages": 0,
-   "oldest": "",
-   "stop": "site asked to slow down on page 1 (continues next run)"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-21",
+   "stop": "reached start date"
   },
   {
    "site": "Sport e Finanza",
@@ -609,17 +608,17 @@
   },
   {
    "site": "Kurir košarka",
-   "checked": 2,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-27",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Telegraf sport",
-   "checked": 2,
-   "found": 0,
+   "checked": 7,
+   "found": 2,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-27",
@@ -628,7 +627,7 @@
   {
    "site": "Sportklub",
    "checked": 5,
-   "found": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-26",
@@ -636,15 +635,6 @@
   },
   {
    "site": "Vijesti sport",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-27",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Antena Zadar",
    "checked": 2,
    "found": 0,
    "error": "",
@@ -653,12 +643,21 @@
    "stop": "no older pages"
   },
   {
-   "site": "Sportal.gr basket",
-   "checked": 1,
+   "site": "Antena Zadar",
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-27",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Sportal.gr basket",
+   "checked": 10,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-23",
    "stop": "no older pages"
   },
   {
@@ -672,6 +671,505 @@
   }
  ],
  "items": [
+  {
+   "id": "ba149fa24824",
+   "url": "https://basketnews.com/news-261949-crvena-zvezda-president-reveals-projected-budget-for-2026-27-season.html#utm_medium=rss&utm_content=news",
+   "title": "Crvena Zvezda president reveals projected budget for 2026-27 season",
+   "site": "BasketNews.com",
+   "country": "Serbia",
+   "published": "2026-12-27",
+   "found": "2026-12-27",
+   "type": [
+    "Budget",
+    "Amount"
+   ],
+   "keywords": [
+    "budget",
+    "million",
+    "sum of money"
+   ],
+   "snippets": [
+    "Crvena Zvezda Belgrade president Zeljko Drcelic recently appeared in an official team interview, where he talked about the budget and the team's roster situation.",
+    "Crvena Zvezda Belgrade president Zeljko Drcelic recently appeared in an official team interview , where he talked about the budget and the team's roster situation.",
+    "Of the €29.5 million that made up our original budget plan for the 2026-27 season, we projected that the club would generate €19.5 million independently."
+   ],
+   "amounts": [
+    "€29.5 million",
+    "€19.5 million",
+    "50€",
+    "€10 million"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 98/99 (1), 26/27 (7), 25/26 (7)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "eb02e4763a3d",
+   "url": "https://www.mozzartsport.com/kosarka/vesti/zvezda-razmislja-da-posalje-jednog-igraca-na-pozajmicu/562280",
+   "title": "Zvezda razmišlja da pošalje jednog igrača na pozajmicu | Mozzart Sport",
+   "site": "Mozzart Sport",
+   "country": "Serbia",
+   "published": "2026-12-27",
+   "found": "2026-12-27",
+   "type": [
+    "Budget",
+    "Amount"
+   ],
+   "keywords": [
+    "budzet",
+    "evra",
+    "milion",
+    "sum of money"
+   ],
+   "snippets": [
+    "Odgovarajući na kritike o radu sa domaćim talentima i mlađim kategorijama, izneo je podatke o budžetu i broju igrača koji su nastavili karijere u profesionalnoj i koledž košarci.",
+    "„Za četiri sezone više nego utrostručili smo ulaganja u mlađe kategorije, na 1,66 miliona evra godišnje."
+   ],
+   "amounts": [
+    "1,66 miliona"
+   ],
+   "seasons": [
+    "12/13",
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 98/99 (1), 26/27 (7), 25/26 (7)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "2a31673cb363",
+   "url": "https://www.mozzartsport.com/kosarka/vesti/drcelic-otkrio-sve-cifre-od-drzave-ove-sezone-ocekivali-smo-10000000-evra/562275",
+   "title": "Drčelić otkrio sve cifre: Od države ove sezone očekivali smo 10.000.000 evra | Mozzart Sport",
+   "site": "Mozzart Sport",
+   "country": "Serbia",
+   "published": "2026-12-27",
+   "found": "2026-12-27",
+   "type": [
+    "Budget",
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "budzet",
+    "evra",
+    "evro",
+    "milion",
+    "sum of money",
+    "zarade"
+   ],
+   "snippets": [
+    "Postoje, međutim, i dogovorene obaveze države prema nama, na osnovu kojih smo pravili budžet.",
+    "Na svaki evro direktne pomoći dolaze približno 53 centa obračunatih obaveza, u prevodu 53 odsto se vraća u državnu kasu” , objasnio je on, dodajući da se oko 3,5 miliona odnosi na zarade, od čega je 2,42 miliona porez na zarade, a 1,08 miliona doprinosi na teret zaposlenih i poslodavca, dok obrač…",
+    "Osvrćući se na česte komentare da je Zvezda „državni projekat”, Drčelić je izneo odnos sopstvenih prihoda i državne pomoći u prvobitnom planu budžeta, kao i skok prihoda od ulaznica i sponzora u poslednjih nekoliko godina."
+   ],
+   "amounts": [
+    "10.000.000 evra",
+    "3,2 miliona",
+    "5,35 miliona",
+    "3,5 miliona",
+    "2,42 miliona",
+    "1,08 miliona",
+    "1,84 miliona",
+    "29,5 miliona"
+   ],
+   "seasons": [
+    "25/26",
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 98/99 (1), 26/27 (7), 25/26 (7)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "7d2ed31b65dc",
+   "url": "https://meridiansport.rs/kosarka/veliki-intervju-zeljka-drcelica-ne-zelim-da-se-povlacim-sa-bojista-kada-nije-lako/",
+   "title": "Veliki intervju Željka Drčelića: Ne želim da se povlačim sa bojišta kada nije lako",
+   "site": "Meridian Sport",
+   "country": "Serbia",
+   "published": "2026-12-27",
+   "found": "2026-12-27",
+   "type": [
+    "Budget",
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "budzet",
+    "evra",
+    "evro",
+    "milion",
+    "sum of money",
+    "zarade"
+   ],
+   "snippets": [
+    "Postoje, međutim, i dogovorene obaveze države prema nama, na osnovu kojih smo pravili budžet.",
+    "Drčelić je izneo podatke o odnosu sopstvenih prihoda i državne pomoći u prvobitno planiranom budžetu za sezonu 2026/27.",
+    "Od 29,5 miliona evra, koliko je iznosio prvobitni plan budžeta za sezonu 2026/27, predvideli smo da klub sam obezbedi 19.5 miliona."
+   ],
+   "amounts": [
+    "3,2 miliona",
+    "29,5 miliona",
+    "19.5 miliona",
+    "10 miliona",
+    "600.000 evra",
+    "500.000 evra",
+    "5,35 miliona",
+    "3,5 miliona"
+   ],
+   "seasons": [
+    "26/27",
+    "25/26",
+    "12/13"
+   ],
+   "teams": [
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 98/99 (1), 26/27 (7), 25/26 (7)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "d89bbc633deb",
+   "url": "https://basketballsphere.com/en/crvena-zvezda-zeljko-drcelic-budget-butler-transfer-rumors/",
+   "title": "Crvena Zvezda president reveals budget, addresses transfer rumors",
+   "site": "Basketball Sphere",
+   "country": "Serbia",
+   "published": "2026-12-27",
+   "found": "2026-12-27",
+   "type": [
+    "Budget",
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "budget",
+    "million",
+    "salar",
+    "sum of money"
+   ],
+   "snippets": [
+    "Crvena Zvezda president Zeljko Drcelic reveals the club's budget, discusses state funding, Butler's transfer and rumors around the roster.",
+    "In a lengthy interview published on Crvena Zvezda’s official website, Zeljko Drcelic responded to those concerns, revealed the planned budget structure for the 2026/27 season and insisted that the club has settled all due obligations to its current players and coaching staff.",
+    "Drcelic reveals Crvena Zvezda’s budget and the share of state funding"
+   ],
+   "amounts": [
+    "€29.5 million",
+    "€19.5 million",
+    "€10 million",
+    "€600,000",
+    "€500,000"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 98/99 (1), 26/27 (7), 25/26 (7)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Jared Butler",
+     "sheet": [
+      "28/29 Hapoel Tel Aviv: 2,200,000 €",
+      "27/28 Hapoel Tel Aviv: 2,200,000 €",
+      "26/27 KK Crvena zvezda: 2,500,000 €",
+      "26/27 Hapoel Tel Aviv: 1,380,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "42c3305a0a35",
+   "url": "https://www.one.co.il/Article/542865.html?ref=rss",
+   "title": "סוכנו של ליף: טי ג'יי מבזבז את הזמן במכבי ת\"א",
+   "site": "ONE",
+   "country": "Israel",
+   "published": "2026-12-27",
+   "found": "2026-12-27",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "מיליון",
+    "שכר"
+   ],
+   "snippets": [
+    "”שכרגע הוא לא משוחרר, ונדבר אחרי הדרבי.",
+    "אתם מחזיקים שחקן ב-1.1 מיליון נטו, קחו את הכסף, תביאו שחקן צעיר."
+   ],
+   "amounts": [
+    "1.1 מיליון"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "d7f902986712",
+   "url": "https://www.delfi.lt/krepsinis/naujienos/vitorija-pagerbe-prie-rekordo-artejanti-sedekerski-120353432",
+   "title": "Vitorija pagerbė prie rekordo artėjantį Sedekerskį",
+   "site": "Delfi krepšinis",
+   "country": "Spain",
+   "published": "2026-12-27",
+   "found": "2026-12-27",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "tukstan"
+   ],
+   "snippets": [
+    "Nuo 2013 metų Ispanijos ekipai priklausantis puolėjas toliau artėja link klubo rekordininko Sergi Vidalio, kuris 2000-2009 metais „Baskonia“ atstovavo daugiau nei pusę tūkstančio kartų."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Saski Baskonia",
+     "country": "Spain",
+     "sheet": [
+      "26/27: budget 23,000,000 €, salary budget 13,370,338 €",
+      "25/26: budget 22,093,527 €, salary budget 12,000,000 €",
+      "24/25: budget 18,236,575 €, salary budget 11,300,000 €",
+      "player rows: 26/27 (1), 25/26 (2), 24/25 (3)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "0722f3a439b1",
+   "url": "https://backdoorpodcast.com/donte-divincenzo-rientro-record-infortunio/",
+   "title": "Donte DiVincenzo, rientro record a 244 giorni dalla rottura del tendine d’Achille",
+   "site": "Backdoor Podcast",
+   "country": "USA",
+   "published": "2026-12-27",
+   "found": "2026-12-27",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "contrat",
+    "dollar",
+    "milion",
+    "sum of money"
+   ],
+   "snippets": [
+    "L’infortunio gli è costato anche un potenziale rinnovo contrattuale da 95 milioni di dollari in quattro anni , ma lo ha fatto entrare in un club esclusivo e durissimo, ricevendo il supporto immediato di Jayson Tatum , Tyrese Haliburton e Damian Lillard ."
+   ],
+   "amounts": [
+    "95 milioni"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Denver Nuggets",
+     "country": "USA",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 26/27 (1), 08/09 (1)"
+     ]
+    },
+    {
+     "name": "San Martin de Corrientes",
+     "country": "Argentina",
+     "sheet": [
+      "16/17: budget 1,223,563 €"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "a89b9f8af299",
+   "url": "https://www.telegraf.rs/sport/kosarka/4459040-umro-adi-mujicic",
+   "title": "Umro Adi Mujičić",
+   "site": "Telegraf sport",
+   "country": "Serbia",
+   "published": "2026-12-27",
+   "found": "2026-12-27",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "evra",
+    "sum of money"
+   ],
+   "snippets": [
+    "Nekoliko meseci kasnije, u oktobru, obratio se javnosti putem Fejsbuka i zatražio pomoć za lečenje u Zagrebu, za koje je bilo potrebno 25.000 evra."
+   ],
+   "amounts": [
+    "25.000 evra"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "60d9cc520b22",
+   "url": "https://www.telegraf.rs/sport/evroliga-kosarka/veciti/4459023-drcelic-otkrio-koliki-novac-zvezda-dobija-od-drzave-progovorio-o-buducnosti-jednog-od-najboljih-igraca",
+   "title": "Drčelić otkrio koliki novac Zvezda dobija od države, progovorio o budućnosti jednog od najboljih igrača",
+   "site": "Telegraf sport",
+   "country": "Serbia",
+   "published": "2026-12-27",
+   "found": "2026-12-27",
+   "type": [
+    "Budget",
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "budzet",
+    "evra",
+    "milion",
+    "sum of money",
+    "zarade"
+   ],
+   "snippets": [
+    "Koliki deo budžeta klub obezbeđuje sam?",
+    "Od 29,5 miliona evra, koliko je iznosio prvobitni plan budžeta za sezonu 2026/27, predvideli smo da klub sam obezbedi 19.5 miliona.",
+    "To su planski iznosi, pa ih ne treba čitati kao izvod sa računa, a u međuvremenu se desila i korekcija planiranog odnosno projektovanog budžeta koji je redukovan."
+   ],
+   "amounts": [
+    "29,5 miliona",
+    "19.5 miliona",
+    "10 miliona",
+    "600.000 evra",
+    "500.000 evra"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 98/99 (1), 26/27 (7), 25/26 (7)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "208a846e2ca0",
+   "url": "https://sportklub.rs/kosarka/euroleague/zeljko-drcelic-crvena-zvezda-batler-dzons-koloko-transferi/",
+   "title": "Evo zašto je Džered Batler otišao iz Zvezde: Važno je i to...",
+   "site": "Sportklub",
+   "country": "Serbia",
+   "published": "2026-12-27",
+   "found": "2026-12-27",
+   "type": [
+    "Budget",
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "budzet",
+    "evra",
+    "sum of money",
+    "zarade"
+   ],
+   "snippets": [
+    "Na pitanje koliko je na odluku uticalo rasterećenje budžeta, Drčelić odgovara:",
+    "I ove sezone smo u okviru limita za zarade igrača.",
+    "Prošle sezone smo iz raspodele naknada klubova koji su prekoračili limite dobili oko 600.000 evra."
+   ],
+   "amounts": [
+    "600.000 evra",
+    "500.000 evra"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 98/99 (1), 26/27 (7), 25/26 (7)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "7b7dec47fb82",
    "url": "https://www.eurohoops.net/tr/nba-news-tr/2055920/draymond-green-yanitladi-emeklilik-dusuncesi-var-mi/",
