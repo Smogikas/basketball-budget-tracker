@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-27T10:40+00:00",
+ "updated": "2026-12-27T11:39+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 7,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -22,21 +22,21 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-27",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Krepsinis.net",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-26",
+   "oldest": "2026-12-27",
    "stop": "reached articles checked before"
+  },
+  {
+   "site": "Krepsinis.net",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-26",
+   "stop": "no older pages"
   },
   {
    "site": "15min 24sek",
@@ -49,7 +49,7 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -67,7 +67,7 @@
   },
   {
    "site": "Sport5",
-   "checked": 4,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -76,21 +76,21 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-26",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket Dergisi",
-   "checked": 0,
+   "checked": 4,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7fbdeaf2db80>, 'C",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-07",
+   "stop": "reached articles checked before"
   },
   {
    "site": "TrendBasket",
@@ -103,11 +103,11 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-12-24",
+   "pages": 2,
+   "oldest": "2026-12-25",
    "stop": "reached articles checked before"
   },
   {
@@ -130,7 +130,7 @@
   },
   {
    "site": "Athletiko",
-   "checked": 6,
+   "checked": 5,
    "found": 1,
    "error": "",
    "pages": 2,
@@ -139,16 +139,16 @@
   },
   {
    "site": "SDNA",
-   "checked": 2,
+   "checked": 4,
    "found": 0,
    "error": "",
-   "pages": 3,
+   "pages": 2,
    "oldest": "2026-12-25",
    "stop": "reached articles checked before"
   },
   {
    "site": "Sport24",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -157,11 +157,11 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 5,
+   "checked": 3,
    "found": 0,
    "error": "",
-   "pages": 3,
-   "oldest": "2026-12-25",
+   "pages": 2,
+   "oldest": "2026-12-26",
    "stop": "reached articles checked before"
   },
   {
@@ -170,26 +170,26 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "oldest": "2026-12-26",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Mozzart Sport",
-   "checked": 2,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-27",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Meridian Sport",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "",
-   "stop": "no more pages"
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Meridian Sport",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-25",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Encestando",
@@ -229,7 +229,7 @@
   },
   {
    "site": "Bild Basketball",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -238,12 +238,13 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 0,
-   "found": 0,
+   "checked": 6,
+   "found": 1,
    "error": "",
-   "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "pages": 2,
+   "oldest": "2026-12-27",
+   "stop": "reached articles checked before",
+   "skipped_gambling": 4
   },
   {
    "site": "Basket.zoznam.sk",
@@ -265,12 +266,12 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-27",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball.hr",
@@ -292,8 +293,8 @@
   },
   {
    "site": "SportoweFakty",
-   "checked": 1,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
@@ -402,10 +403,10 @@
    "site": "MaxiBasket",
    "checked": 0,
    "found": 0,
-   "error": "HTTP 503 for https://maxibasket.fr/feed/",
-   "pages": 0,
-   "oldest": "",
-   "stop": "site asked to slow down on page 1 (continues next run)"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-11-30",
+   "stop": "reached start date"
   },
   {
    "site": "Cronica Vasca",
@@ -418,17 +419,17 @@
   },
   {
    "site": "Cronica Global Palco",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-17",
+   "oldest": "2026-12-18",
    "stop": "reached start date"
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 2,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-26",
@@ -436,12 +437,12 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "ONE",
@@ -454,12 +455,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-25",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Lucentum Blogging",
@@ -474,10 +475,10 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7fbde8259a90>, 'Conn",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-15",
+   "stop": "reached start date"
   },
   {
    "site": "Sportime",
@@ -499,12 +500,12 @@
   },
   {
    "site": "Jauns.lv sports",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='jauns.lv', port=443) at 0x7fbde8ab3380>, 'Connection to jauns.",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-27",
+   "stop": "no older pages"
   },
   {
    "site": "TV3 sportas",
@@ -517,7 +518,7 @@
   },
   {
    "site": "Delfi krepšinis",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -535,7 +536,7 @@
   },
   {
    "site": "ERR sport",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -580,12 +581,12 @@
   },
   {
    "site": "Backdoor Podcast",
-   "checked": 0,
-   "found": 0,
-   "error": "HTTPSConnectionPool(host='backdoorpodcast.com', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='backdoorpodcast.com', port=443): Failed to establi",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='backdoorpodcast.com', port=443): Max retries exceeded "
+   "checked": 4,
+   "found": 1,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-26",
+   "stop": "no older pages"
   },
   {
    "site": "Bolognabasket",
@@ -598,12 +599,12 @@
   },
   {
    "site": "Sport e Finanza",
-   "checked": 0,
-   "found": 0,
-   "error": "HTTPSConnectionPool(host='www.sportefinanza.it', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.sportefinanza.it', port=443) at 0x7fbdeb4109",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='www.sportefinanza.it', port=443): Max retries exceeded"
+   "checked": 6,
+   "found": 1,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-26",
+   "stop": "no older pages"
   },
   {
    "site": "Kurir košarka",
@@ -616,7 +617,7 @@
   },
   {
    "site": "Telegraf sport",
-   "checked": 5,
+   "checked": 9,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -625,7 +626,7 @@
   },
   {
    "site": "Sportklub",
-   "checked": 5,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -634,7 +635,7 @@
   },
   {
    "site": "Vijesti sport",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -652,11 +653,11 @@
   },
   {
    "site": "Sportal.gr basket",
-   "checked": 6,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-26",
+   "oldest": "2026-12-27",
    "stop": "no older pages"
   },
   {
@@ -670,6 +671,300 @@
   }
  ],
  "items": [
+  {
+   "id": "12ee34145572",
+   "url": "https://www.athletiko.gr/o-loint-vrethike-sta-apodytiria-me-toys-neoys-toy-sympaiktes-prin-to-olympiakos-mykonos-video-124980",
+   "title": "Ο Λόιντ βρέθηκε στα αποδυτήρια με τους νέους του συμπαίκτες πριν το Ολυμπιακός - Μύκονος (video) | Athletiko",
+   "site": "Athletiko",
+   "country": "Greece",
+   "published": "2026-12-27",
+   "found": "2026-12-27",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "ευρω",
+    "συμβολαι"
+   ],
+   "snippets": [
+    "Για την απόκτησή του, ο Ολυμπιακός κατέβαλε στην Αναντολού Εφές ένα ποσό της τάξεως των 500.000 ευρώ, ενώ ο Αμερικανός υπέγραψε συμβόλαιο συνεργασίας μέχρι το καλοκαίρι του 2028."
+   ],
+   "amounts": [
+    "500.000 ευρώ"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "1db10a5de0f6",
+   "url": "https://basketballsphere.com/en/maccabi-tel-aviv-kamar-baldwin-injury-update/",
+   "title": "Maccabi Tel Aviv provides injury update on Kamar Baldwin",
+   "site": "Basketball Sphere",
+   "country": "Israel",
+   "published": "2026-12-27",
+   "found": "2026-12-27",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "In 12 EuroLeague appearances this season, Baldwin has averaged 9.0 points, 2.1 rebounds and 2.1 assists per game."
+   ],
+   "amounts": [
+    "12 EuroLeague"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "Maccabi Tel Aviv",
+     "country": "Israel",
+     "sheet": [
+      "26/27: budget 44,602,070 €, salary budget 25,400,000 €",
+      "25/26: budget 26,000,000 €, salary budget 14,600,000 €",
+      "24/25: budget 19,000,000 €, salary budget 11,800,000 €",
+      "player rows: 97/98 (5), 28/29 (1), 27/28 (1)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Kamar Baldwin",
+     "sheet": [
+      "26/27 Maccabi Tel Aviv: 264,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "e1b08490a999",
+   "url": "https://sportowefakty.wp.pl/koszykowka/1291133/wrocili-niemal-wszyscy-wygrali-male-igrzyska-smierci",
+   "title": "Wrócili niemal wszyscy, wygrali \"małe igrzyska śmierci\"",
+   "site": "SportoweFakty",
+   "country": "Poland",
+   "published": "2026-12-27",
+   "found": "2026-12-27",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "wage"
+   ],
+   "snippets": [
+    "- Było czuć wagę tego spotkania - przyznał Krzysztof Roszyk, trener zespołu z Trójmiasta.",
+    "Było czuć wagę tego spotkania, tym bardziej cieszy wygrana w tym meczu - przyznał Krzysztof Roszyk ."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Czarni Slupsk",
+     "country": "Poland",
+     "sheet": [
+      "26/27: budget 1,410,777 €, salary budget 846,466 €",
+      "25/26: budget 1,363,751 €, salary budget 818,251 €",
+      "24/25: budget 1,400,962 €",
+      "player rows: 24/25 (2), 23/24 (1), 17/18 (2)"
+     ]
+    },
+    {
+     "name": "Trefl Sopot",
+     "country": "Poland",
+     "sheet": [
+      "26/27: budget 3,000,000 €, salary budget 1,650,000 €",
+      "25/26: budget 3,200,000 €, salary budget 1,750,000 €",
+      "24/25: budget 3,127,359 €",
+      "player rows: 24/25 (2), 23/24 (2), 22/23 (2)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "225f70bc0c4e",
+   "url": "https://realolimpiamilano.com/2026/12/27/olimpia-milano-guduric-bolmaro-ellis-mercato-2027/",
+   "title": "Olimpia Milano, da Guduric a Bolmaro ed Ellis: confermate le strategie anticipate da ROM - RealOlimpiaMilano",
+   "site": "Real Olimpia Milano",
+   "country": "Italy",
+   "published": "2026-12-27",
+   "found": "2026-12-27",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "euro",
+    "milion",
+    "salar",
+    "stipendi",
+    "stipendio",
+    "sum of money"
+   ],
+   "snippets": [
+    "Secondo le ultime indiscrezioni, il nuovo accordo prevederebbe uno stipendio vicino ai 2 milioni di euro netti a stagione.",
+    "Il tutto sotto la guida di Luca Banchi, con la possibilità di liberare risorse salariali per costruire un gruppo sempre più adatto alle sue esigenze.",
+    "Una possibilità importante considerando l’ingaggio del giocatore, stimato attorno ai 2,5 milioni netti."
+   ],
+   "amounts": [
+    "2,5 milioni",
+    "2 milioni"
+   ],
+   "seasons": [
+    "27/28"
+   ],
+   "teams": [
+    {
+     "name": "Olimpia Milano",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 40,000,000 €, salary budget 25,000,000 €",
+      "25/26: budget 40,511,000 €, salary budget 26,000,000 €",
+      "24/25: budget 41,507,000 €, salary budget 25,230,000 €",
+      "player rows: 91/92 (1), 87/88 (1), 86/87 (1)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Leandro Bolmaro",
+     "sheet": [
+      "25/26 Olimpia Milano: 875,000 €"
+     ]
+    },
+    {
+     "name": "Luca Banchi",
+     "sheet": [
+      "18/19 AEK B.C.: 175,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "8bbd92b96878",
+   "url": "https://backdoorpodcast.com/jordan-loyd-lascia-lefes-firma-olympiacos-2028/",
+   "title": "Jordan Loyd lascia l’Efes e firma con l’Olympiacos fino al 2028",
+   "site": "Backdoor Podcast",
+   "country": "Turkey",
+   "published": "2026-12-27",
+   "found": "2026-12-27",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "dollar",
+    "euro",
+    "ingaggi",
+    "ingaggio",
+    "milion",
+    "sum of money"
+   ],
+   "snippets": [
+    "Loyd è poi volato ad Atene per sostenere le visite mediche, concluse con esito positivo, e l’Olympiacos ha reso ufficiale l’ingaggio nella mattinata di domenica.",
+    "Il valore complessivo degli ingaggi potrebbe quindi arrivare a 4,3 milioni di dollari , ai quali si aggiunge il buyout da 500.000 euro versato all’Anadolu Efes.",
+    "L’operazione ha richiesto prima di tutto la definizione del buyout con l’Anadolu Efes, quantificato attorno ai 500.000 euro ."
+   ],
+   "amounts": [
+    "500.000 euro",
+    "1,7 milioni",
+    "4,3 milioni"
+   ],
+   "seasons": [
+    "25/26",
+    "26/27",
+    "27/28"
+   ],
+   "teams": [
+    {
+     "name": "Anadolu Efes S.K.",
+     "country": "Turkey",
+     "sheet": [
+      "97/98: budget 9,100,000 €",
+      "26/27: row exists, no amounts",
+      "25/26: budget 46,000,000 €, salary budget 31,000,000 €",
+      "player rows: 99/00 (1), 98/99 (1), 97/98 (4)"
+     ]
+    },
+    {
+     "name": "Olympiacos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "96/97: budget 10,013,351 €",
+      "26/27: budget 48,000,000 €, salary budget 35,060,000 €",
+      "25/26: budget 44,000,000 €, salary budget 32,600,000 €",
+      "player rows: 99/00 (5), 98/99 (9), 97/98 (1)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Jordan Loyd",
+     "sheet": [
+      "24/25 Maccabi Tel Aviv: 1,104,000 €",
+      "24/25 AS Monaco Basket: 920,000 €",
+      "23/24 AS Monaco Basket: 1,200,000 €",
+      "22/23 AS Monaco Basket: 1,100,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "3612646fd6d9",
+   "url": "https://www.sportefinanza.it/2026/12/27/ncaa-duke-sponsor-maglia-serval-equity/",
+   "title": "NCAA, Duke mette lo sponsor sulla maglia e diventa azionista di una startup di AI",
+   "site": "Sport e Finanza",
+   "country": "Germany",
+   "published": "2026-12-27",
+   "found": "2026-12-27",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "dollar",
+    "milion",
+    "sum of money"
+   ],
+   "snippets": [
+    "Accordo quinquennale con Serval, società tecnologica valutata 3 miliardi di dollari.",
+    "Ma l’elemento più innovativo dell’operazione è che Duke, oltre a incassare i proventi della sponsorizzazione, riceverà una partecipazione nel capitale di Serval, una società valutata tre miliardi di dollari nell’ultimo round di finanziamento.",
+    "Serval ha annunciato lo scorso ottobre un round di finanziamento da 150 milioni di dollari , guidato da Sequoia Capital, sulla base di una valutazione di tre miliardi."
+   ],
+   "amounts": [
+    "3 miliardi",
+    "150 milioni",
+    "277 milioni"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Ruhr Devils",
+     "country": "Germany",
+     "sheet": [
+      "97/98: budget 1,227,101 €",
+      "96/97: budget 511,292 €"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "3a7fcfe45269",
    "url": "https://www.athletiko.gr/o-tzorntan-loint-parakolouthise-se-apostasi-anapnois-ena-apo-ta-pio-trela-buzzer-beater-toy-21oy-aiona-sto-nva-124968",
