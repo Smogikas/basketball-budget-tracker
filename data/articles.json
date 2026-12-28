@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-28T06:22+00:00",
+ "updated": "2026-12-28T07:21+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 0,
+   "checked": 8,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-27",
    "stop": "reached articles checked before"
   },
   {
    "site": "BasketNews.lt",
-   "checked": 2,
-   "found": 1,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-27",
@@ -22,16 +22,17 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 3,
-   "found": 1,
+   "checked": 2,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-28",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Krepsinis.net",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -49,7 +50,7 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 0,
+   "checked": 8,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -67,7 +68,7 @@
   },
   {
    "site": "Sport5",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -103,10 +104,10 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-26",
    "stop": "reached articles checked before"
   },
@@ -121,8 +122,8 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 1,
-   "found": 0,
+   "checked": 3,
+   "found": 2,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-27",
@@ -130,7 +131,7 @@
   },
   {
    "site": "Athletiko",
-   "checked": 3,
+   "checked": 9,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -139,7 +140,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -157,10 +158,10 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 0,
+   "checked": 4,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-27",
    "stop": "reached articles checked before"
   },
@@ -175,19 +176,19 @@
   },
   {
    "site": "Mozzart Sport",
-   "checked": 2,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-28",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Meridian Sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-26",
    "stop": "reached articles checked before"
   },
@@ -202,16 +203,16 @@
   },
   {
    "site": "Marca",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -220,7 +221,7 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -229,21 +230,22 @@
   },
   {
    "site": "Bild Basketball",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basketball Sphere",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-27",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_gambling": 1
   },
   {
    "site": "Basket.zoznam.sk",
@@ -256,12 +258,12 @@
   },
   {
    "site": "Dnevnik.si",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-28",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Ekipa Svet24",
@@ -301,7 +303,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 9,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -310,12 +312,12 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-28",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "El Correo",
@@ -382,11 +384,11 @@
   },
   {
    "site": "Basket Europe",
-   "checked": 2,
+   "checked": 3,
    "found": 1,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-26",
+   "oldest": "2026-12-27",
    "stop": "no older pages"
   },
   {
@@ -436,16 +438,16 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "ONE",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -454,7 +456,7 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -499,12 +501,12 @@
   },
   {
    "site": "Jauns.lv sports",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='jauns.lv', port=443) at 0x7feaec8a5af0>, 'Connection to jauns.",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-27",
+   "stop": "no older pages"
   },
   {
    "site": "TV3 sportas",
@@ -535,7 +537,7 @@
   },
   {
    "site": "ERR sport",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -553,12 +555,12 @@
   },
   {
    "site": "Solobasket",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-27",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Diario Sur Unicaja",
@@ -571,12 +573,12 @@
   },
   {
    "site": "Malaga Hoy Unicaja",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-25",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Backdoor Podcast",
@@ -589,11 +591,11 @@
   },
   {
    "site": "Bolognabasket",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-21",
+   "oldest": "2026-12-22",
    "stop": "reached start date"
   },
   {
@@ -607,7 +609,7 @@
   },
   {
    "site": "Kurir košarka",
-   "checked": 4,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -616,7 +618,7 @@
   },
   {
    "site": "Telegraf sport",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -625,7 +627,17 @@
   },
   {
    "site": "Sportklub",
-   "checked": 2,
+   "checked": 5,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-27",
+   "stop": "no older pages",
+   "skipped_gambling": 1
+  },
+  {
+   "site": "Vijesti sport",
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -633,32 +645,22 @@
    "stop": "no older pages"
   },
   {
-   "site": "Vijesti sport",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-27",
-   "stop": "reached articles checked before"
-  },
-  {
    "site": "Antena Zadar",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-27",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Sportal.gr basket",
-   "checked": 2,
-   "found": 0,
+   "checked": 3,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-27",
-   "stop": "no older pages",
-   "skipped_gambling": 2
+   "stop": "no older pages"
   },
   {
    "site": "Interia koszykówka",
@@ -671,6 +673,283 @@
   }
  ],
  "items": [
+  {
+   "id": "0bf24b7158ec",
+   "url": "https://www.eurohoops.net/tr/euroleague-tr/2056426/kizilyildiz-baskani-acikladi-kulubun-2026-27-sezonu-butcesi-ne-kadar/",
+   "title": "Kızılyıldız Başkanı Açıkladı: Kulübün 2026-27 Sezonu Bütçesi Ne Kadar?",
+   "site": "Eurohoops TR",
+   "country": "Israel",
+   "published": "2026-12-28",
+   "found": "2026-12-28",
+   "type": [
+    "Budget",
+    "Amount"
+   ],
+   "keywords": [
+    "butce",
+    "euro",
+    "milyon",
+    "sum of money"
+   ],
+   "snippets": [
+    "Sezona 29.5 milyon euro bütçeyle başladıklarını söyleyen Drcelic, bu rakamın aşağı ineceğini belirtti:",
+    "2026-27 sezonu için başlangıçta planladığımız 29,5 milyon euroluk bütçenin 19,5 milyon eurosunu, kulübün kendi imkanlarıyla karşılamasını öngörmüştük.",
+    "Ayrıca öngörülen bütçemiz, daha sonra ‘aşağı yönlü’ revize edildi.”"
+   ],
+   "amounts": [
+    "29.5 milyon",
+    "29,5 milyon",
+    "19,5 milyon",
+    "10 milyon"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "Hapoel Tel Aviv",
+     "country": "Israel",
+     "sheet": [
+      "26/27: budget 70,000,000 €, salary budget 43,700,000 €",
+      "25/26: budget 49,400,000 €, salary budget 31,400,000 €",
+      "24/25: budget 25,000,000 €, salary budget 15,700,000 €",
+      "player rows: 28/29 (2), 27/28 (4), 26/27 (24)"
+     ]
+    },
+    {
+     "name": "KK Partizan",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 28,000,000 €, salary budget 18,000,000 €",
+      "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
+      "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
+      "player rows: 97/98 (1), 27/28 (3), 26/27 (8)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Jared Butler",
+     "sheet": [
+      "28/29 Hapoel Tel Aviv: 2,200,000 €",
+      "27/28 Hapoel Tel Aviv: 2,200,000 €",
+      "26/27 KK Crvena zvezda: 2,500,000 €",
+      "26/27 Hapoel Tel Aviv: 1,380,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "3d2ca3a5dfcc",
+   "url": "https://www.eurohoops.net/tr/euroleague-tr/2056421/bartzokas-anlatti-olympiakos-jordan-loydu-neden-transfer-etti/",
+   "title": "Bartzokas Anlattı: Olympiakos, Jordan Loyd’u Neden Transfer Etti?",
+   "site": "Eurohoops TR",
+   "country": "Turkey",
+   "published": "2026-12-28",
+   "found": "2026-12-28",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "ucret"
+   ],
+   "snippets": [
+    "Bir süredir guard arayışlarını sürdüren Yunan ekibi, Anadolu Efes ‘in tecrübeli skoreri Jordan Loyd’u buyout ücreti karşılığında kadrosuna kattı."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Anadolu Efes S.K.",
+     "country": "Turkey",
+     "sheet": [
+      "97/98: budget 9,100,000 €",
+      "26/27: row exists, no amounts",
+      "25/26: budget 46,000,000 €, salary budget 31,000,000 €",
+      "player rows: 99/00 (1), 98/99 (1), 97/98 (4)"
+     ]
+    },
+    {
+     "name": "Mykonos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "26/27: budget 3,300,000 €, salary budget 2,200,000 €",
+      "25/26: budget 2,000,000 €, salary budget 1,400,000 €",
+      "23/24: row exists, no amounts"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Georgios Bartzokas",
+     "sheet": [
+      "28/29 Olympiacos B.C.: 2,000,000 €",
+      "27/28 Olympiacos B.C.: 2,000,000 €",
+      "26/27 Olympiacos B.C.: 2,000,000 €",
+      "25/26 Olympiacos B.C.: 1,100,000 €"
+     ]
+    },
+    {
+     "name": "Jordan Loyd",
+     "sheet": [
+      "27/28 Olympiacos B.C.: 1,587,290 €",
+      "26/27 Olympiacos B.C.: 840,330 €",
+      "24/25 Maccabi Tel Aviv: 1,104,000 €",
+      "24/25 AS Monaco Basket: 920,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "d728fcac80f3",
+   "url": "https://www.basketeurope.com/le-programme-tv-le-all-star-game-lnb-diffuse-gratuitement/",
+   "title": "Le programme TV : Le All-Star Game LNB diffusé gratuitement",
+   "site": "Basket Europe",
+   "country": "France",
+   "published": "2026-12-28",
+   "found": "2026-12-28",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euro",
+    "euros"
+   ],
+   "snippets": [
+    "beIN Sports diffuse les compétitions internationales de basket jusqu'en 2029 avec deux Euros féminin, un Euro masculin et une Coupe du monde de chaque genre au programme, ainsi que les matches de qualification à la Coupe du monde 2027."
+   ],
+   "amounts": [],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "ALM Evreux Basket",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 1,859,000 €, salary budget 500,000 €",
+      "25/26: budget 2,026,000 €, salary budget 510,000 €",
+      "24/25: budget 1,989,000 €, salary budget 580,000 €",
+      "player rows: 25/26 (11), 24/25 (13), 23/24 (12)"
+     ]
+    },
+    {
+     "name": "AS Monaco Basket",
+     "country": "France",
+     "sheet": [
+      "25/26: budget 38,715,000 €, salary budget 20,134,000 €",
+      "24/25: budget 29,375,000 €, salary budget 14,747,000 €",
+      "23/24: budget 27,511,000 €, salary budget 13,099,500 €",
+      "player rows: 25/26 (16), 24/25 (16), 23/24 (14)"
+     ]
+    },
+    {
+     "name": "ASVEL Basket",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 24,778,000 €, salary budget 7,884,000 €",
+      "25/26: budget 18,689,000 €, salary budget 4,546,000 €",
+      "24/25: budget 16,223,000 €, salary budget 5,584,000 €",
+      "player rows: 27/28 (1), 26/27 (17), 25/26 (15)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Pape - Philippe Amagou",
+     "sheet": [
+      "16/17 Le Mans Sarthe Basket: 130,000 €",
+      "15/16 Le Mans Sarthe Basket: 120,000 €",
+      "09/10 Chorale Roanne Basket: 98,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "2486c74fc570",
+   "url": "https://www.solobasket.com/euroliga/real-madrid-dubai-euroliga-jornada-20-previa",
+   "title": "Real Madrid vs Dubái: el 14-0 de la ACB choca con un 10-9 europeo",
+   "site": "Solobasket",
+   "country": "United Arab Emirates",
+   "published": "2026-12-28",
+   "found": "2026-12-28",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [],
+   "amounts": [
+    "9 europeo"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Dubai Basketball",
+     "country": "United Arab Emirates",
+     "sheet": [
+      "26/27: budget 32,000,000 €, salary budget 21,000,000 €",
+      "25/26: budget 27,000,000 €, salary budget 18,500,000 €",
+      "24/25: budget 9,000,000 €, salary budget 4,500,000 €",
+      "player rows: 26/27 (8), 25/26 (3), 24/25 (1)"
+     ]
+    },
+    {
+     "name": "Real Madrid Baloncesto",
+     "country": "Spain",
+     "sheet": [
+      "97/98: budget 6,825,000 €",
+      "92/93: budget 7,545,689 €",
+      "26/27: budget 67,200,000 €, salary budget 44,400,000 €",
+      "player rows: 99/00 (1), 97/98 (2), 96/97 (1)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Xavi Pascual",
+     "sheet": [
+      "26/27 Dubai Basketball: 3,000,000 €",
+      "18/19 Panathinaikos B.C.: 1,200,000 €",
+      "17/18 Panathinaikos B.C.: 900,000 €",
+      "15/16 FC Barcelona Basquet: 920,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "d1380b16893d",
+   "url": "https://www.sportal.gr/blogs/article/olybiakos-o-loint-den-einai-metagrafi-anagkis-alla-metagrafi-filosofias",
+   "title": "Ολυμπιακός: Ο Λόιντ δεν είναι μεταγραφή ανάγκης",
+   "site": "Sportal.gr basket",
+   "country": "Greece",
+   "published": "2026-12-28",
+   "found": "2026-12-28",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "αποδοχ"
+   ],
+   "snippets": [
+    "Σε μία ομάδα που δίνει τόσο μεγάλη έμφαση στη χημεία, στην ομοιογένεια και στην αποδοχή των ρόλων, η διάθεση ενός αθλητή να αποτελέσει μέρος του συνόλου δεν είναι καθόλου αμελητέα παράμετρος."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "40e11627b159",
    "url": "https://www.basketnews.lt/news-261966-songailos-debiutas-eurolygoje-ir-kmt-ketvirtfinaliu-startas.html#utm_medium=rss&utm_content=news",
