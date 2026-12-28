@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T00:27+00:00",
+ "updated": "2026-12-28T01:26+00:00",
  "warnings": [],
  "run": [
   {
@@ -22,13 +22,12 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-27",
-   "stop": "no older pages",
-   "skipped_nba": 2
+   "stop": "no older pages"
   },
   {
    "site": "Krepsinis.net",
@@ -140,7 +139,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -167,10 +166,10 @@
   },
   {
    "site": "Telesport",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-26",
    "stop": "reached articles checked before"
   },
@@ -230,12 +229,12 @@
   },
   {
    "site": "Bild Basketball",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basketball Sphere",
@@ -617,12 +616,12 @@
   },
   {
    "site": "Telegraf sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-27",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Sportklub",
@@ -671,6 +670,41 @@
   }
  ],
  "items": [
+  {
+   "id": "47bd4d3ea6f9",
+   "url": "https://telesport.rs/2026/12/28/zvezda-bi-eliminisala-valensiju-u-plej-ofu/",
+   "title": ",,Zvezda bi eliminisala Valensiju u plej-ofu'' - Telesport",
+   "site": "Telesport",
+   "country": "Serbia",
+   "published": "2026-12-28",
+   "found": "2026-12-28",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euro"
+   ],
+   "snippets": [
+    "Ako do toga dođe, Erik Mekolum zna ko bi prošao dalje i o tome je govorio u podkastu Euro Insiders ."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 98/99 (1), 26/27 (7), 25/26 (7)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "583d60d62c28",
    "url": "https://www.athletiko.gr/i-asfalis-epilogi-me-loint-kai-ta-nea-dedomena-poy-diamorfonontai-stin-perifereia-125004",
