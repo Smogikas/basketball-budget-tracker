@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T06:21+00:00",
+ "updated": "2026-12-28T06:22+00:00",
  "warnings": [],
  "run": [
   {
@@ -501,10 +501,10 @@
    "site": "Jauns.lv sports",
    "checked": 3,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-27",
-   "stop": "no older pages"
+   "error": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='jauns.lv', port=443) at 0x7feaec8a5af0>, 'Connection to jauns.",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /"
   },
   {
    "site": "TV3 sportas",
