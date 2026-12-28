@@ -1,24 +1,25 @@
 {
- "updated": "2026-12-28T19:09+00:00",
+ "updated": "2026-12-28T20:08+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-28",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
    "site": "BasketNews.lt",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-28",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "BasketNews.com",
@@ -27,29 +28,30 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-12-28",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Krepsinis.net",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-28",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "15min 24sek",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-27",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "PianetaBasket",
-   "checked": 1,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -85,11 +87,11 @@
   },
   {
    "site": "Basket Dergisi",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-12-07",
+   "pages": 1,
+   "oldest": "2026-12-27",
    "stop": "reached articles checked before"
   },
   {
@@ -103,25 +105,26 @@
   },
   {
    "site": "Eurohoops EN",
+   "checked": 2,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-27",
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
+  },
+  {
+   "site": "Eurohoops GR",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-27",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Eurohoops GR",
-   "checked": 3,
-   "found": 0,
-   "error": "",
-   "pages": 2,
    "oldest": "2026-12-28",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops TR",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -130,7 +133,7 @@
   },
   {
    "site": "Athletiko",
-   "checked": 8,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -139,7 +142,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 5,
+   "checked": 4,
    "found": 1,
    "error": "",
    "pages": 2,
@@ -148,7 +151,7 @@
   },
   {
    "site": "Sport24",
-   "checked": 5,
+   "checked": 2,
    "found": 1,
    "error": "",
    "pages": 1,
@@ -157,8 +160,8 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 7,
-   "found": 0,
+   "checked": 3,
+   "found": 2,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-28",
@@ -166,10 +169,10 @@
   },
   {
    "site": "Telesport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-27",
    "stop": "reached articles checked before"
   },
@@ -202,12 +205,12 @@
   },
   {
    "site": "Marca",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Mundo Deportivo",
@@ -220,8 +223,8 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 1,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
@@ -229,7 +232,7 @@
   },
   {
    "site": "Bild Basketball",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -274,19 +277,19 @@
   },
   {
    "site": "Basketball.hr",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "",
+   "pages": 2,
+   "oldest": "2026-12-28",
    "stop": "reached articles checked before"
   },
   {
    "site": "Z Krainy NBA",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-27",
    "stop": "reached articles checked before"
   },
@@ -301,7 +304,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 9,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -436,12 +439,12 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "ONE",
@@ -481,8 +484,8 @@
   },
   {
    "site": "Sportime",
-   "checked": 2,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-28",
@@ -499,7 +502,7 @@
   },
   {
    "site": "Jauns.lv sports",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -508,12 +511,12 @@
   },
   {
    "site": "TV3 sportas",
-   "checked": 0,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Delfi krepšinis",
@@ -521,7 +524,7 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-26",
+   "oldest": "2026-12-27",
    "stop": "no older pages"
   },
   {
@@ -535,12 +538,12 @@
   },
   {
    "site": "ERR sport",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
-   "error": "HTTP 403 for https://sport.err.ee/rss",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://sport.err.ee/rss"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-27",
+   "stop": "no older pages"
   },
   {
    "site": "Postimees sport",
@@ -553,16 +556,16 @@
   },
   {
    "site": "Solobasket",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-28",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Diario Sur Unicaja",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -580,16 +583,16 @@
   },
   {
    "site": "Backdoor Podcast",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-28",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Bolognabasket",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -607,12 +610,12 @@
   },
   {
    "site": "Kurir košarka",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-28",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Telegraf sport",
@@ -625,12 +628,13 @@
   },
   {
    "site": "Sportklub",
-   "checked": 9,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-28",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Vijesti sport",
@@ -643,17 +647,17 @@
   },
   {
    "site": "Antena Zadar",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-28",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Sportal.gr basket",
-   "checked": 2,
-   "found": 0,
+   "checked": 3,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-28",
@@ -670,6 +674,220 @@
   }
  ],
  "items": [
+  {
+   "id": "5a7ac3217aba",
+   "url": "https://www.sdna.gr/mpasket/1500747_o-taoyns-xeperase-ton-tzampar-kai-kynigaei-rekor-50etias",
+   "title": "Ο Τάουνς ξεπέρασε τον Τζαμπάρ και κυνηγάει ρεκόρ 50ετίας",
+   "site": "SDNA",
+   "country": "Greece",
+   "published": "2026-12-28",
+   "found": "2026-12-28",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "δολαρι",
+    "συμβολαι"
+   ],
+   "snippets": [
+    "Το επίτευγμα ήρθε μία ημέρα μετά την επίσημη επέκταση του συμβολαίου του με τους Νικς (4 χρόνια έναντι 220 εκατ.",
+    "δολαρίων), σε μια κίνηση όπου ο Τάουνς δέχθηκε «ψαλίδι» 56 εκατ.",
+    "δολαρίων για να διευκολύνει τον σχεδιασμό της ομάδας."
+   ],
+   "amounts": [
+    "220 εκατ",
+    "56 εκατ"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": true,
+   "in_sheet": false
+  },
+  {
+   "id": "98bc725c0f97",
+   "url": "https://www.sport24.gr/basket/i-kontra-tou-fintel-kastro-me-ton-tse-gkevara-gia-to-euro-step/",
+   "title": "Η κόντρα του Φιντέλ Κάστρο με τον Τσε Γκεβάρα για το euro-step",
+   "site": "Sport24",
+   "country": "Greece",
+   "published": "2026-12-28",
+   "found": "2026-12-28",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "euro",
+    "δολαρι",
+    "εκατομμυρ",
+    "συμβολαι"
+   ],
+   "snippets": [
+    "Ο Τεόφιλο Στίβενσον, τρεις φορές Ολυμπιονίκης πυγμαχίας βαρέων βαρών από το 1972 έως το 1980, υποστήριξε ότι αρνήθηκε να υπογράψει ένα επαγγελματικό συμβόλαιο και μια ενδεχόμενη αναμέτρησή του με τον Μοχάμεντ Άλι, λέγοντας: “ Τι αξίζει ένα εκατομμύριο δολάρια μπροστά στην αγάπη οκτώ εκατομμυρίων …",
+    "Ο εμβληματικός ηγέτης της Κούβας, Φιντέλ Κάστρο -λάτρης των ομαδικών σπορ- χαρακτήριζε αντάρτικο το μπάσκετ και πέθανε αφήνοντας ένα debate χωρίς απάντηση, για το αν ήταν δικής του έμπνευσης το “euro step” ή όχι.",
+    "Το debate για το euro step και η διαφωνία του με τον Τσε με αφορμή το μπάσκετ"
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": true,
+   "in_sheet": false
+  },
+  {
+   "id": "6984ebcc89bb",
+   "url": "https://www.gazzetta.gr/football/2598553/gazzetta-awards-2026-poios-einai-o-kalyteros-proponitis-tis-hronias",
+   "title": "Gazzetta Awards 2026: Ποιος είναι ο καλύτερος προπονητής της χρονιάς;",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-12-28",
+   "found": "2026-12-28",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "χιλιαδ"
+   ],
+   "snippets": [
+    "Χιλιάδες αναγνώστες… ρίχνουν τις on line προτιμήσεις τους από τις λίστες υποψηφίων και μετά την τελική καταμέτρηση ξεχωρίζουν οι πρώτοι των πρώτων.",
+    "Όχι μέσα από επιτροπές, όχι μέσα από μια… χούφτα ψήφους, αλλά μέσα από δεκάδες χιλιάδες «παρουσίες» στην κάλπη των Gazzetta Awards ."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "4cde955acb6a",
+   "url": "https://www.gazzetta.gr/basketball/basket-league/2598727/paok-ta-typika-gia-gioyrtseben-plisiazei-se-ntorsei",
+   "title": "ΠΑΟΚ: Τα τυπικά για Γιούρτσεβεν, πλησιάζει σε Ντόρσεϊ",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-12-28",
+   "found": "2026-12-28",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "ευρω"
+   ],
+   "snippets": [
+    "Ο Ολυμπιακός έχει κάνει τις κινήσεις του, ως το deadline των μεταγραφών εντός Euroleague , με ΜακΚίσικ και Λόιντ , η πλευρά του ΠΑΟΚ φτάνει περίπου στο 1.500.000 ευρώ για την αποζημίωση των Ερυθρόλευκων και αναμένεται μέσα στα επόμενα 24ωρα να υπάρξει εξέλιξη, σε ένα θέμα που έγινε..."
+   ],
+   "amounts": [
+    "1.500.000 ευρώ"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "2f3911a49823",
+   "url": "http://sportacentrs.com/basketbols/damas/28122026-martai_miscenko_lielais_vakars_un_uzvara_",
+   "title": "Martai Miščenko lielais vakars un uzvara pār \"latviešu klientu\"",
+   "site": "Sportacentrs",
+   "country": "Turkey",
+   "published": "2026-12-28",
+   "found": "2026-12-28",
+   "type": [
+    "Budget",
+    "Amount"
+   ],
+   "keywords": [
+    "budzet",
+    "eiro",
+    "miljon",
+    "sum of money"
+   ],
+   "snippets": [
+    "“Galatasaray” budžets šosezon pārsniedz 450 miljonus Turcijas liru (apmēram 10 miljoni eiro)."
+   ],
+   "amounts": [
+    "450 miljonus",
+    "10 miljoni"
+   ],
+   "seasons": [
+    "13/14"
+   ],
+   "teams": [
+    {
+     "name": "Galatasaray S.K.",
+     "country": "Turkey",
+     "sheet": [
+      "99/00: budget 1,913,800 €",
+      "97/98: budget 5,455,800 €",
+      "26/27: budget 12,099,291 €, salary budget 7,864,539 €",
+      "player rows: 26/27 (6), 25/26 (1), 24/25 (3)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "cf8c00406aff",
+   "url": "https://sportime.gr/basket/paok-metagrafes-me-giourtseven-ke-ntorsei-tha-kerdizi-ke-tous-dietites?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+   "title": "ΠΑΟΚ μεταγραφές: Με Γιούρτσεβεν και Ντόρσεϊ θα κερδίζει και τους διαιτητές!",
+   "site": "Sportime",
+   "country": "Greece",
+   "published": "2026-12-28",
+   "found": "2026-12-28",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "ευρω"
+   ],
+   "snippets": [
+    "Αυτό, πάντως, που προκύπτει από πολλές μεριές είναι πως αν ο ΠΑΟΚ φτάσει στα 2 εκατ.",
+    "ευρώ την πρόταση που θα καταθέσει στους Πειραιώτες, τότε θα αποσπάσει το «ναι»."
+   ],
+   "amounts": [
+    "2 εκατ"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "62e7142520e3",
+   "url": "https://www.sportal.gr/blogs/article/o-paok-krataei-tora-tin-tychi-tou-ntorsei-sta-cheria-tou",
+   "title": "ΠΑΟΚ: Κρατάει τώρα την τύχη του Ντόρσεϊ στα χέρια του",
+   "site": "Sportal.gr basket",
+   "country": "Greece",
+   "published": "2026-12-28",
+   "found": "2026-12-28",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "εκατομμυρ",
+    "ευρω"
+   ],
+   "snippets": [
+    "Σύμφωνα με τις ίδιες πληροφορίες ο Ολυμπιακός θα πει ναι μόνο αν το ποσό της πρότασης αγγίζει τα 2 εκατομμύρια ευρώ !"
+   ],
+   "amounts": [
+    "2 εκατομμύρια"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "803a6bc65da4",
    "url": "https://www.sdna.gr/mpasket/1500890_se-kalo-dromo-toy-ntorsei-ston-paok-ta-oikonomika-dedomena-kai-i-win-win-symfonia",
