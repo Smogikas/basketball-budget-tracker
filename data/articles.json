@@ -1,34 +1,33 @@
 {
- "updated": "2026-12-28T08:20+00:00",
+ "updated": "2026-12-28T09:19+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 11,
+   "checked": 4,
    "found": 0,
    "error": "",
-   "pages": 4,
-   "oldest": "2026-12-27",
+   "pages": 2,
+   "oldest": "2026-12-28",
    "stop": "reached articles checked before"
   },
   {
    "site": "BasketNews.lt",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-27",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "BasketNews.com",
    "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
+   "oldest": "2026-12-27",
+   "stop": "no older pages"
+  },
+  {
+   "site": "BasketNews.com",
+   "checked": 2,
+   "found": 0,
+   "error": "",
+   "pages": 1,
    "oldest": "2026-12-28",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "no older pages"
   },
   {
    "site": "Krepsinis.net",
@@ -41,16 +40,16 @@
   },
   {
    "site": "15min 24sek",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-26",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "PianetaBasket",
-   "checked": 8,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -68,7 +67,7 @@
   },
   {
    "site": "Sport5",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -77,8 +76,8 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 1,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-27",
@@ -104,19 +103,19 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-26",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-27",
    "stop": "reached articles checked before"
   },
@@ -131,7 +130,7 @@
   },
   {
    "site": "Athletiko",
-   "checked": 9,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -150,7 +149,7 @@
   {
    "site": "Sport24",
    "checked": 1,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-28",
@@ -158,10 +157,10 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 3,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-27",
    "stop": "reached articles checked before"
   },
@@ -185,12 +184,13 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-26",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
    "site": "Encestando",
@@ -203,16 +203,16 @@
   },
   {
    "site": "Marca",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -230,7 +230,7 @@
   },
   {
    "site": "Bild Basketball",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -239,12 +239,13 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 2,
-   "found": 0,
+   "checked": 3,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-27",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_gambling": 2
   },
   {
    "site": "Basket.zoznam.sk",
@@ -266,12 +267,12 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-28",
+   "stop": "no older pages"
   },
   {
    "site": "Basketball.hr",
@@ -293,16 +294,16 @@
   },
   {
    "site": "SportoweFakty",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-23",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-24",
+   "stop": "no older pages"
   },
   {
    "site": "Sporx",
-   "checked": 25,
+   "checked": 14,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -311,7 +312,7 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -320,19 +321,19 @@
   },
   {
    "site": "El Correo",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-05-22",
+   "oldest": "2026-05-23",
    "stop": "reached start date"
   },
   {
    "site": "Gigantes",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-26",
    "stop": "reached articles checked before"
   },
@@ -383,12 +384,12 @@
   },
   {
    "site": "Basket Europe",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-27",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Palco23",
@@ -428,26 +429,26 @@
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-27",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "LRT sportas",
    "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-23",
+   "oldest": "2026-12-27",
    "stop": "no older pages"
   },
   {
+   "site": "LRT sportas",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-23",
+   "stop": "reached articles checked before"
+  },
+  {
    "site": "ONE",
-   "checked": 5,
-   "found": 1,
+   "checked": 3,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
@@ -455,12 +456,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-27",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Lucentum Blogging",
@@ -500,16 +501,16 @@
   },
   {
    "site": "Jauns.lv sports",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='jauns.lv', port=443) at 0x7f30ccf96420>, 'Connection to jauns.",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-28",
+   "stop": "no older pages"
   },
   {
    "site": "TV3 sportas",
-   "checked": 1,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -518,12 +519,12 @@
   },
   {
    "site": "Delfi krepšinis",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-26",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basketbolazinas",
@@ -536,7 +537,7 @@
   },
   {
    "site": "ERR sport",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -581,12 +582,12 @@
   },
   {
    "site": "Backdoor Podcast",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-27",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Bolognabasket",
@@ -599,16 +600,7 @@
   },
   {
    "site": "Sport e Finanza",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-26",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Kurir košarka",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -616,8 +608,17 @@
    "stop": "no older pages"
   },
   {
+   "site": "Kurir košarka",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-27",
+   "stop": "reached articles checked before"
+  },
+  {
    "site": "Telegraf sport",
-   "checked": 4,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -635,12 +636,12 @@
   },
   {
    "site": "Vijesti sport",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-28",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "no more pages"
   },
   {
    "site": "Antena Zadar",
@@ -658,7 +659,8 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-12-27",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_gambling": 1
   },
   {
    "site": "Interia koszykówka",
@@ -671,6 +673,236 @@
   }
  ],
  "items": [
+  {
+   "id": "eb40ecb36ac1",
+   "url": "https://basketfaul.com.tr/gundem/kizilyildizin-butcesi-29-5-milyon-euro/",
+   "title": "Kızılyıldız'ın Bütçesi 29.5 Milyon Euro - Basketfaul",
+   "site": "Basketfaul",
+   "country": "Turkey",
+   "published": "2026-12-28",
+   "found": "2026-12-28",
+   "type": [
+    "Budget",
+    "Amount"
+   ],
+   "keywords": [
+    "butce",
+    "euro",
+    "milyon",
+    "sum of money"
+   ],
+   "snippets": [
+    "Kızılyıldız Başkanı Zeljko Drcelic, bütçelerinin 29,5 milyon euro olduğunu ve oyunculara borçları bulunmadığını söyledi.",
+    "Kızılyıldız Başkanı Zeljko Drcelic, bütçelerinin 29,5 milyon euro olduğunu ve oyunculara borçları bulunmadığını söyledi.",
+    "Drcelic, “2026-27 sezonu için hazırladığımız 29,5 milyon euroluk bütçe planının 19,5 milyon euroluk kısmını, kulübün kendi imkânlarıyla yaratmasını öngördük."
+   ],
+   "amounts": [
+    "29.5 Milyon",
+    "29,5 milyon",
+    "19,5 milyon",
+    "10 milyon"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [],
+   "players": [
+    {
+     "name": "Chris Jones",
+     "sheet": [
+      "26/27 KK Crvena zvezda: 1,320,000 €",
+      "25/26 Hapoel Tel Aviv: 935,000 €",
+      "23/24 Valencia Basket: 1,170,000 €",
+      "22/23 Valencia Basket: 725,000 €"
+     ]
+    },
+    {
+     "name": "Christian Koloko",
+     "sheet": [
+      "26/27 KK Crvena zvezda: 1,500,000 €"
+     ]
+    },
+    {
+     "name": "Jared Butler",
+     "sheet": [
+      "28/29 Hapoel Tel Aviv: 2,200,000 €",
+      "27/28 Hapoel Tel Aviv: 2,200,000 €",
+      "26/27 KK Crvena zvezda: 2,500,000 €",
+      "26/27 Hapoel Tel Aviv: 1,380,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "3afc70782d84",
+   "url": "https://www.eurohoops.net/tr/euroleague-tr/2056446/errick-mccollum-panathinaikos-fenerbahce-ile-ayni-seviyede-degil/",
+   "title": "Errick McCollum: “Panathinaikos, Fenerbahçe İle Aynı Seviyede Değil”",
+   "site": "Eurohoops TR",
+   "country": "Turkey",
+   "published": "2026-12-28",
+   "found": "2026-12-28",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euro"
+   ],
+   "snippets": [
+    "Esenler Erokspor’un tecrübeli skoreri Errick McCollum , bu karşılaşmanın öncesinde kendi podcast programı Euro McCollum Show’da konuştu."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Esenler Erokspor",
+     "country": "Turkey",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 4,200,000 €, salary budget 2,800,000 €",
+      "21/22: row exists, no amounts",
+      "player rows: 23/24 (1)"
+     ]
+    },
+    {
+     "name": "Fenerbahce Istanbul",
+     "country": "Turkey",
+     "sheet": [
+      "98/99: budget 9,080,000 €",
+      "26/27: budget 47,700,000 €, salary budget 30,000,000 €",
+      "25/26: budget 39,800,000 €, salary budget 27,000,000 €",
+      "player rows: 27/28 (1), 26/27 (10), 25/26 (16)"
+     ]
+    },
+    {
+     "name": "Panathinaikos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "99/00: budget 11,663,859 €, salary budget 9,225,943 €",
+      "98/99: budget 10,114,389 €",
+      "96/97: budget 10,013,351 €",
+      "player rows: 99/00 (14), 98/99 (6), 97/98 (2)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Errick McCollum",
+     "sheet": [
+      "25/26 Galatasaray S.K.: 850,000 €",
+      "24/25 Karsiyaka Basket: 644,000 €",
+      "15/16 Galatasaray S.K.: 630,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "f865909fec52",
+   "url": "https://www.sport24.gr/basket/o-fasoulas-stin-evelpidon-zitise-na-dierevnithei-i-katangelia-somateiou/",
+   "title": "Ο Φασούλας στην Ευελπίδων: Ζήτησε να διερευνηθεί η καταγγελία σωματείου πριν τις εκλογές",
+   "site": "Sport24",
+   "country": "Greece",
+   "published": "2026-12-28",
+   "found": "2026-12-28",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "ευρω"
+   ],
+   "snippets": [
+    "Καταγγελία του προέδρου του Λοκρού Αταλάντης: “Μας δωροδόκησαν με 504 ευρώ για να ψηφίσουμε Δελημπαλταδάκη”"
+   ],
+   "amounts": [
+    "504 ευρώ"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "a7feb348dca5",
+   "url": "https://basketballsphere.com/en/nenad-canak-interview/",
+   "title": "Nenad Canak Interview, Basketball Sphere",
+   "site": "Basketball Sphere",
+   "country": "Spain",
+   "published": "2026-12-28",
+   "found": "2026-12-28",
+   "type": [
+    "Budget",
+    "Amount"
+   ],
+   "keywords": [
+    "budget",
+    "million"
+   ],
+   "snippets": [
+    "“The budgets are solid, the arenas are nicely filled, the whole country lives for basketball, and you are constantly in the public eye.",
+    "There are a million situations."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Club Joventut Badalona",
+     "country": "Spain",
+     "sheet": [
+      "87/88: budget 1,041,044 €",
+      "26/27: row exists, no amounts",
+      "25/26: budget 9,000,000 €, salary budget 6,000,000 €",
+      "player rows: 94/95 (1), 93/94 (1), 92/93 (1)"
+     ]
+    },
+    {
+     "name": "FC Barcelona Basquet",
+     "country": "Spain",
+     "sheet": [
+      "99/00: budget 11,738,710 €, salary budget 5,899,913 €",
+      "98/99: budget 11,282,710 €, salary budget 5,258,081 €",
+      "97/98: budget 10,180,592 €, salary budget 6,364,616 €",
+      "player rows: 97/98 (2), 95/96 (1), 93/94 (1)"
+     ]
+    },
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 98/99 (1), 26/27 (7), 25/26 (7)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Andres Jimenez",
+     "sheet": [
+      "87/88 FC Barcelona Basquet: 246,193 €"
+     ]
+    },
+    {
+     "name": "Djuro Ostojič",
+     "sheet": [
+      "06/07 PAOK BC: 60,000 €"
+     ]
+    },
+    {
+     "name": "Jovo Stanojevič",
+     "sheet": [
+      "11/12 Karsiyaka Basket: 196,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "38fa4f6aab5a",
    "url": "https://www.eurohoops.net/tr/euroleague-tr/2056428/errick-mccollum-saras-fenerbahcede-bize-en-az-30-farkli-set-oynatiyordu/",
