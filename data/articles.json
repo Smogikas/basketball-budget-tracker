@@ -1,20 +1,19 @@
 {
- "updated": "2026-12-28T20:08+00:00",
+ "updated": "2026-12-28T21:07+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 2,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-28",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "BasketNews.lt",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -23,7 +22,16 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 2,
+   "checked": 1,
+   "found": 1,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-28",
+   "stop": "no older pages"
+  },
+  {
+   "site": "Krepsinis.net",
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -32,22 +40,13 @@
    "skipped_nba": 1
   },
   {
-   "site": "Krepsinis.net",
-   "checked": 2,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-28",
-   "stop": "no older pages"
-  },
-  {
    "site": "15min 24sek",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-27",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "PianetaBasket",
@@ -78,12 +77,12 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-28",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket Dergisi",
@@ -105,20 +104,19 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-27",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-28",
    "stop": "reached articles checked before"
   },
@@ -133,7 +131,7 @@
   },
   {
    "site": "Athletiko",
-   "checked": 5,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -142,8 +140,8 @@
   },
   {
    "site": "SDNA",
-   "checked": 4,
-   "found": 1,
+   "checked": 5,
+   "found": 2,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-27",
@@ -151,8 +149,8 @@
   },
   {
    "site": "Sport24",
-   "checked": 2,
-   "found": 1,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-28",
@@ -160,8 +158,8 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 3,
-   "found": 2,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-28",
@@ -169,6 +167,25 @@
   },
   {
    "site": "Telesport",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-27",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Mozzart Sport",
+   "checked": 2,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-28",
+   "stop": "no older pages",
+   "skipped_nba": 1
+  },
+  {
+   "site": "Meridian Sport",
    "checked": 1,
    "found": 0,
    "error": "",
@@ -177,26 +194,8 @@
    "stop": "reached articles checked before"
   },
   {
-   "site": "Mozzart Sport",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Meridian Sport",
-   "checked": 2,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-27",
-   "stop": "reached articles checked before"
-  },
-  {
    "site": "Encestando",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -205,16 +204,16 @@
   },
   {
    "site": "Marca",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -224,15 +223,16 @@
   {
    "site": "Sportacentrs",
    "checked": 2,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
-   "stop": "reached start date"
+   "stop": "reached start date",
+   "skipped_nba": 1
   },
   {
    "site": "Bild Basketball",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -241,10 +241,10 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-28",
    "stop": "reached articles checked before"
   },
@@ -277,7 +277,7 @@
   },
   {
    "site": "Basketball.hr",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -286,12 +286,13 @@
   },
   {
    "site": "Z Krainy NBA",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-27",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
    "site": "SportoweFakty",
@@ -304,7 +305,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -313,7 +314,7 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -430,21 +431,21 @@
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-28",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "LRT sportas",
-   "checked": 0,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "ONE",
@@ -457,7 +458,7 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -484,12 +485,12 @@
   },
   {
    "site": "Sportime",
-   "checked": 1,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-28",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "ICE sport business",
@@ -502,7 +503,7 @@
   },
   {
    "site": "Jauns.lv sports",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -511,11 +512,11 @@
   },
   {
    "site": "TV3 sportas",
-   "checked": 7,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-23",
+   "oldest": "2026-12-24",
    "stop": "no older pages"
   },
   {
@@ -538,7 +539,7 @@
   },
   {
    "site": "ERR sport",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -583,12 +584,13 @@
   },
   {
    "site": "Backdoor Podcast",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-28",
-   "stop": "reached articles checked before"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Bolognabasket",
@@ -610,16 +612,16 @@
   },
   {
    "site": "Kurir košarka",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-28",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Telegraf sport",
-   "checked": 4,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -633,8 +635,7 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-12-28",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "no older pages"
   },
   {
    "site": "Vijesti sport",
@@ -647,17 +648,17 @@
   },
   {
    "site": "Antena Zadar",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-28",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sportal.gr basket",
-   "checked": 3,
-   "found": 1,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-28",
@@ -673,5 +674,178 @@
    "stop": "reached start date"
   }
  ],
- "items": []
+ "items": [
+  {
+   "id": "7456f21b2b59",
+   "url": "https://basketnews.com/news-262033-isaia-cordinier-set-for-long-awaited-comeback-from-injury.html#utm_medium=rss&utm_content=news",
+   "title": "Key Anadolu Efes guard set for long-awaited comeback from injury",
+   "site": "BasketNews.com",
+   "country": "Turkey",
+   "published": "2026-12-28",
+   "found": "2026-12-28",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Or a 50€ PS Store card or a jersey of your choice!",
+    "or a 50€ PS Store card or a jersey!"
+   ],
+   "amounts": [
+    "50€"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Anadolu Efes S.K.",
+     "country": "Turkey",
+     "sheet": [
+      "97/98: budget 9,100,000 €",
+      "26/27: row exists, no amounts",
+      "25/26: budget 46,000,000 €, salary budget 31,000,000 €",
+      "player rows: 99/00 (1), 98/99 (1), 97/98 (4)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "926efb97b1cd",
+   "url": "https://www.sdna.gr/mpasket/1500902_poia-ekplixi",
+   "title": "Ποια έκπληξη;",
+   "site": "SDNA",
+   "country": "Greece",
+   "published": "2026-12-28",
+   "found": "2026-12-28",
+   "type": [
+    "Budget",
+    "Amount"
+   ],
+   "keywords": [
+    "εκατομμυρ",
+    "μπατζετ"
+   ],
+   "snippets": [
+    "Έχοντας να διαχειριστεί ένα μπάτζετ που κινείται, λίγο-πολύ, στα πέριξ του εκατομμυρίου, έχει την ομάδα του στην πρώτη τετράδα της ασύλληπτα ανταγωνιστικής GBL και πρώτη στον όμιλό της στο Champions League."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "f78a9d737331",
+   "url": "https://www.sdna.gr/mpasket/1500817_stefanidis-oyte-o-pio-aisiodoxos-de-fantazotan-tetoia-poreia-ehoyme-ki-alla",
+   "title": "Στεφανίδης: «Ούτε ο πιο αισιόδοξος δε φανταζόταν τέτοια πορεία, έχουμε κι άλλα περιθώρια βελτίωσης»",
+   "site": "SDNA",
+   "country": "Greece",
+   "published": "2026-12-28",
+   "found": "2026-12-28",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Εμείς δε μπορούμε να πάρουμε έναν που κάνει τώρα 300 χιλιάρικα, αλλά πρέπει να βρούμε εκείνον θα κάνει του χρόνου 300 χιλιάρικα μέσα απ’ το πρόγραμμα του Περιστερίου, έτσι ώστε να είμαστε ανταγωνιστικοί με τα μεγαλύτερα μεγέθη»."
+   ],
+   "amounts": [
+    "300 χιλιάρικα"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "750cf66a35c6",
+   "url": "https://www.gazzetta.gr/basketball/basket-league/2598736/peristeri-ti-eipe-o-amesos-synergatis-toy-xanthopoyloy-hristoforos",
+   "title": "Στεφανίδης: «Ούτε ο πιο αισιόδοξος δε φανταζόταν τέτοια πορεία, έχουμε κι άλλα περιθώρια βελτίωσης»",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-12-28",
+   "found": "2026-12-28",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Εμείς δε μπορούμε να πάρουμε έναν που κάνει τώρα 300 χιλιάρικα, αλλά πρέπει να βρούμε εκείνον θα κάνει του χρόνου 300 χιλιάρικα μέσα απ’ το πρόγραμμα του Περιστερίου, έτσι ώστε να είμαστε ανταγωνιστικοί με τα μεγαλύτερα μεγέθη»."
+   ],
+   "amounts": [
+    "300 χιλιάρικα"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "57e5ee87af56",
+   "url": "https://www.lrt.lt/naujienos/sportas/10/3158180/mikoliunas-apie-pasikeitimus-tarp-toplygos-vadovu-noretusi-neutralaus-zmogaus",
+   "title": "Mikoliūnas apie pasikeitimus tarp Toplygos vadovų: norėtųsi neutralaus žmogaus",
+   "site": "LRT sportas",
+   "country": "Lithuania",
+   "published": "2026-12-28",
+   "found": "2026-12-28",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "biudzet"
+   ],
+   "snippets": [
+    "Šiandien, kad ir kaip būtų, „Kauno Žalgiris“ ir Vilniaus „Žalgiris“ savo biudžetais sudaro turbūt 60 procentų visoje lygoje, ką surenka visi klubai.",
+    "Taip, abu „Žalgiriai“, „Sūduva“, „TransINVEST“ turi didesnius biudžetus ir tie mažesni vis tiek vaikosi, kartais renkasi labiau patyrusius užsieniečius, bet ką jie duos ilgalaikėje perspektyvoje?",
+    "Gal ir iškovosi laikiną vietą Europoje, bet su tokiu biudžetu ir žaidėjais po pirmo atrankos etapo iškrisi."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Sūduva Marijampolė",
+     "country": "Lithuania",
+     "sheet": [
+      "09/10: budget 86,886 €",
+      "08/09: budget 115,848 €",
+      "07/08: budget 289,620 €"
+     ]
+    },
+    {
+     "name": "Vilniaus Sakalai",
+     "country": "Lithuania",
+     "sheet": [
+      "12/13: budget 202,720 €",
+      "10/11: budget 217,215 €",
+      "09/10: budget 115,848 €",
+      "player rows: 97/98 (1), 96/97 (1), 12/13 (1)"
+     ]
+    },
+    {
+     "name": "Žalgiris Kaunas",
+     "country": "Lithuania",
+     "sheet": [
+      "98/99: budget 1,287,500 €",
+      "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
+      "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
+      "player rows: 98/99 (9), 93/94 (1), 27/28 (3)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  }
+ ]
 }
