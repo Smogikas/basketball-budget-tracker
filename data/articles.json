@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T01:26+00:00",
+ "updated": "2026-12-28T02:25+00:00",
  "warnings": [],
  "run": [
   {
@@ -22,12 +22,13 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-27",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Krepsinis.net",
@@ -139,7 +140,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 2,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -229,12 +230,12 @@
   },
   {
    "site": "Bild Basketball",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball Sphere",
@@ -616,12 +617,12 @@
   },
   {
    "site": "Telegraf sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-27",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sportklub",
@@ -670,6 +671,41 @@
   }
  ],
  "items": [
+  {
+   "id": "aea997e8deae",
+   "url": "https://telesport.rs/2026/12/28/partizan-odbrana-je-nestala/",
+   "title": ",,Partizan - odbrana je nestala'' - Telesport",
+   "site": "Telesport",
+   "country": "Serbia",
+   "published": "2026-12-28",
+   "found": "2026-12-28",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euro"
+   ],
+   "snippets": [
+    "Posle svega viđenog u tom periodu Erik Mekolum je u podkastu Euro Insiders bio izuzetno kritički nastrojen prema crno-belima."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Partizan",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 28,000,000 €, salary budget 18,000,000 €",
+      "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
+      "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
+      "player rows: 97/98 (1), 27/28 (3), 26/27 (8)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "47bd4d3ea6f9",
    "url": "https://telesport.rs/2026/12/28/zvezda-bi-eliminisala-valensiju-u-plej-ofu/",
