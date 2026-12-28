@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T03:24+00:00",
+ "updated": "2026-12-28T04:23+00:00",
  "warnings": [],
  "run": [
   {
@@ -76,21 +76,21 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-27",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-26",
-   "stop": "reached articles checked before"
+   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7fa2f843e3c0>, 'C",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
   },
   {
    "site": "TrendBasket",
@@ -103,10 +103,10 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-26",
    "stop": "reached articles checked before"
   },
@@ -139,7 +139,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -220,8 +220,8 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
@@ -391,7 +391,7 @@
   },
   {
    "site": "Palco23",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -445,12 +445,12 @@
   },
   {
    "site": "ONE",
-   "checked": 0,
-   "found": 0,
+   "checked": 4,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Ynet sport",
@@ -474,10 +474,10 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-15",
-   "stop": "reached start date"
+   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7fa2fd48a450>, 'Conn",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
   },
   {
    "site": "Sportime",
@@ -501,19 +501,19 @@
    "site": "Jauns.lv sports",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-27",
-   "stop": "reached articles checked before"
+   "error": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='jauns.lv', port=443) at 0x7fa2f83c0050>, 'Connection to jauns.",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /"
   },
   {
    "site": "TV3 sportas",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Delfi krepšinis",
@@ -553,12 +553,12 @@
   },
   {
    "site": "Solobasket",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-27",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Diario Sur Unicaja",
@@ -607,21 +607,21 @@
   },
   {
    "site": "Kurir košarka",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-27",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Telegraf sport",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-27",
    "stop": "reached articles checked before"
+  },
+  {
+   "site": "Telegraf sport",
+   "checked": 3,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-28",
+   "stop": "no older pages"
   },
   {
    "site": "Sportklub",
@@ -670,6 +670,131 @@
   }
  ],
  "items": [
+  {
+   "id": "da3d21c049df",
+   "url": "https://basketfaul.com.tr/turkiye/bgl/okyanusu-unutan-baliklar-turk-basketbolunun-sessiz-tukenisi-naci-ozonay/",
+   "title": "Okyanusu Unutan Balıklar: Türk Basketbolunun Sessiz Tükenişi… (Naci Özonay) - Basketfaul",
+   "site": "Basketfaul",
+   "country": "Turkey",
+   "published": "2026-12-28",
+   "found": "2026-12-28",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "butce"
+   ],
+   "snippets": [
+    "Yetiştiren Kulübü Ödüllendiren Fon ve Teşvik Mekanizması: Yabancı oyuncu transferine harcanan dev bütçelerden ve federasyon gelirlerinden kesilecek doğrudan paylarla bir “Altyapı Koruma ve Gelişim Fonu” kurulmalıdır."
+   ],
+   "amounts": [],
+   "seasons": [
+    "24/25"
+   ],
+   "teams": [
+    {
+     "name": "Anadolu Efes S.K.",
+     "country": "Turkey",
+     "sheet": [
+      "97/98: budget 9,100,000 €",
+      "26/27: row exists, no amounts",
+      "25/26: budget 46,000,000 €, salary budget 31,000,000 €",
+      "player rows: 99/00 (1), 98/99 (1), 97/98 (4)"
+     ]
+    },
+    {
+     "name": "Twarde Pierniki Torun",
+     "country": "Poland",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: row exists, no amounts",
+      "24/25: budget 2,013,667 €"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Erman Kunter",
+     "sheet": [
+      "20/21 Cholet Basket: 120,000 €",
+      "19/20 Cholet Basket: 120,000 €"
+     ]
+    },
+    {
+     "name": "Ibrahim Kutluay",
+     "sheet": [
+      "06/07 Fenerbahce Istanbul: 1,027,000 €"
+     ]
+    },
+    {
+     "name": "Kerem Tunceri",
+     "sheet": [
+      "10/11 Anadolu Efes S.K.: 800,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "d6ba6646d912",
+   "url": "http://sportacentrs.com/basketbols/nba/28122026-harts_par_nakotni_nujorka_varbut_nakamgad",
+   "title": "Hārts par nākotni Ņujorkā: \"Varbūt nākamgad spēlēšu par brīvu\"",
+   "site": "Sportacentrs",
+   "country": "Latvia",
+   "published": "2026-12-28",
+   "found": "2026-12-28",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "dolar",
+    "ligum",
+    "miljon",
+    "nopeln",
+    "sum of money"
+   ],
+   "snippets": [
+    "Atšķirībā no Taunsa, kuram bija spēlētāja opcija uz nākamo sezonu, martā 32 gadu vecumu sasniegušā Hārta līgumā paredzēta komandas opcija 22,3 miljonu dolāru vērtībā.",
+    "gadā Bransons priekšlaicīgi pagarināja līgumu ar \"Knicks\", atsakoties no iespējas nopelnīt aptuveni 100 miljonus dolāru vairāk, ja būtu nogaidījis vēl gadu.",
+    "Šis lēmums ļāva Ņujorkai divus mēnešus vēlāk maiņas darījumā iegūt Taunsu, kurš, pagarinot savu līgumu, savukārt piekritis aptuveni 50 miljoniem dolāru mazāk par maksimāli iespējamo summu."
+   ],
+   "amounts": [
+    "22,3 miljonu",
+    "100 miljonus",
+    "50 miljoniem"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "ba8a22ded8f6",
+   "url": "https://www.one.co.il/Article/542945.html?ref=rss",
+   "title": "13 נק' ו-7 איבודים לאבדיה, פורטלנד שוב הפסידה",
+   "site": "ONE",
+   "country": "Israel",
+   "published": "2026-12-28",
+   "found": "2026-12-28",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "שקל"
+   ],
+   "snippets": [
+    "למרות הכל, הטרייל בלייזרס הצליחו לצמק את ההפרש ברבע האחרון, בעיקר בזכות טומאני קמארה, שקלע 16 מתוך 24 הנקודות שלו ב-12 הדקות האחרונות והוסיף 11 ריבאונדים."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "aea997e8deae",
    "url": "https://telesport.rs/2026/12/28/partizan-odbrana-je-nestala/",
