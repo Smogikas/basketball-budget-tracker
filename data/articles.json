@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T14:14+00:00",
+ "updated": "2026-12-28T15:13+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 4,
-   "found": 0,
+   "checked": 3,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-28",
@@ -13,7 +13,7 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -22,16 +22,17 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
-   "error": "HTTP 403 for https://basketnews.com/news/rss",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://basketnews.com/news/rss"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-28",
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Krepsinis.net",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -40,16 +41,16 @@
   },
   {
    "site": "15min 24sek",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-27",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "PianetaBasket",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -76,18 +77,18 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 4,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-28",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7f9292486c60>, 'C",
+   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7f7c68a12570>, 'C",
    "pages": 0,
    "oldest": "",
    "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
@@ -104,7 +105,7 @@
   {
    "site": "Eurohoops EN",
    "checked": 1,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-26",
@@ -112,7 +113,7 @@
   },
   {
    "site": "Eurohoops GR",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -130,7 +131,7 @@
   },
   {
    "site": "Athletiko",
-   "checked": 13,
+   "checked": 8,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -148,8 +149,8 @@
   },
   {
    "site": "Sport24",
-   "checked": 4,
-   "found": 0,
+   "checked": 3,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-28",
@@ -157,7 +158,7 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 4,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -175,12 +176,12 @@
   },
   {
    "site": "Mozzart Sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-28",
+   "stop": "no older pages"
   },
   {
    "site": "Meridian Sport",
@@ -202,16 +203,16 @@
   },
   {
    "site": "Marca",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -220,21 +221,21 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-21",
+   "oldest": "2026-12-22",
    "stop": "reached start date"
   },
   {
    "site": "Bild Basketball",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-26",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball Sphere",
@@ -283,26 +284,25 @@
   },
   {
    "site": "Z Krainy NBA",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-26",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "SportoweFakty",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sporx",
-   "checked": 5,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -311,7 +311,7 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -320,11 +320,11 @@
   },
   {
    "site": "El Correo",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-05-23",
+   "oldest": "2026-05-24",
    "stop": "reached start date"
   },
   {
@@ -403,10 +403,10 @@
    "site": "MaxiBasket",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-11-30",
-   "stop": "reached start date"
+   "error": "HTTP 503 for https://maxibasket.fr/feed/",
+   "pages": 0,
+   "oldest": "",
+   "stop": "site asked to slow down on page 1 (continues next run)"
   },
   {
    "site": "Cronica Vasca",
@@ -428,25 +428,25 @@
   },
   {
    "site": "Real Olimpia Milano",
+   "checked": 1,
+   "found": 1,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-27",
+   "stop": "no older pages"
+  },
+  {
+   "site": "LRT sportas",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-27",
+   "oldest": "2026-12-23",
    "stop": "reached articles checked before"
   },
   {
-   "site": "LRT sportas",
-   "checked": 4,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-23",
-   "stop": "no older pages"
-  },
-  {
    "site": "ONE",
-   "checked": 3,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -455,7 +455,7 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -475,7 +475,7 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7f928cadb770>, 'Conn",
+   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7f7c68d02ab0>, 'Conn",
    "pages": 0,
    "oldest": "",
    "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
@@ -496,20 +496,20 @@
    "error": "",
    "pages": 1,
    "oldest": "",
-   "stop": "reached articles checked before"
+   "stop": "no more pages"
   },
   {
    "site": "Jauns.lv sports",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='jauns.lv', port=443) at 0x7f9292431280>, 'Connection to jauns.",
+   "error": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='jauns.lv', port=443) at 0x7f7c68f40e30>, 'Connection to jauns.",
    "pages": 0,
    "oldest": "",
    "stop": "page 1 failed: HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /"
   },
   {
    "site": "TV3 sportas",
-   "checked": 4,
+   "checked": 8,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -536,7 +536,7 @@
   },
   {
    "site": "ERR sport",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -545,7 +545,7 @@
   },
   {
    "site": "Postimees sport",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -572,25 +572,25 @@
   },
   {
    "site": "Malaga Hoy Unicaja",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-25",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Backdoor Podcast",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-28",
-   "stop": "no older pages"
+   "error": "HTTPSConnectionPool(host='backdoorpodcast.com', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='backdoorpodcast.com', port=443): Failed to establi",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='backdoorpodcast.com', port=443): Max retries exceeded "
   },
   {
    "site": "Bolognabasket",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -601,10 +601,10 @@
    "site": "Sport e Finanza",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-27",
-   "stop": "reached articles checked before"
+   "error": "HTTPSConnectionPool(host='www.sportefinanza.it', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.sportefinanza.it', port=443) at 0x7f7c73051c",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='www.sportefinanza.it', port=443): Max retries exceeded"
   },
   {
    "site": "Kurir košarka",
@@ -617,7 +617,7 @@
   },
   {
    "site": "Telegraf sport",
-   "checked": 4,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -626,8 +626,8 @@
   },
   {
    "site": "Sportklub",
-   "checked": 2,
-   "found": 0,
+   "checked": 5,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-27",
@@ -644,16 +644,16 @@
   },
   {
    "site": "Antena Zadar",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-28",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Sportal.gr basket",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -671,6 +671,387 @@
   }
  ],
  "items": [
+  {
+   "id": "32e8d9d452ce",
+   "url": "https://sportando.basketball/giudice-sportivo-serie-a-multe-a-udine-virtus-bologna-e-olimpia-milano-tre-provvedimenti-per-scafati/",
+   "title": "Giudice Sportivo Serie A: multe a Udine, Virtus Bologna e Olimpia Milano. Tre provvedimenti per Scafati - Sportando",
+   "site": "Sportando",
+   "country": "Italy",
+   "published": "2026-12-28",
+   "found": "2026-12-28",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euro",
+    "sum of money"
+   ],
+   "snippets": [
+    "Le sanzioni della tredicesima giornata: per Scafati ammende complessive di 2.333 euro e un’ammonizione",
+    "Multate anche Virtus Costa Bologna, per 1.333 euro , e Armani Olimpia Milano, per 1.200 euro , per offese collettive e frequenti agli arbitri.",
+    "Tre provvedimenti riguardano Longobardi Scafati : 1.333 euro per offese collettive e frequenti agli arbitri e un’ ammonizione per l’inadeguata pulizia dello spogliatoio arbitrale."
+   ],
+   "amounts": [
+    "2.333 euro",
+    "1.998 euro",
+    "1.333 euro",
+    "1.200 euro",
+    "1.000 euro",
+    "800 euro"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Andrea Costa Imola",
+     "country": "Italy",
+     "sheet": [
+      "23/24: budget 616,000 €",
+      "22/23: budget 659,000 €",
+      "18/19: budget 1,184,000 €",
+      "player rows: 11/12 (1), 10/11 (1)"
+     ]
+    },
+    {
+     "name": "Olimpia Milano",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 40,000,000 €, salary budget 25,000,000 €",
+      "25/26: budget 40,511,000 €, salary budget 26,000,000 €",
+      "24/25: budget 41,507,000 €, salary budget 25,230,000 €",
+      "player rows: 97/98 (1), 91/92 (1), 87/88 (1)"
+     ]
+    },
+    {
+     "name": "Scafati Basket",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 3,700,000 €, salary budget 2,000,000 €",
+      "25/26: row exists, no amounts",
+      "24/25: budget 2,170,000 €, salary budget 1,240,000 €",
+      "player rows: 22/23 (1)"
+     ]
+    },
+    {
+     "name": "Virtus Bologna",
+     "country": "Italy",
+     "sheet": [
+      "99/00: salary budget 12,136,737 €",
+      "97/98: salary budget 12,430,848 €",
+      "96/97: salary budget 9,222,600 €",
+      "player rows: 99/00 (2), 98/99 (3), 97/98 (5)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "bec246fca127",
+   "url": "https://www.eurohoops.net/en/euroleague/2056639/joffrey-lauvergne-injury-update-knee-surgery-partizan-euroleague/",
+   "title": "Partizan’s Joffrey Lauvergne needs arthroscopic knee surgery",
+   "site": "Eurohoops EN",
+   "country": "Serbia",
+   "published": "2026-12-28",
+   "found": "2026-12-28",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Under coach Joan Penarroya, the Belgrade side holds a 10–9 EuroLeague record, part of a five-way tie in the Play-In Showdown zone."
+   ],
+   "amounts": [
+    "9 EuroLeague"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "KK Partizan",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 28,000,000 €, salary budget 18,000,000 €",
+      "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
+      "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
+      "player rows: 97/98 (1), 27/28 (3), 26/27 (8)"
+     ]
+    },
+    {
+     "name": "Žalgiris Kaunas",
+     "country": "Lithuania",
+     "sheet": [
+      "98/99: budget 1,287,500 €",
+      "26/27: budget 28,800,000 €, salary budget 19,700,000 €",
+      "25/26: budget 21,700,000 €, salary budget 14,400,000 €",
+      "player rows: 98/99 (9), 93/94 (1), 27/28 (2)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Joan Penarroya",
+     "sheet": [
+      "26/27 KK Partizan: 700,000 €",
+      "25/26 KK Partizan: 300,000 €",
+      "24/25 FC Barcelona Basquet: 300,000 €"
+     ]
+    },
+    {
+     "name": "Joffrey Lauvergne",
+     "sheet": [
+      "24/25 ASVEL Basket: 800,000 €",
+      "23/24 ASVEL Basket: 1,000,000 €",
+      "22/23 ASVEL Basket: 1,000,000 €",
+      "21/22 Žalgiris Kaunas: 600,000 €"
+     ]
+    },
+    {
+     "name": "Vanja Marinkovič",
+     "sheet": [
+      "25/26 KK Partizan: 680,000 €",
+      "24/25 KK Partizan: 800,000 €",
+      "20/21 Valencia Basket: 466,667 €",
+      "19/20 Valencia Basket: 466,667 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "079569dab28c",
+   "url": "https://www.eurohoops.net/tr/ncaa-tr/2056632/ncaade-servet-kazanan-25-oyuncu-turk-bir-isim-de-listede/",
+   "title": "NCAA’de Servet Kazanan 25 Oyuncu: Türk Bir İsim de Listede!",
+   "site": "Eurohoops TR",
+   "country": "Spain",
+   "published": "2026-12-28",
+   "found": "2026-12-28",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "dolar",
+    "milyon",
+    "sum of money"
+   ],
+   "snippets": [
+    "The Athletic, On3, CBS Sports ve gazeteci Adam Zagoria’nın paylaştığı verilerden derlenen tahminlere göre NCAA’in en çok kazanan 25 basketbolcusunun 2026-27 sezonundaki toplam geliri yaklaşık 100 milyon doları buluyor.",
+    "Listenin zirvesinde, yıllık kazancının 5 ila 10 milyon doların üzerinde olduğu tahmin edilen Florida oyuncusu Thomas Haugh yer alıyor.",
+    "Kentucky forması giyen Milan Momcilovic’in ise yaklaşık 6 milyon dolar kazanacağı belirtiliyor."
+   ],
+   "amounts": [
+    "100 milyon",
+    "10 milyon",
+    "6 milyon",
+    "4 Milyon",
+    "4 milyon",
+    "3,9 milyon",
+    "21,58 milyon"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "FC Barcelona Basquet",
+     "country": "Spain",
+     "sheet": [
+      "99/00: budget 11,738,710 €, salary budget 5,899,913 €",
+      "98/99: budget 11,282,710 €, salary budget 5,258,081 €",
+      "97/98: budget 10,180,592 €, salary budget 6,364,616 €",
+      "player rows: 99/00 (1), 98/99 (1), 97/98 (3)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "fcd8191e3678",
+   "url": "https://www.sport24.gr/basket/erotima-evrovoulefton-pros-to-evropaiko-koinovoulio-einai-to-nba-europe-simvato-me-tis-themeliodeis-arxes-tis-ee/",
+   "title": "Ερώτημα Ευρωβουλευτών προς το Ευρωπαϊκό Κοινοβούλιο: \"Είναι το NBA Europe συμβατό με τις θεμελιώδεις αρχές της ΕΕ;\"",
+   "site": "Sport24",
+   "country": "Greece",
+   "published": "2026-12-28",
+   "found": "2026-12-28",
+   "type": [
+    "Budget",
+    "Salary"
+   ],
+   "keywords": [
+    "salar",
+    "salary cap",
+    "αποδοχ"
+   ],
+   "snippets": [
+    "Επιπλέον, επισήμαναν ότι η εφαρμογή ενός ενιαίου ανώτατου ορίου αποδοχών (salary cap) ενδέχεται να συνιστά περιορισμό του ανταγωνισμού στην αγορά εργασίας για τους επαγγελματίες αθλητές, κατά παράβαση του άρθρου 101 της Συνθήκης για τη Λειτουργία της Ευρωπαϊκής Ένωσης (ΣΛΕΕ)."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": true,
+   "in_sheet": false
+  },
+  {
+   "id": "84077d127abe",
+   "url": "http://sportacentrs.com/basketbols/lbl/28122026-veveris_si_valmieras_komanda_pern_butu_iz",
+   "title": "Vēveris: \"Arī šī Valmieras komanda pērn būtu izcīnījusi visas trīs trofejas\"",
+   "site": "Sportacentrs",
+   "country": "Latvia",
+   "published": "2026-12-28",
+   "found": "2026-12-28",
+   "type": [
+    "Budget",
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "atalgojum",
+    "budzet",
+    "miljon",
+    "sum of money",
+    "tukstos"
+   ],
+   "snippets": [
+    "Tas, ka tur ir astoņu miljonu budžeti vai spēlētāji no Eirolīgas un NBA, daudziem neko nenozīmē.",
+    "Un tad, kad ir, piemēram, kāda nopietna trauma, es uzreiz mēģinu apkopot sarakstu ar spēlētājiem, kuri būtu pieejami mūsu budžeta ietvaros.",
+    "Vai viņš ir gatavs par to atalgojumu, kuru mēs piedāvājam, braukt uz Latviju?"
+   ],
+   "amounts": [
+    "2,5 tūkst"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Valmiera Glass/ViA",
+     "country": "Latvia",
+     "sheet": [
+      "26/27: budget 1,100,000 €",
+      "25/26: budget 1,100,000 €, salary budget 650,000 €",
+      "24/25: budget 1,000,000 €",
+      "player rows: 24/25 (1), 22/23 (1), 21/22 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "368b2ce92d33",
+   "url": "https://realolimpiamilano.com/2026/12/28/olimpia-milano-ammenda-giudice-sportivo-28-dicembre-2026/",
+   "title": "Olimpia Milano, 1.200 euro di ammenda dal Giudice Sportivo. Perché Bologna e Scafati pagano di più? - RealOlimpiaMilano",
+   "site": "Real Olimpia Milano",
+   "country": "Italy",
+   "published": "2026-12-28",
+   "found": "2026-12-28",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euro",
+    "sum of money"
+   ],
+   "snippets": [
+    "L’Olimpia Milano è stata multata di 1.200 euro per le offese collettive e frequenti rivolte agli arbitri nel corso della sfida con la Maxima Roma .",
+    "L’articolo 27, comma 4, lettere b-d, del Regolamento di Giustizia prevede per questo tipo di infrazione una sanzione pari al 20% del massimale, fissato per la Serie A a 4.000 euro.",
+    "Da qui gli 800 euro di base più 400 di aggravante, per un totale di 1.200 euro."
+   ],
+   "amounts": [
+    "1.200 euro",
+    "1.333 euro",
+    "4.000 euro",
+    "800 euro"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Maxima Roma",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 10,000,000 €, salary budget 7,000,000 €",
+      "player rows: 26/27 (1)"
+     ]
+    },
+    {
+     "name": "Olimpia Milano",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 40,000,000 €, salary budget 25,000,000 €",
+      "25/26: budget 40,511,000 €, salary budget 26,000,000 €",
+      "24/25: budget 41,507,000 €, salary budget 25,230,000 €",
+      "player rows: 97/98 (1), 91/92 (1), 87/88 (1)"
+     ]
+    },
+    {
+     "name": "Scafati Basket",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 3,700,000 €, salary budget 2,000,000 €",
+      "25/26: row exists, no amounts",
+      "24/25: budget 2,170,000 €, salary budget 1,240,000 €",
+      "player rows: 22/23 (1)"
+     ]
+    },
+    {
+     "name": "Virtus Bologna",
+     "country": "Italy",
+     "sheet": [
+      "99/00: salary budget 12,136,737 €",
+      "97/98: salary budget 12,430,848 €",
+      "96/97: salary budget 9,222,600 €",
+      "player rows: 99/00 (2), 98/99 (3), 97/98 (5)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "83556d1f38c7",
+   "url": "https://sportklub.rs/kosarka/euroleague/novi-udarac-za-partizan-zofri-lovernj-mora-na-operaciju/",
+   "title": "Novi udarac za Partizan: Žofri Lovernj mora na operaciju",
+   "site": "Sportklub",
+   "country": "Serbia",
+   "published": "2026-12-28",
+   "found": "2026-12-28",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Povezano Euroleague 13:51 0 Euroleague 13:28 2 Euroleague 10:39 1"
+   ],
+   "amounts": [
+    "0 Euroleague",
+    "2 Euroleague"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Partizan",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 28,000,000 €, salary budget 18,000,000 €",
+      "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
+      "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
+      "player rows: 97/98 (1), 27/28 (3), 26/27 (8)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "4c4f31b266ea",
    "url": "https://basketfaul.com.tr/amerika/nba/kizilyildizin-butcesi-29-5-milyon-euro/",
@@ -774,7 +1155,7 @@
       "99/00: budget 11,738,710 €, salary budget 5,899,913 €",
       "98/99: budget 11,282,710 €, salary budget 5,258,081 €",
       "97/98: budget 10,180,592 €, salary budget 6,364,616 €",
-      "player rows: 97/98 (2), 95/96 (1), 93/94 (1)"
+      "player rows: 99/00 (1), 98/99 (1), 97/98 (3)"
      ]
     }
    ],
@@ -1005,7 +1386,7 @@
       "99/00: budget 11,738,710 €, salary budget 5,899,913 €",
       "98/99: budget 11,282,710 €, salary budget 5,258,081 €",
       "97/98: budget 10,180,592 €, salary budget 6,364,616 €",
-      "player rows: 97/98 (2), 95/96 (1), 93/94 (1)"
+      "player rows: 99/00 (1), 98/99 (1), 97/98 (3)"
      ]
     }
    ],
@@ -1560,7 +1941,7 @@
       "99/00: budget 11,663,859 €, salary budget 9,225,943 €",
       "98/99: budget 10,114,389 €",
       "96/97: budget 10,013,351 €",
-      "player rows: 99/00 (14), 98/99 (6), 97/98 (2)"
+      "player rows: 99/00 (14), 98/99 (8), 97/98 (8)"
      ]
     }
    ],
@@ -1644,7 +2025,7 @@
       "99/00: budget 11,738,710 €, salary budget 5,899,913 €",
       "98/99: budget 11,282,710 €, salary budget 5,258,081 €",
       "97/98: budget 10,180,592 €, salary budget 6,364,616 €",
-      "player rows: 97/98 (2), 95/96 (1), 93/94 (1)"
+      "player rows: 99/00 (1), 98/99 (1), 97/98 (3)"
      ]
     },
     {
@@ -2339,7 +2720,9 @@
     {
      "name": "Ibrahim Kutluay",
      "sheet": [
-      "06/07 Fenerbahce Istanbul: 1,027,000 €"
+      "06/07 Fenerbahce Istanbul: 1,027,000 €",
+      "03/04 Ulker G.S.K.: 1,232,000 €",
+      "00/01 AEK B.C.: 912,997 €"
      ]
     },
     {
@@ -2842,7 +3225,7 @@
       "26/27: budget 40,000,000 €, salary budget 25,000,000 €",
       "25/26: budget 40,511,000 €, salary budget 26,000,000 €",
       "24/25: budget 41,507,000 €, salary budget 25,230,000 €",
-      "player rows: 91/92 (1), 87/88 (1), 86/87 (1)"
+      "player rows: 97/98 (1), 91/92 (1), 87/88 (1)"
      ]
     },
     {
@@ -2899,7 +3282,7 @@
       "99/00: budget 12,084,991 €",
       "98/99: budget 9,941,858 €",
       "96/97: budget 10,013,351 €",
-      "player rows: 99/00 (4), 98/99 (9), 97/98 (1)"
+      "player rows: 99/00 (5), 98/99 (9), 97/98 (2)"
      ]
     }
    ],
@@ -4114,7 +4497,7 @@
       "26/27: budget 40,000,000 €, salary budget 25,000,000 €",
       "25/26: budget 40,511,000 €, salary budget 26,000,000 €",
       "24/25: budget 41,507,000 €, salary budget 25,230,000 €",
-      "player rows: 91/92 (1), 87/88 (1), 86/87 (1)"
+      "player rows: 97/98 (1), 91/92 (1), 87/88 (1)"
      ]
     }
    ],
@@ -4188,7 +4571,7 @@
       "99/00: budget 12,084,991 €",
       "98/99: budget 9,941,858 €",
       "96/97: budget 10,013,351 €",
-      "player rows: 99/00 (4), 98/99 (9), 97/98 (1)"
+      "player rows: 99/00 (5), 98/99 (9), 97/98 (2)"
      ]
     }
    ],
@@ -4331,7 +4714,7 @@
       "99/00: budget 12,084,991 €",
       "98/99: budget 9,941,858 €",
       "96/97: budget 10,013,351 €",
-      "player rows: 99/00 (4), 98/99 (9), 97/98 (1)"
+      "player rows: 99/00 (5), 98/99 (9), 97/98 (2)"
      ]
     }
    ],
@@ -4393,7 +4776,7 @@
       "99/00: budget 12,084,991 €",
       "98/99: budget 9,941,858 €",
       "96/97: budget 10,013,351 €",
-      "player rows: 99/00 (4), 98/99 (9), 97/98 (1)"
+      "player rows: 99/00 (5), 98/99 (9), 97/98 (2)"
      ]
     }
    ],
@@ -4497,7 +4880,7 @@
       "99/00: budget 12,084,991 €",
       "98/99: budget 9,941,858 €",
       "96/97: budget 10,013,351 €",
-      "player rows: 99/00 (4), 98/99 (9), 97/98 (1)"
+      "player rows: 99/00 (5), 98/99 (9), 97/98 (2)"
      ]
     }
    ],
@@ -4575,7 +4958,7 @@
       "26/27: budget 40,000,000 €, salary budget 25,000,000 €",
       "25/26: budget 40,511,000 €, salary budget 26,000,000 €",
       "24/25: budget 41,507,000 €, salary budget 25,230,000 €",
-      "player rows: 91/92 (1), 87/88 (1), 86/87 (1)"
+      "player rows: 97/98 (1), 91/92 (1), 87/88 (1)"
      ]
     }
    ],
@@ -4715,7 +5098,7 @@
       "99/00: budget 12,084,991 €",
       "98/99: budget 9,941,858 €",
       "96/97: budget 10,013,351 €",
-      "player rows: 99/00 (4), 98/99 (9), 97/98 (1)"
+      "player rows: 99/00 (5), 98/99 (9), 97/98 (2)"
      ]
     }
    ],
@@ -4757,7 +5140,7 @@
       "99/00: budget 12,084,991 €",
       "98/99: budget 9,941,858 €",
       "96/97: budget 10,013,351 €",
-      "player rows: 99/00 (4), 98/99 (9), 97/98 (1)"
+      "player rows: 99/00 (5), 98/99 (9), 97/98 (2)"
      ]
     }
    ],
@@ -4849,7 +5232,7 @@
       "99/00: budget 12,084,991 €",
       "98/99: budget 9,941,858 €",
       "96/97: budget 10,013,351 €",
-      "player rows: 99/00 (4), 98/99 (9), 97/98 (1)"
+      "player rows: 99/00 (5), 98/99 (9), 97/98 (2)"
      ]
     }
    ],
@@ -5355,7 +5738,7 @@
       "99/00: budget 11,663,859 €, salary budget 9,225,943 €",
       "98/99: budget 10,114,389 €",
       "96/97: budget 10,013,351 €",
-      "player rows: 99/00 (14), 98/99 (6), 97/98 (2)"
+      "player rows: 99/00 (14), 98/99 (8), 97/98 (8)"
      ]
     },
     {
@@ -5692,7 +6075,7 @@
       "99/00: budget 12,084,991 €",
       "98/99: budget 9,941,858 €",
       "96/97: budget 10,013,351 €",
-      "player rows: 99/00 (4), 98/99 (9), 97/98 (1)"
+      "player rows: 99/00 (5), 98/99 (9), 97/98 (2)"
      ]
     },
     {
@@ -5948,7 +6331,8 @@
      "name": "Sporting Athens B.C.",
      "country": "Greece",
      "sheet": [
-      "99/00: budget 1,230,126 €"
+      "99/00: budget 1,230,126 €",
+      "player rows: 99/00 (1)"
      ]
     }
    ],
@@ -6062,7 +6446,7 @@
       "99/00: budget 12,084,991 €",
       "98/99: budget 9,941,858 €",
       "96/97: budget 10,013,351 €",
-      "player rows: 99/00 (4), 98/99 (9), 97/98 (1)"
+      "player rows: 99/00 (5), 98/99 (9), 97/98 (2)"
      ]
     }
    ],
@@ -7290,7 +7674,7 @@
       "99/00: budget 11,738,710 €, salary budget 5,899,913 €",
       "98/99: budget 11,282,710 €, salary budget 5,258,081 €",
       "97/98: budget 10,180,592 €, salary budget 6,364,616 €",
-      "player rows: 97/98 (2), 95/96 (1), 93/94 (1)"
+      "player rows: 99/00 (1), 98/99 (1), 97/98 (3)"
      ]
     },
     {
@@ -7461,7 +7845,7 @@
       "99/00: budget 11,738,710 €, salary budget 5,899,913 €",
       "98/99: budget 11,282,710 €, salary budget 5,258,081 €",
       "97/98: budget 10,180,592 €, salary budget 6,364,616 €",
-      "player rows: 97/98 (2), 95/96 (1), 93/94 (1)"
+      "player rows: 99/00 (1), 98/99 (1), 97/98 (3)"
      ]
     }
    ],
@@ -7727,7 +8111,7 @@
       "26/27: budget 40,000,000 €, salary budget 25,000,000 €",
       "25/26: budget 40,511,000 €, salary budget 26,000,000 €",
       "24/25: budget 41,507,000 €, salary budget 25,230,000 €",
-      "player rows: 91/92 (1), 87/88 (1), 86/87 (1)"
+      "player rows: 97/98 (1), 91/92 (1), 87/88 (1)"
      ]
     },
     {
@@ -8235,7 +8619,7 @@
       "26/27: budget 40,000,000 €, salary budget 25,000,000 €",
       "25/26: budget 40,511,000 €, salary budget 26,000,000 €",
       "24/25: budget 41,507,000 €, salary budget 25,230,000 €",
-      "player rows: 91/92 (1), 87/88 (1), 86/87 (1)"
+      "player rows: 97/98 (1), 91/92 (1), 87/88 (1)"
      ]
     },
     {
@@ -8245,7 +8629,7 @@
       "99/00: budget 12,084,991 €",
       "98/99: budget 9,941,858 €",
       "96/97: budget 10,013,351 €",
-      "player rows: 99/00 (4), 98/99 (9), 97/98 (1)"
+      "player rows: 99/00 (5), 98/99 (9), 97/98 (2)"
      ]
     },
     {
@@ -8255,7 +8639,7 @@
       "99/00: budget 11,663,859 €, salary budget 9,225,943 €",
       "98/99: budget 10,114,389 €",
       "96/97: budget 10,013,351 €",
-      "player rows: 99/00 (14), 98/99 (6), 97/98 (2)"
+      "player rows: 99/00 (14), 98/99 (8), 97/98 (8)"
      ]
     }
    ],
@@ -8521,7 +8905,7 @@
       "09/10: salary budget 605,000 €",
       "08/09: salary budget 726,000 €",
       "05/06: budget 1,185,849 €",
-      "player rows: 07/08 (1)"
+      "player rows: 07/08 (1), 02/03 (1)"
      ]
     }
    ],
@@ -8570,7 +8954,7 @@
       "99/00: budget 11,663,859 €, salary budget 9,225,943 €",
       "98/99: budget 10,114,389 €",
       "96/97: budget 10,013,351 €",
-      "player rows: 99/00 (14), 98/99 (6), 97/98 (2)"
+      "player rows: 99/00 (14), 98/99 (8), 97/98 (8)"
      ]
     }
    ],
@@ -9289,10 +9673,10 @@
     {
      "name": "Dušan Ivkovič",
      "sheet": [
+      "99/00 AEK B.C.: 922,594 €",
       "98/99 Olympiacos B.C.: 752,559 €",
       "15/16 Anadolu Efes S.K.: 1,200,000 €",
-      "14/15 Anadolu Efes S.K.: 1,100,000 €",
-      "11/12 Olympiacos B.C.: 1,000,000 €"
+      "14/15 Anadolu Efes S.K.: 1,100,000 €"
      ]
     }
    ],
@@ -9451,7 +9835,9 @@
     {
      "name": "Ibrahim Kutluay",
      "sheet": [
-      "06/07 Fenerbahce Istanbul: 1,027,000 €"
+      "06/07 Fenerbahce Istanbul: 1,027,000 €",
+      "03/04 Ulker G.S.K.: 1,232,000 €",
+      "00/01 AEK B.C.: 912,997 €"
      ]
     }
    ],
@@ -9670,7 +10056,7 @@
       "99/00: budget 12,084,991 €",
       "98/99: budget 9,941,858 €",
       "96/97: budget 10,013,351 €",
-      "player rows: 99/00 (4), 98/99 (9), 97/98 (1)"
+      "player rows: 99/00 (5), 98/99 (9), 97/98 (2)"
      ]
     }
    ],
@@ -10000,7 +10386,8 @@
      "name": "Sporting Athens B.C.",
      "country": "Greece",
      "sheet": [
-      "99/00: budget 1,230,126 €"
+      "99/00: budget 1,230,126 €",
+      "player rows: 99/00 (1)"
      ]
     }
    ],
@@ -10205,7 +10592,7 @@
       "99/00: budget 11,663,859 €, salary budget 9,225,943 €",
       "98/99: budget 10,114,389 €",
       "96/97: budget 10,013,351 €",
-      "player rows: 99/00 (14), 98/99 (6), 97/98 (2)"
+      "player rows: 99/00 (14), 98/99 (8), 97/98 (8)"
      ]
     },
     {
@@ -10568,7 +10955,7 @@
       "99/00: budget 12,084,991 €",
       "98/99: budget 9,941,858 €",
       "96/97: budget 10,013,351 €",
-      "player rows: 99/00 (4), 98/99 (9), 97/98 (1)"
+      "player rows: 99/00 (5), 98/99 (9), 97/98 (2)"
      ]
     },
     {
@@ -10806,7 +11193,7 @@
       "99/00: budget 12,084,991 €",
       "98/99: budget 9,941,858 €",
       "96/97: budget 10,013,351 €",
-      "player rows: 99/00 (4), 98/99 (9), 97/98 (1)"
+      "player rows: 99/00 (5), 98/99 (9), 97/98 (2)"
      ]
     }
    ],
@@ -12777,7 +13164,7 @@
       "99/00: budget 11,663,859 €, salary budget 9,225,943 €",
       "98/99: budget 10,114,389 €",
       "96/97: budget 10,013,351 €",
-      "player rows: 99/00 (14), 98/99 (6), 97/98 (2)"
+      "player rows: 99/00 (14), 98/99 (8), 97/98 (8)"
      ]
     },
     {
@@ -13013,7 +13400,7 @@
       "99/00: budget 12,084,991 €",
       "98/99: budget 9,941,858 €",
       "96/97: budget 10,013,351 €",
-      "player rows: 99/00 (4), 98/99 (9), 97/98 (1)"
+      "player rows: 99/00 (5), 98/99 (9), 97/98 (2)"
      ]
     }
    ],
@@ -13055,7 +13442,7 @@
       "99/00: budget 12,084,991 €",
       "98/99: budget 9,941,858 €",
       "96/97: budget 10,013,351 €",
-      "player rows: 99/00 (4), 98/99 (9), 97/98 (1)"
+      "player rows: 99/00 (5), 98/99 (9), 97/98 (2)"
      ]
     }
    ],
@@ -13092,7 +13479,7 @@
       "99/00: budget 12,084,991 €",
       "98/99: budget 9,941,858 €",
       "96/97: budget 10,013,351 €",
-      "player rows: 99/00 (4), 98/99 (9), 97/98 (1)"
+      "player rows: 99/00 (5), 98/99 (9), 97/98 (2)"
      ]
     }
    ],
@@ -13234,7 +13621,7 @@
       "99/00: budget 12,084,991 €",
       "98/99: budget 9,941,858 €",
       "96/97: budget 10,013,351 €",
-      "player rows: 99/00 (4), 98/99 (9), 97/98 (1)"
+      "player rows: 99/00 (5), 98/99 (9), 97/98 (2)"
      ]
     },
     {
@@ -13602,7 +13989,7 @@
       "99/00: budget 12,084,991 €",
       "98/99: budget 9,941,858 €",
       "96/97: budget 10,013,351 €",
-      "player rows: 99/00 (4), 98/99 (9), 97/98 (1)"
+      "player rows: 99/00 (5), 98/99 (9), 97/98 (2)"
      ]
     },
     {
@@ -13612,7 +13999,7 @@
       "99/00: budget 11,663,859 €, salary budget 9,225,943 €",
       "98/99: budget 10,114,389 €",
       "96/97: budget 10,013,351 €",
-      "player rows: 99/00 (14), 98/99 (6), 97/98 (2)"
+      "player rows: 99/00 (14), 98/99 (8), 97/98 (8)"
      ]
     }
    ],
@@ -13670,7 +14057,7 @@
       "26/27: budget 5,000,000 €, salary budget 3,500,000 €",
       "25/26: budget 3,700,000 €, salary budget 2,500,000 €",
       "24/25: budget 2,784,400 €, salary budget 1,856,844 €",
-      "player rows: 09/10 (2), 02/03 (2)"
+      "player rows: 09/10 (2), 05/06 (1), 04/05 (1)"
      ]
     },
     {
@@ -13850,7 +14237,7 @@
       "26/27: budget 40,000,000 €, salary budget 25,000,000 €",
       "25/26: budget 40,511,000 €, salary budget 26,000,000 €",
       "24/25: budget 41,507,000 €, salary budget 25,230,000 €",
-      "player rows: 91/92 (1), 87/88 (1), 86/87 (1)"
+      "player rows: 97/98 (1), 91/92 (1), 87/88 (1)"
      ]
     },
     {
@@ -14490,7 +14877,7 @@
       "99/00: budget 12,084,991 €",
       "98/99: budget 9,941,858 €",
       "96/97: budget 10,013,351 €",
-      "player rows: 99/00 (4), 98/99 (9), 97/98 (1)"
+      "player rows: 99/00 (5), 98/99 (9), 97/98 (2)"
      ]
     },
     {
@@ -14500,7 +14887,7 @@
       "99/00: budget 11,663,859 €, salary budget 9,225,943 €",
       "98/99: budget 10,114,389 €",
       "96/97: budget 10,013,351 €",
-      "player rows: 99/00 (14), 98/99 (6), 97/98 (2)"
+      "player rows: 99/00 (14), 98/99 (8), 97/98 (8)"
      ]
     }
    ],
@@ -14549,7 +14936,7 @@
       "99/00: budget 12,084,991 €",
       "98/99: budget 9,941,858 €",
       "96/97: budget 10,013,351 €",
-      "player rows: 99/00 (4), 98/99 (9), 97/98 (1)"
+      "player rows: 99/00 (5), 98/99 (9), 97/98 (2)"
      ]
     },
     {
@@ -14559,7 +14946,7 @@
       "99/00: budget 11,663,859 €, salary budget 9,225,943 €",
       "98/99: budget 10,114,389 €",
       "96/97: budget 10,013,351 €",
-      "player rows: 99/00 (14), 98/99 (6), 97/98 (2)"
+      "player rows: 99/00 (14), 98/99 (8), 97/98 (8)"
      ]
     },
     {
@@ -14879,7 +15266,7 @@
       "99/00: budget 11,738,710 €, salary budget 5,899,913 €",
       "98/99: budget 11,282,710 €, salary budget 5,258,081 €",
       "97/98: budget 10,180,592 €, salary budget 6,364,616 €",
-      "player rows: 97/98 (2), 95/96 (1), 93/94 (1)"
+      "player rows: 99/00 (1), 98/99 (1), 97/98 (3)"
      ]
     }
    ],
@@ -14966,7 +15353,7 @@
       "99/00: budget 12,084,991 €",
       "98/99: budget 9,941,858 €",
       "96/97: budget 10,013,351 €",
-      "player rows: 99/00 (4), 98/99 (9), 97/98 (1)"
+      "player rows: 99/00 (5), 98/99 (9), 97/98 (2)"
      ]
     },
     {
@@ -14976,7 +15363,7 @@
       "99/00: budget 11,663,859 €, salary budget 9,225,943 €",
       "98/99: budget 10,114,389 €",
       "96/97: budget 10,013,351 €",
-      "player rows: 99/00 (14), 98/99 (6), 97/98 (2)"
+      "player rows: 99/00 (14), 98/99 (8), 97/98 (8)"
      ]
     }
    ],
@@ -15102,7 +15489,8 @@
      "name": "Sporting Athens B.C.",
      "country": "Greece",
      "sheet": [
-      "99/00: budget 1,230,126 €"
+      "99/00: budget 1,230,126 €",
+      "player rows: 99/00 (1)"
      ]
     }
    ],
@@ -15464,7 +15852,7 @@
       "99/00: budget 11,738,710 €, salary budget 5,899,913 €",
       "98/99: budget 11,282,710 €, salary budget 5,258,081 €",
       "97/98: budget 10,180,592 €, salary budget 6,364,616 €",
-      "player rows: 97/98 (2), 95/96 (1), 93/94 (1)"
+      "player rows: 99/00 (1), 98/99 (1), 97/98 (3)"
      ]
     },
     {
@@ -15596,7 +15984,7 @@
       "99/00: budget 12,084,991 €",
       "98/99: budget 9,941,858 €",
       "96/97: budget 10,013,351 €",
-      "player rows: 99/00 (4), 98/99 (9), 97/98 (1)"
+      "player rows: 99/00 (5), 98/99 (9), 97/98 (2)"
      ]
     },
     {
@@ -15606,7 +15994,7 @@
       "99/00: budget 11,663,859 €, salary budget 9,225,943 €",
       "98/99: budget 10,114,389 €",
       "96/97: budget 10,013,351 €",
-      "player rows: 99/00 (14), 98/99 (6), 97/98 (2)"
+      "player rows: 99/00 (14), 98/99 (8), 97/98 (8)"
      ]
     }
    ],
@@ -15764,7 +16152,7 @@
       "26/27: budget 40,000,000 €, salary budget 25,000,000 €",
       "25/26: budget 40,511,000 €, salary budget 26,000,000 €",
       "24/25: budget 41,507,000 €, salary budget 25,230,000 €",
-      "player rows: 91/92 (1), 87/88 (1), 86/87 (1)"
+      "player rows: 97/98 (1), 91/92 (1), 87/88 (1)"
      ]
     },
     {
@@ -16030,7 +16418,7 @@
       "99/00: budget 11,663,859 €, salary budget 9,225,943 €",
       "98/99: budget 10,114,389 €",
       "96/97: budget 10,013,351 €",
-      "player rows: 99/00 (14), 98/99 (6), 97/98 (2)"
+      "player rows: 99/00 (14), 98/99 (8), 97/98 (8)"
      ]
     },
     {
@@ -16083,7 +16471,7 @@
       "26/27: budget 40,000,000 €, salary budget 25,000,000 €",
       "25/26: budget 40,511,000 €, salary budget 26,000,000 €",
       "24/25: budget 41,507,000 €, salary budget 25,230,000 €",
-      "player rows: 91/92 (1), 87/88 (1), 86/87 (1)"
+      "player rows: 97/98 (1), 91/92 (1), 87/88 (1)"
      ]
     },
     {
@@ -16439,7 +16827,7 @@
       "26/27: budget 40,000,000 €, salary budget 25,000,000 €",
       "25/26: budget 40,511,000 €, salary budget 26,000,000 €",
       "24/25: budget 41,507,000 €, salary budget 25,230,000 €",
-      "player rows: 91/92 (1), 87/88 (1), 86/87 (1)"
+      "player rows: 97/98 (1), 91/92 (1), 87/88 (1)"
      ]
     },
     {
@@ -16449,7 +16837,7 @@
       "99/00: budget 12,084,991 €",
       "98/99: budget 9,941,858 €",
       "96/97: budget 10,013,351 €",
-      "player rows: 99/00 (4), 98/99 (9), 97/98 (1)"
+      "player rows: 99/00 (5), 98/99 (9), 97/98 (2)"
      ]
     },
     {
@@ -16459,7 +16847,7 @@
       "99/00: budget 11,663,859 €, salary budget 9,225,943 €",
       "98/99: budget 10,114,389 €",
       "96/97: budget 10,013,351 €",
-      "player rows: 99/00 (14), 98/99 (6), 97/98 (2)"
+      "player rows: 99/00 (14), 98/99 (8), 97/98 (8)"
      ]
     }
    ],
@@ -16561,7 +16949,7 @@
       "99/00: budget 12,084,991 €",
       "98/99: budget 9,941,858 €",
       "96/97: budget 10,013,351 €",
-      "player rows: 99/00 (4), 98/99 (9), 97/98 (1)"
+      "player rows: 99/00 (5), 98/99 (9), 97/98 (2)"
      ]
     },
     {
@@ -16571,7 +16959,7 @@
       "99/00: budget 11,663,859 €, salary budget 9,225,943 €",
       "98/99: budget 10,114,389 €",
       "96/97: budget 10,013,351 €",
-      "player rows: 99/00 (14), 98/99 (6), 97/98 (2)"
+      "player rows: 99/00 (14), 98/99 (8), 97/98 (8)"
      ]
     }
    ],
@@ -16852,7 +17240,7 @@
       "26/27: budget 40,000,000 €, salary budget 25,000,000 €",
       "25/26: budget 40,511,000 €, salary budget 26,000,000 €",
       "24/25: budget 41,507,000 €, salary budget 25,230,000 €",
-      "player rows: 91/92 (1), 87/88 (1), 86/87 (1)"
+      "player rows: 97/98 (1), 91/92 (1), 87/88 (1)"
      ]
     },
     {
@@ -16961,7 +17349,7 @@
       "26/27: budget 40,000,000 €, salary budget 25,000,000 €",
       "25/26: budget 40,511,000 €, salary budget 26,000,000 €",
       "24/25: budget 41,507,000 €, salary budget 25,230,000 €",
-      "player rows: 91/92 (1), 87/88 (1), 86/87 (1)"
+      "player rows: 97/98 (1), 91/92 (1), 87/88 (1)"
      ]
     },
     {
@@ -17212,7 +17600,7 @@
       "99/00: budget 11,663,859 €, salary budget 9,225,943 €",
       "98/99: budget 10,114,389 €",
       "96/97: budget 10,013,351 €",
-      "player rows: 99/00 (14), 98/99 (6), 97/98 (2)"
+      "player rows: 99/00 (14), 98/99 (8), 97/98 (8)"
      ]
     }
    ],
@@ -17433,7 +17821,7 @@
       "99/00: budget 12,084,991 €",
       "98/99: budget 9,941,858 €",
       "96/97: budget 10,013,351 €",
-      "player rows: 99/00 (4), 98/99 (9), 97/98 (1)"
+      "player rows: 99/00 (5), 98/99 (9), 97/98 (2)"
      ]
     },
     {
@@ -17443,14 +17831,15 @@
       "99/00: budget 11,663,859 €, salary budget 9,225,943 €",
       "98/99: budget 10,114,389 €",
       "96/97: budget 10,013,351 €",
-      "player rows: 99/00 (14), 98/99 (6), 97/98 (2)"
+      "player rows: 99/00 (14), 98/99 (8), 97/98 (8)"
      ]
     },
     {
      "name": "Sporting Athens B.C.",
      "country": "Greece",
      "sheet": [
-      "99/00: budget 1,230,126 €"
+      "99/00: budget 1,230,126 €",
+      "player rows: 99/00 (1)"
      ]
     }
    ],
@@ -17489,7 +17878,7 @@
       "26/27: budget 40,000,000 €, salary budget 25,000,000 €",
       "25/26: budget 40,511,000 €, salary budget 26,000,000 €",
       "24/25: budget 41,507,000 €, salary budget 25,230,000 €",
-      "player rows: 91/92 (1), 87/88 (1), 86/87 (1)"
+      "player rows: 97/98 (1), 91/92 (1), 87/88 (1)"
      ]
     }
    ],
@@ -18720,7 +19109,7 @@
       "99/00: budget 11,738,710 €, salary budget 5,899,913 €",
       "98/99: budget 11,282,710 €, salary budget 5,258,081 €",
       "97/98: budget 10,180,592 €, salary budget 6,364,616 €",
-      "player rows: 97/98 (2), 95/96 (1), 93/94 (1)"
+      "player rows: 99/00 (1), 98/99 (1), 97/98 (3)"
      ]
     }
    ],
