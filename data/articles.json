@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T01:04+00:00",
+ "updated": "2026-12-29T01:51+00:00",
  "warnings": [],
  "run": [
   {
@@ -22,12 +22,12 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 0,
-   "found": 0,
-   "error": "HTTP 403 for https://basketnews.com/news/rss",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://basketnews.com/news/rss"
+   "checked": 4,
+   "found": 1,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-28",
+   "stop": "no older pages"
   },
   {
    "site": "Krepsinis.net",
@@ -87,10 +87,10 @@
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7f58b8d25af0>, 'C",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-27",
+   "stop": "reached articles checked before"
   },
   {
    "site": "TrendBasket",
@@ -121,10 +121,10 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-28",
    "stop": "reached articles checked before"
   },
@@ -139,10 +139,10 @@
   },
   {
    "site": "SDNA",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-27",
    "stop": "reached articles checked before"
   },
@@ -170,8 +170,8 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "oldest": "2026-12-27",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Mozzart Sport",
@@ -188,8 +188,8 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "oldest": "2026-12-27",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Encestando",
@@ -242,8 +242,8 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "oldest": "2026-12-28",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket.zoznam.sk",
@@ -402,10 +402,10 @@
    "site": "MaxiBasket",
    "checked": 0,
    "found": 0,
-   "error": "HTTP 503 for https://maxibasket.fr/feed/",
-   "pages": 0,
-   "oldest": "",
-   "stop": "site asked to slow down on page 1 (continues next run)"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-11-30",
+   "stop": "reached start date"
   },
   {
    "site": "Cronica Vasca",
@@ -474,10 +474,10 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7f58b896b500>, 'Conn",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-15",
+   "stop": "reached start date"
   },
   {
    "site": "Sportime",
@@ -501,10 +501,10 @@
    "site": "Jauns.lv sports",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='jauns.lv', port=443) at 0x7f58b8a77b90>, 'Connection to jauns.",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-28",
+   "stop": "reached articles checked before"
   },
   {
    "site": "TV3 sportas",
@@ -582,10 +582,10 @@
    "site": "Backdoor Podcast",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='backdoorpodcast.com', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='backdoorpodcast.com', port=443): Failed to establi",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='backdoorpodcast.com', port=443): Max retries exceeded "
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-28",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Bolognabasket",
@@ -600,10 +600,10 @@
    "site": "Sport e Finanza",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='www.sportefinanza.it', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.sportefinanza.it', port=443) at 0x7f58b88e65",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='www.sportefinanza.it', port=443): Max retries exceeded"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-27",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Kurir košarka",
@@ -616,12 +616,12 @@
   },
   {
    "site": "Telegraf sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-28",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Sportklub",
@@ -652,12 +652,12 @@
   },
   {
    "site": "Sportal.gr basket",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-28",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Interia koszykówka",
@@ -670,6 +670,52 @@
   }
  ],
  "items": [
+  {
+   "id": "2d4f8637ba39",
+   "url": "https://basketnews.com/news-262041-east-contender-emerges-as-unlikely-landing-spot-for-demar-derozan.html#utm_medium=rss&utm_content=news",
+   "title": "East Contender emerges as unlikely landing spot for DeMar DeRozan",
+   "site": "BasketNews.com",
+   "country": "USA",
+   "published": "2026-12-29",
+   "found": "2026-12-29",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Or a 50€ PS Store card or a jersey of your choice!",
+    "or a 50€ PS Store card or a jersey!"
+   ],
+   "amounts": [
+    "50€"
+   ],
+   "seasons": [
+    "24/25"
+   ],
+   "teams": [
+    {
+     "name": "Denver Nuggets",
+     "country": "USA",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 26/27 (1), 08/09 (1)"
+     ]
+    },
+    {
+     "name": "New York Knicks",
+     "country": "USA",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 17/18 (1), 16/17 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "7aece1f46607",
    "url": "https://sports.walla.co.il/item/3880933",
