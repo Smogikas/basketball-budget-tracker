@@ -1,33 +1,35 @@
 {
- "updated": "2026-12-29T17:57+00:00",
+ "updated": "2026-12-29T18:47+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 0,
+   "checked": 4,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-29",
    "stop": "reached articles checked before"
   },
   {
    "site": "BasketNews.lt",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-29",
-   "stop": "reached articles checked before"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "BasketNews.com",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-29",
-   "stop": "reached articles checked before"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Krepsinis.net",
@@ -40,16 +42,16 @@
   },
   {
    "site": "15min 24sek",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-28",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "PianetaBasket",
-   "checked": 1,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -76,12 +78,12 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-28",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-29",
+   "stop": "no older pages"
   },
   {
    "site": "Basket Dergisi",
@@ -103,70 +105,7 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-28",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Eurohoops GR",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-29",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Eurohoops TR",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-28",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Athletiko",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-29",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "SDNA",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-28",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Sport24",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Gazzetta.gr",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-28",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Telesport",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -174,9 +113,72 @@
    "stop": "reached articles checked before"
   },
   {
-   "site": "Mozzart Sport",
-   "checked": 2,
+   "site": "Eurohoops GR",
+   "checked": 3,
    "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-29",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Eurohoops TR",
+   "checked": 3,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-28",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Athletiko",
+   "checked": 5,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-29",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "SDNA",
+   "checked": 4,
+   "found": 0,
+   "error": "",
+   "pages": 3,
+   "oldest": "2026-12-28",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Sport24",
+   "checked": 3,
+   "found": 1,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-29",
+   "stop": "no older pages"
+  },
+  {
+   "site": "Gazzetta.gr",
+   "checked": 4,
+   "found": 1,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-28",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Telesport",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-28",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Mozzart Sport",
+   "checked": 3,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-29",
@@ -184,17 +186,17 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-12-27",
+   "pages": 2,
+   "oldest": "2026-12-28",
    "stop": "reached articles checked before"
   },
   {
    "site": "Encestando",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-20",
@@ -220,8 +222,8 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 0,
-   "found": 0,
+   "checked": 3,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-22",
@@ -238,13 +240,13 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 2,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-29",
    "stop": "reached articles checked before",
-   "skipped_gambling": 2
+   "skipped_gambling": 3
   },
   {
    "site": "Basket.zoznam.sk",
@@ -266,12 +268,12 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-29",
+   "stop": "no older pages"
   },
   {
    "site": "Basketball.hr",
@@ -302,7 +304,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 1,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -311,12 +313,12 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 0,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-29",
+   "stop": "no older pages"
   },
   {
    "site": "El Correo",
@@ -419,7 +421,7 @@
   },
   {
    "site": "Cronica Global Palco",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -437,21 +439,21 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "ONE",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Ynet sport",
@@ -509,61 +511,61 @@
   },
   {
    "site": "TV3 sportas",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-25",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Delfi krepšinis",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-27",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketbolazinas",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-28",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "ERR sport",
    "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-27",
+   "oldest": "2026-12-28",
    "stop": "no older pages"
   },
   {
-   "site": "Postimees sport",
+   "site": "ERR sport",
    "checked": 0,
+   "found": 0,
+   "error": "HTTP 403 for https://sport.err.ee/rss",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTP 403 for https://sport.err.ee/rss"
+  },
+  {
+   "site": "Postimees sport",
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-28",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Solobasket",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-29",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Diario Sur Unicaja",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -581,12 +583,12 @@
   },
   {
    "site": "Backdoor Podcast",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-29",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Bolognabasket",
@@ -599,34 +601,34 @@
   },
   {
    "site": "Sport e Finanza",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-28",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Kurir košarka",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-29",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Telegraf sport",
-   "checked": 0,
-   "found": 0,
+   "checked": 5,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-29",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Sportklub",
-   "checked": 2,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -644,21 +646,21 @@
   },
   {
    "site": "Antena Zadar",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-29",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Sportal.gr basket",
-   "checked": 0,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-29",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Interia koszykówka",
@@ -671,6 +673,331 @@
   }
  ],
  "items": [
+  {
+   "id": "dd549f252532",
+   "url": "https://www.sport24.gr/basket/apistefto-oi-gouoriors-edosan-ton-ntreimont-gkrin-gia-ton-antoni-nteivis/",
+   "title": "Απίστευτο: Οι Γουόριορς έδωσαν τον Ντρέιμοντ Γκριν για τον Άντονι Ντέιβις",
+   "site": "Sport24",
+   "country": "Greece",
+   "published": "2026-12-29",
+   "found": "2026-12-29",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "δολαρι",
+    "εκατομμυρ"
+   ],
+   "snippets": [
+    "Ο μεν Γκριν θα είναι free agent στο τέλος της περιόδου, ενώ ο Ντέιβις έχει player option για τη σεζόν 2027/28 αντί 62.8 εκατομμυρίων δολαρίων."
+   ],
+   "amounts": [
+    "62.8 εκατομμυρίων"
+   ],
+   "seasons": [
+    "27/28",
+    "16/17"
+   ],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "82e9dabbb2ef",
+   "url": "https://www.gazzetta.gr/basketball/nba/2598948/nba-stoys-goyoriors-o-antoni-nteibis-metakomizei-stoys-goyizarnts-o",
+   "title": "Απίθανο trade: Στους Γουόριορς ο Άντονι Ντέιβις - Μετακομίζει στους Γουίζαρντς ο Ντρέιμοντ Γκριν και άλλοι δύο παίκτες",
+   "site": "Gazzetta.gr",
+   "country": "USA",
+   "published": "2026-12-29",
+   "found": "2026-12-29",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "salar"
+   ],
+   "snippets": [
+    "The Wizards land an incredibly valuable far out Warriors first-rounder after trading two meddling picks to acquire Davis last February -- and Washington is expected to have serious discussions to expand this Golden State deal for possibilities with Green and Porzingis' near-expiring salary."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Washington Wizards",
+     "country": "USA",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 08/09 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": true,
+   "in_sheet": false
+  },
+  {
+   "id": "029648b779bd",
+   "url": "https://www.mozzartsport.com/kosarka/vesti/blokbaster-trejd-entoni-dejvis-u-voriorsima/562441",
+   "title": "Blokbaster trejd: Entoni Dejvis u Voriorsima!  | Mozzart Sport",
+   "site": "Mozzart Sport",
+   "country": "Serbia",
+   "published": "2026-12-29",
+   "found": "2026-12-29",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "budzet"
+   ],
+   "snippets": [
+    "godine, koji bi mogao da bude koristan kada Stef Kari, Džimi Batler i Entoni Dejvis završe karijerem pa Ratnici budu u procesu rekonstrukcije, a ujedno su uzeli i plate Drejmonda Grina i Kristapsa Porzingisa koje ističu ovog leta, pa će moći da dobro raspolažu oslobođenim budžetom za plate kada b…"
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "8c6dbdbd4b2c",
+   "url": "https://encestando.es/el-mercado-se-calienta-con-irving-markkanen-sabonis-anthony-davis-y-booker-en-el-disparadero/",
+   "title": "El mercado se calienta con Irving, Markkanen, Sabonis, Anthony Davis y Booker, en el disparadero",
+   "site": "Encestando",
+   "country": "USA",
+   "published": "2026-12-29",
+   "found": "2026-12-29",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "dolar",
+    "millon",
+    "sum of money"
+   ],
+   "snippets": [
+    "Booker percibe 57 millones de dólares este año, tiene asegurados otros 211 millones en los tres siguientes y cuenta con una player option de 77 millones para la temporada 2029-30."
+   ],
+   "amounts": [
+    "57 millones",
+    "211 millones",
+    "77 millones"
+   ],
+   "seasons": [
+    "26/27",
+    "29/30"
+   ],
+   "teams": [
+    {
+     "name": "Dallas Mavericks",
+     "country": "USA",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 26/27 (1)"
+     ]
+    },
+    {
+     "name": "Detroit Pistons",
+     "country": "USA",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 21/22 (1), 20/21 (1)"
+     ]
+    },
+    {
+     "name": "Illawarra Hawks",
+     "country": "Australia",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 3,700,000 €, salary budget 1,732,994 €",
+      "24/25: budget 3,600,000 €, salary budget 1,695,651 €"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Devin Booker",
+     "sheet": [
+      "25/26 Olimpia Milano: 1,200,000 €",
+      "20/21 BC Khimki Moscow: 1,087,500 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "c15e9a8206cd",
+   "url": "http://sportacentrs.com/basketbols/damas/29122026-pusotrs_miljons_un_darbs_tevam_speletaju_",
+   "title": "Pusotrs miljons un darbs tēvam: spēlētāju prasības NCAA augstskolām",
+   "site": "Sportacentrs",
+   "country": "Latvia",
+   "published": "2026-12-29",
+   "found": "2026-12-29",
+   "type": [
+    "Budget",
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "alga",
+    "algu",
+    "atalgojum",
+    "budzet",
+    "dolar",
+    "ligum",
+    "miljon",
+    "million",
+    "stipendi",
+    "sum of money",
+    "tukstos"
+   ],
+   "snippets": [
+    "Nav algu griestu, nav caurskatāmības, neizpildīti līgumi, (transfēru) portāls, kurā gandrīz katru pavasari pazūd liela daļa sastāva, un neuzticība pārvaldes iestādei.",
+    "“Power Four” līmenī labāko spēlētāju atalgojums svārstās no 150 tūkstošiem līdz 1.375 miljoniem.",
+    "(Sportacentrs.com piebilde – vīriešu basketbolā zināmi 25 spēlētāji, kuru atalgojums sezonā sasniedz 3.0 un vairāk miljonus dolāru;"
+   ],
+   "amounts": [
+    "21.6 miljoni",
+    "150 tūkst",
+    "1.375 miljoniem",
+    "500 tūkst",
+    "100 tūkst",
+    "140 tūkst",
+    "400 tūkst",
+    "1.1 miljonu"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "7d6c3737f552",
+   "url": "https://sports.walla.co.il/item/3881004",
+   "title": "סוף עידן בווריירס: אנתוני דייויס מגיע, דריימונד גרין עוזב - וואלה ספורט",
+   "site": "Walla Sport",
+   "country": "Israel",
+   "published": "2026-12-29",
+   "found": "2026-12-29",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "דולר",
+    "מיליון"
+   ],
+   "snippets": [
+    "שחקן הפנים, שנבחר ראשון בדראפט 2012 וזכה באליפות עם הלייקרס ב-2020, משתכר העונה כ-58.5 מיליון דולר ומחזיק באופציית שחקן בסך 62.8 מיליון דולר לעונה הבאה."
+   ],
+   "amounts": [
+    "58.5 מיליון",
+    "62.8 מיליון"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "097b6c72b0cf",
+   "url": "https://www.telegraf.rs/sport/ostali-sportovi/4460429-ministra-sporta-pitali-zasto-su-zvezdi-i-partizanu-dali-67-milijardi-neko-je-procenio-da-tako-raste-bdp",
+   "title": "Ministra sporta pitali zašto su Zvezdi i Partizanu dali 6,7 milijardi: “Neko je procenio da tako raste BDP”",
+   "site": "Telegraf sport",
+   "country": "Serbia",
+   "published": "2026-12-29",
+   "found": "2026-12-29",
+   "type": [
+    "Budget",
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "budzet",
+    "evra",
+    "hiljad",
+    "milion",
+    "stipendi",
+    "sum of money"
+   ],
+   "snippets": [
+    "U okviru zajedničke rasprave razmatrano je nekoliko pitanja: politički uticaj na sportske funkcije i posledice takvog uticaja, zakonitost postupaka i kriterijuma za finansiranje sportskih udruženja i institucija, kao i kontrola namenskog korišćenja budžetskog novca.",
+    "godine konstatovala da su sportskim savezima dodeljena sredstva u iznosu od 6,3 milijarde dinara mimo procedura propisanih Zakonom o sportu, ne odlukom vašeg Ministarstva, već odlukom Vlade o trošenju budžetskih sredstava.",
+    "godine Fudbalski savez Srbije naveo je da je u periodu od 15 meseci iz budžetske rezerve klubu Partizan prebačeno 990 miliona i 600 hiljada dinara, a klubu Crvena zvezda 529 miliona i 800 hiljada dinara."
+   ],
+   "amounts": [
+    "990 miliona",
+    "600 hiljada",
+    "529 miliona",
+    "800 hiljada",
+    "8,5 miliona",
+    "1,5 miliona"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 98/99 (1), 26/27 (7), 25/26 (7)"
+     ]
+    },
+    {
+     "name": "KK Partizan",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 28,000,000 €, salary budget 18,000,000 €",
+      "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
+      "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
+      "player rows: 97/98 (1), 27/28 (3), 26/27 (8)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "d39f1af35396",
+   "url": "https://www.sportal.gr/basket/article/terastio-trade-sto-nva-stous-gouoriors-o-antoni-nteivis-stous-gouizarnts-o-ntreimont-gkrin",
+   "title": "ΝΒΑ: Στους Γουόριορς ο Ντέιβς",
+   "site": "Sportal.gr basket",
+   "country": "USA",
+   "published": "2026-12-29",
+   "found": "2026-12-29",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "salar"
+   ],
+   "snippets": [
+    "The Wizards land an incredibly valuable far out Warriors first-rounder after trading two meddling picks to acquire Davis last February -- and Washington is expected to have serious discussions to expand this Golden State deal for possibilities with Green and Porzingis' near-expiring salary."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Washington Wizards",
+     "country": "USA",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 08/09 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": true,
+   "in_sheet": false
+  },
   {
    "id": "3e7ce8958116",
    "url": "https://basketnews.com/news-262084-damian-lillard-receives-major-positive-update-on-his-return.html#utm_medium=rss&utm_content=news",
