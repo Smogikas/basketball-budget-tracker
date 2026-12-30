@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-30T13:30+00:00",
+ "updated": "2026-12-30T14:29+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 3,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -13,43 +13,44 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 1,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "BasketNews.com",
-   "checked": 1,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Krepsinis.net",
-   "checked": 0,
-   "found": 0,
+   "checked": 2,
+   "found": 2,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-29",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "15min 24sek",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-29",
-   "stop": "reached articles checked before"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "PianetaBasket",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -112,10 +113,10 @@
   },
   {
    "site": "Eurohoops GR",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-29",
    "stop": "reached articles checked before"
   },
@@ -130,7 +131,7 @@
   },
   {
    "site": "Athletiko",
-   "checked": 5,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -139,25 +140,25 @@
   },
   {
    "site": "SDNA",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-29",
    "stop": "reached articles checked before"
   },
   {
    "site": "Sport24",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-30",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -175,19 +176,19 @@
   },
   {
    "site": "Mozzart Sport",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-30",
+   "stop": "no older pages"
+  },
+  {
+   "site": "Meridian Sport",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Meridian Sport",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 2,
    "oldest": "2026-12-28",
    "stop": "reached articles checked before"
   },
@@ -202,12 +203,12 @@
   },
   {
    "site": "Marca",
-   "checked": 1,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Mundo Deportivo",
@@ -220,22 +221,21 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-23",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
-  },
-  {
-   "site": "Bild Basketball",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-29",
+   "oldest": "2026-12-23",
    "stop": "reached articles checked before"
+  },
+  {
+   "site": "Bild Basketball",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-29",
+   "stop": "no older pages"
   },
   {
    "site": "Basketball Sphere",
@@ -257,21 +257,21 @@
   },
   {
    "site": "Dnevnik.si",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Ekipa Svet24",
    "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
    "stop": "no older pages"
+  },
+  {
+   "site": "Ekipa Svet24",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball.hr",
@@ -284,12 +284,13 @@
   },
   {
    "site": "Z Krainy NBA",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-28",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
    "site": "SportoweFakty",
@@ -298,12 +299,11 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-12-26",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "no older pages"
   },
   {
    "site": "Sporx",
-   "checked": 7,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -312,7 +312,7 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -384,12 +384,12 @@
   },
   {
    "site": "Basket Europe",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-29",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Palco23",
@@ -420,7 +420,7 @@
   },
   {
    "site": "Cronica Global Palco",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -429,12 +429,12 @@
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-29",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "LRT sportas",
@@ -442,12 +442,12 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-25",
+   "oldest": "2026-12-26",
    "stop": "no older pages"
   },
   {
    "site": "ONE",
-   "checked": 7,
+   "checked": 9,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -474,34 +474,25 @@
   },
   {
    "site": "Super Basket",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-15",
-   "stop": "reached start date"
-  },
-  {
-   "site": "Sportime",
    "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-29",
-   "stop": "no older pages"
+   "oldest": "2026-12-16",
+   "stop": "reached start date"
   },
   {
-   "site": "ICE sport business",
+   "site": "Sportime",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "oldest": "2026-12-29",
+   "stop": "reached articles checked before"
   },
   {
-   "site": "Jauns.lv sports",
-   "checked": 2,
+   "site": "ICE sport business",
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -509,8 +500,17 @@
    "stop": "no older pages"
   },
   {
+   "site": "Jauns.lv sports",
+   "checked": 0,
+   "found": 0,
+   "error": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='jauns.lv', port=443) at 0x7f2407595dc0>, 'Connection to jauns.",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /"
+  },
+  {
    "site": "TV3 sportas",
-   "checked": 1,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -519,21 +519,21 @@
   },
   {
    "site": "Delfi krepšinis",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-28",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basketbolazinas",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-28",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "ERR sport",
@@ -555,12 +555,12 @@
   },
   {
    "site": "Solobasket",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Diario Sur Unicaja",
@@ -582,30 +582,30 @@
   },
   {
    "site": "Backdoor Podcast",
-   "checked": 2,
-   "found": 1,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-30",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Bolognabasket",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-23",
+   "oldest": "2026-12-30",
    "stop": "reached articles checked before"
   },
   {
+   "site": "Bolognabasket",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-24",
+   "stop": "no older pages"
+  },
+  {
    "site": "Sport e Finanza",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-29",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Kurir košarka",
@@ -618,7 +618,7 @@
   },
   {
    "site": "Telegraf sport",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -627,7 +627,7 @@
   },
   {
    "site": "Sportklub",
-   "checked": 4,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -645,7 +645,7 @@
   },
   {
    "site": "Antena Zadar",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -654,7 +654,7 @@
   },
   {
    "site": "Sportal.gr basket",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -672,6 +672,208 @@
   }
  ],
  "items": [
+  {
+   "id": "7d050e5c10fb",
+   "url": "https://www.krepsinis.net/naujiena/eurolygos-klubu-lazaretas-zalgirio-traumu-situacija-tarp-pozityviu-pavyzdziu/355296",
+   "title": "Eurolygos klubų lazaretas: „Žalgirio“ traumų situacija – tarp pozityvių pavyzdžių | Krepsinis.net",
+   "site": "Krepsinis.net",
+   "country": "Italy",
+   "published": "2026-12-30",
+   "found": "2026-12-30",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Prie vidutiniškai kamuotų komandų dar įsiterptų Milano „Armani Olimpia“, kurioje Devinas Bookeris šlaunies traumą gydosi 10 Eurolygos mačų  ir tai darys iki vasario vidurio."
+   ],
+   "amounts": [
+    "10 Eurolygos"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Olimpia Milano",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 40,000,000 €, salary budget 25,000,000 €",
+      "25/26: budget 40,511,000 €, salary budget 26,000,000 €",
+      "24/25: budget 41,507,000 €, salary budget 25,230,000 €",
+      "player rows: 97/98 (1), 91/92 (1), 87/88 (1)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Leandro Bolmaro",
+     "sheet": [
+      "25/26 Olimpia Milano: 875,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "9fc03ce07762",
+   "url": "https://www.krepsinis.net/naujiena/kings-pasistumejo-i-prieki-del-d-sabonio-mainu/355572",
+   "title": "„Kings“ pasistūmėjo į priekį dėl D.Sabonio mainų | Krepsinis.net",
+   "site": "Krepsinis.net",
+   "country": "Lithuania",
+   "published": "2026-12-30",
+   "found": "2026-12-30",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "algu",
+    "kontrakt",
+    "sum of money"
+   ],
+   "snippets": [
+    "Į lietuvio sandorį būtų įtraukiamas ir Jordanas Poole‘as, jog būtų pasiektas algų balansas.",
+    "J.Poole‘o kontraktas baigsis šiemet, o jo vertė – 34 mln."
+   ],
+   "amounts": [
+    "34 mln"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "627d23e98af9",
+   "url": "https://www.sdna.gr/mpasket/1501356_bintsilaioy-sto-israil-leo-oti-eimai-ellinida-kai-oloi-anoigoyn-tis-portes",
+   "title": "Βιντσιλαίου: «Στο Ισραήλ λέω ότι είμαι Ελληνίδα και όλοι \"ανοίγουν τις πόρτες\"»",
+   "site": "SDNA",
+   "country": "Greece",
+   "published": "2026-12-30",
+   "found": "2026-12-30",
+   "type": [
+    "Budget",
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "budget",
+    "sum of money",
+    "αποδοχ",
+    "χιλιαδ"
+   ],
+   "snippets": [
+    "Για το πώς κύλησε η όλη διαδικασία μέχρι την αποδοχή της πρότασης: «Ήρθε η πρόταση, με πήρε ο ατζέντης μου… Στην αρχή δεν το σκέφτηκα καθόλου, γιατί φοβόμουν την κατάσταση στο Ισραήλ.",
+    "Ήμασταν μια “low-budget-team” και καταφέραμε να φτάσουμε στην 4 η θέση του πρωταθλήματος και στην 3 η θέση του EWBL.",
+    "Ειδικά η ελληνική κοινότητα της Μελβούρνης έχει 400 χιλιάδες Έλληνες."
+   ],
+   "amounts": [
+    "400 χιλιάδες"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "793b3721dc0c",
+   "url": "https://www.delfi.lt/krepsinis/naujienos/i-domanto-sabonio-medziokle-rimtai-isijunge-dar-vienas-klubas-120354880",
+   "title": "Į Domanto Sabonio medžioklę rimtai įsijungė dar vienas klubas",
+   "site": "Delfi krepšinis",
+   "country": "Lithuania",
+   "published": "2026-12-30",
+   "found": "2026-12-30",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "atlyginim",
+    "doleri",
+    "sum of money",
+    "sutart"
+   ],
+   "snippets": [
+    "JAV dolerių vertės Jordano Poole'o sutartis, kuri leistų „Kings“ sumažinti išlaidas žaidėjų atlyginimams.",
+    "Į juos veikiausiai bus įtraukta besibaigianti 34 mln."
+   ],
+   "amounts": [
+    "34 mln"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "394a7d108a9b",
+   "url": "https://basketbolazinas.com/eirokausi/senhofs-fiba-kausa-2-karta-nav-lielas-atskiribas-no-bcl-vai-eirokausa/",
+   "title": "Šēnhofs: FIBA kausa 2. kārtā nav lielas atšķirības no BCL vai Eirokausa  - Basketbola ziņas",
+   "site": "Basketbolazinas",
+   "country": "Latvia",
+   "published": "2026-12-30",
+   "found": "2026-12-30",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "budzet"
+   ],
+   "snippets": [
+    "Esam iztērējuši savu nominālo budžetu un neviens nav devis zaļo gaismu tam iet pāri."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "BK VEF Riga",
+     "country": "Latvia",
+     "sheet": [
+      "26/27: budget 2,100,000 €, salary budget 1,000,000 €",
+      "25/26: budget 1,700,000 €, salary budget 750,000 €",
+      "24/25: budget 1,700,000 €",
+      "player rows: 24/25 (1), 23/24 (1), 22/23 (1)"
+     ]
+    },
+    {
+     "name": "CSM Oradea",
+     "country": "Romania",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 3,000,000 €, salary budget 1,890,000 €",
+      "24/25: budget 2,500,000 €"
+     ]
+    },
+    {
+     "name": "Gladiators Trier",
+     "country": "Germany",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 4,620,000 €, salary budget 1,560,000 €",
+      "16/17: budget 1,400,000 €",
+      "player rows: 27/28 (1), 26/27 (1), 14/15 (1)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Mareks Mejeris",
+     "sheet": [
+      "24/25 U-BT Cluj - Napoca: 180,000 €",
+      "22/23 Hapoel Jerusalem: 150,000 €",
+      "21/22 BC Parma: 220,000 €",
+      "19/20 BC Parma: 154,700 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "0c25e0ef2277",
    "url": "https://www.basketnews.lt/news-262153-potencialiu-sabonio-mainu-fronte-naujas-favoritas.html#utm_medium=rss&utm_content=news",
