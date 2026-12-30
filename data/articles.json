@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-30T15:04+00:00",
+ "updated": "2026-12-30T15:28+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -22,7 +22,7 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -50,7 +50,7 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 0,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -88,10 +88,10 @@
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7efee0259e80>, 'C",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-29",
+   "stop": "reached articles checked before"
   },
   {
    "site": "TrendBasket",
@@ -113,7 +113,7 @@
   },
   {
    "site": "Eurohoops GR",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -122,7 +122,7 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -131,7 +131,7 @@
   },
   {
    "site": "Athletiko",
-   "checked": 4,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -140,7 +140,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -149,31 +149,30 @@
   },
   {
    "site": "Sport24",
+   "checked": 3,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-30",
+   "stop": "no older pages"
+  },
+  {
+   "site": "Gazzetta.gr",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Gazzetta.gr",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 2,
    "oldest": "2026-12-29",
    "stop": "reached articles checked before"
   },
   {
    "site": "Telesport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-29",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "Mozzart Sport",
@@ -231,12 +230,12 @@
   },
   {
    "site": "Bild Basketball",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-29",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball Sphere",
@@ -267,12 +266,12 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-30",
+   "stop": "no older pages"
   },
   {
    "site": "Basketball.hr",
@@ -312,7 +311,7 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -429,21 +428,21 @@
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-29",
-   "stop": "no older pages"
-  },
-  {
-   "site": "LRT sportas",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-25",
+   "oldest": "2026-12-29",
    "stop": "reached articles checked before"
+  },
+  {
+   "site": "LRT sportas",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-26",
+   "stop": "no older pages"
   },
   {
    "site": "ONE",
@@ -456,12 +455,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-29",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Lucentum Blogging",
@@ -476,10 +475,10 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7efed0346780>, 'Conn",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-16",
+   "stop": "reached start date"
   },
   {
    "site": "Sportime",
@@ -501,16 +500,16 @@
   },
   {
    "site": "Jauns.lv sports",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='jauns.lv', port=443) at 0x7efee4e7c140>, 'Connection to jauns.",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-30",
+   "stop": "no older pages"
   },
   {
    "site": "TV3 sportas",
-   "checked": 4,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -537,16 +536,16 @@
   },
   {
    "site": "ERR sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-28",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Postimees sport",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -555,12 +554,12 @@
   },
   {
    "site": "Solobasket",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Diario Sur Unicaja",
@@ -587,8 +586,7 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "no older pages"
   },
   {
    "site": "Bolognabasket",
@@ -601,12 +599,12 @@
   },
   {
    "site": "Sport e Finanza",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-29",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Kurir košarka",
@@ -619,8 +617,8 @@
   },
   {
    "site": "Telegraf sport",
-   "checked": 2,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
@@ -628,7 +626,7 @@
   },
   {
    "site": "Sportklub",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -646,12 +644,12 @@
   },
   {
    "site": "Antena Zadar",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Sportal.gr basket",
@@ -673,6 +671,42 @@
   }
  ],
  "items": [
+  {
+   "id": "c71436267d7a",
+   "url": "https://www.telegraf.rs/sport/evroliga-kosarka/veciti/4460923-novi-detalji-oko-prelaska-batlera-u-hapoel-predsednik-izraelskog-kluba-zvezda-nije-zelela-da-gubi-vreme",
+   "title": "Novi detalji oko prelaska Batlera u Hapoel, predsednik izraelskog kluba: \"Zvezda nije želela da gubi vreme\"",
+   "site": "Telegraf sport",
+   "country": "Serbia",
+   "published": "2026-12-30",
+   "found": "2026-12-30",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "dolar",
+    "milion"
+   ],
+   "snippets": [
+    "Podsetimo, Janaj je još sredinom decembra obelodanio da je Zvezda na startu pregovora tražila obeštećenje od čak dva miliona dolara."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 98/99 (1), 26/27 (7), 25/26 (7)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "7d050e5c10fb",
    "url": "https://www.krepsinis.net/naujiena/eurolygos-klubu-lazaretas-zalgirio-traumu-situacija-tarp-pozityviu-pavyzdziu/355296",
