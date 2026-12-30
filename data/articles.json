@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-30T16:27+00:00",
+ "updated": "2026-12-30T17:26+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 4,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -13,12 +13,12 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "BasketNews.com",
@@ -32,17 +32,17 @@
   },
   {
    "site": "Krepsinis.net",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-29",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "15min 24sek",
-   "checked": 1,
-   "found": 1,
+   "checked": 2,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-29",
@@ -50,12 +50,13 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 2,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-17",
-   "stop": "reached start date"
+   "stop": "reached start date",
+   "skipped_nba": 1
   },
   {
    "site": "Israel Hayom",
@@ -68,21 +69,21 @@
   },
   {
    "site": "Sport5",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-30",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Basketfaul",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-29",
+   "oldest": "",
    "stop": "reached articles checked before"
+  },
+  {
+   "site": "Basketfaul",
+   "checked": 1,
+   "found": 1,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-29",
+   "stop": "no older pages"
   },
   {
    "site": "Basket Dergisi",
@@ -113,7 +114,7 @@
   },
   {
    "site": "Eurohoops GR",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -122,16 +123,16 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-29",
    "stop": "reached articles checked before"
   },
   {
    "site": "Athletiko",
-   "checked": 7,
+   "checked": 12,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -140,7 +141,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 3,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -149,7 +150,7 @@
   },
   {
    "site": "Sport24",
-   "checked": 2,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -158,7 +159,7 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 5,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -167,28 +168,28 @@
   },
   {
    "site": "Telesport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-29",
    "stop": "reached articles checked before"
   },
   {
    "site": "Mozzart Sport",
-   "checked": 4,
-   "found": 1,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-30",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Meridian Sport",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
+   "oldest": "",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Meridian Sport",
+   "checked": 2,
+   "found": 0,
+   "error": "",
+   "pages": 2,
    "oldest": "2026-12-28",
    "stop": "reached articles checked before"
   },
@@ -212,12 +213,12 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Sportacentrs",
@@ -226,11 +227,11 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
-   "stop": "reached articles checked before"
+   "stop": "reached start date"
   },
   {
    "site": "Bild Basketball",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -239,8 +240,8 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 1,
-   "found": 0,
+   "checked": 2,
+   "found": 2,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-30",
@@ -275,11 +276,11 @@
   },
   {
    "site": "Basketball.hr",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-12-30",
+   "pages": 1,
+   "oldest": "",
    "stop": "reached articles checked before"
   },
   {
@@ -302,7 +303,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 2,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -311,7 +312,7 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -383,12 +384,12 @@
   },
   {
    "site": "Basket Europe",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-29",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Palco23",
@@ -428,25 +429,25 @@
   },
   {
    "site": "Real Olimpia Milano",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-30",
+   "stop": "no older pages"
+  },
+  {
+   "site": "LRT sportas",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-29",
+   "oldest": "2026-12-26",
    "stop": "reached articles checked before"
   },
   {
-   "site": "LRT sportas",
-   "checked": 1,
-   "found": 1,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-26",
-   "stop": "no older pages"
-  },
-  {
    "site": "ONE",
-   "checked": 4,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -455,12 +456,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-29",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Lucentum Blogging",
@@ -491,16 +492,16 @@
   },
   {
    "site": "ICE sport business",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-30",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Jauns.lv sports",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -509,7 +510,7 @@
   },
   {
    "site": "TV3 sportas",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -518,12 +519,12 @@
   },
   {
    "site": "Delfi krepšinis",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-28",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basketbolazinas",
@@ -545,7 +546,7 @@
   },
   {
    "site": "Postimees sport",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -554,12 +555,12 @@
   },
   {
    "site": "Solobasket",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Diario Sur Unicaja",
@@ -581,12 +582,12 @@
   },
   {
    "site": "Backdoor Podcast",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Bolognabasket",
@@ -608,16 +609,16 @@
   },
   {
    "site": "Kurir košarka",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Telegraf sport",
-   "checked": 1,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -626,11 +627,11 @@
   },
   {
    "site": "Sportklub",
-   "checked": 2,
-   "found": 0,
+   "checked": 7,
+   "found": 3,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-29",
+   "oldest": "2026-12-30",
    "stop": "no older pages"
   },
   {
@@ -644,7 +645,7 @@
   },
   {
    "site": "Antena Zadar",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -671,6 +672,452 @@
   }
  ],
  "items": [
+  {
+   "id": "049648aa255e",
+   "url": "https://www.basketnews.lt/news-262145-turtingiausi-lietuviai-sabonis-aplenke-jv-isaugo-zalgirio-ir-ryto-savininku-kapitalas.html#utm_medium=rss&utm_content=news",
+   "title": "Turtingiausi lietuviai: Sabonis aplenkė JV, išaugo „Žalgirio“ ir „Ryto“ savininkų kapitalas",
+   "site": "BasketNews.lt",
+   "country": "Ukraine",
+   "published": "2026-12-30",
+   "found": "2026-12-30",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "alga",
+    "doleri",
+    "euru",
+    "kontrakt",
+    "milijon",
+    "sum of money",
+    "sutart",
+    "sutarties verte",
+    "uzdirb"
+   ],
+   "snippets": [
+    "Dvejų metų sutarties vertė siekė 5,9 mln.",
+    "„HoopsHype“ nurodo, kad Songaila už Atlanto uždirbo 25,3 mln.",
+    "Paskelbta , kad jo mėnesio alga „Žalgiryje“ šį sezoną sieks 25 tūkst."
+   ],
+   "amounts": [
+    "13 mln",
+    "5,9 mln",
+    "17 mln",
+    "25,3 mln",
+    "25 tūkst",
+    "35 tūkst",
+    "25 mln",
+    "47 mln"
+   ],
+   "seasons": [
+    "16/17",
+    "18/19"
+   ],
+   "teams": [
+    {
+     "name": "BC Donetsk",
+     "country": "Ukraine",
+     "sheet": [
+      "09/10: salary budget 2,130,000 €",
+      "08/09: budget 2,600,000 €",
+      "player rows: 12/13 (1), 09/10 (1), 08/09 (1)"
+     ]
+    },
+    {
+     "name": "Fenerbahce Istanbul",
+     "country": "Turkey",
+     "sheet": [
+      "98/99: budget 9,080,000 €",
+      "26/27: budget 47,700,000 €, salary budget 30,000,000 €",
+      "25/26: budget 39,800,000 €, salary budget 27,000,000 €",
+      "player rows: 27/28 (1), 26/27 (10), 25/26 (16)"
+     ]
+    },
+    {
+     "name": "Galatasaray S.K.",
+     "country": "Turkey",
+     "sheet": [
+      "99/00: budget 1,913,800 €",
+      "97/98: budget 5,455,800 €",
+      "26/27: budget 12,099,291 €, salary budget 7,864,539 €",
+      "player rows: 26/27 (6), 25/26 (1), 24/25 (3)"
+     ]
+    },
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 98/99 (1), 26/27 (7), 25/26 (7)"
+     ]
+    },
+    {
+     "name": "Vilniaus Sakalai",
+     "country": "Lithuania",
+     "sheet": [
+      "12/13: budget 202,720 €",
+      "10/11: budget 217,215 €",
+      "09/10: budget 115,848 €",
+      "player rows: 97/98 (1), 96/97 (1), 12/13 (1)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Arvydas Sabonis",
+     "sheet": [
+      "94/95 Real Madrid Baloncesto: 1,258,511 €",
+      "93/94 Real Madrid Baloncesto: 1,341,166 €",
+      "92/93 Real Madrid Baloncesto: 1,509,138 €",
+      "91/92 Club Baloncesto Valladolid: 934,077 €"
+     ]
+    },
+    {
+     "name": "Darius Songaila",
+     "sheet": [
+      "27/28 Žalgiris Kaunas: 350,000 €",
+      "26/27 Žalgiris Kaunas: 150,000 €",
+      "14/15 Žalgiris Kaunas: 100,000 €",
+      "11/12 Galatasaray S.K.: 1,050,000 €"
+     ]
+    },
+    {
+     "name": "Donatas Motiejūnas",
+     "sheet": [
+      "26/27 PAOK BC: 400,000 €",
+      "25/26 AS Monaco Basket: 860,000 €",
+      "24/25 AS Monaco Basket: 1,000,000 €",
+      "23/24 AS Monaco Basket: 825,000 €"
+     ]
+    },
+    {
+     "name": "Jonas Valančiūnas",
+     "sheet": [
+      "27/28 Žalgiris Kaunas: 2,500,000 €",
+      "26/27 Žalgiris Kaunas: 2,500,000 €",
+      "11/12 Rytas Vilnius: 250,000 €"
+     ]
+    },
+    {
+     "name": "Mindaugas Kuzminskas",
+     "sheet": [
+      "25/26 AEK B.C.: 250,000 €",
+      "24/25 AEK B.C.: 250,000 €",
+      "23/24 AEK B.C.: 350,000 €",
+      "22/23 Karsiyaka Basket: 250,000 €"
+     ]
+    },
+    {
+     "name": "Ramūnas Šiškauskas",
+     "sheet": [
+      "97/98 Vilniaus Sakalai: 2,275 €",
+      "96/97 Vilniaus Sakalai: 600 €",
+      "11/12 CSKA Moscow: 1,500,000 €",
+      "10/11 CSKA Moscow: 2,500,000 €"
+     ]
+    },
+    {
+     "name": "Šarūnas Jasikevičius",
+     "sheet": [
+      "99/00 KK Olimpija: 120,000 €",
+      "98/99 Rytas Vilnius: 63,700 €",
+      "25/26 Fenerbahce Istanbul: 1,000,000 €",
+      "22/23 FC Barcelona Basquet: 1,200,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "c1b9d6811caf",
+   "url": "https://basketfaul.com.tr/gundem/virtus-bolognanin-zarari-15-milyon-euro/",
+   "title": "Virtus Bologna'nın Zararı 15 Milyon Euro - Basketfaul",
+   "site": "Basketfaul",
+   "country": "Italy",
+   "published": "2026-12-30",
+   "found": "2026-12-30",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euro",
+    "milyon",
+    "sum of money"
+   ],
+   "snippets": [
+    "Giorgio Armani'nin güçlü desteğiyle faaliyet gösteren Olimpia Milan, 41,15 milyon euro gelir elde ederken sadece 1,27 milyon euro tutarında küçük bir zarar",
+    "Giorgio Armani’nin güçlü desteğiyle faaliyet gösteren Olimpia Milan, 41,15 milyon euro gelir elde ederken sadece 1,27 milyon euro tutarında küçük bir zarar kaydetti.",
+    "Buna karşılık Virtus Bologna’nın geliri 14,67 milyon euroya geriledi ve Segafredo’nun ayrılışının ardından kulüp 15,11 milyon euro net zarar yaşadı."
+   ],
+   "amounts": [
+    "15 Milyon",
+    "41,15 milyon",
+    "1,27 milyon",
+    "14,67 milyon",
+    "15,11 milyon",
+    "41 milyon",
+    "21,6 milyon",
+    "6 milyon"
+   ],
+   "seasons": [
+    "25/26"
+   ],
+   "teams": [
+    {
+     "name": "Olimpia Milano",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 40,000,000 €, salary budget 25,000,000 €",
+      "25/26: budget 40,511,000 €, salary budget 26,000,000 €",
+      "24/25: budget 41,507,000 €, salary budget 25,230,000 €",
+      "player rows: 97/98 (1), 91/92 (1), 87/88 (1)"
+     ]
+    },
+    {
+     "name": "Virtus Bologna",
+     "country": "Italy",
+     "sheet": [
+      "99/00: salary budget 12,136,737 €",
+      "97/98: salary budget 12,430,848 €",
+      "96/97: salary budget 9,222,600 €",
+      "player rows: 99/00 (2), 98/99 (3), 97/98 (5)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "f39c664afe8b",
+   "url": "https://basketballsphere.com/en/bruno-fernando-injury-anadolu-efes-barcelona/",
+   "title": "Injury update on Bruno Fernando",
+   "site": "Basketball Sphere",
+   "country": "",
+   "published": "2026-12-30",
+   "found": "2026-12-30",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Fernando has appeared in 16 EuroLeague games this season, averaging 8.9 points, 5.9 rebounds, 1.1 assists, 0.6 steals and 0.6 blocks per game.",
+    "Across 15 EuroLeague appearances, he averaged 11.2 points, 4.2 rebounds and 1.9 assists in 25 minutes and 30 seconds per game, with a PIR of 13.8.",
+    "Before getting injured, Cordinier averaged 9.4 points, 2.8 rebounds, 1.9 assists and 1.0 steals in 30 EuroLeague appearances during the 2025-26 campaign."
+   ],
+   "amounts": [
+    "16 EuroLeague",
+    "15 EuroLeague",
+    "30 EuroLeague"
+   ],
+   "seasons": [
+    "25/26"
+   ],
+   "teams": [],
+   "players": [
+    {
+     "name": "Bruno Fernando",
+     "sheet": [
+      "26/27 Anadolu Efes S.K.: 1,760,000 €",
+      "25/26 KK Partizan: 1,200,000 €",
+      "25/26 Real Madrid Baloncesto: 1,000,000 €",
+      "24/25 Real Madrid Baloncesto: 500,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "832754ebf140",
+   "url": "https://basketballsphere.com/en/sarunas-jasikevicius-fenerbahce-historic-defense/",
+   "title": "Sarunas Jasikevicius masterclass: Fenerbahce's defense reaches historic level",
+   "site": "Basketball Sphere",
+   "country": "Turkey",
+   "published": "2026-12-30",
+   "found": "2026-12-30",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Nicolo Melli , who finished second in the voting for the 2025-26 EuroLeague Best Defender award, has been sidelined with a knee injury."
+   ],
+   "amounts": [
+    "26 EuroLeague"
+   ],
+   "seasons": [
+    "16/17",
+    "26/27",
+    "23/24",
+    "25/26"
+   ],
+   "teams": [
+    {
+     "name": "Fenerbahce Istanbul",
+     "country": "Turkey",
+     "sheet": [
+      "98/99: budget 9,080,000 €",
+      "26/27: budget 47,700,000 €, salary budget 30,000,000 €",
+      "25/26: budget 39,800,000 €, salary budget 27,000,000 €",
+      "player rows: 27/28 (1), 26/27 (10), 25/26 (16)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Braxton Key",
+     "sheet": [
+      "26/27 Fenerbahce Istanbul: 968,000 €"
+     ]
+    },
+    {
+     "name": "Nicolo Melli",
+     "sheet": [
+      "26/27 Fenerbahce Istanbul: 1,500,000 €",
+      "25/26 Fenerbahce Istanbul: 1,500,000 €",
+      "24/25 Fenerbahce Istanbul: 1,400,000 €",
+      "23/24 Olimpia Milano: 1,820,000 €"
+     ]
+    },
+    {
+     "name": "Šarūnas Jasikevičius",
+     "sheet": [
+      "99/00 KK Olimpija: 120,000 €",
+      "98/99 Rytas Vilnius: 63,700 €",
+      "25/26 Fenerbahce Istanbul: 1,000,000 €",
+      "22/23 FC Barcelona Basquet: 1,200,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "1a2c3e87da35",
+   "url": "https://sportklub.rs/kosarka/euroleague/tejlenhortontaker-fenerbahcepanatinaikos-2026-27-evroliga/",
+   "title": "Horton-Taker besan zbog suđenja: Faulirali su me svaki put",
+   "site": "Sportklub",
+   "country": "Serbia",
+   "published": "2026-12-30",
+   "found": "2026-12-30",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "KOŠARKA ABA liga pre 14 min 0 Euroleague pre 38 min 0"
+   ],
+   "amounts": [
+    "0 Euroleague"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [
+    {
+     "name": "Željko Obradovič",
+     "sheet": [
+      "93/94 Club Joventut Badalona: 221,292 €",
+      "28/29 Panathinaikos B.C.: 4,000,000 €",
+      "27/28 Panathinaikos B.C.: 4,000,000 €",
+      "26/27 Panathinaikos B.C.: 4,000,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "25fd795c165d",
+   "url": "https://sportklub.rs/kosarka/aba-league/milos-obrenovic-fmp-raskid-saradnje-trener-aba-liga/",
+   "title": "FMP otpustio trenera posle samo 37 dana!",
+   "site": "Sportklub",
+   "country": "Serbia",
+   "published": "2026-12-30",
+   "found": "2026-12-30",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "stipendi"
+   ],
+   "snippets": [
+    "Posebno je zanimljivo da je Božović bio stipendijsta programa Koledž i samim tim pravi izdanak celokupnog sistema Kluba."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 98/99 (1), 26/27 (7), 25/26 (7)"
+     ]
+    },
+    {
+     "name": "KK FMP Beograd",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 1,840,520 €, salary budget 1,200,000 €",
+      "24/25: budget 1,963,046 €"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "74fe0ac50dad",
+   "url": "https://sportklub.rs/kosarka/euroleague/ofer-yannay-reputacija-jared-butler-hapoel-tel-aviv/",
+   "title": "Janaj: Batler u Hapoelu zbog moje reputacije, Zvezda ne želi da gubi vreme",
+   "site": "Sportklub",
+   "country": "Serbia",
+   "published": "2026-12-30",
+   "found": "2026-12-30",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Povezano: Euroleague 12:59 6 Euroleague 24."
+   ],
+   "amounts": [
+    "6 Euroleague"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 98/99 (1), 26/27 (7), 25/26 (7)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "c8575cd59b35",
    "url": "https://www.15min.lt/24sek/naujiena/nba/nba-legendos-skyrybu-drama-zmona-kaltina-pasisavinus-simtatukstantine-suma-1130-2839322?utm_source=rssfeed_24sek&utm_medium=rss&utm_campaign=rssfeed",
