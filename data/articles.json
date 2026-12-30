@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:17+00:00",
+ "updated": "2026-12-30T06:36+00:00",
  "warnings": [],
  "run": [
   {
@@ -13,21 +13,22 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-29",
-   "stop": "no older pages"
-  },
-  {
-   "site": "BasketNews.com",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-30",
+   "oldest": "2026-12-29",
    "stop": "reached articles checked before"
+  },
+  {
+   "site": "BasketNews.com",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-30",
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Krepsinis.net",
@@ -50,7 +51,7 @@
   {
    "site": "PianetaBasket",
    "checked": 2,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-16",
@@ -76,12 +77,12 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-29",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basket Dergisi",
@@ -103,15 +104,24 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-28",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-29",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Eurohoops TR",
    "checked": 0,
    "found": 0,
    "error": "",
@@ -120,18 +130,9 @@
    "stop": "reached articles checked before"
   },
   {
-   "site": "Eurohoops TR",
-   "checked": 4,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-29",
-   "stop": "reached articles checked before"
-  },
-  {
    "site": "Athletiko",
-   "checked": 4,
-   "found": 0,
+   "checked": 5,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-29",
@@ -139,16 +140,16 @@
   },
   {
    "site": "SDNA",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-28",
    "stop": "reached articles checked before"
   },
   {
    "site": "Sport24",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -157,10 +158,10 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 0,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-29",
    "stop": "reached articles checked before"
   },
@@ -175,19 +176,19 @@
   },
   {
    "site": "Mozzart Sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-30",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Meridian Sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-28",
    "stop": "reached articles checked before"
   },
@@ -202,12 +203,12 @@
   },
   {
    "site": "Marca",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Mundo Deportivo",
@@ -220,7 +221,7 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -301,7 +302,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 8,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -310,7 +311,7 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -328,10 +329,10 @@
   },
   {
    "site": "Gigantes",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-29",
    "stop": "reached articles checked before"
   },
@@ -382,12 +383,12 @@
   },
   {
    "site": "Basket Europe",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-28",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Palco23",
@@ -436,16 +437,16 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 4,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-25",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "ONE",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -508,12 +509,13 @@
   },
   {
    "site": "TV3 sportas",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-25",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Delfi krepšinis",
@@ -544,21 +546,21 @@
   },
   {
    "site": "Postimees sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-28",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Solobasket",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-29",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Diario Sur Unicaja",
@@ -571,12 +573,12 @@
   },
   {
    "site": "Malaga Hoy Unicaja",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-27",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Backdoor Podcast",
@@ -607,7 +609,7 @@
   },
   {
    "site": "Kurir košarka",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -616,7 +618,7 @@
   },
   {
    "site": "Telegraf sport",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -625,8 +627,8 @@
   },
   {
    "site": "Sportklub",
-   "checked": 1,
-   "found": 1,
+   "checked": 2,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-29",
@@ -670,6 +672,58 @@
   }
  ],
  "items": [
+  {
+   "id": "4f58839e1b45",
+   "url": "https://www.athletiko.gr/nikolits-gia-ola-i-aek-echei-psychi-o-iliopoylos-xekatharo-orama-kai-o-giovits-irthe-gia-na-ginei-igetis-125463",
+   "title": "Νίκολιτς για όλα: «Η ΑΕΚ έχει ψυχή, ο Ηλιόπουλος ξεκάθαρο όραμα και ο Γιόβιτς ήρθε για να γίνει ηγέτης» | Athletiko",
+   "site": "Athletiko",
+   "country": "Greece",
+   "published": "2026-12-30",
+   "found": "2026-12-30",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "εκατομμυρ"
+   ],
+   "snippets": [
+    "Υπήρχαν ένα εκατομμύριο λόγοι υπέρ αυτής της επιλογής."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "e15b99155a26",
+   "url": "https://www.gazzetta.gr/basketball/euroleague/2598990/panathinaikos-theorima-toy-zeliko",
+   "title": "Το θεώρημα του Ζέλικο",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2026-12-30",
+   "found": "2026-12-30",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "εκατομμυρ",
+    "ευρω"
+   ],
+   "snippets": [
+    "Και τους καταλαβαίνω όταν βλέπουν ρόστερ αξίας 60 εκατομμυρίων ευρώ να παθαίνουν τέτοιο μεγάλο μπλακ άουτ (όπως και στην Πυλαία, μην ξεχνάμε στην 3η περίοδο) και να μην μπορούν να ολοκληρώσουν μια σωστή επίθεση απέναντι σε μια πολύ καλή και άκρως επιθετική άμυνα."
+   ],
+   "amounts": [
+    "60 εκατομμυρίων"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "a2509bd4f6db",
    "url": "https://www.pianetabasket.com/euroleague/virtus-olimpia-il-vero-dispiacere-e-che-una-delle-due-dovra-perdere",
