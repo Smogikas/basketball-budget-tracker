@@ -1,53 +1,52 @@
 {
- "updated": "2026-12-30T22:21+00:00",
+ "updated": "2026-12-30T23:21+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 5,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-30",
-   "stop": "reached articles checked before",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "BasketNews.lt",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "BasketNews.com",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-30",
-   "stop": "no older pages",
-   "skipped_nba": 1
-  },
-  {
-   "site": "Krepsinis.net",
    "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 2
   },
   {
-   "site": "15min 24sek",
-   "checked": 3,
+   "site": "Krepsinis.net",
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "15min 24sek",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-30",
+   "stop": "reached articles checked before"
   },
   {
    "site": "PianetaBasket",
@@ -56,8 +55,7 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-12-17",
-   "stop": "reached start date",
-   "skipped_gambling": 2
+   "stop": "reached start date"
   },
   {
    "site": "Israel Hayom",
@@ -79,20 +77,20 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket Dergisi",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-12-07",
+   "pages": 1,
+   "oldest": "2026-12-30",
    "stop": "reached articles checked before"
   },
   {
@@ -106,16 +104,16 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-29",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
-   "checked": 6,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -124,7 +122,16 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 5,
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-30",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Athletiko",
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -132,26 +139,17 @@
    "stop": "reached articles checked before"
   },
   {
-   "site": "Athletiko",
-   "checked": 22,
-   "found": 1,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-30",
-   "stop": "reached articles checked before"
-  },
-  {
    "site": "SDNA",
-   "checked": 6,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-29",
    "stop": "reached articles checked before"
   },
   {
    "site": "Sport24",
-   "checked": 5,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -160,10 +158,10 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 7,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-30",
    "stop": "reached articles checked before"
   },
@@ -178,7 +176,7 @@
   },
   {
    "site": "Mozzart Sport",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -187,7 +185,7 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 1,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -196,25 +194,25 @@
   },
   {
    "site": "Encestando",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-21",
+   "oldest": "2026-12-22",
    "stop": "reached start date"
   },
   {
    "site": "Marca",
-   "checked": 0,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -223,16 +221,16 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 5,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 3,
-   "oldest": "2026-12-23",
+   "pages": 2,
+   "oldest": "2026-12-24",
    "stop": "reached articles checked before"
   },
   {
    "site": "Bild Basketball",
-   "checked": 1,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -277,19 +275,19 @@
   },
   {
    "site": "Basketball.hr",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-12-30",
+   "pages": 1,
+   "oldest": "",
    "stop": "reached articles checked before"
   },
   {
    "site": "Z Krainy NBA",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-29",
    "stop": "reached articles checked before"
   },
@@ -304,7 +302,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 7,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -313,12 +311,12 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-30",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "El Correo",
@@ -331,10 +329,10 @@
   },
   {
    "site": "Gigantes",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-30",
    "stop": "reached articles checked before"
   },
@@ -385,12 +383,12 @@
   },
   {
    "site": "Basket Europe",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-29",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Palco23",
@@ -430,16 +428,16 @@
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 5,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "LRT sportas",
-   "checked": 5,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -448,16 +446,16 @@
   },
   {
    "site": "ONE",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Ynet sport",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -502,7 +500,7 @@
   },
   {
    "site": "Jauns.lv sports",
-   "checked": 4,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -511,7 +509,7 @@
   },
   {
    "site": "TV3 sportas",
-   "checked": 7,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -520,12 +518,12 @@
   },
   {
    "site": "Delfi krepšinis",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-29",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketbolazinas",
@@ -533,17 +531,17 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-28",
+   "oldest": "2026-12-29",
    "stop": "reached articles checked before"
   },
   {
    "site": "ERR sport",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-29",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Postimees sport",
@@ -565,38 +563,38 @@
   },
   {
    "site": "Diario Sur Unicaja",
-   "checked": 1,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-10",
+   "oldest": "2026-12-11",
    "stop": "reached start date"
   },
   {
    "site": "Malaga Hoy Unicaja",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-28",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Backdoor Podcast",
-   "checked": 3,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-30",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Bolognabasket",
    "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-24",
+   "oldest": "2026-12-28",
+   "stop": "no older pages"
+  },
+  {
+   "site": "Backdoor Podcast",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-30",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Bolognabasket",
+   "checked": 2,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-25",
    "stop": "no older pages"
   },
   {
@@ -619,7 +617,7 @@
   },
   {
    "site": "Telegraf sport",
-   "checked": 6,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -628,8 +626,8 @@
   },
   {
    "site": "Sportklub",
-   "checked": 6,
-   "found": 1,
+   "checked": 4,
+   "found": 2,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
@@ -655,12 +653,12 @@
   },
   {
    "site": "Sportal.gr basket",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Interia koszykówka",
@@ -694,6 +692,89 @@
    "amounts": [],
    "seasons": [],
    "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "163369907888",
+   "url": "https://sportklub.rs/kosarka/spanija/nemanja-nedovic-malaga-vratio-se-u-velikom-stilu/",
+   "title": "Neda, neda: Nedović se vratio sa stilom",
+   "site": "Sportklub",
+   "country": "Serbia",
+   "published": "2026-12-30",
+   "found": "2026-12-30",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "dec 2026 3 Euroleague 18."
+   ],
+   "amounts": [
+    "3 Euroleague"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [
+    {
+     "name": "Nemanja Nedovič",
+     "sheet": [
+      "25/26 AS Monaco Basket: 800,000 €",
+      "24/25 KK Crvena zvezda: 1,050,000 €",
+      "23/24 KK Crvena zvezda: 1,050,000 €",
+      "22/23 KK Crvena zvezda: 1,050,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "7dcae8c5f8a2",
+   "url": "https://sportklub.rs/kosarka/euroleague/krisdzouns-izjava-parizcrvenazvezda-2026-27-evroliga/",
+   "title": "Džouns: Zajedništvo je ključ, verovali smo u pobedu",
+   "site": "Sportklub",
+   "country": "France",
+   "published": "2026-12-30",
+   "found": "2026-12-30",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "KOŠARKA Euroleague pre 48 min 0 Euroleague 22:57 7"
+   ],
+   "amounts": [
+    "0 Euroleague"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "ASVEL Basket",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 24,778,000 €, salary budget 7,884,000 €",
+      "25/26: budget 18,689,000 €, salary budget 4,546,000 €",
+      "24/25: budget 16,223,000 €, salary budget 5,584,000 €",
+      "player rows: 27/28 (1), 26/27 (17), 25/26 (15)"
+     ]
+    },
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 98/99 (1), 26/27 (7), 25/26 (7)"
+     ]
+    }
+   ],
    "players": [],
    "nba": false,
    "in_sheet": false
