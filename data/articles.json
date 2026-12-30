@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-30T20:24+00:00",
+ "updated": "2026-12-30T21:20+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 3,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -13,6 +13,15 @@
   },
   {
    "site": "BasketNews.lt",
+   "checked": 2,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-30",
+   "stop": "no older pages"
+  },
+  {
+   "site": "BasketNews.com",
    "checked": 3,
    "found": 1,
    "error": "",
@@ -21,18 +30,9 @@
    "stop": "no older pages"
   },
   {
-   "site": "BasketNews.com",
-   "checked": 0,
-   "found": 0,
-   "error": "HTTP 403 for https://basketnews.com/news/rss",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://basketnews.com/news/rss"
-  },
-  {
    "site": "Krepsinis.net",
-   "checked": 5,
-   "found": 1,
+   "checked": 3,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
@@ -40,8 +40,8 @@
   },
   {
    "site": "15min 24sek",
-   "checked": 2,
-   "found": 2,
+   "checked": 3,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
@@ -49,7 +49,7 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 4,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -76,7 +76,7 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -85,12 +85,12 @@
   },
   {
    "site": "Basket Dergisi",
-   "checked": 0,
+   "checked": 6,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7f13109c7ce0>, 'C",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-07",
+   "stop": "reached articles checked before"
   },
   {
    "site": "TrendBasket",
@@ -103,16 +103,16 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-29",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
-   "checked": 2,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -121,7 +121,7 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -130,7 +130,7 @@
   },
   {
    "site": "Athletiko",
-   "checked": 12,
+   "checked": 8,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -139,7 +139,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 5,
+   "checked": 12,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -148,7 +148,7 @@
   },
   {
    "site": "Sport24",
-   "checked": 6,
+   "checked": 11,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -157,7 +157,7 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 5,
+   "checked": 12,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -166,16 +166,16 @@
   },
   {
    "site": "Telesport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "pages": 2,
+   "oldest": "2026-12-30",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Mozzart Sport",
-   "checked": 4,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -184,16 +184,16 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "pages": 2,
+   "oldest": "2026-12-29",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Encestando",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -202,7 +202,7 @@
   },
   {
    "site": "Marca",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -211,7 +211,7 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -229,12 +229,12 @@
   },
   {
    "site": "Bild Basketball",
-   "checked": 2,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-29",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball Sphere",
@@ -242,8 +242,8 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "oldest": "2026-12-30",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket.zoznam.sk",
@@ -256,12 +256,12 @@
   },
   {
    "site": "Dnevnik.si",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-30",
+   "stop": "no older pages"
   },
   {
    "site": "Ekipa Svet24",
@@ -274,25 +274,25 @@
   },
   {
    "site": "Basketball.hr",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-30",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Z Krainy NBA",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
+   "oldest": "",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Z Krainy NBA",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 2,
    "oldest": "2026-12-28",
    "stop": "reached articles checked before"
   },
   {
    "site": "SportoweFakty",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -301,21 +301,21 @@
   },
   {
    "site": "Sporx",
-   "checked": 12,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-30",
+   "oldest": "2026-12-31",
    "stop": "no older pages"
   },
   {
    "site": "Walla Sport",
-   "checked": 0,
-   "found": 0,
+   "checked": 3,
+   "found": 1,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-30",
+   "stop": "no older pages"
   },
   {
    "site": "El Correo",
@@ -328,10 +328,10 @@
   },
   {
    "site": "Gigantes",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-30",
    "stop": "reached articles checked before"
   },
@@ -418,8 +418,8 @@
   },
   {
    "site": "Cronica Global Palco",
-   "checked": 0,
-   "found": 0,
+   "checked": 2,
+   "found": 2,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-20",
@@ -436,16 +436,16 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-26",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "ONE",
-   "checked": 3,
+   "checked": 10,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -458,7 +458,7 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-29",
+   "oldest": "2026-12-30",
    "stop": "no older pages"
   },
   {
@@ -474,10 +474,10 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7f1310ef1c70>, 'Conn",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-16",
+   "stop": "reached start date"
   },
   {
    "site": "Sportime",
@@ -499,16 +499,16 @@
   },
   {
    "site": "Jauns.lv sports",
-   "checked": 0,
-   "found": 0,
-   "error": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='jauns.lv', port=443) at 0x7f1310623350>, 'Connection to jauns.",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /"
+   "checked": 4,
+   "found": 1,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-30",
+   "stop": "no older pages"
   },
   {
    "site": "TV3 sportas",
-   "checked": 6,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -517,7 +517,7 @@
   },
   {
    "site": "Delfi krepšinis",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -526,16 +526,16 @@
   },
   {
    "site": "Basketbolazinas",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-28",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "ERR sport",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -544,7 +544,7 @@
   },
   {
    "site": "Postimees sport",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -553,16 +553,16 @@
   },
   {
    "site": "Solobasket",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Diario Sur Unicaja",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -571,25 +571,25 @@
   },
   {
    "site": "Malaga Hoy Unicaja",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-27",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-28",
+   "stop": "no older pages"
   },
   {
    "site": "Backdoor Podcast",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Bolognabasket",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -616,7 +616,7 @@
   },
   {
    "site": "Telegraf sport",
-   "checked": 3,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -625,7 +625,7 @@
   },
   {
    "site": "Sportklub",
-   "checked": 4,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -652,7 +652,7 @@
   },
   {
    "site": "Sportal.gr basket",
-   "checked": 3,
+   "checked": 8,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -670,6 +670,249 @@
   }
  ],
  "items": [
+  {
+   "id": "5e6437e7097b",
+   "url": "https://basketnews.com/news-262177-olympiacos-end-2026-with-near-historic-performance-in-asvel-win.html#utm_medium=rss&utm_content=news",
+   "title": "Olympiacos end 2026 with near historic performance in ASVEL win",
+   "site": "BasketNews.com",
+   "country": "France",
+   "published": "2026-12-30",
+   "found": "2026-12-30",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Or a 50€ PS Store card or a jersey of your choice!",
+    "or a 50€ PS Store card or a jersey!"
+   ],
+   "amounts": [
+    "50€"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "ASVEL Basket",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 24,778,000 €, salary budget 7,884,000 €",
+      "25/26: budget 18,689,000 €, salary budget 4,546,000 €",
+      "24/25: budget 16,223,000 €, salary budget 5,584,000 €",
+      "player rows: 27/28 (1), 26/27 (17), 25/26 (15)"
+     ]
+    },
+    {
+     "name": "Olympiacos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "99/00: budget 12,084,991 €",
+      "98/99: budget 9,941,858 €",
+      "96/97: budget 10,013,351 €",
+      "player rows: 99/00 (5), 98/99 (9), 97/98 (2)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "dd3daefccfe1",
+   "url": "https://sports.walla.co.il/item/3881099",
+   "title": "אולימפיאקוס פירקה את וילרבאן, ברצלונה הובסה בטורקיה - וואלה ספורט",
+   "site": "Walla Sport",
+   "country": "Israel",
+   "published": "2026-12-30",
+   "found": "2026-12-30",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "שקל"
+   ],
+   "snippets": [
+    "כל שחקני אפס ששיחקו גם קלעו, בעוד ג'ואל פארה (18) היה היחיד בברצלונה שקלע בספרות כפולות."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "3cd84ef30ad7",
+   "url": "https://cronicaglobal.elespanol.com/culemania/palco/20261230/laporta-barca-limak-goldman-sachs-caixabank-vestigia/1003742824152_0.html",
+   "title": "Los frentes abiertos de Laporta en el Barça para 2027: de Limak y Goldman Sachs a los conflictos con CaixaBank, Vestigia y New Era",
+   "site": "Cronica Global Palco",
+   "country": "Spain",
+   "published": "2026-12-30",
+   "found": "2026-12-30",
+   "type": [
+    "Budget",
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "contrat",
+    "euros",
+    "millon",
+    "presupuest",
+    "sum of money"
+   ],
+   "snippets": [
+    "El Palau Blaugrana no está incluido en los nuevos presupuestos y veremos si entran los dos edificios de oficinas, el hotel y el Petit Palau .",
+    "En el caso de Nikola Mirotic , el Barça acabó pagando 14 millones, pero se ahorró 8 de los 22 kilos que tenían firmados por contrato .",
+    "Limak no ha cumplido ni con los plazos ni con las estimaciones económicas: de 1.500 millones para todo el Espai Barça hemos pasado a 1.800 millones para el Spotify Camp Nou y poco más."
+   ],
+   "amounts": [
+    "1.500 millones",
+    "1.800 millones",
+    "510 millones",
+    "130 millones",
+    "40 millones",
+    "80 millones",
+    "20 millones",
+    "11,9 millones"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [
+    {
+     "name": "Nikola Mirotič",
+     "sheet": [
+      "25/26 AS Monaco Basket: 2,200,000 €",
+      "24/25 Olimpia Milano: 2,500,000 €",
+      "23/24 Olimpia Milano: 2,500,000 €",
+      "22/23 FC Barcelona Basquet: 5,000,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "cce5aab275a0",
+   "url": "https://cronicaglobal.elespanol.com/culemania/palco/20261230/laporta-segundo-presidente-barca-spotify-camp-nou/1003742824374_0.html",
+   "title": "El mejor año de Laporta en su segundo mandato como presidente del Barça: títulos, Spotify Camp Nou y goleada en las urnas",
+   "site": "Cronica Global Palco",
+   "country": "Spain",
+   "published": "2026-12-30",
+   "found": "2026-12-30",
+   "type": [
+    "Budget",
+    "Amount"
+   ],
+   "keywords": [
+    "euros",
+    "millon",
+    "presupuest",
+    "sum of money"
+   ],
+   "snippets": [
+    "En 2026, admitió, por primera vez, que no había presupuesto para el futuro pabellón polideportivo.",
+    "Laporta apostó por una transformación de máximos, más ambiciosa que la diseñada por el anterior presidente, Josep Maria Bartomeu , y asegura que, a partir de 2029 , el Barcelona ingresará 420 millones de euros anuales por la explotación de su campo.",
+    "Laporta cifró inicialmente en 1.500 millones de euros la transformación del Spotify Camp Nou y la construcción del nuevo Palau Blaugrana."
+   ],
+   "amounts": [
+    "420 millones",
+    "1.500 millones",
+    "300 millones",
+    "1.000 millones"
+   ],
+   "seasons": [
+    "25/26"
+   ],
+   "teams": [
+    {
+     "name": "FC Barcelona Basquet",
+     "country": "Spain",
+     "sheet": [
+      "99/00: budget 11,738,710 €, salary budget 5,899,913 €",
+      "98/99: budget 11,282,710 €, salary budget 5,258,081 €",
+      "97/98: budget 10,180,592 €, salary budget 6,364,616 €",
+      "player rows: 99/00 (1), 98/99 (1), 97/98 (3)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "6ad6f8609052",
+   "url": "https://jauns.lv/raksts/sports/744798-turcijas-basketbola-klubs-nosledz-muza-ligumu-ar-kaki",
+   "title": "Turcijas basketbola klubs noslēdz mūža līgumu ar kaķi",
+   "site": "Jauns.lv sports",
+   "country": "Turkey",
+   "published": "2026-12-30",
+   "found": "2026-12-30",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "maas"
+   ],
+   "snippets": [
+    "Maaş: Sınırsız kuru mama",
+    "Sözleşmenin özel maddesine göre maaş veya galibiyet priminde herhangi bir aksaklık yaşanması durumunda Eyşan, tırmalama ve ısırma hakkını saklı tutacak."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Karsiyaka Basket",
+     "country": "Turkey",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 2,200,000 €, salary budget 1,200,000 €",
+      "24/25: budget 6,920,000 €, salary budget 4,800,000 €",
+      "player rows: 24/25 (3), 23/24 (1), 22/23 (3)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "6a8d1377b4f2",
+   "url": "https://basketbolazinas.com/lat-est-liga/krisas-atgriesanas-sarezgijusies-asv-prokoratura-pieprasa-apliecinajumu-ligumam/",
+   "title": "Krīsas atgriešanās sarežģījusies: ASV prokoratūra pieprasa apliecinājumu līgumam ar Tartu - Basketbola ziņas",
+   "site": "Basketbolazinas",
+   "country": "Estonia",
+   "published": "2026-12-30",
+   "found": "2026-12-30",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "dolar"
+   ],
+   "snippets": [
+    "jūnijam jāatlīdzina cietušajiem 60 000 dolāru.",
+    "Tādējādi Krīsas aizstāvība uzskata, ka basketbolistam nevajadzētu liegt iespēju atgriezties Igaunijā un sākt pelnīt naudu, lai izpildītu tiesas noteikto pienākumu atlīdzināt cietušajiem 60 000 dolāru."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Tartu Ulikool",
+     "country": "Estonia",
+     "sheet": [
+      "26/27: budget 1,320,000 €",
+      "25/26: budget 1,200,000 €, salary budget 700,000 €",
+      "24/25: budget 800,000 €",
+      "player rows: 08/09 (8), 06/07 (3)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "05864e5edd03",
    "url": "https://www.basketnews.lt/news-262171-b-tribuna-skelbia-boikota-jis-baigsis-tuomet-kai-maksvycio-neliks-klube.html#utm_medium=rss&utm_content=news",
