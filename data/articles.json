@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T02:40+00:00",
+ "updated": "2026-12-30T03:39+00:00",
  "warnings": [],
  "run": [
   {
@@ -22,13 +22,13 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 4,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-29",
    "stop": "no older pages",
-   "skipped_nba": 3
+   "skipped_nba": 1
   },
   {
    "site": "Krepsinis.net",
@@ -88,10 +88,10 @@
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7f473c387650>, 'C",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-29",
+   "stop": "reached articles checked before"
   },
   {
    "site": "TrendBasket",
@@ -140,7 +140,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 1,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -158,19 +158,19 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-29",
    "stop": "reached articles checked before"
   },
   {
    "site": "Telesport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-28",
    "stop": "reached articles checked before"
   },
@@ -419,7 +419,7 @@
   },
   {
    "site": "Cronica Global Palco",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -475,10 +475,10 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7f473ea05370>, 'Conn",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-15",
+   "stop": "reached start date"
   },
   {
    "site": "Sportime",
@@ -502,10 +502,10 @@
    "site": "Jauns.lv sports",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='jauns.lv', port=443) at 0x7f473ebcbaa0>, 'Connection to jauns.",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-29",
+   "stop": "reached articles checked before"
   },
   {
    "site": "TV3 sportas",
@@ -545,12 +545,12 @@
   },
   {
    "site": "Postimees sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-28",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Solobasket",
@@ -608,21 +608,21 @@
   },
   {
    "site": "Kurir košarka",
-   "checked": 1,
-   "found": 1,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-29",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Telegraf sport",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-29",
    "stop": "reached articles checked before"
+  },
+  {
+   "site": "Telegraf sport",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-29",
+   "stop": "no older pages"
   },
   {
    "site": "Sportklub",
