@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-31T00:20+00:00",
+ "updated": "2026-12-31T01:19+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 4,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-30",
    "stop": "reached articles checked before"
   },
@@ -22,12 +22,13 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 2
   },
   {
    "site": "Krepsinis.net",
@@ -49,7 +50,7 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 6,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -166,10 +167,10 @@
   },
   {
    "site": "Telesport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-30",
    "stop": "reached articles checked before"
   },
@@ -215,7 +216,7 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-23",
+   "oldest": "2026-12-24",
    "stop": "reached start date"
   },
   {
@@ -229,12 +230,12 @@
   },
   {
    "site": "Bild Basketball",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-29",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball Sphere",
@@ -301,12 +302,12 @@
   },
   {
    "site": "Sporx",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-31",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Walla Sport",
@@ -427,12 +428,12 @@
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "LRT sportas",
@@ -454,12 +455,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Lucentum Blogging",
@@ -501,10 +502,10 @@
    "site": "Jauns.lv sports",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-30",
-   "stop": "reached articles checked before"
+   "error": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='jauns.lv', port=443) at 0x7fbd44dc70e0>, 'Connection to jauns.",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /"
   },
   {
    "site": "TV3 sportas",
@@ -537,10 +538,10 @@
    "site": "ERR sport",
    "checked": 0,
    "found": 0,
-   "error": "HTTP 403 for https://sport.err.ee/rss",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://sport.err.ee/rss"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-29",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Postimees sport",
@@ -617,7 +618,7 @@
   {
    "site": "Telegraf sport",
    "checked": 1,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
@@ -625,12 +626,12 @@
   },
   {
    "site": "Sportklub",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Vijesti sport",
