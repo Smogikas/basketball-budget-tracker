@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31T12:08+00:00",
+ "updated": "2026-12-31T13:07+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -13,21 +13,21 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "BasketNews.com",
-   "checked": 0,
-   "found": 0,
-   "error": "HTTP 403 for https://basketnews.com/news/rss",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://basketnews.com/news/rss"
+   "checked": 4,
+   "found": 1,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-31",
+   "stop": "no older pages"
   },
   {
    "site": "Krepsinis.net",
@@ -49,7 +49,7 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 6,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -67,30 +67,30 @@
   },
   {
    "site": "Sport5",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-31",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketfaul",
+   "checked": 2,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-30",
+   "stop": "no older pages"
+  },
+  {
+   "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
    "stop": "reached articles checked before"
-  },
-  {
-   "site": "Basket Dergisi",
-   "checked": 0,
-   "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7f5cd85b85c0>, 'C",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
   },
   {
    "site": "TrendBasket",
@@ -103,10 +103,10 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 3,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-29",
    "stop": "reached articles checked before"
   },
@@ -122,15 +122,6 @@
   {
    "site": "Eurohoops TR",
    "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 2,
-   "oldest": "2026-12-30",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Athletiko",
-   "checked": 16,
    "found": 1,
    "error": "",
    "pages": 2,
@@ -138,9 +129,18 @@
    "stop": "reached articles checked before"
   },
   {
+   "site": "Athletiko",
+   "checked": 6,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-31",
+   "stop": "reached articles checked before"
+  },
+  {
    "site": "SDNA",
    "checked": 3,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-30",
@@ -148,7 +148,7 @@
   },
   {
    "site": "Sport24",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -157,8 +157,8 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 6,
-   "found": 1,
+   "checked": 4,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-30",
@@ -170,26 +170,26 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "oldest": "2026-12-30",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Mozzart Sport",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-31",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Meridian Sport",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "",
-   "stop": "no more pages"
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Meridian Sport",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-29",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Encestando",
@@ -211,39 +211,40 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 3,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-24",
-   "stop": "no older pages"
-  },
-  {
-   "site": "Sportacentrs",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
-   "stop": "reached articles checked before"
+   "stop": "reached start date"
+  },
+  {
+   "site": "Sportacentrs",
+   "checked": 4,
+   "found": 1,
+   "error": "",
+   "pages": 3,
+   "oldest": "2026-12-24",
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
    "site": "Bild Basketball",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-29",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball Sphere",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "pages": 2,
+   "oldest": "2026-12-31",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket.zoznam.sk",
@@ -301,7 +302,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 18,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -391,12 +392,12 @@
   },
   {
    "site": "Palco23",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-24",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-25",
+   "stop": "no older pages"
   },
   {
    "site": "MaxiBasket",
@@ -436,16 +437,16 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-26",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "ONE",
-   "checked": 6,
+   "checked": 9,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -454,12 +455,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Lucentum Blogging",
@@ -474,10 +475,10 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7f5cd4525b50>, 'Conn",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-16",
+   "stop": "reached start date"
   },
   {
    "site": "Sportime",
@@ -490,25 +491,25 @@
   },
   {
    "site": "ICE sport business",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-31",
+   "stop": "no older pages"
   },
   {
    "site": "Jauns.lv sports",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='jauns.lv', port=443) at 0x7f5cccf00bf0>, 'Connection to jauns.",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-31",
+   "stop": "no older pages"
   },
   {
    "site": "TV3 sportas",
-   "checked": 5,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -535,7 +536,7 @@
   },
   {
    "site": "ERR sport",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -544,7 +545,7 @@
   },
   {
    "site": "Postimees sport",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -607,7 +608,7 @@
   },
   {
    "site": "Kurir košarka",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -616,7 +617,7 @@
   },
   {
    "site": "Telegraf sport",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -625,7 +626,7 @@
   },
   {
    "site": "Sportklub",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -652,7 +653,7 @@
   },
   {
    "site": "Sportal.gr basket",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -670,6 +671,256 @@
   }
  ],
  "items": [
+  {
+   "id": "5905d1bc1825",
+   "url": "https://basketnews.com/news-262211-steve-kerr-jokingly-reacts-to-anthony-davis-arrival-at-golden-state.html#utm_medium=rss&utm_content=news",
+   "title": "Steve Kerr jokingly addresses Anthony Davis' arrival at Golden State",
+   "site": "BasketNews.com",
+   "country": "USA",
+   "published": "2026-12-31",
+   "found": "2026-12-31",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Or a 50€ PS Store card or a jersey of your choice!",
+    "or a 50€ PS Store card or a jersey!"
+   ],
+   "amounts": [
+    "50€"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Washington Wizards",
+     "country": "USA",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 08/09 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "b94e0f4aa9c5",
+   "url": "https://www.eurohoops.net/tr/eurocup-tr/2058006/omer-faruk-yurtseven-paoka-imza-atti/",
+   "title": "Ömer Faruk Yurtseven, PAOK’a İmza Attı!",
+   "site": "Eurohoops TR",
+   "country": "Turkey",
+   "published": "2026-12-31",
+   "found": "2026-12-31",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "degerinde",
+    "euro",
+    "milyon",
+    "sum of money"
+   ],
+   "snippets": [
+    "Eurohoops kaynaklarının edindiği bilgiye göre milli pivotumuz 2.5 yıl için 5.1 milyon Euro değerinde bir kontrata imza attı."
+   ],
+   "amounts": [
+    "5.1 milyon"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Bahcesehir Koleji",
+     "country": "Turkey",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 13,000,000 €, salary budget 8,600,000 €",
+      "24/25: budget 9,000,000 €, salary budget 5,900,000 €",
+      "player rows: 26/27 (3), 25/26 (1), 24/25 (2)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "25faf5bd5e9a",
+   "url": "https://www.sdna.gr/mpasket/1501612_stin-exodo-o-sekoylits-fabori-o-gkalmpiati-gia-ton-pagko-tis-mpartselona",
+   "title": "«Στην έξοδο ο Σέκουλιτς, φαβορί ο Γκαλμπιάτι για τον πάγκο της Μπαρτσελόνα!»",
+   "site": "SDNA",
+   "country": "Greece",
+   "published": "2026-12-31",
+   "found": "2026-12-31",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "εκατομμυρ",
+    "ευρω"
+   ],
+   "snippets": [
+    "Τότε, ωστόσο, η Μπασκόνια αξίωνε ένα εκατομμύριο ευρώ για την αποδέσμευσή του, με αποτέλεσμα η Μπαρτσελόνα να στραφεί στη λύση του Σέκουλιτς."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "5d37cf71cebe",
+   "url": "http://sportacentrs.com/basketbols/lbl/31122026-kapec_eiropas_kauss_ir_dargaks_par_cempio",
+   "title": "Kāpēc Eiropas kauss ir dārgāks par Čempionu līgu? Jahovičs par ″VEF″ sezonas pirmo daļu",
+   "site": "Sportacentrs",
+   "country": "Estonia",
+   "published": "2026-12-31",
+   "found": "2026-12-31",
+   "type": [
+    "Budget",
+    "Salary"
+   ],
+   "keywords": [
+    "algam",
+    "budzet"
+   ],
+   "snippets": [
+    "Budžetā vēl ir atlikuši līdzekļi, kā tu teici, asiem manevriem?",
+    "Sākotnējā budžetā, protams, nav, bet vienmēr, ja kaut kas ir nepieciešams, treneri un sporta direktors var vērsties pie kluba valdes, kas tad apstiprina vai noraida prasību pēc papildus līdzekļiem.",
+    "Jāņem vērā, ka arī mūsu budžets, kas tiek atvēlēts spēlētāju algām, ir būtiski pieaudzis, ja salīdzinām ar pagājušo sezonu."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "BC Kalev/Cramo",
+     "country": "Estonia",
+     "sheet": [
+      "26/27: budget 1,200,000 €, salary budget 696,000 €",
+      "25/26: budget 1,549,054 €, salary budget 929,432 €",
+      "24/25: budget 1,665,126 €",
+      "player rows: 22/23 (1), 21/22 (1), 13/14 (1)"
+     ]
+    },
+    {
+     "name": "BK VEF Riga",
+     "country": "Latvia",
+     "sheet": [
+      "26/27: budget 2,100,000 €, salary budget 1,000,000 €",
+      "25/26: budget 1,700,000 €, salary budget 750,000 €",
+      "24/25: budget 1,700,000 €",
+      "player rows: 24/25 (1), 23/24 (1), 22/23 (1)"
+     ]
+    },
+    {
+     "name": "CSM Oradea",
+     "country": "Romania",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 3,000,000 €, salary budget 1,890,000 €",
+      "24/25: budget 2,500,000 €"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Aigars Škele",
+     "sheet": [
+      "24/25 Rostock Seawolves: 130,000 €",
+      "22/23 Stal Ostrow Wielkopolski: 70,000 €",
+      "21/22 Wurzburg Baskets: 65,000 €",
+      "20/21 BK VEF Riga: 65,000 €"
+     ]
+    },
+    {
+     "name": "Mareks Mejeris",
+     "sheet": [
+      "24/25 U-BT Cluj - Napoca: 180,000 €",
+      "22/23 Hapoel Jerusalem: 150,000 €",
+      "21/22 BC Parma: 220,000 €",
+      "19/20 BC Parma: 154,700 €"
+     ]
+    },
+    {
+     "name": "Ojars Silinš",
+     "sheet": [
+      "24/25 Legia Warszawa: 110,000 €",
+      "22/23 Stal Ostrow Wielkopolski: 70,000 €",
+      "21/22 BC Kalev/Cramo: 60,000 €",
+      "16/17 Telekom Baskets Bonn: 100,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "9e12aea1cc3c",
+   "url": "https://palco23.mundodeportivo.com/media/la-nba-baja-en-un-6-su-audiencia-en-el-dia-de-navidad-respecto-al-record-de-2025",
+   "title": "La NBA baja en un 6% su audiencia en el día de Navidad respecto al récord de 2025",
+   "site": "Palco23",
+   "country": "USA",
+   "published": "2026-12-31",
+   "found": "2026-12-31",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "dolar",
+    "millon",
+    "sum of money"
+   ],
+   "snippets": [
+    "La competición estadounidense promedió unos 5,2 millones de espectadores en ABC y ESPN, lo que supone un descenso del 6% respecto a los 5,5 millones…",
+    "La National Basketball Association (NBA) registró alrededor de 5,2 millones de espectadores en su jornada del 25 de diciembre en ABC y ESPN , lo que supone un descenso del 6% respecto a los 5,5 millones del año pasado , y que supusieron el nivel más alto de los últimos 15 años del día de Navidad,…",
+    "Aun así, la cifra se acerca a la audiencia del día de Navidad de la NBA en 2024, que fue de 5,25 millones de espectadores ."
+   ],
+   "amounts": [
+    "5,2 millones",
+    "5,5 millones",
+    "5,25 millones",
+    "20 millones",
+    "30,6 millones",
+    "10.500 millones"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Dallas Mavericks",
+     "country": "USA",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 26/27 (1)"
+     ]
+    },
+    {
+     "name": "New York Knicks",
+     "country": "USA",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 17/18 (1), 16/17 (1)"
+     ]
+    },
+    {
+     "name": "SLUC Nancy Basket",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 6,136,000 €, salary budget 1,816,000 €",
+      "25/26: budget 5,836,000 €, salary budget 1,733,000 €",
+      "24/25: budget 5,769,000 €, salary budget 1,721,000 €",
+      "player rows: 26/27 (11), 25/26 (13), 24/25 (12)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "4f919fc000de",
    "url": "https://www.eurohoops.net/en/eurocup/2057989/paok-officially-inks-omer-yurtseven/",
