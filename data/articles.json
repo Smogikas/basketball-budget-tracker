@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:42+00:00",
+ "updated": "2026-12-31T19:02+00:00",
  "warnings": [],
  "run": [
   {
@@ -40,16 +40,16 @@
   },
   {
    "site": "15min 24sek",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "PianetaBasket",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -67,21 +67,21 @@
   },
   {
    "site": "Sport5",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-31",
+   "stop": "no older pages"
   },
   {
    "site": "Basketfaul",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basket Dergisi",
@@ -112,10 +112,10 @@
   },
   {
    "site": "Eurohoops GR",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-31",
    "stop": "reached articles checked before"
   },
@@ -130,7 +130,7 @@
   },
   {
    "site": "Athletiko",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -139,7 +139,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 2,
+   "checked": 3,
    "found": 1,
    "error": "",
    "pages": 2,
@@ -148,19 +148,19 @@
   },
   {
    "site": "Sport24",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-31",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 1,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-30",
    "stop": "reached articles checked before"
   },
@@ -229,12 +229,12 @@
   },
   {
    "site": "Bild Basketball",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball Sphere",
@@ -274,11 +274,11 @@
   },
   {
    "site": "Basketball.hr",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-12-31",
+   "pages": 1,
+   "oldest": "",
    "stop": "reached articles checked before"
   },
   {
@@ -301,12 +301,12 @@
   },
   {
    "site": "Sporx",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-31",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Walla Sport",
@@ -418,7 +418,7 @@
   },
   {
    "site": "Cronica Global Palco",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -431,13 +431,13 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-30",
+   "oldest": "2026-12-31",
    "stop": "no older pages"
   },
   {
    "site": "LRT sportas",
    "checked": 1,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-27",
@@ -445,12 +445,12 @@
   },
   {
    "site": "ONE",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Ynet sport",
@@ -501,19 +501,19 @@
    "site": "Jauns.lv sports",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='jauns.lv', port=443) at 0x7f40b412fbc0>, 'Connection to jauns.",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-31",
+   "stop": "reached articles checked before"
   },
   {
    "site": "TV3 sportas",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-28",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Delfi krepšinis",
@@ -544,12 +544,12 @@
   },
   {
    "site": "Postimees sport",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Solobasket",
@@ -562,7 +562,7 @@
   },
   {
    "site": "Diario Sur Unicaja",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -580,12 +580,12 @@
   },
   {
    "site": "Backdoor Podcast",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-31",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Bolognabasket",
@@ -616,7 +616,7 @@
   },
   {
    "site": "Telegraf sport",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -625,7 +625,7 @@
   },
   {
    "site": "Sportklub",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -652,12 +652,12 @@
   },
   {
    "site": "Sportal.gr basket",
-   "checked": 0,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-31",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Interia koszykówka",
@@ -670,6 +670,102 @@
   }
  ],
  "items": [
+  {
+   "id": "d82ccd775842",
+   "url": "https://www.sdna.gr/mpasket/1501678_plisiazei-stoys-nets-o-samponis",
+   "title": "Πλησιάζει στους Νετς ο Σαμπόνις",
+   "site": "SDNA",
+   "country": "Greece",
+   "published": "2026-12-31",
+   "found": "2026-12-31",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "απολαβ",
+    "δολαρι",
+    "εκατομμυρ",
+    "συμβολαι"
+   ],
+   "snippets": [
+    "Μάλιστα, ο γνωστός δημοσιογράφος σημειώνει ότι στο trade αναμένεται να συμπεριληφθεί και ο Τζόρνταν Πουλ, του οποίου το συμβόλαιο λήγει το καλοκαίρια και οι απολαβές του φτάνουν τα 34 εκατομμύρια δολάρια."
+   ],
+   "amounts": [
+    "34 εκατομμύρια"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "3c50be03e7b8",
+   "url": "https://www.lrt.lt/naujienos/sportas/10/3153085/ryskiausi-lrt-lt-2026-metu-sporto-darbai-nuo-olimpiniu-cempionu-iki-uzkulisiu-idomybiu",
+   "title": "Ryškiausi LRT.lt 2026 metų sporto darbai – nuo olimpinių čempionų iki užkulisių įdomybių",
+   "site": "LRT sportas",
+   "country": "Lithuania",
+   "published": "2026-12-31",
+   "found": "2026-12-31",
+   "type": [
+    "Budget",
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "atlyginim",
+    "biudzet",
+    "milijon"
+   ],
+   "snippets": [
+    "LRT sporto naujienų redaktorius Tadas Pašiušis analizavo NCAA krepšininkų atlyginimų temą.",
+    "Būsima lenktynininkų meka Jonavoje: universalios trasos, biudžetas ir dėmesys saugumui",
+    "„Iškreipta rinka“: jaunuosius krepšininkus vilioja NCAA milijonai"
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Vilniaus Sakalai",
+     "country": "Lithuania",
+     "sheet": [
+      "12/13: budget 202,720 €",
+      "10/11: budget 217,215 €",
+      "09/10: budget 115,848 €",
+      "player rows: 97/98 (1), 96/97 (1), 12/13 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "78a539133145",
+   "url": "https://www.sportal.gr/basket/article/mavrakis-sto-courtside-report-o-zots-echei-ta-kleidia-tou-panathinaikou-kanena-zitima-chimeias-stin-omada-vid",
+   "title": "Μαυράκης στο Courtside Report: «Ο Ζοτς έχει τα κλειδιά του Παναθηναϊκού - Κανένα ζήτημα χημείας στην ομάδα» (vid)",
+   "site": "Sportal.gr basket",
+   "country": "Greece",
+   "published": "2026-12-31",
+   "found": "2026-12-31",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "μπατζετ"
+   ],
+   "snippets": [
+    "Ναι, υπάρχει το “πρέπει”, ναι, υπάρχει το ρόστερ, ναι, υπάρχει το μπάτζετ."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "e02931a887cb",
    "url": "https://www.sdna.gr/mpasket/1501645_theloyn-kai-alla-trades-oi-oyoriors-meta-ton-nteibis-prosferoyn-ton-horfornt",
