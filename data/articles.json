@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:01+00:00",
+ "updated": "2026-12-31T21:00+00:00",
  "warnings": [],
  "run": [
   {
@@ -32,7 +32,7 @@
   {
    "site": "Krepsinis.net",
    "checked": 1,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
@@ -49,12 +49,13 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
-   "stop": "reached start date"
+   "stop": "reached start date",
+   "skipped_nba": 1
   },
   {
    "site": "Israel Hayom",
@@ -113,7 +114,7 @@
   {
    "site": "Eurohoops GR",
    "checked": 1,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-31",
@@ -139,8 +140,8 @@
   },
   {
    "site": "SDNA",
-   "checked": 8,
-   "found": 2,
+   "checked": 7,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-30",
@@ -148,8 +149,8 @@
   },
   {
    "site": "Sport24",
-   "checked": 3,
-   "found": 1,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-31",
@@ -157,7 +158,7 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 6,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -184,10 +185,10 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-29",
    "stop": "reached articles checked before"
   },
@@ -198,7 +199,7 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-12-23",
-   "stop": "reached articles checked before"
+   "stop": "reached start date"
   },
   {
    "site": "Marca",
@@ -216,7 +217,7 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-12-24",
-   "stop": "reached articles checked before"
+   "stop": "reached start date"
   },
   {
    "site": "Sportacentrs",
@@ -225,7 +226,7 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-12-25",
-   "stop": "reached articles checked before"
+   "stop": "reached start date"
   },
   {
    "site": "Bild Basketball",
@@ -301,7 +302,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 5,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -310,7 +311,7 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -436,12 +437,12 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-27",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "ONE",
@@ -454,12 +455,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Lucentum Blogging",
@@ -499,21 +500,21 @@
   },
   {
    "site": "Jauns.lv sports",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-31",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "TV3 sportas",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-28",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Delfi krepšinis",
@@ -544,12 +545,12 @@
   },
   {
    "site": "Postimees sport",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Solobasket",
@@ -607,12 +608,12 @@
   },
   {
    "site": "Kurir košarka",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-31",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Telegraf sport",
@@ -643,17 +644,17 @@
   },
   {
    "site": "Antena Zadar",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-31",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sportal.gr basket",
    "checked": 2,
-   "found": 0,
+   "found": 2,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-31",
@@ -670,6 +671,124 @@
   }
  ],
  "items": [
+  {
+   "id": "1fea198d3a9e",
+   "url": "https://www.sdna.gr/mpasket/1501655_apokleistiko-sdna-ayta-theloyn-gia-2027-pao-osfp-aris-paok-kai-oi-alloi",
+   "title": "Αποκλειστικό SDNA: Αυτά θέλουν για το 2027 ΠΑΟ-ΟΣΦΠ-Άρης-ΠΑΟΚ και οι άλλοι!",
+   "site": "SDNA",
+   "country": "Greece",
+   "published": "2026-12-31",
+   "found": "2026-12-31",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "μπατζετ"
+   ],
+   "snippets": [
+    "Μύκονος: Να γίνει το «Νησί των Ανέμων» και χειμερινός προορισμός με τιμές προσιτές στον Έλον Μασκ, τον Τζεφ Μπέζος και τον Μαρκ Ζάκερμπεργκ, προκειμένου ν’ ανέβουν τα έσοδα και, μαζί, το μπάτζετ."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "6e5f4f5ad8e5",
+   "url": "https://www.sportal.gr/basket/article/o-srounter-den-ptoithike-apo-ta-39-ekatosta-diaforas-kai-diekdikise-to-tzabol-apenanti-ston-gouebaniama-vid",
+   "title": "NBA: Ξεκαρδίστικο τζάμπολ Σρούντερ - Γουεμπανιάμα",
+   "site": "Sportal.gr basket",
+   "country": "Greece",
+   "published": "2026-12-31",
+   "found": "2026-12-31",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Ντένις Σρούντερ κλήθηκε να διεκδικήσει την μπάλα απέναντι στον Βίκτορ Γουεμπανιαμά των 2,24 μέτρων, με τη διαφορά των 39 εκατοστών μεταξύ των δύο παικτών να προσφέρει μια απολαυστική εικόνα."
+   ],
+   "amounts": [
+    "39 εκατοστών"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": true,
+   "in_sheet": false
+  },
+  {
+   "id": "36a156d2b8ee",
+   "url": "https://www.sportal.gr/basket/article/to-2026-tou-panathinaikou-o-zots-o-ataman-ta-bam-ta-boum-kai-osa-simadepsan-to-etos-gia-tous-prasinous",
+   "title": "Παναθηναϊκός: Όσα σημάδεψαν το 2026 των πράσινων στο μπάσκετ",
+   "site": "Sportal.gr basket",
+   "country": "Greece",
+   "published": "2026-12-31",
+   "found": "2026-12-31",
+   "type": [
+    "Budget",
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "απολαβ",
+    "δολαρι",
+    "εκατομμυρ",
+    "ευρω",
+    "μπατζετ",
+    "προυπολογισμ",
+    "συμβολαι"
+   ],
+   "snippets": [
+    "Ο Ζοτς υπέγραψε συμβόλαιο τριετούς διάρκειας με ετήσιες απολαβές ύψους τεσσάρων εκατομμυρίων ευρώ (12 εκατ.",
+    "συνολικά), όπως σας είχε αποκαλύψει το Sportal, ενώ παράλληλα έλαβε και τη διαβεβαίωση πως το αγωνιστικό μπάτζετ της ομάδας θα αυξηθεί κατά 10 εκατομμύρια ευρώ.",
+    "Στις 24 Ιουνίου οι πράσινοι ανακοίνωσαν την απόκτηση του Μουσταφά Φαλ, με τον Γάλλο πρώην σέντερ του Ολυμπιακού να υπογράφει συμβόλαιο διάρκειας 2+1 ετών, με τις ετήσιες απολαβές του να υπολογίζονται στο 1,6 εκατομμύριο ευρώ."
+   ],
+   "amounts": [
+    "10 εκατομμύρια",
+    "12 εκατ",
+    "1,6 εκατομμύριο",
+    "6,5 εκατομμυρίων",
+    "12 εκατομμύρια",
+    "15 εκατομμυρίων",
+    "10,5 εκατομμύρια"
+   ],
+   "seasons": [
+    "78/79",
+    "67/68",
+    "25/26"
+   ],
+   "teams": [
+    {
+     "name": "Panathinaikos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "99/00: budget 11,663,859 €, salary budget 9,225,943 €",
+      "98/99: budget 10,114,389 €",
+      "96/97: budget 10,013,351 €",
+      "player rows: 99/00 (14), 98/99 (8), 97/98 (8)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Moustapha Fall",
+     "sheet": [
+      "26/27 Panathinaikos B.C.: 1,600,000 €",
+      "25/26 Olympiacos B.C.: 1,900,000 €",
+      "24/25 Olympiacos B.C.: 1,800,000 €",
+      "23/24 Olympiacos B.C.: 1,000,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "9efdf335976a",
    "url": "https://www.krepsinis.net/naujiena/p-galbiati-rengiasi-perimti-barcelona-vaira/355598",
