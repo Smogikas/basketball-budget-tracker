@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T20:37+00:00",
+ "updated": "2027-01-01T21:36+00:00",
  "warnings": [],
  "run": [
   {
@@ -23,7 +23,7 @@
   {
    "site": "BasketNews.com",
    "checked": 1,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2027-01-01",
@@ -40,17 +40,17 @@
   },
   {
    "site": "15min 24sek",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-31",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "PianetaBasket",
    "checked": 3,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-18",
@@ -76,12 +76,12 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 2,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2027-01-01",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basket Dergisi",
@@ -103,10 +103,10 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-31",
    "stop": "reached articles checked before"
   },
@@ -130,7 +130,7 @@
   },
   {
    "site": "Athletiko",
-   "checked": 6,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -139,8 +139,8 @@
   },
   {
    "site": "SDNA",
-   "checked": 4,
-   "found": 1,
+   "checked": 3,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-31",
@@ -148,7 +148,7 @@
   },
   {
    "site": "Sport24",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -166,16 +166,16 @@
   },
   {
    "site": "Telesport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-31",
    "stop": "reached articles checked before"
   },
   {
    "site": "Mozzart Sport",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -184,7 +184,7 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -211,7 +211,7 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -220,8 +220,8 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 2,
-   "found": 1,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-25",
@@ -229,11 +229,11 @@
   },
   {
    "site": "Bild Basketball",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-30",
+   "oldest": "2026-12-31",
    "stop": "no older pages"
   },
   {
@@ -243,7 +243,8 @@
    "error": "",
    "pages": 2,
    "oldest": "2027-01-01",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_gambling": 1
   },
   {
    "site": "Basket.zoznam.sk",
@@ -274,11 +275,11 @@
   },
   {
    "site": "Basketball.hr",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "",
+   "pages": 2,
+   "oldest": "2027-01-01",
    "stop": "reached articles checked before"
   },
   {
@@ -297,11 +298,11 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-12-27",
-   "stop": "reached articles checked before"
+   "stop": "reached start date"
   },
   {
    "site": "Sporx",
-   "checked": 5,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -310,8 +311,8 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 2,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2027-01-01",
@@ -328,11 +329,11 @@
   },
   {
    "site": "Gigantes",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "2026-12-31",
+   "pages": 2,
+   "oldest": "2027-01-01",
    "stop": "reached articles checked before"
   },
   {
@@ -418,11 +419,11 @@
   },
   {
    "site": "Cronica Global Palco",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-21",
+   "oldest": "2026-12-22",
    "stop": "reached start date"
   },
   {
@@ -436,16 +437,16 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-28",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "ONE",
-   "checked": 5,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -454,12 +455,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-31",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Lucentum Blogging",
@@ -499,21 +500,22 @@
   },
   {
    "site": "Jauns.lv sports",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2027-01-01",
-   "stop": "no older pages"
+   "error": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='jauns.lv', port=443) at 0x7fd74cb1b740>, 'Connection to jauns.",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /"
   },
   {
    "site": "TV3 sportas",
-   "checked": 4,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-28",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 2
   },
   {
    "site": "Delfi krepšinis",
@@ -530,17 +532,17 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-30",
+   "oldest": "2026-12-31",
    "stop": "reached articles checked before"
   },
   {
    "site": "ERR sport",
    "checked": 0,
    "found": 0,
-   "error": "HTTP 403 for https://sport.err.ee/rss",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://sport.err.ee/rss"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-30",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Postimees sport",
@@ -580,12 +582,12 @@
   },
   {
    "site": "Backdoor Podcast",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2027-01-01",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Bolognabasket",
@@ -607,17 +609,17 @@
   },
   {
    "site": "Kurir košarka",
-   "checked": 3,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2027-01-01",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Telegraf sport",
-   "checked": 4,
-   "found": 1,
+   "checked": 2,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2027-01-01",
@@ -625,8 +627,8 @@
   },
   {
    "site": "Sportklub",
-   "checked": 3,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2027-01-01",
@@ -652,12 +654,13 @@
   },
   {
    "site": "Sportal.gr basket",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2027-01-01",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_gambling": 1
   },
   {
    "site": "Interia koszykówka",
@@ -670,6 +673,157 @@
   }
  ],
  "items": [
+  {
+   "id": "fcbc88cf9532",
+   "url": "https://basketnews.com/news-262258-anthony-davis-willing-to-cover-multiple-roles-for-golden-state-anything-to-win-games.html#utm_medium=rss&utm_content=news",
+   "title": "Anthony Davis willing to cover multiple roles for Golden State: 'Anything to win games'",
+   "site": "BasketNews.com",
+   "country": "USA",
+   "published": "2027-01-01",
+   "found": "2027-01-01",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Or a 50€ PS Store card or a jersey of your choice!",
+    "or a 50€ PS Store card or a jersey!"
+   ],
+   "amounts": [
+    "50€"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Washington Wizards",
+     "country": "USA",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 08/09 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "b24bc4b661ec",
+   "url": "https://www.pianetabasket.com/editoriale/carlo-fabbricatore-milano-sta-giocando-da-grande-squadra-la-virtus-e-il-rischio-di-finire-la-benzina",
+   "title": "Carlo Fabbricatore: «Milano sta giocando da grande squadra». La Virtus e il rischio di finire la benzina",
+   "site": "PianetaBasket",
+   "country": "Italy",
+   "published": "2027-01-01",
+   "found": "2027-01-01",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Il derby d'Italia ha chiuso il 2026 europeo di Olimpia Milano e Virtus Bologna, con il successo dei biancorossi per 100-84 all'Unipol Hall e le due formazioni appaiate a quota dieci vittorie in EuroLe..."
+   ],
+   "amounts": [
+    "2026 europeo"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Olimpia Milano",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 40,000,000 €, salary budget 25,000,000 €",
+      "25/26: budget 40,511,000 €, salary budget 26,000,000 €",
+      "24/25: budget 41,507,000 €, salary budget 25,230,000 €",
+      "player rows: 97/98 (1), 91/92 (1), 87/88 (1)"
+     ]
+    },
+    {
+     "name": "Virtus Bologna",
+     "country": "Italy",
+     "sheet": [
+      "99/00: salary budget 12,136,737 €",
+      "97/98: salary budget 12,430,848 €",
+      "96/97: salary budget 9,222,600 €",
+      "player rows: 99/00 (2), 98/99 (3), 97/98 (5)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "652dbe60174b",
+   "url": "https://sports.walla.co.il/item/3881250",
+   "title": "הפועל תל אביב תמשיך להתחזק? מעמדו של מריו הזוניה ב-NBA - וואלה ספורט",
+   "site": "Walla Sport",
+   "country": "Israel",
+   "published": "2027-01-01",
+   "found": "2027-01-01",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "אלף",
+    "דולר",
+    "חוזה",
+    "יורו",
+    "מיליון"
+   ],
+   "snippets": [
+    "להפך, הוא נדרש לשלם כ-850 אלף יורו כדי להפעיל את סעיף השחרור שלו מריאל מדריד ולחתום על חוזה לעונה אחת בקליבלנד תמורת 2.8 מיליון דולר, שבתחילה אפילו לא היה מובטח במלואו."
+   ],
+   "amounts": [
+    "850 אלף",
+    "2.8 מיליון"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": true,
+   "in_sheet": false
+  },
+  {
+   "id": "dae9f53b1747",
+   "url": "https://sportklub.rs/kosarka/srbija-kls/mitar-bosnjakovic-partizan-vojvodina-novi-klub/",
+   "title": "Mitar Bošnjaković posle Partizana ima novi klub",
+   "site": "Sportklub",
+   "country": "Serbia",
+   "published": "2027-01-01",
+   "found": "2027-01-01",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "godine, a poseduje i dva srebra – jedno sa U18 EuroBasketa 2024.",
+    "i drugo sa U20 EuroBasketa prošlog leta u Ljubljani."
+   ],
+   "amounts": [
+    "18 EuroBasketa",
+    "20 EuroBasketa"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [
+    {
+     "name": "Mitar Bošnjakovič",
+     "sheet": [
+      "24/25 KK Partizan: 200,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "99636fb5cb08",
    "url": "https://basketfaul.com.tr/gundem/johnny-davis-reale-gidecegi-belliyken-yuzde-100uyle-oynadi/",
