@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:47+00:00",
+ "updated": "2027-01-01T11:46+00:00",
  "warnings": [],
  "run": [
   {
@@ -22,17 +22,18 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 0,
-   "found": 0,
-   "error": "HTTP 403 for https://basketnews.com/news/rss",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://basketnews.com/news/rss"
+   "checked": 5,
+   "found": 1,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-31",
+   "stop": "no older pages",
+   "skipped_nba": 3
   },
   {
    "site": "Krepsinis.net",
-   "checked": 1,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-31",
@@ -40,12 +41,13 @@
   },
   {
    "site": "15min 24sek",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
-   "stop": "reached articles checked before"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "PianetaBasket",
@@ -67,12 +69,12 @@
   },
   {
    "site": "Sport5",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2027-01-01",
+   "stop": "no older pages"
   },
   {
    "site": "Basketfaul",
@@ -85,12 +87,12 @@
   },
   {
    "site": "Basket Dergisi",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7fd37f2c8200>, 'C",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-30",
+   "stop": "reached articles checked before"
   },
   {
    "site": "TrendBasket",
@@ -107,12 +109,13 @@
    "found": 0,
    "error": "",
    "pages": 2,
-   "oldest": "2026-12-29",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-30",
+   "stop": "reached articles checked before",
+   "skipped_nba": 2
   },
   {
    "site": "Eurohoops GR",
-   "checked": 1,
+   "checked": 3,
    "found": 1,
    "error": "",
    "pages": 2,
@@ -121,16 +124,17 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-31",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
    "site": "Athletiko",
-   "checked": 7,
+   "checked": 9,
    "found": 1,
    "error": "",
    "pages": 2,
@@ -139,8 +143,8 @@
   },
   {
    "site": "SDNA",
-   "checked": 3,
-   "found": 1,
+   "checked": 5,
+   "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-30",
@@ -148,8 +152,8 @@
   },
   {
    "site": "Sport24",
-   "checked": 1,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2027-01-01",
@@ -157,7 +161,7 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 2,
+   "checked": 3,
    "found": 1,
    "error": "",
    "pages": 2,
@@ -175,17 +179,17 @@
   },
   {
    "site": "Mozzart Sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2027-01-01",
+   "stop": "no older pages"
   },
   {
    "site": "Meridian Sport",
    "checked": 2,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-29",
@@ -193,11 +197,11 @@
   },
   {
    "site": "Encestando",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-23",
+   "oldest": "2026-12-24",
    "stop": "reached start date"
   },
   {
@@ -211,7 +215,7 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -229,7 +233,7 @@
   },
   {
    "site": "Bild Basketball",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -238,13 +242,13 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 5,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 2,
    "oldest": "2027-01-01",
    "stop": "reached articles checked before",
-   "skipped_gambling": 5
+   "skipped_gambling": 3
   },
   {
    "site": "Basket.zoznam.sk",
@@ -257,12 +261,12 @@
   },
   {
    "site": "Dnevnik.si",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2027-01-01",
+   "stop": "no older pages"
   },
   {
    "site": "Ekipa Svet24",
@@ -271,8 +275,7 @@
    "error": "",
    "pages": 1,
    "oldest": "2027-01-01",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "no older pages"
   },
   {
    "site": "Basketball.hr",
@@ -285,10 +288,10 @@
   },
   {
    "site": "Z Krainy NBA",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-29",
    "stop": "reached articles checked before"
   },
@@ -384,12 +387,12 @@
   },
   {
    "site": "Basket Europe",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-31",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Palco23",
@@ -429,25 +432,25 @@
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-31",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "LRT sportas",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
-   "error": "HTTP 403 for https://www.lrt.lt/naujienos/sportas?rss",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://www.lrt.lt/naujienos/sportas?rss"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-27",
+   "stop": "no older pages"
   },
   {
    "site": "ONE",
-   "checked": 2,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -456,7 +459,7 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -476,41 +479,41 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7fd37f83b8f0>, 'Conn",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-16",
+   "stop": "reached start date"
   },
   {
    "site": "Sportime",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-31",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "ICE sport business",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "Jauns.lv sports",
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2027-01-01",
    "stop": "no older pages"
   },
   {
-   "site": "Jauns.lv sports",
-   "checked": 0,
-   "found": 0,
-   "error": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='jauns.lv', port=443) at 0x7fd37fbc4920>, 'Connection to jauns.",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /"
-  },
-  {
    "site": "TV3 sportas",
-   "checked": 2,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -537,12 +540,12 @@
   },
   {
    "site": "ERR sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-29",
-   "stop": "no older pages"
+   "error": "HTTP 403 for https://sport.err.ee/rss",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTP 403 for https://sport.err.ee/rss"
   },
   {
    "site": "Postimees sport",
@@ -582,8 +585,8 @@
   },
   {
    "site": "Backdoor Podcast",
-   "checked": 3,
-   "found": 1,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-31",
@@ -591,21 +594,21 @@
   },
   {
    "site": "Bolognabasket",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-27",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Sport e Finanza",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-29",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Kurir košarka",
@@ -627,8 +630,8 @@
   },
   {
    "site": "Sportklub",
-   "checked": 4,
-   "found": 1,
+   "checked": 2,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-31",
@@ -645,17 +648,17 @@
   },
   {
    "site": "Antena Zadar",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-31",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Sportal.gr basket",
-   "checked": 2,
-   "found": 0,
+   "checked": 4,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-31",
@@ -673,6 +676,368 @@
   }
  ],
  "items": [
+  {
+   "id": "e7698e915bb9",
+   "url": "https://basketnews.com/news-262207-barcelona-fire-aleksander-sekulic-hire-paolo-galbiati.html#utm_medium=rss&utm_content=news",
+   "title": "Barcelona fire head coach, replacement revealed",
+   "site": "BasketNews.com",
+   "country": "Turkey",
+   "published": "2027-01-01",
+   "found": "2027-01-01",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Or a 50€ PS Store card or a jersey of your choice!",
+    "or a 50€ PS Store card or a jersey!",
+    "Barcelona lost 8 of their last 10 EuroLeague games, and now sit 14th in the standings with a 9-11 record."
+   ],
+   "amounts": [
+    "50€",
+    "10 EuroLeague"
+   ],
+   "seasons": [
+    "27/28",
+    "28/29",
+    "17/18"
+   ],
+   "teams": [
+    {
+     "name": "Anadolu Efes S.K.",
+     "country": "Turkey",
+     "sheet": [
+      "97/98: budget 9,100,000 €",
+      "26/27: row exists, no amounts",
+      "25/26: budget 46,000,000 €, salary budget 31,000,000 €",
+      "player rows: 99/00 (1), 98/99 (1), 97/98 (4)"
+     ]
+    },
+    {
+     "name": "FC Barcelona Basquet",
+     "country": "Spain",
+     "sheet": [
+      "99/00: budget 11,738,710 €, salary budget 5,899,913 €",
+      "98/99: budget 11,282,710 €, salary budget 5,258,081 €",
+      "97/98: budget 10,180,592 €, salary budget 6,364,616 €",
+      "player rows: 99/00 (1), 98/99 (1), 97/98 (3)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "8a99007d29c3",
+   "url": "https://www.krepsinis.net/naujiena/oficialu-a-sekulicius-atleistas-atvyks-naujas-strategas/355598",
+   "title": "Oficialu: A.Sekuličius – atleistas, atvyks naujas strategas | Krepsinis.net",
+   "site": "Krepsinis.net",
+   "country": "Spain",
+   "published": "2027-01-01",
+   "found": "2027-01-01",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "alga"
+   ],
+   "snippets": [
+    "A.Sekuličių „Barcelona“ atleisti norėjo jau prieš savaitę, tačiau tam prieštaravo prezidentas Joanas Laporta, argumentuodamas nenoru mokėti algą ir dabartiniam, ir naujam treneriui."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "FC Barcelona Basquet",
+     "country": "Spain",
+     "sheet": [
+      "99/00: budget 11,738,710 €, salary budget 5,899,913 €",
+      "98/99: budget 11,282,710 €, salary budget 5,258,081 €",
+      "97/98: budget 10,180,592 €, salary budget 6,364,616 €",
+      "player rows: 99/00 (1), 98/99 (1), 97/98 (3)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "788a1222d72f",
+   "url": "https://www.eurohoops.net/el/euroleague-el-2/2058149/entzai-stin-archi-elegan-pios-ine-aftos-tora-omos-oli-me-agapoun/",
+   "title": "Εντζάι: «Στην αρχή έλεγαν “ποιος είναι αυτός”, τώρα, όμως, όλοι με αγαπούν»",
+   "site": "Eurohoops GR",
+   "country": "Greece",
+   "published": "2027-01-01",
+   "found": "2027-01-01",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "μπατζετ"
+   ],
+   "snippets": [
+    "Υπήρξαν, όμως, κάποια προβλήματα με το μπάτζετ."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "7d349597a6dc",
+   "url": "https://www.athletiko.gr/o-porzingkis-paraiteitai-apo-to-symvolaio-toy-stoys-goyizarnts-kai-toys-charizei-20-ekatommyria-dolaria-125763",
+   "title": "Ο Πορζίνγκις παραιτείται από το συμβόλαιό του στους Γουίζαρντς και τους... χαρίζει 20 εκατομμύρια δολάρια | Athletiko",
+   "site": "Athletiko",
+   "country": "Greece",
+   "published": "2027-01-01",
+   "found": "2027-01-01",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "δολαρι",
+    "εκατομμυρ",
+    "μισθ",
+    "συμβολαι"
+   ],
+   "snippets": [
+    "Σύμφωνα με τα όσα αναφέρει ο Σαμς Χαράνια , ο Κρίσταπς Πορζίνγκις αναμένεται να παραιτηθεί από σχεδόν ολόκληρο τον μισθό του, ύψους 20 εκατομμυρίων δολαρίων, για τη φετινή σεζόν, στο πλαίσιο της συμφωνίας για την εξαγορά του συμβολαίου του (buyout), την οποία βρίσκονται κοντά στο να οριστικοποιήσ…",
+    "χαρίσει 20 εκατομμύρια δολάρια στους Γουίζαρντς, τα οποία θα είναι στη διάθεσή τους για να τα διαχειριστούν όπως εκείνοι κρίνουν καλύτερα."
+   ],
+   "amounts": [
+    "20 εκατομμύρια",
+    "20 εκατομμυρίων"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "eb273428debb",
+   "url": "https://www.sport24.gr/basket/euroleague-basketball/entzai-mathaino-polla-apo-fournie-kai-vezenkov-o-olimpiakos-endiaferotan-prin-ananeoso-me-ti-vilermpan/",
+   "title": "Εντζάι: \"Μαθαίνω πολλά από Φουρνιέ και Βεζένκοβ, ο Ολυμπιακός ενδιαφερόταν πριν ανανεώσω με τη Βιλερμπάν\"",
+   "site": "Sport24",
+   "country": "Greece",
+   "published": "2027-01-01",
+   "found": "2027-01-01",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "προυπολογισμ"
+   ],
+   "snippets": [
+    "Αλλά υπήρχαν κάποια θέματα με τον προϋπολογισμό και όλα αυτά."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "f5f5436618a1",
+   "url": "https://www.gazzetta.gr/basketball/eurocup/2599478/aris-i-enishysi-o-satoranski-kai-i-dyskoli-ypothesi-toy-tais",
+   "title": "Η παραδοχή για ενίσχυση, ο Σατοράνσκι και η δύσκολη υπόθεση του Τάις για τον Άρη",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2027-01-01",
+   "found": "2027-01-01",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "απολαβ",
+    "δολαρι"
+   ],
+   "snippets": [
+    "Αυτό προβλέπει απολαβές περί των 4.4 εκατ.",
+    "δολαρίων κι όσο δεν βρίσκεται σημείο επαφής για την έκδοση συναινετικού διαζυγίου, δεν δημιουργούνται οι ευνοϊκές προϋποθέσεις."
+   ],
+   "amounts": [
+    "4.4 εκατ"
+   ],
+   "seasons": [
+    "10/11"
+   ],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "f14198276792",
+   "url": "https://meridiansport.rs/kosarka/stojakovic-pedja-andrej-prvak-sveta/",
+   "title": "Peđa Stojaković o Indijanapolisu i Kataru: Zašto nas ne bi dostigli? Andreju ne namećem mišljenje, raduje me njegov pristup, kao i svaki otac voleo bih da me prestigne!",
+   "site": "Meridian Sport",
+   "country": "Montenegro",
+   "published": "2027-01-01",
+   "found": "2027-01-01",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "budzet"
+   ],
+   "snippets": [
+    "Od momenta kad ih angažuju i naprave taj takmičarski budžet, onda su i očekivanja ogromna."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Buducnost",
+     "country": "Montenegro",
+     "sheet": [
+      "26/27: budget 7,000,000 €, salary budget 5,400,000 €",
+      "25/26: budget 5,670,000 €, salary budget 4,200,000 €",
+      "24/25: budget 5,200,000 €, salary budget 3,800,000 €",
+      "player rows: 25/26 (1), 24/25 (1), 19/20 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "19304e506bda",
+   "url": "https://www.basketeurope.com/omer-yurtseven-paok-2029-eurocup/",
+   "title": "Omer Yurtseven signe au PAOK Salonique jusqu'en 2029",
+   "site": "Basket Europe",
+   "country": "Italy",
+   "published": "2027-01-01",
+   "found": "2027-01-01",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euros",
+    "million",
+    "sum of money"
+   ],
+   "snippets": [
+    "Selon les informations d'Eurohoops, l'ancien joueur du Panathinaikos doit toucher 5,1 millions d'euros nets sur ces deux ans et demi."
+   ],
+   "amounts": [
+    "5,1 millions"
+   ],
+   "seasons": [
+    "28/29",
+    "24/25"
+   ],
+   "teams": [
+    {
+     "name": "Andrea Costa Imola",
+     "country": "Italy",
+     "sheet": [
+      "23/24: budget 616,000 €",
+      "22/23: budget 659,000 €",
+      "18/19: budget 1,184,000 €",
+      "player rows: 11/12 (1), 10/11 (1)"
+     ]
+    },
+    {
+     "name": "Panathinaikos B.C.",
+     "country": "Greece",
+     "sheet": [
+      "99/00: budget 11,663,859 €, salary budget 9,225,943 €",
+      "98/99: budget 10,114,389 €",
+      "96/97: budget 10,013,351 €",
+      "player rows: 99/00 (14), 98/99 (8), 97/98 (8)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Andrea Trinchieri",
+     "sheet": [
+      "26/27 PAOK BC: 1,000,000 €",
+      "25/26 Žalgiris Kaunas: 1,000,000 €",
+      "22/23 Bayern Munich: 750,000 €",
+      "21/22 Bayern Munich: 725,000 €"
+     ]
+    },
+    {
+     "name": "Omer Yurtseven",
+     "sheet": [
+      "25/26 Panathinaikos B.C.: 1,200,000 €",
+      "24/25 Panathinaikos B.C.: 1,000,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false,
+   "relay": "Eurohoops"
+  },
+  {
+   "id": "6364b554be18",
+   "url": "https://jauns.lv/raksts/sports/744935-porzingis-gatavs-atteikties-no-20-miljoniem-dolaru-lai-klutu-par-brivo-agentu",
+   "title": "Porziņģis gatavs atteikties no 20 miljoniem dolāru, lai kļūtu par brīvo aģentu",
+   "site": "Jauns.lv sports",
+   "country": "Latvia",
+   "published": "2027-01-01",
+   "found": "2027-01-01",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "dolar",
+    "ligum",
+    "miljon",
+    "sum of money"
+   ],
+   "snippets": [
+    "Pērn jūnija beigās Porziņģis ar \"Warriors\" vienojās par līguma pagarināšanu uz diviem gadiem par 40 miljoniem ASV dolāru, taču otrajā sezonā garantētā summa ir tikai trīs miljoni dolāru."
+   ],
+   "amounts": [
+    "20 miljoniem",
+    "40 miljoniem"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "1a1c4ffa045d",
+   "url": "https://www.sportal.gr/basket/article/entzai-otan-ypegrapsa-ston-olybiako-elegan-poios-einai-aftos-ypirche-endiaferon-prin-ananeoso",
+   "title": "Εντζάι: «Όταν υπέγραψα στον Ολυμπιακό, έλεγαν ποιος είναι αυτός»",
+   "site": "Sportal.gr basket",
+   "country": "Greece",
+   "published": "2027-01-01",
+   "found": "2027-01-01",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "μπατζετ"
+   ],
+   "snippets": [
+    "Υπήρξαν, όμως, κάποια προβλήματα με το μπάτζετ."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "05cd51bd88eb",
    "url": "https://www.eurohoops.net/el/trademarks-el/2058092/evroligka-2026-kiriarchos-olimpiakos-se-chronia-allagon/",
