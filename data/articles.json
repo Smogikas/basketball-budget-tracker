@@ -1,15 +1,16 @@
 {
- "updated": "2027-01-01T06:50+00:00",
+ "updated": "2027-01-01T07:49+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 9,
+   "checked": 10,
    "found": 0,
    "error": "",
-   "pages": 2,
-   "oldest": "2026-12-31",
-   "stop": "reached articles checked before"
+   "pages": 3,
+   "oldest": "2027-01-01",
+   "stop": "reached articles checked before",
+   "skipped_nba": 3
   },
   {
    "site": "BasketNews.lt",
@@ -49,7 +50,7 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 0,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -76,12 +77,12 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-31",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basket Dergisi",
@@ -121,6 +122,25 @@
   },
   {
    "site": "Eurohoops TR",
+   "checked": 3,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-31",
+   "stop": "reached articles checked before",
+   "skipped_nba": 2
+  },
+  {
+   "site": "Athletiko",
+   "checked": 8,
+   "found": 0,
+   "error": "",
+   "pages": 2,
+   "oldest": "2026-12-31",
+   "stop": "reached articles checked before"
+  },
+  {
+   "site": "SDNA",
    "checked": 1,
    "found": 0,
    "error": "",
@@ -129,26 +149,8 @@
    "stop": "reached articles checked before"
   },
   {
-   "site": "Athletiko",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-31",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "SDNA",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-30",
-   "stop": "reached articles checked before"
-  },
-  {
    "site": "Sport24",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -157,7 +159,7 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 2,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -175,21 +177,22 @@
   },
   {
    "site": "Mozzart Sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2027-01-01",
+   "stop": "no older pages"
   },
   {
    "site": "Meridian Sport",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-29",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
    "site": "Encestando",
@@ -211,7 +214,7 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -238,12 +241,13 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 0,
-   "found": 0,
+   "checked": 4,
+   "found": 1,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-31",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_gambling": 3
   },
   {
    "site": "Basket.zoznam.sk",
@@ -256,21 +260,21 @@
   },
   {
    "site": "Dnevnik.si",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Ekipa Svet24",
    "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2027-01-01",
    "stop": "no older pages"
+  },
+  {
+   "site": "Ekipa Svet24",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketball.hr",
@@ -283,10 +287,10 @@
   },
   {
    "site": "Z Krainy NBA",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-29",
    "stop": "reached articles checked before"
   },
@@ -301,7 +305,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 5,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -310,11 +314,11 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 5,
-   "found": 1,
+   "checked": 4,
+   "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-01-01",
+   "oldest": "2027-01-01",
    "stop": "no older pages"
   },
   {
@@ -383,7 +387,7 @@
   {
    "site": "Basket Europe",
    "checked": 2,
-   "found": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-31",
@@ -427,26 +431,26 @@
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-31",
-   "stop": "no older pages"
-  },
-  {
-   "site": "LRT sportas",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-27",
+   "oldest": "2026-12-31",
    "stop": "reached articles checked before"
   },
   {
+   "site": "LRT sportas",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-27",
+   "stop": "no older pages"
+  },
+  {
    "site": "ONE",
-   "checked": 2,
-   "found": 1,
+   "checked": 4,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
@@ -454,12 +458,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-31",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Lucentum Blogging",
@@ -517,12 +521,12 @@
   },
   {
    "site": "Delfi krepšinis",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketbolazinas",
@@ -553,12 +557,12 @@
   },
   {
    "site": "Solobasket",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-31",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Diario Sur Unicaja",
@@ -571,12 +575,12 @@
   },
   {
    "site": "Malaga Hoy Unicaja",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-29",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Backdoor Podcast",
@@ -589,12 +593,12 @@
   },
   {
    "site": "Bolognabasket",
-   "checked": 0,
-   "found": 0,
+   "checked": 2,
+   "found": 1,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-26",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-27",
+   "stop": "no older pages"
   },
   {
    "site": "Sport e Finanza",
@@ -607,7 +611,7 @@
   },
   {
    "site": "Kurir košarka",
-   "checked": 2,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -616,7 +620,7 @@
   },
   {
    "site": "Telegraf sport",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -625,12 +629,12 @@
   },
   {
    "site": "Sportklub",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Vijesti sport",
@@ -643,22 +647,22 @@
   },
   {
    "site": "Antena Zadar",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-31",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Sportal.gr basket",
    "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-31",
+   "stop": "no older pages"
+  },
+  {
+   "site": "Sportal.gr basket",
+   "checked": 3,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-31",
    "stop": "no older pages",
-   "skipped_gambling": 1
+   "skipped_gambling": 2
   },
   {
    "site": "Interia koszykówka",
@@ -671,6 +675,155 @@
   }
  ],
  "items": [
+  {
+   "id": "e7b8391559a8",
+   "url": "https://basketfaul.com.tr/gundem/omer-farukun-2-5-yillik-sozlesme-tutari-4-milyon-980-bin-euro/",
+   "title": "Ömer Faruk'un 2.5 Yıllık Sözleşme Tutarı: 4 Milyon 980 Bin Euro - Basketfaul",
+   "site": "Basketfaul",
+   "country": "Turkey",
+   "published": "2027-01-01",
+   "found": "2027-01-01",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "euro",
+    "milyon",
+    "sozlesme",
+    "sum of money"
+   ],
+   "snippets": [
+    "PAO ile 1.5+1 yıllık sözleşme imzalayan Ömer Faruk Yurtsebem bu sezon 1 miyon 80 bin euro (180.000 x 6) alacak.",
+    "PAO ile 1.5+1 yıllık sözleşme imzalayan Ömer Faruk Yurtsebem bu sezon 1 miyon 80 bin euro (180.000 x 6) alacak.",
+    "Yurtseven’in garantili olan ikinci yıl sözleşmesi 1.900.000 euro."
+   ],
+   "amounts": [
+    "4 Milyon",
+    "980 Bin",
+    "80 bin",
+    "1.900.000 euro",
+    "2 milyon",
+    "4 milyon",
+    "980 bin"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "c468b85507a6",
+   "url": "https://basketballsphere.com/en/top-5-euroleague-signings-2026-27/",
+   "title": "Top 5 EuroLeague signings of the 2026-27 season so far",
+   "site": "Basketball Sphere",
+   "country": "France",
+   "published": "2027-01-01",
+   "found": "2027-01-01",
+   "type": [
+    "Budget",
+    "Amount"
+   ],
+   "keywords": [
+    "budget",
+    "sum of money"
+   ],
+   "snippets": [
+    "The Lithuanian club entered the new season with a significantly bigger budget and higher ambitions, but currently holds a modest 10-10 record."
+   ],
+   "amounts": [
+    "5 EuroLeague"
+   ],
+   "seasons": [
+    "26/27"
+   ],
+   "teams": [
+    {
+     "name": "ASVEL Basket",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 24,778,000 €, salary budget 7,884,000 €",
+      "25/26: budget 18,689,000 €, salary budget 4,546,000 €",
+      "24/25: budget 16,223,000 €, salary budget 5,584,000 €",
+      "player rows: 27/28 (1), 26/27 (17), 25/26 (15)"
+     ]
+    },
+    {
+     "name": "Besiktas J.K.",
+     "country": "Turkey",
+     "sheet": [
+      "99/00: budget 1,913,800 €",
+      "26/27: budget 30,000,000 €, salary budget 19,500,000 €",
+      "25/26: budget 15,000,000 €, salary budget 9,371,345 €",
+      "player rows: 26/27 (1), 25/26 (3), 24/25 (1)"
+     ]
+    },
+    {
+     "name": "Fenerbahce Istanbul",
+     "country": "Turkey",
+     "sheet": [
+      "98/99: budget 9,080,000 €",
+      "26/27: budget 47,700,000 €, salary budget 30,000,000 €",
+      "25/26: budget 39,800,000 €, salary budget 27,000,000 €",
+      "player rows: 27/28 (1), 26/27 (10), 25/26 (16)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Armoni Brooks",
+     "sheet": [
+      "27/28 ASVEL Basket: 2,500,000 €",
+      "26/27 Valencia Basket: 2,300,000 €"
+     ]
+    },
+    {
+     "name": "Carlik Jones",
+     "sheet": [
+      "26/27 KK Partizan: 1,750,000 €",
+      "25/26 KK Partizan: 1,300,000 €",
+      "24/25 KK Partizan: 1,400,000 €"
+     ]
+    },
+    {
+     "name": "Chris Jones",
+     "sheet": [
+      "26/27 KK Crvena zvezda: 1,320,000 €",
+      "25/26 Hapoel Tel Aviv: 935,000 €",
+      "23/24 Valencia Basket: 1,170,000 €",
+      "22/23 Valencia Basket: 725,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "68c6454e11fc",
+   "url": "https://www.bolognabasket.org/news/341453475334/e-il-2026-buon-anno-a-tutti-i-lettori",
+   "title": "E' il 2027! Buon anno a tutti i lettori",
+   "site": "Bolognabasket",
+   "country": "Italy",
+   "published": "2027-01-01",
+   "found": "2027-01-01",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "milion"
+   ],
+   "snippets": [
+    "Nel 2026 oltre cinque milioni...",
+    "Nel 2026 oltre cinque milioni di sessioni e ventidue milioni di eventi, secondo la nuova classificazione di Google Analytics."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "214dbb77aabd",
    "url": "https://sports.walla.co.il/item/3881185",
