@@ -1,24 +1,24 @@
 {
- "updated": "2027-01-01T05:51+00:00",
+ "updated": "2027-01-01T06:50+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 0,
+   "checked": 9,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-31",
    "stop": "reached articles checked before"
   },
   {
    "site": "BasketNews.lt",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-31",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "BasketNews.com",
@@ -31,21 +31,21 @@
   },
   {
    "site": "Krepsinis.net",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-31",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "15min 24sek",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "PianetaBasket",
@@ -67,12 +67,12 @@
   },
   {
    "site": "Sport5",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2027-01-01",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketfaul",
@@ -121,10 +121,10 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-30",
    "stop": "reached articles checked before"
   },
@@ -139,28 +139,28 @@
   },
   {
    "site": "SDNA",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-30",
    "stop": "reached articles checked before"
   },
   {
    "site": "Sport24",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2027-01-01",
+   "stop": "no older pages"
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-31",
    "stop": "reached articles checked before"
   },
@@ -211,7 +211,7 @@
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -229,12 +229,12 @@
   },
   {
    "site": "Bild Basketball",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basketball Sphere",
@@ -301,7 +301,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 1,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -310,11 +310,11 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 1,
-   "found": 0,
+   "checked": 5,
+   "found": 1,
    "error": "",
    "pages": 1,
-   "oldest": "2027-01-01",
+   "oldest": "2026-01-01",
    "stop": "no older pages"
   },
   {
@@ -382,7 +382,7 @@
   },
   {
    "site": "Basket Europe",
-   "checked": 1,
+   "checked": 2,
    "found": 1,
    "error": "",
    "pages": 1,
@@ -427,12 +427,12 @@
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-31",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "LRT sportas",
@@ -446,7 +446,7 @@
   {
    "site": "ONE",
    "checked": 2,
-   "found": 0,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
@@ -508,22 +508,21 @@
   },
   {
    "site": "TV3 sportas",
-   "checked": 7,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-28",
-   "stop": "no older pages",
-   "skipped_nba": 1
-  },
-  {
-   "site": "Delfi krepšinis",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-30",
+   "oldest": "2026-12-28",
    "stop": "reached articles checked before"
+  },
+  {
+   "site": "Delfi krepšinis",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-30",
+   "stop": "no older pages"
   },
   {
    "site": "Basketbolazinas",
@@ -554,12 +553,12 @@
   },
   {
    "site": "Solobasket",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-31",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Diario Sur Unicaja",
@@ -572,12 +571,12 @@
   },
   {
    "site": "Malaga Hoy Unicaja",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-29",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Backdoor Podcast",
@@ -608,12 +607,12 @@
   },
   {
    "site": "Kurir košarka",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-31",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Telegraf sport",
@@ -626,12 +625,12 @@
   },
   {
    "site": "Sportklub",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Vijesti sport",
@@ -653,12 +652,13 @@
   },
   {
    "site": "Sportal.gr basket",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-31",
-   "stop": "reached articles checked before"
+   "stop": "no older pages",
+   "skipped_gambling": 1
   },
   {
    "site": "Interia koszykówka",
@@ -671,6 +671,123 @@
   }
  ],
  "items": [
+  {
+   "id": "214dbb77aabd",
+   "url": "https://sports.walla.co.il/item/3881185",
+   "title": "\"הדיקטטורה של דונצ'יץ'\": הלייקרס כבר חולמים על טבעת - וואלה ספורט",
+   "site": "Walla Sport",
+   "country": "Israel",
+   "published": "2027-01-01",
+   "found": "2027-01-01",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "שקל"
+   ],
+   "snippets": [
+    "\"להתראות ב-2027\", נכתב בחשבון הרשמי של ה-NBA לצד סרטון השלשה המכרעת של ריבס, שהעביר את הכדור מאחורי הגב לפני שקלע מחוץ לקשת, 22 שניות לסיום.",
+    "השיא שייך לג'יימס הארדן וראסל ווסטברוק, שקלעו יחד 61.5 נקודות למשחק במדי יוסטון בעונת 2019/20."
+   ],
+   "amounts": [],
+   "seasons": [
+    "19/20"
+   ],
+   "teams": [],
+   "players": [],
+   "nba": true,
+   "in_sheet": false
+  },
+  {
+   "id": "1e8665faf7d2",
+   "url": "https://www.basketeurope.com/qui-a-le-meilleur-public-de-france/",
+   "title": "Qui a le meilleur public de France ?",
+   "site": "Basket Europe",
+   "country": "France",
+   "published": "2027-01-01",
+   "found": "2027-01-01",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "salaire"
+   ],
+   "snippets": [
+    "Autre temps fort de ce numéro, notre grande enquête sur les salaires du basket professionnel français ."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Cholet Basket",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 6,753,000 €, salary budget 1,738,000 €",
+      "25/26: budget 6,460,000 €, salary budget 1,631,000 €",
+      "24/25: budget 6,389,000 €, salary budget 1,612,000 €",
+      "player rows: 26/27 (13), 25/26 (12), 24/25 (13)"
+     ]
+    },
+    {
+     "name": "Elan Chalon",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 7,339,000 €, salary budget 1,893,000 €",
+      "25/26: budget 7,188,000 €, salary budget 2,034,000 €",
+      "24/25: budget 6,175,000 €, salary budget 1,806,000 €",
+      "player rows: 26/27 (13), 25/26 (13), 24/25 (10)"
+     ]
+    },
+    {
+     "name": "Limoges CSP",
+     "country": "France",
+     "sheet": [
+      "26/27: budget 7,177,000 €, salary budget 2,100,000 €",
+      "25/26: budget 6,180,000 €, salary budget 1,850,000 €",
+      "24/25: budget 5,417,000 €, salary budget 1,406,000 €",
+      "player rows: 26/27 (15), 25/26 (13), 24/25 (12)"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Leopold Delaunay",
+     "sheet": [
+      "26/27 Le Mans Sarthe Basket: 120,000 €",
+      "25/26 Le Mans Sarthe Basket: 95,000 €",
+      "24/25 Le Mans Sarthe Basket: 80,000 €",
+      "23/24 Le Mans Sarthe Basket: 54,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "a77ae662278e",
+   "url": "https://www.one.co.il/Article/543371.html?ref=rss",
+   "title": "וומבניאמה: מרגיש שאני כותב פרק קטן בהיסטוריה",
+   "site": "ONE",
+   "country": "Israel",
+   "published": "2027-01-01",
+   "found": "2027-01-01",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "שקל"
+   ],
+   "snippets": [
+    "דווין בוקר להט עם 37 נקודות ותשעה אסיסטים בניצחון 102:121 של פיניקס על ניו יורק, אך מי שהפתיע היה ג'מארי בויאה, שקלע שיא עונתי של 16 נקודות ללא החטאה מהשדה: \"החברים שלי לקבוצה מאמינים בי.",
+    "בסיום החמיא אנתוני בלאק לג'ייס ריצ'רדסון, שקלע עשר נקודות: \"הוא תמיד שומר על עצמו מוכן ולוקח את העבודה שלו ברצינות רבה, גם כשהוא לא חלק מהרוטציה\"."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "333433d36716",
    "url": "https://www.basketeurope.com/emma-messeman-rejoint-la-ligue-project-b/",
