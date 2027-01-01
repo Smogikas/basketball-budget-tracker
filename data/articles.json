@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T04:52+00:00",
+ "updated": "2027-01-01T05:51+00:00",
  "warnings": [],
  "run": [
   {
@@ -31,21 +31,21 @@
   },
   {
    "site": "Krepsinis.net",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-30",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-31",
+   "stop": "no older pages"
   },
   {
    "site": "15min 24sek",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "PianetaBasket",
@@ -67,12 +67,12 @@
   },
   {
    "site": "Sport5",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2027-01-01",
+   "stop": "no older pages"
   },
   {
    "site": "Basketfaul",
@@ -139,7 +139,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -265,12 +265,12 @@
   },
   {
    "site": "Ekipa Svet24",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2027-01-01",
+   "stop": "no older pages"
   },
   {
    "site": "Basketball.hr",
@@ -301,21 +301,21 @@
   },
   {
    "site": "Sporx",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2027-01-01",
+   "stop": "no older pages"
   },
   {
    "site": "Walla Sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2027-01-01",
+   "stop": "no older pages"
   },
   {
    "site": "El Correo",
@@ -382,12 +382,12 @@
   },
   {
    "site": "Basket Europe",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-30",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-31",
+   "stop": "no older pages"
   },
   {
    "site": "Palco23",
@@ -445,7 +445,7 @@
   },
   {
    "site": "ONE",
-   "checked": 3,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -454,11 +454,11 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 4,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-30",
+   "oldest": "2026-12-31",
    "stop": "no older pages"
   },
   {
@@ -508,12 +508,13 @@
   },
   {
    "site": "TV3 sportas",
-   "checked": 2,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-28",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Delfi krepšinis",
@@ -553,7 +554,7 @@
   },
   {
    "site": "Solobasket",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -616,21 +617,21 @@
   },
   {
    "site": "Telegraf sport",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2027-01-01",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Sportklub",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Vijesti sport",
@@ -670,6 +671,43 @@
   }
  ],
  "items": [
+  {
+   "id": "333433d36716",
+   "url": "https://www.basketeurope.com/emma-messeman-rejoint-la-ligue-project-b/",
+   "title": "Emma Messeman rejoint la ligue Project B",
+   "site": "Basket Europe",
+   "country": "Turkey",
+   "published": "2027-01-01",
+   "found": "2027-01-01",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "Après plus de quatre années passées au club, la Belge Emma Messeman, considérée comme la basketteuse numéro un de sa génération -7 Euroleague et 3 trophée de MVP de l'Euroleague au palmarès-, quitte Fenerbahçe pour la nouvelle ligue Project B."
+   ],
+   "amounts": [
+    "7 Euroleague"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Fenerbahce Istanbul",
+     "country": "Turkey",
+     "sheet": [
+      "98/99: budget 9,080,000 €",
+      "26/27: budget 47,700,000 €, salary budget 30,000,000 €",
+      "25/26: budget 39,800,000 €, salary budget 27,000,000 €",
+      "player rows: 27/28 (1), 26/27 (10), 25/26 (16)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "1f4be9f88b13",
    "url": "https://www.sdna.gr/mpasket/1501751_oi-oyizarnts-apodesmeysan-ton-boyksebits-gia-na-oloklirothei-trade-toy-nteibis",
