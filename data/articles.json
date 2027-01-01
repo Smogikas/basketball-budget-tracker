@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:43+00:00",
+ "updated": "2027-01-01T23:34+00:00",
  "warnings": [],
  "run": [
   {
@@ -13,12 +13,12 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2027-01-01",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "BasketNews.com",
@@ -49,7 +49,7 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -139,10 +139,10 @@
   },
   {
    "site": "SDNA",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-31",
    "stop": "reached articles checked before"
   },
@@ -166,10 +166,10 @@
   },
   {
    "site": "Telesport",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-31",
    "stop": "reached articles checked before"
   },
@@ -220,12 +220,13 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-25",
-   "stop": "reached start date"
+   "stop": "reached start date",
+   "skipped_nba": 2
   },
   {
    "site": "Bild Basketball",
@@ -436,21 +437,21 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-28",
-   "stop": "no older pages"
-  },
-  {
-   "site": "ONE",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-12",
+   "oldest": "2026-12-28",
    "stop": "reached articles checked before"
+  },
+  {
+   "site": "ONE",
+   "checked": 1,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-12",
+   "stop": "no older pages"
   },
   {
    "site": "Ynet sport",
@@ -508,12 +509,12 @@
   },
   {
    "site": "TV3 sportas",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-28",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Delfi krepšinis",
@@ -607,30 +608,30 @@
   },
   {
    "site": "Kurir košarka",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2027-01-01",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Telegraf sport",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2027-01-01",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Sportklub",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2027-01-01",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Vijesti sport",
@@ -670,6 +671,59 @@
   }
  ],
  "items": [
+  {
+   "id": "b55cd1258704",
+   "url": "https://telesport.rs/2027/01/02/bosnjakovic-ima-novi-angazman/",
+   "title": "Bošnjaković ima novi angažman! - Telesport",
+   "site": "Telesport",
+   "country": "Slovenia",
+   "published": "2027-01-01",
+   "found": "2027-01-01",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "godine, a poseduje i dva srebra – jedno sa U18 EuroBasketa 2024.",
+    "i drugo sa U20 EuroBasketa prošlog leta u Ljubljani."
+   ],
+   "amounts": [
+    "18 EuroBasketa",
+    "20 EuroBasketa"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KD Nova Gorica mladi",
+     "country": "Slovenia",
+     "sheet": [
+      "26/27: row exists, no amounts",
+      "25/26: budget 297,096 €"
+     ]
+    },
+    {
+     "name": "KK Vojvodina",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 1,000,000 €",
+      "25/26: budget 1,292,313 €, salary budget 1,000,000 €",
+      "24/25: budget 1,679,187 €"
+     ]
+    }
+   ],
+   "players": [
+    {
+     "name": "Mitar Bošnjakovič",
+     "sheet": [
+      "24/25 KK Partizan: 200,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "2868dc5f2e70",
    "url": "https://www.pianetabasket.com/editoriale/carlo-fabbricatore-milano-sta-giocando-da-grande-squadra-il-commento-su-virtus-olimpia",
