@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-01T09:48+00:00",
+ "updated": "2027-01-01T10:47+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 5,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -36,8 +36,7 @@
    "error": "",
    "pages": 1,
    "oldest": "2026-12-31",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "no older pages"
   },
   {
    "site": "15min 24sek",
@@ -50,7 +49,7 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 5,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -77,18 +76,18 @@
   },
   {
    "site": "Basketfaul",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-31",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7fd30eb0d2b0>, 'C",
+   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7fd37f2c8200>, 'C",
    "pages": 0,
    "oldest": "",
    "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
@@ -104,17 +103,17 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-29",
    "stop": "reached articles checked before"
   },
   {
    "site": "Eurohoops GR",
-   "checked": 2,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-31",
@@ -122,16 +121,16 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-31",
    "stop": "reached articles checked before"
   },
   {
    "site": "Athletiko",
-   "checked": 8,
+   "checked": 7,
    "found": 1,
    "error": "",
    "pages": 2,
@@ -140,8 +139,8 @@
   },
   {
    "site": "SDNA",
-   "checked": 2,
-   "found": 0,
+   "checked": 3,
+   "found": 1,
    "error": "",
    "pages": 2,
    "oldest": "2026-12-30",
@@ -149,8 +148,8 @@
   },
   {
    "site": "Sport24",
-   "checked": 3,
-   "found": 1,
+   "checked": 1,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2027-01-01",
@@ -158,7 +157,7 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 5,
+   "checked": 2,
    "found": 1,
    "error": "",
    "pages": 2,
@@ -171,8 +170,8 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "oldest": "2026-12-30",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Mozzart Sport",
@@ -185,12 +184,12 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "pages": 2,
+   "oldest": "2026-12-29",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Encestando",
@@ -203,16 +202,16 @@
   },
   {
    "site": "Marca",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -230,21 +229,22 @@
   },
   {
    "site": "Bild Basketball",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basketball Sphere",
-   "checked": 0,
+   "checked": 5,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "pages": 2,
+   "oldest": "2027-01-01",
+   "stop": "reached articles checked before",
+   "skipped_gambling": 5
   },
   {
    "site": "Basket.zoznam.sk",
@@ -271,7 +271,8 @@
    "error": "",
    "pages": 1,
    "oldest": "2027-01-01",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Basketball.hr",
@@ -302,7 +303,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 16,
+   "checked": 6,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -311,7 +312,7 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -329,10 +330,10 @@
   },
   {
    "site": "Gigantes",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-31",
    "stop": "reached articles checked before"
   },
@@ -392,21 +393,21 @@
   },
   {
    "site": "Palco23",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-28",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "MaxiBasket",
    "checked": 0,
    "found": 0,
-   "error": "HTTP 503 for https://maxibasket.fr/feed/",
-   "pages": 0,
-   "oldest": "",
-   "stop": "site asked to slow down on page 1 (continues next run)"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-01",
+   "stop": "reached start date"
   },
   {
    "site": "Cronica Vasca",
@@ -419,8 +420,8 @@
   },
   {
    "site": "Cronica Global Palco",
-   "checked": 2,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-21",
@@ -437,16 +438,16 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-27",
-   "stop": "no older pages"
+   "error": "HTTP 403 for https://www.lrt.lt/naujienos/sportas?rss",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTP 403 for https://www.lrt.lt/naujienos/sportas?rss"
   },
   {
    "site": "ONE",
-   "checked": 4,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -475,7 +476,7 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7fd30c3be8d0>, 'Conn",
+   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7fd37f83b8f0>, 'Conn",
    "pages": 0,
    "oldest": "",
    "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
@@ -502,14 +503,14 @@
    "site": "Jauns.lv sports",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='jauns.lv', port=443) at 0x7fd30d8bb740>, 'Connection to jauns.",
+   "error": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='jauns.lv', port=443) at 0x7fd37fbc4920>, 'Connection to jauns.",
    "pages": 0,
    "oldest": "",
    "stop": "page 1 failed: HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /"
   },
   {
    "site": "TV3 sportas",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -518,22 +519,21 @@
   },
   {
    "site": "Delfi krepšinis",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketbolazinas",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
-   "stop": "no older pages",
-   "skipped_nba": 1
+   "stop": "reached articles checked before"
   },
   {
    "site": "ERR sport",
@@ -546,7 +546,7 @@
   },
   {
    "site": "Postimees sport",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -555,12 +555,12 @@
   },
   {
    "site": "Solobasket",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-31",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Diario Sur Unicaja",
@@ -582,12 +582,12 @@
   },
   {
    "site": "Backdoor Podcast",
-   "checked": 0,
-   "found": 0,
-   "error": "HTTPSConnectionPool(host='backdoorpodcast.com', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='backdoorpodcast.com', port=443): Failed to establi",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='backdoorpodcast.com', port=443): Max retries exceeded "
+   "checked": 3,
+   "found": 1,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-31",
+   "stop": "no older pages"
   },
   {
    "site": "Bolognabasket",
@@ -600,24 +600,15 @@
   },
   {
    "site": "Sport e Finanza",
-   "checked": 0,
-   "found": 0,
-   "error": "HTTPSConnectionPool(host='www.sportefinanza.it', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.sportefinanza.it', port=443) at 0x7fd30d8c3f",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='www.sportefinanza.it', port=443): Max retries exceeded"
-  },
-  {
-   "site": "Kurir košarka",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-31",
-   "stop": "reached articles checked before"
+   "oldest": "2026-12-29",
+   "stop": "no older pages"
   },
   {
-   "site": "Telegraf sport",
+   "site": "Kurir košarka",
    "checked": 1,
    "found": 0,
    "error": "",
@@ -626,9 +617,18 @@
    "stop": "no older pages"
   },
   {
-   "site": "Sportklub",
+   "site": "Telegraf sport",
    "checked": 3,
    "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2027-01-01",
+   "stop": "no older pages"
+  },
+  {
+   "site": "Sportklub",
+   "checked": 4,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-31",
@@ -645,21 +645,22 @@
   },
   {
    "site": "Antena Zadar",
-   "checked": 3,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-31",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sportal.gr basket",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-31",
-   "stop": "no older pages"
+   "stop": "no older pages",
+   "skipped_gambling": 1
   },
   {
    "site": "Interia koszykówka",
@@ -672,6 +673,194 @@
   }
  ],
  "items": [
+  {
+   "id": "05cd51bd88eb",
+   "url": "https://www.eurohoops.net/el/trademarks-el/2058092/evroligka-2026-kiriarchos-olimpiakos-se-chronia-allagon/",
+   "title": "Ευρωλίγκα 2026: Κυρίαρχος Ολυμπιακός σε χρονιά αλλαγών",
+   "site": "Eurohoops GR",
+   "country": "Greece",
+   "published": "2027-01-01",
+   "found": "2027-01-01",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "εκατομμυρ"
+   ],
+   "snippets": [
+    "Ο Φουρνιέ εκπλήρωσε το όνειρο… ενός και εκατομμυρίων",
+    "Το 2026 θα μείνει χαραγμένο στη μνήμη εκατομμυρίων φίλων του Ολυμπιακού.",
+    "Παράλληλα, οι αριθμοί τηλεθέασης ήταν ενδεικτικοί, με 122,7 εκατομμύρια τηλεθεατές να συντονίζονται για να παρακολουθήσουν αγώνες της διοργάνωσης, αριθμός κατά 82% μεγαλύτερος σε σχέση με την προηγούμενη σεζόν!"
+   ],
+   "amounts": [
+    "122,7 εκατομμύρια"
+   ],
+   "seasons": [
+    "25/26",
+    "27/28"
+   ],
+   "teams": [],
+   "players": [],
+   "nba": true,
+   "in_sheet": false
+  },
+  {
+   "id": "8fc4d6844c31",
+   "url": "https://www.athletiko.gr/entzai-otan-ypegrapsa-ston-olympiako-elegan-poios-einai-aytos-o-typos-tora-oloi-me-agapoyn-125761",
+   "title": "Εντζάι: «Οταν υπέγραψα στον Ολυμπιακό έλεγαν \"Ποιος είναι αυτός ο τύπος;\", τώρα όλοι με αγαπούν» | Athletiko",
+   "site": "Athletiko",
+   "country": "Greece",
+   "published": "2027-01-01",
+   "found": "2027-01-01",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "μπατζετ"
+   ],
+   "snippets": [
+    "Υπήρξαν, όμως, κάποια προβλήματα με το μπάτζετ."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "174a55730841",
+   "url": "https://www.sdna.gr/mpasket/1501811_entzai-otan-ypegrapsa-ston-olympiako-elegan-poios-einai-aytos-tora-oloi-me-agapoyn",
+   "title": "Εντζάι: «Όταν υπέγραψα στον Ολυμπιακό έλεγαν “ποιος είναι αυτός;” - Τώρα όλοι με αγαπούν»",
+   "site": "SDNA",
+   "country": "Greece",
+   "published": "2027-01-01",
+   "found": "2027-01-01",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "μπατζετ"
+   ],
+   "snippets": [
+    "Υπήρξαν, όμως, κάποια προβλήματα με το μπάτζετ."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "dba4e431cb15",
+   "url": "https://www.gazzetta.gr/basketball/euroleague/2599476/entzai-oi-opadoi-einai-treloi-einai-apisteyto",
+   "title": "Εντζάι: «Όταν υπέγραψα στον Ολυμπιακό έλεγαν “ποιος είναι αυτός;” - Τώρα όλοι με αγαπούν»",
+   "site": "Gazzetta.gr",
+   "country": "Greece",
+   "published": "2027-01-01",
+   "found": "2027-01-01",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "μπατζετ"
+   ],
+   "snippets": [
+    "Υπήρξαν, όμως, κάποια προβλήματα με το μπάτζετ."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [
+    {
+     "name": "Georgios Bartzokas",
+     "sheet": [
+      "28/29 Olympiacos B.C.: 2,000,000 €",
+      "27/28 Olympiacos B.C.: 2,000,000 €",
+      "26/27 Olympiacos B.C.: 2,000,000 €",
+      "25/26 Olympiacos B.C.: 1,200,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "b57b52b1745d",
+   "url": "https://backdoorpodcast.com/paok-salonicco-mercato-yurtseven-dorsey/",
+   "title": "Il PAOK di Trinchieri fa sul serio: preso Yurtseven e pressing su Dorsey",
+   "site": "Backdoor Podcast",
+   "country": "Italy",
+   "published": "2027-01-01",
+   "found": "2027-01-01",
+   "type": [
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "contrat",
+    "euro",
+    "milion",
+    "sum of money"
+   ],
+   "snippets": [
+    "Il club greco ha innanzitutto chiuso il colpo per Omer Yurtseven , chiamato a rinforzare in modo sostanziale il reparto lunghi: per il centro proveniente dalla G League è pronto un contratto fino al 2028 a cifre molto elevate, vicine ai 2 milioni di euro netti a stagione ."
+   ],
+   "amounts": [
+    "2 milioni"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [
+    {
+     "name": "Donatas Motiejūnas",
+     "sheet": [
+      "26/27 PAOK BC: 400,000 €",
+      "25/26 AS Monaco Basket: 860,000 €",
+      "24/25 AS Monaco Basket: 1,000,000 €",
+      "23/24 AS Monaco Basket: 825,000 €"
+     ]
+    },
+    {
+     "name": "Omer Yurtseven",
+     "sheet": [
+      "25/26 Panathinaikos B.C.: 1,200,000 €",
+      "24/25 Panathinaikos B.C.: 1,000,000 €"
+     ]
+    }
+   ],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "b47656b2691a",
+   "url": "https://sportklub.rs/kosarka/euroleague/preokret-u-barsi-nista-od-sferopulosa-italijanu-ugovor-do-2029/",
+   "title": "Preokret u Barsi: Ništa od Sferopulosa, Italijanu ugovor do 2029.",
+   "site": "Sportklub",
+   "country": "Serbia",
+   "published": "2027-01-01",
+   "found": "2027-01-01",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money"
+   ],
+   "snippets": [
+    "dec 2026 6 Euroleague 15:33 2 Euroleague 10:52 0"
+   ],
+   "amounts": [
+    "6 Euroleague",
+    "2 Euroleague"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "375a06fe2ccd",
    "url": "https://www.athletiko.gr/symvainoyn-kai-ayta-o-ofer-gianai-apeilise-me-minysi-tin-podosfairiki-chapoel-tel-aviv-logo-apodokimasion-125747",
