@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:30+00:00",
+ "updated": "2027-01-01T00:56+00:00",
  "warnings": [],
  "run": [
   {
@@ -87,10 +87,10 @@
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-30",
-   "stop": "reached articles checked before"
+   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7f66ad4891c0>, 'C",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
   },
   {
    "site": "TrendBasket",
@@ -112,10 +112,10 @@
   },
   {
    "site": "Eurohoops GR",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-31",
    "stop": "reached articles checked before"
   },
@@ -139,12 +139,12 @@
   },
   {
    "site": "SDNA",
-   "checked": 0,
-   "found": 0,
-   "error": "HTTP 403 for https://www.sdna.gr/googlenews.xml",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://www.sdna.gr/googlenews.xml"
+   "checked": 4,
+   "found": 1,
+   "error": "",
+   "pages": 3,
+   "oldest": "2026-12-30",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sport24",
@@ -157,10 +157,10 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-31",
    "stop": "reached articles checked before"
   },
@@ -184,10 +184,10 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-29",
    "stop": "reached articles checked before"
   },
@@ -474,10 +474,10 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-16",
-   "stop": "reached start date"
+   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7f66ad46b470>, 'Conn",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
   },
   {
    "site": "Sportime",
@@ -501,28 +501,28 @@
    "site": "Jauns.lv sports",
    "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-31",
-   "stop": "reached articles checked before"
+   "error": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='jauns.lv', port=443) at 0x7f66a854b860>, 'Connection to jauns.",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /"
   },
   {
    "site": "TV3 sportas",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-28",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Delfi krepšinis",
    "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-30",
+   "oldest": "2026-12-28",
    "stop": "no older pages"
+  },
+  {
+   "site": "Delfi krepšinis",
+   "checked": 0,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-30",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketbolazinas",
@@ -670,6 +670,48 @@
   }
  ],
  "items": [
+  {
+   "id": "1f4be9f88b13",
+   "url": "https://www.sdna.gr/mpasket/1501751_oi-oyizarnts-apodesmeysan-ton-boyksebits-gia-na-oloklirothei-trade-toy-nteibis",
+   "title": "Οι Ουίζαρντς αποδέσμευσαν τον Βούκσεβιτς για να ολοκληρωθεί το trade του Ντέιβις",
+   "site": "SDNA",
+   "country": "USA",
+   "published": "2027-01-01",
+   "found": "2027-01-01",
+   "type": [
+    "Budget",
+    "Salary",
+    "Amount"
+   ],
+   "keywords": [
+    "salar",
+    "salary cap",
+    "sum of money"
+   ],
+   "snippets": [
+    "Όπως, μάλιστα αναφέρει ο ειδικός επί θεμάτων salary cap, Μπόμπι Μαρκς, οι Ουίζαρντς μπορούν να προσθέσουν πίσω στο ρόστερ τους τον Τρίσταν Βούκσεβιτς και τον Άντονι Γκιλ, μόλις ανοίξει θέση στο ρόστερ τους.",
+    "Vukcevic has a $3M cap hit and can be claimed by a team with an exception.",
+    "Gill has a $1.3M cap hit."
+   ],
+   "amounts": [
+    "$3M",
+    "$1.3M"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Washington Wizards",
+     "country": "USA",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 08/09 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "efebe7608e65",
    "url": "https://www.athletiko.gr/ta-megala-athlitika-rantevoy-toy-2027-oi-imerominies-kai-ta-gipeda-ton-diorganoseon-125639",
