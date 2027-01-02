@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:34+00:00",
+ "updated": "2027-01-02T00:33+00:00",
  "warnings": [],
  "run": [
   {
@@ -13,12 +13,12 @@
   },
   {
    "site": "BasketNews.lt",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2027-01-01",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "BasketNews.com",
@@ -49,7 +49,7 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -139,7 +139,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 1,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -157,19 +157,19 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2027-01-01",
    "stop": "reached articles checked before"
   },
   {
    "site": "Telesport",
-   "checked": 1,
-   "found": 1,
+   "checked": 0,
+   "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2026-12-31",
    "stop": "reached articles checked before"
   },
@@ -202,12 +202,13 @@
   },
   {
    "site": "Marca",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "reached articles checked before"
+   "stop": "no older pages",
+   "skipped_nba": 2
   },
   {
    "site": "Mundo Deportivo",
@@ -220,22 +221,21 @@
   },
   {
    "site": "Sportacentrs",
-   "checked": 2,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-25",
-   "stop": "reached start date",
-   "skipped_nba": 2
-  },
-  {
-   "site": "Bild Basketball",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
+   "oldest": "2026-12-25",
+   "stop": "reached start date"
+  },
+  {
+   "site": "Bild Basketball",
+   "checked": 2,
+   "found": 0,
+   "error": "",
+   "pages": 1,
    "oldest": "2026-12-31",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basketball Sphere",
@@ -608,30 +608,30 @@
   },
   {
    "site": "Kurir košarka",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2027-01-01",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Telegraf sport",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2027-01-01",
-   "stop": "no older pages"
+   "oldest": "2027-01-02",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sportklub",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2027-01-01",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Vijesti sport",
