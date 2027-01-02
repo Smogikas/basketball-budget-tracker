@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-02T13:21+00:00",
+ "updated": "2027-01-02T14:20+00:00",
  "warnings": [],
  "run": [
   {
    "site": "Sportando",
-   "checked": 3,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -22,34 +22,35 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
-   "error": "HTTP 403 for https://basketnews.com/news/rss",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://basketnews.com/news/rss"
+   "error": "",
+   "pages": 1,
+   "oldest": "2027-01-02",
+   "stop": "no older pages",
+   "skipped_nba": 2
   },
   {
    "site": "Krepsinis.net",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2027-01-01",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "15min 24sek",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-31",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "PianetaBasket",
-   "checked": 3,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -67,12 +68,12 @@
   },
   {
    "site": "Sport5",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2027-01-02",
-   "stop": "no older pages"
+   "oldest": "",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Basketfaul",
@@ -87,10 +88,10 @@
    "site": "Basket Dergisi",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='basketdergisi.com', port=443) at 0x7fe3be2c2d50>, 'C",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='basketdergisi.com', port=443): Max retries exceeded wi"
+   "error": "",
+   "pages": 1,
+   "oldest": "2027-01-01",
+   "stop": "reached articles checked before"
   },
   {
    "site": "TrendBasket",
@@ -103,10 +104,10 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2027-01-01",
    "stop": "reached articles checked before"
   },
@@ -121,16 +122,16 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
-   "pages": 2,
+   "pages": 1,
    "oldest": "2027-01-01",
    "stop": "reached articles checked before"
   },
   {
    "site": "Athletiko",
-   "checked": 6,
+   "checked": 8,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -139,7 +140,7 @@
   },
   {
    "site": "SDNA",
-   "checked": 7,
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -148,8 +149,8 @@
   },
   {
    "site": "Sport24",
-   "checked": 1,
-   "found": 0,
+   "checked": 6,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2027-01-02",
@@ -157,7 +158,7 @@
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 2,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 2,
@@ -170,8 +171,8 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "oldest": "2026-12-31",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Mozzart Sport",
@@ -184,12 +185,12 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 0,
-   "found": 0,
+   "checked": 4,
+   "found": 1,
    "error": "",
-   "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "pages": 2,
+   "oldest": "2026-12-31",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Encestando",
@@ -202,21 +203,21 @@
   },
   {
    "site": "Marca",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-27",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Sportacentrs",
@@ -229,7 +230,7 @@
   },
   {
    "site": "Bild Basketball",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -238,12 +239,13 @@
   },
   {
    "site": "Basketball Sphere",
-   "checked": 0,
+   "checked": 24,
    "found": 0,
    "error": "",
-   "pages": 1,
-   "oldest": "",
-   "stop": "no more pages"
+   "pages": 4,
+   "oldest": "2027-01-02",
+   "stop": "reached articles checked before",
+   "skipped_gambling": 22
   },
   {
    "site": "Basket.zoznam.sk",
@@ -292,7 +294,7 @@
   },
   {
    "site": "SportoweFakty",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -301,7 +303,7 @@
   },
   {
    "site": "Sporx",
-   "checked": 10,
+   "checked": 7,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -310,11 +312,11 @@
   },
   {
    "site": "Walla Sport",
-   "checked": 1,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2027-01-02",
+   "oldest": "2021-09-02",
    "stop": "no older pages"
   },
   {
@@ -402,10 +404,10 @@
    "site": "MaxiBasket",
    "checked": 0,
    "found": 0,
-   "error": "HTTP 503 for https://maxibasket.fr/feed/",
-   "pages": 0,
-   "oldest": "",
-   "stop": "site asked to slow down on page 1 (continues next run)"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-02",
+   "stop": "reached start date"
   },
   {
    "site": "Cronica Vasca",
@@ -420,10 +422,10 @@
    "site": "Cronica Global Palco",
    "checked": 0,
    "found": 0,
-   "error": "HTTP 403 for https://cronicaglobal.elespanol.com/rss/culemania/palco/",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTP 403 for https://cronicaglobal.elespanol.com/rss/culemania/palco/"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-22",
+   "stop": "reached start date"
   },
   {
    "site": "Real Olimpia Milano",
@@ -436,16 +438,16 @@
   },
   {
    "site": "LRT sportas",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-28",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "ONE",
-   "checked": 7,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -454,12 +456,12 @@
   },
   {
    "site": "Ynet sport",
-   "checked": 2,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2027-01-01",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "Lucentum Blogging",
@@ -474,19 +476,19 @@
    "site": "Super Basket",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='super-basket.pl', port=443) at 0x7fe3b83a4320>, 'Conn",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='super-basket.pl', port=443): Max retries exceeded with"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-16",
+   "stop": "reached start date"
   },
   {
    "site": "Sportime",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2027-01-01",
-   "stop": "no older pages"
+   "stop": "reached articles checked before"
   },
   {
    "site": "ICE sport business",
@@ -499,20 +501,20 @@
   },
   {
    "site": "Jauns.lv sports",
-   "checked": 0,
-   "found": 0,
-   "error": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='jauns.lv', port=443) at 0x7fe3b83a85c0>, 'Connection to jauns.",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /"
-  },
-  {
-   "site": "TV3 sportas",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-28",
+   "oldest": "2027-01-02",
+   "stop": "no older pages"
+  },
+  {
+   "site": "TV3 sportas",
+   "checked": 4,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-29",
    "stop": "no older pages"
   },
   {
@@ -530,21 +532,21 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-31",
+   "oldest": "2027-01-01",
    "stop": "reached articles checked before"
   },
   {
    "site": "ERR sport",
-   "checked": 5,
+   "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-30",
-   "stop": "no older pages"
+   "error": "HTTP 403 for https://sport.err.ee/rss",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTP 403 for https://sport.err.ee/rss"
   },
   {
    "site": "Postimees sport",
-   "checked": 5,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -571,21 +573,21 @@
   },
   {
    "site": "Malaga Hoy Unicaja",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-30",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Backdoor Podcast",
-   "checked": 0,
-   "found": 0,
-   "error": "HTTPSConnectionPool(host='backdoorpodcast.com', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='backdoorpodcast.com', port=443): Failed to establi",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='backdoorpodcast.com', port=443): Max retries exceeded "
+   "checked": 4,
+   "found": 1,
+   "error": "",
+   "pages": 1,
+   "oldest": "2027-01-02",
+   "stop": "no older pages"
   },
   {
    "site": "Bolognabasket",
@@ -600,10 +602,10 @@
    "site": "Sport e Finanza",
    "checked": 0,
    "found": 0,
-   "error": "HTTPSConnectionPool(host='www.sportefinanza.it', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.sportefinanza.it', port=443) at 0x7fe3a8d487",
-   "pages": 0,
-   "oldest": "",
-   "stop": "page 1 failed: HTTPSConnectionPool(host='www.sportefinanza.it', port=443): Max retries exceeded"
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-30",
+   "stop": "reached articles checked before"
   },
   {
    "site": "Kurir košarka",
@@ -625,8 +627,8 @@
   },
   {
    "site": "Sportklub",
-   "checked": 4,
-   "found": 0,
+   "checked": 6,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2027-01-01",
@@ -643,16 +645,7 @@
   },
   {
    "site": "Antena Zadar",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2027-01-01",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Sportal.gr basket",
-   "checked": 2,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -660,16 +653,216 @@
    "stop": "no older pages"
   },
   {
-   "site": "Interia koszykówka",
-   "checked": 0,
+   "site": "Sportal.gr basket",
+   "checked": 5,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2026-12-19",
+   "oldest": "2027-01-02",
+   "stop": "no older pages"
+  },
+  {
+   "site": "Interia koszykówka",
+   "checked": 1,
+   "found": 1,
+   "error": "",
+   "pages": 1,
+   "oldest": "2026-12-21",
    "stop": "reached start date"
   }
  ],
  "items": [
+  {
+   "id": "74dc9cd35a92",
+   "url": "https://www.sport24.gr/basket/ioannis-vroutsis-o-apologismos-tou-gia-to-2026-gia-ta-esoda-athliton-proponiton-kai-tis-energeies-sta-gipeda/",
+   "title": "Ιωάννης Βρούτσης: Ο απολογισμός του για το 2026 για τα έσοδα αθλητών προπονητών και τις ενέργειες στα γήπεδα",
+   "site": "Sport24",
+   "country": "Greece",
+   "published": "2027-01-02",
+   "found": "2027-01-02",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "sum of money",
+    "εκατομμυρ"
+   ],
+   "snippets": [
+    "ως το 2025, στα €80 εκατ.",
+    "του 2026 και στα €90 εκατ.",
+    "Στήριξη σε αθλητές και προπονητές με περίπου ετήσια €4,5 εκατομμύρια."
+   ],
+   "amounts": [
+    "€80",
+    "€90",
+    "€4,5",
+    "€4.768.501",
+    "€4.256.500",
+    "€1,2",
+    "€21",
+    "€35"
+   ],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "780dd4b6106f",
+   "url": "https://meridiansport.rs/kosarka/prokletstvo-barselonine-klupe/",
+   "title": "Prokletstvo Barselonine klupe",
+   "site": "Meridian Sport",
+   "country": "United Arab Emirates",
+   "published": "2027-01-02",
+   "found": "2027-01-02",
+   "type": [
+    "Budget"
+   ],
+   "keywords": [
+    "budzet"
+   ],
+   "snippets": [
+    "godine, minulog leta otišao je u Dubai, pošto rukovodstvo kluba, prema pisanju grčkih medija, nije moglo da ispuni obećanja u vezi sa budžetom ekipe."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Dubai Basketball",
+     "country": "United Arab Emirates",
+     "sheet": [
+      "26/27: budget 32,000,000 €, salary budget 21,000,000 €",
+      "25/26: budget 27,000,000 €, salary budget 18,500,000 €",
+      "24/25: budget 9,000,000 €, salary budget 4,500,000 €",
+      "player rows: 26/27 (8), 25/26 (3), 24/25 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "e14992022852",
+   "url": "https://backdoorpodcast.com/caso-repesa-napoli-mercato-infortuni-rizzetta/",
+   "title": "Napoli, lo sfogo di Repesa prima della Virtus: dubbi sul mercato e nodo infortuni",
+   "site": "Backdoor Podcast",
+   "country": "Italy",
+   "published": "2027-01-02",
+   "found": "2027-01-02",
+   "type": [
+    "Budget",
+    "Amount"
+   ],
+   "keywords": [
+    "budget",
+    "euro",
+    "milion",
+    "sum of money"
+   ],
+   "snippets": [
+    "“Non si può dire che il club abbia lesinato sugli investimenti: un budget da oltre 10 milioni di euro che a Napoli non si era mai visto, giocatori di gran livello, una rosa di 13 elementi e un progetto importantissimo anche dal punto di vista strutturale e dello sviluppo futuro” .",
+    "“Rizzetta ha sempre detto che in caso di necessità è pronto a mettere un extra budget per il mercato."
+   ],
+   "amounts": [
+    "10 milioni"
+   ],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Napoli Basket",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 10,000,000 €, salary budget 5,000,000 €",
+      "25/26: budget 8,390,000 €, salary budget 3,580,000 €",
+      "24/25: budget 9,080,000 €, salary budget 3,420,000 €",
+      "player rows: 24/25 (2)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "6a6c5a4c7b16",
+   "url": "https://sportklub.rs/fudbal/premier-league/tema-fudbal-kraj-karijere-kopacke-o-klin-ko-je-sve-rekao-zbogom-fudbalu-u-2026/",
+   "title": "Kraj karijere: Ko je sve rekao zbogom fudbalu u 2026.",
+   "site": "Sportklub",
+   "country": "Serbia",
+   "published": "2027-01-02",
+   "found": "2027-01-02",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "euro"
+   ],
+   "snippets": [
+    "godini zatvorio poglavlje obeleženo i povratkom posle srčanog zastoja na EURO 2020."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "KK Crvena zvezda",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 27,000,000 €, salary budget 18,500,000 €",
+      "25/26: budget 25,894,514 €, salary budget 18,200,000 €",
+      "24/25: budget 25,668,635 €, salary budget 17,000,000 €",
+      "player rows: 98/99 (1), 26/27 (7), 25/26 (7)"
+     ]
+    },
+    {
+     "name": "KK Partizan",
+     "country": "Serbia",
+     "sheet": [
+      "26/27: budget 28,000,000 €, salary budget 18,000,000 €",
+      "25/26: budget 24,299,863 €, salary budget 16,932,227 €",
+      "24/25: budget 23,705,785 €, salary budget 15,420,341 €",
+      "player rows: 97/98 (1), 27/28 (3), 26/27 (8)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "894cdbba60da",
+   "url": "https://sport.interia.pl/koszykowka/liga-mezczyzn/news-slaughter-pobil-rekord-wszech-czasow-zdradza-plan-na-reszte,nId,23595417",
+   "title": "Slaughter pobił rekord wszech czasów. Zdradza plan na resztę sezonu",
+   "site": "Interia koszykówka",
+   "country": "Poland",
+   "published": "2027-01-02",
+   "found": "2027-01-02",
+   "type": [
+    "Salary"
+   ],
+   "keywords": [
+    "wage"
+   ],
+   "snippets": [
+    "Chcę zamienić ją w coś naprawdę wyjątkowego, co odda wagę tego momentu w mojej karierze."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Pogon Ruda Slaska",
+     "country": "Poland",
+     "sheet": [
+      "not in budget tabs",
+      "player rows: 01/02 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "547d2f6dfd79",
    "url": "https://www.pianetabasket.com/euroleague/hapoel-tel-aviv-prova-a-spostarsi-a-sofia-giovedi-la-sfida-con-lolimpia-milano",
