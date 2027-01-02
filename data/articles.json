@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T11:26+00:00",
+ "updated": "2027-01-02T12:22+00:00",
  "warnings": [],
  "run": [
   {
@@ -22,12 +22,13 @@
   },
   {
    "site": "BasketNews.com",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2027-01-02",
-   "stop": "reached articles checked before"
+   "stop": "no older pages",
+   "skipped_nba": 1
   },
   {
    "site": "Krepsinis.net",
@@ -49,8 +50,8 @@
   },
   {
    "site": "PianetaBasket",
-   "checked": 0,
-   "found": 0,
+   "checked": 5,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-19",
@@ -67,28 +68,28 @@
   },
   {
    "site": "Sport5",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2027-01-02",
+   "stop": "no older pages"
   },
   {
    "site": "Basketfaul",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2027-01-01",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basket Dergisi",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2027-01-01",
    "stop": "reached articles checked before"
   },
@@ -103,10 +104,10 @@
   },
   {
    "site": "Eurohoops EN",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-31",
    "stop": "reached articles checked before"
   },
@@ -121,46 +122,47 @@
   },
   {
    "site": "Eurohoops TR",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2027-01-01",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_nba": 1
   },
   {
    "site": "Athletiko",
-   "checked": 0,
+   "checked": 7,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2027-01-02",
    "stop": "reached articles checked before"
   },
   {
    "site": "SDNA",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2027-01-01",
    "stop": "reached articles checked before"
   },
   {
    "site": "Sport24",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "",
-   "stop": "reached articles checked before"
+   "oldest": "2027-01-02",
+   "stop": "no older pages"
   },
   {
    "site": "Gazzetta.gr",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2027-01-01",
    "stop": "reached articles checked before"
   },
@@ -184,10 +186,10 @@
   },
   {
    "site": "Meridian Sport",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2026-12-31",
    "stop": "reached articles checked before"
   },
@@ -202,21 +204,21 @@
   },
   {
    "site": "Marca",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2020-12-18",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Mundo Deportivo",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-27",
-   "stop": "reached start date"
+   "stop": "no older pages"
   },
   {
    "site": "Sportacentrs",
@@ -229,21 +231,22 @@
   },
   {
    "site": "Bild Basketball",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-31",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basketball Sphere",
-   "checked": 0,
+   "checked": 5,
    "found": 0,
    "error": "",
-   "pages": 1,
+   "pages": 2,
    "oldest": "2027-01-02",
-   "stop": "reached articles checked before"
+   "stop": "reached articles checked before",
+   "skipped_gambling": 5
   },
   {
    "site": "Basket.zoznam.sk",
@@ -301,21 +304,21 @@
   },
   {
    "site": "Sporx",
+   "checked": 7,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2027-01-02",
+   "stop": "no older pages"
+  },
+  {
+   "site": "Walla Sport",
    "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "",
    "stop": "reached articles checked before"
-  },
-  {
-   "site": "Walla Sport",
-   "checked": 1,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2027-01-02",
-   "stop": "no older pages"
   },
   {
    "site": "El Correo",
@@ -382,12 +385,12 @@
   },
   {
    "site": "Basket Europe",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2027-01-01",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Palco23",
@@ -427,30 +430,30 @@
   },
   {
    "site": "Real Olimpia Milano",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2027-01-01",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "LRT sportas",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-28",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "ONE",
-   "checked": 0,
+   "checked": 3,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-12",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Ynet sport",
@@ -463,7 +466,7 @@
   },
   {
    "site": "Lucentum Blogging",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -503,26 +506,26 @@
    "found": 0,
    "error": "",
    "pages": 1,
-   "oldest": "2027-01-01",
+   "oldest": "2027-01-02",
    "stop": "no older pages"
   },
   {
    "site": "TV3 sportas",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-28",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Delfi krepšinis",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2026-12-31",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Basketbolazinas",
@@ -535,16 +538,16 @@
   },
   {
    "site": "ERR sport",
-   "checked": 1,
+   "checked": 0,
    "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2026-12-30",
-   "stop": "no older pages"
+   "error": "HTTP 403 for https://sport.err.ee/rss",
+   "pages": 0,
+   "oldest": "",
+   "stop": "page 1 failed: HTTP 403 for https://sport.err.ee/rss"
   },
   {
    "site": "Postimees sport",
-   "checked": 1,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -580,12 +583,12 @@
   },
   {
    "site": "Backdoor Podcast",
-   "checked": 0,
+   "checked": 2,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2027-01-01",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Bolognabasket",
@@ -607,15 +610,6 @@
   },
   {
    "site": "Kurir košarka",
-   "checked": 0,
-   "found": 0,
-   "error": "",
-   "pages": 1,
-   "oldest": "2027-01-02",
-   "stop": "reached articles checked before"
-  },
-  {
-   "site": "Telegraf sport",
    "checked": 1,
    "found": 0,
    "error": "",
@@ -624,8 +618,17 @@
    "stop": "no older pages"
   },
   {
+   "site": "Telegraf sport",
+   "checked": 4,
+   "found": 0,
+   "error": "",
+   "pages": 1,
+   "oldest": "2027-01-02",
+   "stop": "no older pages"
+  },
+  {
    "site": "Sportklub",
-   "checked": 1,
+   "checked": 4,
    "found": 0,
    "error": "",
    "pages": 1,
@@ -643,21 +646,21 @@
   },
   {
    "site": "Antena Zadar",
-   "checked": 0,
+   "checked": 1,
    "found": 0,
    "error": "",
    "pages": 1,
    "oldest": "2027-01-01",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Sportal.gr basket",
-   "checked": 0,
-   "found": 0,
+   "checked": 3,
+   "found": 1,
    "error": "",
    "pages": 1,
    "oldest": "2027-01-01",
-   "stop": "reached articles checked before"
+   "stop": "no older pages"
   },
   {
    "site": "Interia koszykówka",
@@ -670,6 +673,75 @@
   }
  ],
  "items": [
+  {
+   "id": "547d2f6dfd79",
+   "url": "https://www.pianetabasket.com/euroleague/hapoel-tel-aviv-prova-a-spostarsi-a-sofia-giovedi-la-sfida-con-lolimpia-milano",
+   "title": "Hapoel Tel Aviv prova a spostarsi a Sofia. Giovedì la sfida con l'Olimpia Milano",
+   "site": "PianetaBasket",
+   "country": "Israel",
+   "published": "2027-01-02",
+   "found": "2027-01-02",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "eur"
+   ],
+   "snippets": [
+    "Dopo la ripresa delle ostilità tra Israele, Stati Uniti e Iran, il ritorno delle partite eur..."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [
+    {
+     "name": "Hapoel Tel Aviv",
+     "country": "Israel",
+     "sheet": [
+      "26/27: budget 75,000,000 €, salary budget 55,600,000 €",
+      "25/26: budget 49,400,000 €, salary budget 31,400,000 €",
+      "24/25: budget 25,000,000 €, salary budget 15,700,000 €",
+      "player rows: 28/29 (2), 27/28 (4), 26/27 (24)"
+     ]
+    },
+    {
+     "name": "Olimpia Milano",
+     "country": "Italy",
+     "sheet": [
+      "26/27: budget 40,000,000 €, salary budget 25,000,000 €",
+      "25/26: budget 42,420,000 €, salary budget 25,810,000 €",
+      "24/25: budget 41,507,000 €, salary budget 25,230,000 €",
+      "player rows: 97/98 (1), 91/92 (1), 87/88 (1)"
+     ]
+    }
+   ],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
+  {
+   "id": "c55ef3c9d54f",
+   "url": "https://www.sportal.gr/basket/article/ti-ginetai-me-to-final-four-tou-abou-ntabi-meta-ti-nea-anaflexi-sti-mesi-anatoli",
+   "title": "EuroLeague: Τι γίνεται με το Final Four μετά τη νέα ανάφλεξη στη Μέση Ανατολή;",
+   "site": "Sportal.gr basket",
+   "country": "Greece",
+   "published": "2027-01-02",
+   "found": "2027-01-02",
+   "type": [
+    "Amount"
+   ],
+   "keywords": [
+    "χιλιαδ"
+   ],
+   "snippets": [
+    "Άλλωστε, άλλο πράγμα είναι η μεταφορά ενός αγώνα της κανονικής περιόδου και εντελώς διαφορετικό η μεταφορά ενός Final Four , για το οποίο απαιτείται πολύμηνος σχεδιασμός και το οποίο συνεπάγεται τη μετακίνηση χιλιάδων φιλάθλων, αποστολών και εκπροσώπων των ΜΜΕ ."
+   ],
+   "amounts": [],
+   "seasons": [],
+   "teams": [],
+   "players": [],
+   "nba": false,
+   "in_sheet": false
+  },
   {
    "id": "cb08c1b95787",
    "url": "https://sportando.basketball/napoli-rizzetta-celebra-i-risultati-mentre-repesa-rimane-criptico/",
